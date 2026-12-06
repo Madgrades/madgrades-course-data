@@ -1,0 +1,1304 @@
+term_code,subject_code,course_number,offer,session,component,section,start_time,end_time,mon,tue,wed,thu,fri,sat,sun,facility
+1196,104,210,1,HDD,LEC,003,,,false,false,false,false,false,false,false,ONLINE
+1196,104,327,1,DHH,LEC,001,08:00,13:00,true,true,true,true,true,false,false,0453 0114
+1196,104,327,2,DHH,LEC,001,08:00,13:00,true,true,true,true,true,false,false,0085 4235
+1196,104,427,1,DHH,LEC,001,08:00,13:00,true,true,true,true,true,false,false,0046 6112
+1196,104,527,1,DHH,LEC,001,08:00,13:00,true,true,true,true,true,false,false,0046 6116
+1196,106,156,1,ACC,LEC,001,08:55,12:00,true,true,true,true,false,false,false,0469 1651
+1196,106,260,1,BDD,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,106,318,1,DFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,108,306,1,ACC,LEC,001,09:00,12:00,true,true,true,true,false,false,false,0140 2180
+1196,108,350,1,ZDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,108,375,1,AEE,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,108,722,1,HFF,LEC,001,09:30,12:00,true,true,true,true,false,false,false,0464 0B30
+1196,108,770,1,GFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,108,776,1,ZFF,SEM,001,13:00,16:00,true,true,true,true,false,false,false,0464 0103
+1196,108,875,1,FFF,SEM,001,14:00,17:00,false,true,false,true,false,false,false,0464 0B30
+1196,108,875,2,FFF,SEM,001,14:00,17:00,false,false,true,false,false,false,false,0155 1370
+1196,112,270,1,DHH,LAB,001,,,false,false,false,false,false,false,false,ONLINE
+1196,112,367,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,120,100,1,DHH,LEC,001,09:00,10:15,true,true,true,true,false,false,false,0114 0104
+1196,120,251,1,AHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,120,350,1,AEE,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,120,432,1,BEE,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,120,560,1,DEE,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,132,350,1,ZDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,140,306,1,ADD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,140,474,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,144,429,1,ZII,LAB,301,09:30,12:30,true,true,true,true,true,false,false,0450 1375
+1196,144,429,1,ZII,LEC,001,08:30,09:30,true,true,true,true,true,false,false,0057 1310
+1196,144,429,2,ZII,LEC,001,11:00,12:30,true,true,true,true,true,false,false,0057 1310
+1196,144,622,1,BII,LAB,301,09:00,12:00,true,false,true,false,true,false,false,0450 1360
+1196,144,622,1,BII,LAB,302,13:00,16:00,true,false,false,false,false,false,false,0450 1360
+1196,144,622,1,BII,LEC,001,07:45,08:40,true,true,true,true,true,false,false,0451B0140
+1196,144,622,2,BII,LAB,302,09:00,12:00,false,true,false,true,false,false,false,0450 1360
+1196,146,335,1,DHH,DIS,601,07:45,08:35,false,false,true,false,true,false,false,0451B0341
+1196,146,335,1,DHH,DIS,602,07:45,08:35,false,false,true,false,true,false,false,0451C0281
+1196,146,335,1,DHH,DIS,603,10:20,11:10,false,false,true,false,true,false,false,0451B0341
+1196,146,335,1,DHH,DIS,604,10:20,11:10,false,false,true,false,true,false,false,0451C0281
+1196,146,335,1,DHH,LAB,301,10:20,13:00,false,true,false,true,false,false,false,0450 2395
+1196,146,335,1,DHH,LEC,001,08:55,10:10,true,true,true,true,true,false,false,0114 0184
+1196,146,337,1,DHH,LEC,001,09:00,11:30,false,true,false,true,false,false,false,0031 2081
+1196,146,338,1,DHH,LAB,001,14:00,16:00,true,true,true,true,false,false,false,0450 6250
+1196,146,338,1,DHH,LAB,002,11:45,13:45,true,true,true,true,false,false,false,0450 6250
+1196,156,104,1,DHH,LEC,001,09:30,12:00,false,true,false,true,false,false,false,0046 6240
+1196,156,105,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,156,260,1,BDD,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,156,352,1,DHH,LEC,001,10:00,12:30,false,true,false,true,false,false,false,0046 5128
+1196,156,410,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,156,474,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,168,100,1,AHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,168,100,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,168,107,1,EHH,LAB,002,09:00,12:00,true,false,true,false,true,false,false,0220 0155
+1196,168,108,1,EHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,168,176,1,AHH,LAB,001,,,false,false,false,false,false,false,false,ONLINE
+1196,168,208,1,EHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,168,212,1,ADD,LAB,001,09:30,14:30,true,true,true,true,false,false,false,0469 6231
+1196,168,222,1,EDD,LAB,001,09:00,14:00,true,true,true,true,false,false,false,0469 7121
+1196,168,236,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,168,242,1,ADD,LAB,001,09:30,14:30,true,true,true,true,false,false,false,0469 6231
+1196,168,244,1,FDD,LAB,001,12:00,17:00,true,true,true,true,false,false,false,0469 7511
+1196,168,302,1,EDD,LEC,001,09:00,14:00,true,true,true,true,false,false,false,0469 7121
+1196,168,312,1,ADD,LAB,002,09:30,14:30,true,true,true,true,false,false,false,0469 6231
+1196,168,322,1,EDD,LAB,001,09:00,14:00,true,true,true,true,false,false,false,0469 7121
+1196,168,342,1,ADD,LAB,001,09:30,14:30,true,true,true,true,false,false,false,0469 6231
+1196,168,346,1,ZDD,LAB,001,09:00,14:00,true,true,true,true,false,false,false,0469 6441
+1196,168,372,1,DHH,LEC,001,13:00,16:00,true,false,false,true,false,false,false,0545 4032
+1196,168,376,1,ADD,LAB,001,09:00,14:00,true,true,true,true,false,false,false,0469 6261
+1196,168,438,1,AHH,LAB,001,,,false,false,false,false,false,false,false,ONLINE
+1196,168,448,1,AHH,LAB,008,,,false,false,false,false,false,false,false,ONLINE
+1196,168,448,1,EAA,LAB,004,09:00,16:00,true,true,true,false,false,false,false,0469 6421
+1196,168,448,1,EDD,LAB,003,,,false,false,false,false,false,false,false,ONLINE
+1196,168,448,1,JDD,LAB,006,10:00,15:00,true,true,true,true,false,false,false,0469 6131
+1196,168,448,1,ZDD,LAB,009,,,false,false,false,false,false,false,false,ONLINE
+1196,168,448,1,ZDD,LAB,010,09:00,16:30,true,true,true,false,false,false,false,0220 1165
+1196,168,512,1,ADD,LAB,001,09:30,14:30,true,true,true,true,false,false,false,0469 6231
+1196,168,522,1,EDD,LAB,001,09:00,14:00,true,true,true,true,false,false,false,0469 7121
+1196,168,542,1,ADD,LAB,001,09:30,14:30,true,true,true,true,false,false,false,0469 6231
+1196,168,544,1,FDD,LAB,001,12:00,17:00,true,true,true,true,false,false,false,0469 7511
+1196,168,548,1,FDD,LEC,001,12:00,17:00,true,true,true,true,false,false,false,0469 7511
+1196,168,612,1,ADD,LAB,001,09:30,14:30,true,true,true,true,false,false,false,0469 6231
+1196,168,642,1,ADD,LAB,001,09:30,14:30,true,true,true,true,false,false,false,0469 6231
+1196,168,644,1,FDD,LAB,001,12:00,17:00,true,true,true,true,false,false,false,0469 7511
+1196,168,908,1,ACC,SEM,001,,,false,false,false,false,false,false,false,OFF CAMPUS
+1196,180,202,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,180,703,1,ACC,SEM,001,,,false,false,false,false,false,false,false,OFF CAMPUS
+1196,184,121,1,ACC,LAB,001,09:00,13:15,true,true,true,true,true,false,false,0032 0249
+1196,184,240,1,DFF,LEC,001,13:30,15:00,true,true,true,true,true,false,false,0404 0405
+1196,185,300,2,ZDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,186,203,1,DDD,LEC,001,08:55,12:45,true,true,true,true,true,false,false,0482 0206
+1196,186,204,1,HDD,LEC,001,08:55,12:45,true,true,true,true,true,false,false,0482 0215
+1196,186,205,1,DDD,LEC,001,08:50,14:10,true,true,true,true,true,false,false,0453 0110
+1196,186,206,1,HDD,LEC,001,08:50,14:10,true,true,true,true,true,false,false,0046 4308
+1196,186,307,1,DDD,LEC,001,08:00,12:30,true,true,true,true,true,false,false,0469 2121
+1196,186,307,1,DDD,LEC,002,08:00,12:30,true,true,true,true,true,false,false,0482 0367
+1196,186,307,1,DDD,LEC,003,08:00,12:30,true,true,true,true,true,false,false,0482 0574
+1196,186,307,1,DDD,LEC,004,08:00,12:30,true,true,true,true,true,false,false,0482 0290
+1196,186,307,1,DDD,LEC,005,08:00,12:30,true,true,true,true,true,false,false,0482 0390
+1196,186,307,1,DDD,LEC,006,12:30,15:30,false,false,false,true,false,false,false,0482 0159
+1196,186,307,1,DDD,LEC,007,12:30,15:30,false,false,false,true,false,false,false,0482 0159
+1196,186,307,1,DDD,LEC,008,08:00,12:30,true,true,true,true,true,false,false,0469 2631
+1196,186,307,1,DDD,LEC,009,08:00,12:20,true,true,true,true,true,false,false,0482 0394
+1196,186,307,1,DDD,LEC,010,08:00,12:30,true,true,true,true,true,false,false,0469 2231
+1196,186,307,2,DDD,LEC,006,08:00,12:30,true,true,true,true,true,false,false,0482 0155
+1196,186,307,2,DDD,LEC,007,08:00,12:30,true,true,true,true,true,false,false,0482 0159
+1196,186,308,1,HDD,LEC,001,08:00,12:30,true,true,true,true,true,false,false,0469 2121
+1196,186,308,1,HDD,LEC,002,08:00,12:30,true,true,true,true,true,false,false,0482 0367
+1196,186,308,1,HDD,LEC,003,08:00,12:30,true,true,true,true,true,false,false,0482 0574
+1196,186,308,1,HDD,LEC,004,08:00,12:30,true,true,true,true,true,false,false,0482 0290
+1196,186,308,1,HDD,LEC,005,08:00,12:30,true,true,true,true,true,false,false,0482 0390
+1196,186,308,1,HDD,LEC,006,12:30,15:30,false,false,false,true,false,false,false,0482 0159
+1196,186,308,1,HDD,LEC,007,12:30,15:30,false,false,false,true,false,false,false,0482 0159
+1196,186,308,1,HDD,LEC,008,08:00,12:30,true,true,true,true,true,false,false,0469 2631
+1196,186,308,1,HDD,LEC,009,08:00,12:30,true,true,true,true,true,false,false,0482 0394
+1196,186,308,1,HDD,LEC,010,08:00,12:30,true,true,true,true,true,false,false,0469 2231
+1196,186,308,2,HDD,LEC,006,08:00,12:30,true,true,true,true,true,false,false,0482 0155
+1196,186,308,2,HDD,LEC,007,08:00,12:30,true,true,true,true,true,false,false,0482 0159
+1196,186,317,1,DDD,LEC,001,08:30,13:00,true,true,true,true,true,false,false,0482 0387
+1196,186,317,1,DDD,LEC,004,08:30,13:00,true,true,true,true,true,false,false,0482 0479
+1196,186,317,1,DDD,LEC,006,08:30,13:00,true,true,true,true,true,false,false,0482 0490
+1196,186,317,1,DDD,LEC,008,08:30,13:00,true,true,true,true,true,false,false,0048 B223
+1196,186,317,1,DDD,LEC,009,08:30,13:00,true,true,true,true,true,false,false,0482 0201
+1196,186,317,1,DDD,LEC,010,08:30,13:00,true,true,true,true,true,false,false,0482 0383
+1196,186,317,1,DDD,LEC,012,08:30,13:00,true,true,true,true,true,false,false,0482 0375
+1196,186,317,1,DDD,LEC,013,08:30,13:00,true,true,true,true,true,false,false,0482 0575
+1196,186,317,1,DDD,LEC,014,08:30,13:00,true,true,true,true,true,false,false,0482 0379
+1196,186,317,2,DDD,LEC,004,08:30,13:00,true,true,true,true,true,false,false,0482 0482
+1196,186,317,2,DDD,LEC,014,08:30,13:00,true,true,true,true,true,false,false,0482 0495
+1196,186,327,1,HDD,LEC,001,08:30,13:00,true,true,true,true,true,false,false,0482 0387
+1196,186,327,1,HDD,LEC,004,08:30,13:00,true,true,true,true,true,false,false,0482 0479
+1196,186,327,1,HDD,LEC,006,08:30,13:00,true,true,true,true,true,false,false,0482 0490
+1196,186,327,1,HDD,LEC,008,08:30,13:00,true,true,true,true,true,false,false,0048 B223
+1196,186,327,1,HDD,LEC,009,08:30,13:00,true,true,true,true,true,false,false,0482 0201
+1196,186,327,1,HDD,LEC,010,08:30,13:00,true,true,true,true,true,false,false,0482 0383
+1196,186,327,1,HDD,LEC,012,08:30,13:00,true,true,true,true,true,false,false,0482 0375
+1196,186,327,1,HDD,LEC,013,08:30,13:00,true,true,true,true,true,false,false,0482 0575
+1196,186,327,1,HDD,LEC,014,08:30,13:00,true,true,true,true,true,false,false,0482 0379
+1196,186,327,2,HDD,LEC,004,08:30,13:00,true,true,true,true,true,false,false,0482 0482
+1196,186,327,2,HDD,LEC,014,08:30,13:00,true,true,true,true,true,false,false,0482 0495
+1196,186,341,1,DHH,LEC,001,08:00,13:00,true,true,true,true,true,false,false,0482 0104
+1196,186,357,1,DDD,LEC,001,08:55,12:45,true,true,true,true,true,false,false,0482 0206
+1196,186,358,1,HDD,LEC,001,08:55,12:45,true,true,true,true,true,false,false,0482 0215
+1196,186,407,1,DDD,LEC,003,08:00,12:30,true,true,true,true,true,false,false,0482 0286
+1196,186,407,1,DDD,LEC,004,08:00,12:30,true,true,true,true,true,false,false,0482 0355
+1196,186,407,1,DDD,LEC,005,08:00,12:30,true,true,true,true,true,false,false,0482 0148
+1196,186,407,1,DDD,LEC,006,08:00,12:30,true,true,true,true,true,false,false,0482 0382
+1196,186,407,1,DDD,LEC,007,08:00,12:30,true,true,true,true,true,false,false,0469 2637
+1196,186,407,1,DDD,LEC,008,08:00,12:30,true,true,true,true,true,false,false,0482 0205
+1196,186,407,1,DDD,LEC,009,08:00,12:30,true,true,true,true,true,false,false,0469 2221
+1196,186,408,1,HDD,LEC,003,08:00,12:30,true,true,true,true,true,false,false,0482 0286
+1196,186,408,1,HDD,LEC,004,08:00,12:30,true,true,true,true,true,false,false,0482 0355
+1196,186,408,1,HDD,LEC,005,08:00,12:30,true,true,true,true,true,false,false,0482 0148
+1196,186,408,1,HDD,LEC,006,08:00,12:30,true,true,true,true,true,false,false,0482 0382
+1196,186,408,1,HDD,LEC,007,08:00,12:30,true,true,true,true,true,false,false,0469 2637
+1196,186,408,1,HDD,LEC,008,08:00,12:30,true,true,true,true,true,false,false,0482 0205
+1196,186,408,1,HDD,LEC,009,08:00,12:30,true,true,true,true,true,false,false,0469 2221
+1196,186,417,1,DDD,LEC,004,08:30,13:00,true,true,true,true,true,false,false,0482 0587
+1196,186,417,1,DDD,LEC,008,08:30,13:00,true,true,true,true,true,false,false,0482 0586
+1196,186,417,1,DDD,LEC,010,08:30,13:00,true,true,true,true,true,false,false,0482 0395
+1196,186,417,1,DDD,LEC,013,08:30,13:00,true,true,true,true,true,false,false,0482 0579
+1196,186,427,1,HDD,LEC,004,08:30,13:00,true,true,true,true,true,false,false,0482 0587
+1196,186,427,1,HDD,LEC,008,08:30,13:00,true,true,true,true,true,false,false,0482 0586
+1196,186,427,1,HDD,LEC,010,08:30,13:00,true,true,true,true,true,false,false,0482 0395
+1196,186,427,1,HDD,LEC,013,08:30,13:00,true,true,true,true,true,false,false,0482 0579
+1196,186,441,1,DHH,LEC,001,08:00,13:00,true,true,true,true,true,false,false,0482 0399
+1196,186,507,1,DDD,LEC,001,08:00,12:30,true,true,true,true,true,false,false,0482 0582
+1196,186,507,1,DDD,LEC,002,08:00,12:30,true,true,true,true,true,false,false,0482 0386
+1196,186,507,1,DDD,LEC,004,08:00,12:30,true,true,true,true,true,false,false,0482 0599
+1196,186,507,1,DDD,LEC,007,08:00,12:30,true,true,true,true,true,false,false,0482 0209
+1196,186,507,1,DDD,LEC,008,08:00,12:30,true,true,true,true,true,false,false,0469 2211
+1196,186,508,1,HDD,LEC,001,08:00,12:30,true,true,true,true,true,false,false,0482 0582
+1196,186,508,1,HDD,LEC,002,08:00,12:30,true,true,true,true,true,false,false,0482 0386
+1196,186,508,1,HDD,LEC,004,08:00,12:30,true,true,true,true,true,false,false,0482 0599
+1196,186,508,1,HDD,LEC,007,08:00,12:30,true,true,true,true,true,false,false,0482 0209
+1196,186,508,1,HDD,LEC,008,08:00,12:30,true,true,true,true,true,false,false,0469 2211
+1196,186,517,1,DDD,LEC,004,08:30,13:00,true,true,true,true,true,false,false,0482 0583
+1196,186,517,1,DDD,LEC,013,08:30,13:00,true,true,true,true,true,false,false,0482 0578
+1196,186,527,1,HDD,LEC,004,08:30,13:00,true,true,true,true,true,false,false,0482 0583
+1196,186,527,1,HDD,LEC,013,08:30,13:00,true,true,true,true,true,false,false,0482 0578
+1196,186,541,1,DHH,LEC,001,08:00,13:00,true,true,true,true,true,false,false,0408 3444
+1196,186,607,1,DDD,LEC,001,08:00,12:30,true,true,true,true,true,false,false,0482 0595
+1196,186,608,1,HDD,LEC,001,08:00,12:30,true,true,true,true,true,false,false,0482 0595
+1196,188,103,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,188,206,1,ZDD,LEC,001,09:50,12:20,true,true,true,true,false,false,false,0057 2335
+1196,192,100,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,192,101,1,DHH,LEC,001,08:15,09:30,true,true,true,true,false,false,false,0060 1420
+1196,192,102,1,DHH,LAB,001,09:45,11:45,false,true,false,true,false,false,false,0060 2425
+1196,192,303,1,DHH,LEC,001,08:15,09:30,true,true,true,true,false,false,false,0060 1510
+1196,192,304,1,DHH,LAB,001,09:45,11:45,true,true,true,true,false,false,false,0060 2420
+1196,194,100,1,AKK,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,194,125,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,194,300,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,194,310,1,AKK,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,194,316,1,DDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,194,330,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,194,402,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,194,466,1,ZDD,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,194,475,1,DHH,FLD,001,17:15,20:15,false,false,true,false,false,false,false,0400 L150
+1196,194,500,1,DDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,194,501,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,194,505,1,HDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,194,630,1,AKK,FLD,191,,,false,false,false,false,false,false,false,ONLINE
+1196,194,630,1,DHH,FLD,001,,,false,false,false,false,false,false,false,ONLINE
+1196,194,660,1,HDD,LEC,054,,,false,false,false,false,false,false,false,ONLINE
+1196,194,700,1,ACC,LEC,002,09:00,12:30,true,true,true,true,false,false,false,0140 1270
+1196,194,719,1,DHH,LEC,001,09:00,13:00,false,true,true,true,false,false,false,0153 0566
+1196,194,729,1,ZDD,LEC,001,08:55,12:15,false,true,true,true,false,false,false,0400 L185
+1196,194,737,1,ZDD,SEM,001,,,false,false,false,false,false,false,false,ONLINE
+1196,194,835,2,CII,LEC,001,08:00,12:00,true,true,true,true,false,false,false,0154 0218
+1196,194,835,4,CII,LEC,001,08:00,12:00,true,true,true,true,false,false,false,0154 0218
+1196,194,880,1,ALL,FLD,002,13:00,14:25,false,true,false,false,false,false,false,0400 L185
+1196,200,501,1,DHH,LEC,001,12:00,13:15,true,true,true,true,true,false,false,0084 2131
+1196,200,501,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,205,101,1,ZHH,DIS,301,09:15,10:05,true,false,true,false,false,false,false,0402 0241
+1196,205,101,1,ZHH,DIS,302,09:15,10:05,false,true,false,true,false,false,false,0402 0241
+1196,205,101,1,ZHH,LEC,001,08:15,09:05,true,true,true,true,true,false,false,0402 0168
+1196,205,102,1,ZDD,LAB,001,09:15,12:15,true,false,true,false,true,false,false,0402 0251
+1196,205,102,1,ZDD,LAB,002,09:15,12:15,true,false,true,false,true,false,false,0402 0241
+1196,207,1,1,CJJ,FLD,001,,,false,false,false,false,false,false,false,OFF CAMPUS
+1196,207,1,1,CJJ,FLD,002,,,false,false,false,false,false,false,false,OFF CAMPUS
+1196,208,100,1,ZCC,LAB,301,09:55,11:05,true,true,true,true,true,false,false,0054 0110
+1196,208,100,1,ZCC,LEC,001,08:30,09:45,true,true,true,true,true,false,false,0054 0158
+1196,208,100,2,ZCC,LEC,001,11:15,12:30,true,true,true,true,true,false,false,0054 0158
+1196,208,123,1,DHH,LAB,301,,,false,false,false,false,false,false,false,ONLINE
+1196,208,123,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,208,250,1,ZDD,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,208,260,1,ZHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,208,402,1,FDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,208,410,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,208,450,1,BDD,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,208,460,1,AHH,LAB,301,12:30,16:30,false,true,false,true,false,false,false,0402 0341
+1196,208,460,1,AHH,LEC,001,09:30,12:00,false,true,false,true,false,false,false,0402 0341
+1196,208,474,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,208,651,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,210,826,1,JDD,LEC,001,16:00,17:15,true,false,true,false,false,false,false,1480 1222
+1196,220,424,1,GEE,DIS,303,07:45,08:30,true,true,true,true,true,false,false,0408 3024
+1196,220,424,1,GEE,LAB,003,08:50,11:45,true,true,true,true,true,false,false,0408 B103
+1196,220,424,1,ZEE,DIS,301,07:45,08:30,true,true,true,true,true,false,false,0408 2239
+1196,220,424,1,ZEE,LAB,001,08:50,11:45,true,true,true,true,true,false,false,0408 B103
+1196,220,424,2,GEE,DIS,303,12:30,14:00,true,true,true,true,true,false,false,0408 3024
+1196,220,424,2,GEE,LAB,003,13:05,16:30,true,true,true,true,true,false,false,0408 B103
+1196,220,424,2,ZEE,LAB,001,13:05,16:30,true,true,true,true,true,false,false,0408 B103
+1196,224,103,1,DHH,DIS,301,10:20,11:35,true,false,true,false,true,false,false,0140 2190
+1196,224,103,1,DHH,DIS,302,10:20,11:35,true,false,true,false,true,false,false,0047 2381
+1196,224,103,1,DHH,LAB,601,08:55,11:55,false,true,false,true,false,false,false,0047 1335
+1196,224,103,1,DHH,LAB,602,08:55,11:55,false,true,false,true,false,false,false,0047 1335
+1196,224,103,1,DHH,LEC,001,08:55,10:10,true,false,true,false,true,false,false,0140 2190
+1196,224,104,1,DHH,DIS,401,10:20,11:35,true,false,true,false,true,false,false,0047 B379
+1196,224,104,1,DHH,DIS,402,10:20,11:35,true,false,true,false,true,false,false,0047 B383
+1196,224,104,1,DHH,DIS,403,10:20,11:35,true,false,true,false,true,false,false,0047 B387
+1196,224,104,1,DHH,LAB,701,08:55,11:55,false,true,false,true,false,false,false,0047 2317
+1196,224,104,1,DHH,LAB,702,08:55,11:55,false,true,false,true,false,false,false,0047 2317
+1196,224,104,1,DHH,LAB,703,08:55,11:55,false,true,false,true,false,false,false,0047 2325
+1196,224,104,1,DHH,LEC,001,08:55,10:10,true,false,true,false,true,false,false,0047 1315
+1196,224,327,1,DHH,LAB,301,07:30,10:30,true,true,true,true,false,false,false,0450 5385
+1196,224,327,1,DHH,LAB,302,07:30,10:30,true,true,true,true,false,false,false,0450 5385
+1196,224,327,1,DHH,LEC,001,10:40,11:55,true,true,true,true,false,false,false,0047 2373
+1196,224,343,1,DHH,DIS,301,11:45,13:00,false,true,false,true,false,false,false,0055 2103
+1196,224,343,1,DHH,DIS,302,13:10,14:25,false,true,false,true,false,false,false,0055 2104
+1196,224,343,1,DHH,DIS,303,11:45,13:00,false,true,false,true,false,false,false,0055 2116
+1196,224,343,1,DHH,DIS,304,13:10,14:25,false,true,false,true,false,false,false,0055 2124
+1196,224,343,1,DHH,LEC,001,10:20,11:35,true,true,true,true,false,false,false,0047 1315
+1196,224,344,1,DHH,DIS,301,07:30,08:20,true,true,true,true,false,false,false,0047 B379
+1196,224,344,1,DHH,DIS,302,07:30,08:20,true,true,true,true,false,false,false,0047 B383
+1196,224,344,1,DHH,DIS,303,07:30,08:20,true,true,true,true,false,false,false,0047 B387
+1196,224,344,1,DHH,DIS,304,07:30,08:20,true,true,true,true,false,false,false,0047 2373
+1196,224,344,1,DHH,DIS,305,07:30,08:20,true,true,true,true,false,false,false,0047 2307
+1196,224,344,1,DHH,DIS,306,07:30,08:20,true,true,true,true,false,false,false,0047 2311
+1196,224,344,1,DHH,DIS,307,13:30,14:20,true,true,true,true,false,false,false,0047 B379
+1196,224,344,1,DHH,DIS,308,13:30,14:20,true,true,true,true,false,false,false,0047 B383
+1196,224,344,1,DHH,DIS,309,13:30,14:20,true,true,true,true,false,false,false,0047 B387
+1196,224,344,1,DHH,DIS,310,13:30,14:20,true,true,true,true,false,false,false,0047 2385
+1196,224,344,1,DHH,DIS,311,13:30,14:20,true,true,true,true,false,false,false,0047 2307
+1196,224,344,1,DHH,DIS,312,13:30,14:20,true,true,true,true,false,false,false,0047 2311
+1196,224,344,1,DHH,DIS,313,07:30,08:20,true,true,true,true,false,false,false,0047 B371
+1196,224,344,1,DHH,DIS,314,07:30,08:20,true,true,true,true,false,false,false,0047 2385
+1196,224,344,1,DHH,DIS,315,13:30,14:20,true,true,true,true,false,false,false,0047 B371
+1196,224,344,1,DHH,LAB,001,08:20,10:30,true,true,true,true,false,false,false,0047 B325
+1196,224,344,1,DHH,LAB,002,08:20,10:30,true,true,true,true,false,false,false,0047 B325
+1196,224,344,1,DHH,LAB,003,08:20,10:30,true,true,true,true,false,false,false,0047 B331
+1196,224,344,1,DHH,LAB,004,08:20,10:30,true,true,true,true,false,false,false,0047 B331
+1196,224,344,1,DHH,LAB,005,08:20,10:30,true,true,true,true,false,false,false,0047 B341
+1196,224,344,1,DHH,LAB,006,08:20,10:30,true,true,true,true,false,false,false,0047 2365
+1196,224,344,1,DHH,LAB,007,14:20,16:30,true,true,true,true,false,false,false,0047 B325
+1196,224,344,1,DHH,LAB,008,14:20,16:30,true,true,true,true,false,false,false,0047 B325
+1196,224,344,1,DHH,LAB,009,14:20,16:30,true,true,true,true,false,false,false,0047 B331
+1196,224,344,1,DHH,LAB,010,14:20,16:30,true,true,true,true,false,false,false,0047 B331
+1196,224,344,1,DHH,LAB,011,14:20,16:30,true,true,true,true,false,false,false,0047 B341
+1196,224,344,1,DHH,LAB,012,14:20,16:30,true,true,true,true,false,false,false,0047 2365
+1196,224,344,1,DHH,LAB,013,08:20,10:30,true,true,true,true,false,false,false,0047 2331
+1196,224,344,1,DHH,LAB,014,08:20,10:30,true,true,true,true,false,false,false,0047 2331
+1196,224,344,1,DHH,LAB,015,14:20,16:30,true,true,true,true,false,false,false,0047 2331
+1196,224,345,1,DHH,DIS,301,08:55,10:10,false,false,true,true,false,false,false,0047 2311
+1196,224,345,1,DHH,DIS,302,10:20,11:35,false,false,true,true,false,false,false,0047 2311
+1196,224,345,1,DHH,DIS,303,08:55,10:10,false,false,true,true,false,false,false,0047 B379
+1196,224,345,1,DHH,DIS,304,14:35,15:50,false,true,true,false,false,false,false,0047 2311
+1196,224,345,1,DHH,DIS,305,13:10,14:25,false,true,true,false,false,false,false,0047 2373
+1196,224,345,1,DHH,DIS,306,14:35,15:50,false,true,true,false,false,false,false,0047 2373
+1196,224,345,1,DHH,LEC,001,11:45,13:00,true,true,true,true,false,false,false,0470 0113
+1196,224,375,1,DHH,LEC,001,07:30,08:20,true,true,true,true,false,false,false,
+1196,224,563,1,DHH,LAB,002,13:10,17:00,true,true,false,false,false,false,false,0047 B200
+1196,224,564,1,DHH,LAB,001,13:10,17:00,true,true,false,false,false,false,false,0047 B200
+1196,228,245,1,DDD,LEC,001,13:00,16:00,true,true,true,true,false,false,false,0140 2185
+1196,228,440,1,ZDD,LEC,001,13:00,15:25,true,true,true,true,false,false,false,0046 4308
+1196,230,362,1,DDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,230,363,1,HDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,230,601,1,DHH,FLD,002,,,false,false,false,false,false,false,false,ONLINE
+1196,231,300,1,AEE,LEC,001,13:00,15:45,true,false,true,false,true,false,false,0140 2175
+1196,231,300,1,GEE,LEC,002,09:00,11:45,true,false,true,false,true,false,false,0140 2175
+1196,231,300,1,GEE,LEC,003,13:00,15:45,true,false,true,false,true,false,false,0140 2175
+1196,231,301,1,DHH,DIS,301,18:00,19:15,false,false,true,false,false,false,false,ONLINE
+1196,231,301,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,231,302,1,ACC,LEC,001,14:00,17:15,true,true,true,true,false,false,false,0140 2294
+1196,231,306,1,CDD,LEC,001,13:10,15:40,true,true,true,true,false,false,false,0140 1170
+1196,231,307,1,ACC,DIS,301,13:00,14:15,false,false,true,false,false,false,false,0140 2290
+1196,231,307,1,ACC,LEC,001,08:55,11:25,true,true,true,true,true,false,false,0140 2290
+1196,231,310,1,DHH,LEC,010,,,false,false,false,false,false,false,false,ONLINE
+1196,231,311,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,231,311,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,231,365,1,GEE,LEC,001,09:00,11:30,true,true,true,true,true,false,false,
+1196,231,704,1,AFF,LEC,031,18:15,20:55,true,false,false,true,false,false,false,0140 2335
+1196,231,785,1,DHH,SEM,001,,,false,false,false,false,false,false,false,ONLINE
+1196,232,100,1,AFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,232,100,1,AFF,LEC,002,14:00,15:40,true,true,true,true,false,false,false,0140 2270
+1196,232,211,1,GFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,232,300,1,EHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,232,301,1,ZDD,LEC,001,14:30,17:00,true,true,true,true,false,false,false,0140 2170
+1196,232,302,1,GDD,LEC,001,14:30,17:00,true,true,true,true,false,false,false,0140 2170
+1196,232,620,1,ZDD,LEC,001,08:55,11:25,true,true,true,true,false,false,false,0140 2190
+1196,232,701,1,ZDD,LEC,001,14:30,17:00,true,true,true,true,false,false,false,0140 2170
+1196,232,765,1,YCC,LEC,031,18:15,20:55,true,false,false,true,false,false,false,0140 2335
+1196,233,300,1,CFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,233,300,1,HDD,LEC,002,11:00,13:30,true,true,true,true,true,false,false,0140 2335
+1196,233,320,1,ACC,LEC,001,09:00,12:00,true,true,true,true,true,false,false,0140 1170
+1196,235,200,1,HDD,LEC,001,13:10,15:40,true,true,true,true,false,false,false,0140 2185
+1196,235,765,1,YDD,LEC,030,18:15,20:55,true,false,false,true,false,false,false,0140 2339
+1196,236,300,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,236,300,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,236,305,1,ADD,LEC,001,13:10,15:40,true,true,true,true,false,false,false,0140 1270
+1196,236,365,1,DHH,LEC,001,18:00,21:00,false,false,true,false,false,false,false,0140 1140
+1196,236,785,1,DHH,SEM,001,,,false,false,false,false,false,false,false,ONLINE
+1196,237,300,1,ZDD,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,237,305,1,HFF,LEC,001,13:00,14:40,true,true,true,true,false,false,false,0140 1190
+1196,237,355,1,HFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,237,421,1,AHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,238,300,1,AFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,238,370,1,DDD,LEC,001,08:55,11:25,true,true,true,true,false,false,false,0140 1140
+1196,238,421,1,AHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,238,632,1,DHH,LEC,001,10:20,11:35,true,true,true,true,false,false,false,0054 0346
+1196,239,306,1,ACC,LEC,001,09:00,12:00,true,true,true,true,false,false,false,0140 2180
+1196,239,765,1,MAA,LEC,001,09:00,16:00,true,true,true,true,true,false,false,0140 3560
+1196,240,320,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,240,377,1,ALL,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,240,377,1,ZMM,LEC,070,,,false,false,false,false,false,false,false,ONLINE
+1196,240,414,1,ZNN,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,240,498,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,240,719,1,DHH,FLD,001,12:00,14:00,true,false,false,false,false,false,false,0080 0101
+1196,240,820,1,ALL,LEC,003,19:00,20:00,false,false,true,false,false,false,false,ONLINE
+1196,241,300,1,CDD,LEC,001,08:55,11:25,true,true,true,true,false,false,false,0140 2185
+1196,241,365,1,HDD,LEC,001,18:30,19:20,true,true,true,true,false,false,false,ONLINE
+1196,242,300,1,AGG,LEC,001,19:00,20:00,false,true,false,true,false,false,false,ONLINE
+1196,244,205,1,HDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,244,322,1,DDD,LEC,002,09:00,11:00,true,true,true,true,false,false,false,0482 0594
+1196,244,370,1,ACC,LEC,002,09:00,11:00,true,true,true,true,true,false,false,0482 0594
+1196,247,501,1,AHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,247,601,1,DHH,FLD,002,,,false,false,false,false,false,false,false,ONLINE
+1196,250,100,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,250,272,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,250,300,1,ZDD,DIS,601,13:00,14:00,true,true,true,true,false,false,false,0545 4028
+1196,250,300,1,ZDD,LAB,301,11:00,13:00,true,true,true,true,false,false,false,0545 4070
+1196,250,300,1,ZDD,LEC,001,10:00,11:00,true,true,true,true,false,false,false,0545 4070
+1196,250,310,1,HDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,250,346,1,HDD,LEC,001,13:10,15:40,true,true,true,true,false,false,false,0545 4028
+1196,250,355,1,ZHH,LAB,301,14:00,15:55,true,true,true,true,false,false,false,0545 2060
+1196,250,355,1,ZHH,LEC,001,13:10,14:00,true,true,true,true,false,false,false,0545 3155
+1196,250,357,1,DDD,DIS,601,13:00,14:00,true,true,true,true,false,false,false,0545 4028
+1196,250,357,1,DDD,LAB,301,11:00,13:00,true,true,true,true,false,false,false,0545 4070
+1196,250,357,1,DDD,LEC,001,10:00,11:00,true,true,true,true,false,false,false,0545 4070
+1196,250,371,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,250,373,1,DDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,250,465,1,HDD,LEC,001,09:00,13:00,true,true,true,true,false,false,false,0545 3161
+1196,250,466,1,DDD,LEC,001,10:20,13:00,true,true,true,true,false,false,false,0545 3155
+1196,250,467,1,ZHH,LEC,001,10:00,13:35,true,false,false,true,false,false,false,0545 3153
+1196,250,575,1,ZDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,250,605,1,ZDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,250,614,1,DHH,FLD,001,,,false,false,false,false,false,false,false,ONLINE
+1196,250,615,1,DHH,FLD,001,,,false,false,false,false,false,false,false,ONLINE
+1196,252,210,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,252,424,1,DHH,LEC,001,09:45,11:25,false,true,false,true,false,false,false,0508 0420
+1196,260,203,1,DDD,LEC,001,09:00,11:30,true,true,true,true,false,false,false,0057 1333
+1196,266,200,1,DHH,LEC,001,13:00,14:15,true,true,true,true,false,false,false,0154 0228
+1196,266,240,1,DHH,LEC,001,13:00,14:15,true,true,true,true,false,false,false,0048 B239
+1196,266,300,1,DHH,LEC,001,11:00,12:15,true,true,true,true,false,false,false,0154 0228
+1196,266,300,1,ZNN,LEC,002,17:30,20:30,false,false,true,false,false,false,false,OFF CAMPUS
+1196,266,368,1,EDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,266,402,1,CII,LAB,001,09:30,12:00,false,false,false,false,true,false,false,OFF CAMPUS
+1196,266,435,1,DHH,LEC,001,14:35,15:50,true,true,true,true,false,false,false,0046 6102
+1196,266,524,1,DHH,LEC,001,14:35,16:10,true,false,true,false,true,false,false,0404 0312
+1196,266,532,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,266,540,1,ZMM,LEC,001,12:30,14:00,true,false,true,false,true,false,false,0402 0168
+1196,266,540,1,ZMM,LEC,002,17:30,20:30,false,false,false,true,false,false,false,OFF CAMPUS
+1196,266,564,1,EHH,LEC,001,09:30,12:10,false,true,false,true,false,false,false,0402 0168
+1196,266,564,2,EHH,LEC,001,17:00,18:00,false,false,true,false,false,false,false,0402 0168
+1196,266,577,1,BHH,DIS,321,16:00,17:00,false,true,false,true,false,false,false,0402 0168
+1196,266,577,1,BHH,DIS,322,17:00,18:00,false,true,false,true,false,false,false,0402 0132
+1196,266,577,1,BHH,LEC,002,09:30,12:10,true,false,true,false,false,false,false,0402 0168
+1196,266,613,1,AMM,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,266,614,1,AMM,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,270,115,1,DDD,LEC,002,11:30,12:45,false,true,true,true,false,false,false,0400 L159
+1196,270,115,1,DDD,LEC,003,13:00,14:15,false,true,true,true,false,false,false,0400 L159
+1196,270,115,1,DFF,LEC,010,09:00,13:00,false,false,false,false,true,false,false,
+1196,270,125,1,HDD,SEM,004,,,false,false,false,false,false,false,false,ONLINE
+1196,270,125,1,HDD,SEM,005,,,false,false,false,false,false,false,false,ONLINE
+1196,270,125,1,HDD,SEM,006,,,false,false,false,false,false,false,false,ONLINE
+1196,270,125,1,HDD,SEM,007,,,false,false,false,false,false,false,false,ONLINE
+1196,270,125,1,HDD,SEM,008,,,false,false,false,false,false,false,false,ONLINE
+1196,270,125,1,HDD,SEM,009,,,false,false,false,false,false,false,false,ONLINE
+1196,270,125,1,HDD,SEM,010,,,false,false,false,false,false,false,false,ONLINE
+1196,270,125,1,HDD,SEM,011,,,false,false,false,false,false,false,false,ONLINE
+1196,270,125,1,HDD,SEM,012,,,false,false,false,false,false,false,false,ONLINE
+1196,270,225,1,BHH,DIS,303,12:00,12:50,false,true,false,false,false,false,false,ONLINE
+1196,270,225,1,BHH,DIS,304,13:00,13:50,false,true,false,false,false,false,false,ONLINE
+1196,270,225,1,BHH,DIS,305,19:00,19:50,false,true,false,false,false,false,false,ONLINE
+1196,270,225,1,BHH,DIS,306,19:00,19:50,false,false,true,false,false,false,false,ONLINE
+1196,270,225,1,BHH,DIS,307,10:00,10:50,false,true,false,false,false,false,false,ONLINE
+1196,270,225,1,BHH,DIS,308,11:00,11:50,false,true,false,false,false,false,false,ONLINE
+1196,270,225,1,BHH,DIS,311,10:00,10:50,false,false,true,false,false,false,false,ONLINE
+1196,270,225,1,BHH,DIS,312,19:00,19:50,false,true,false,false,false,false,false,ONLINE
+1196,270,225,1,BHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,270,230,1,ZDD,LEC,001,08:55,12:15,false,true,true,true,false,false,false,0400 L150
+1196,270,650,1,ACC,LAB,311,10:20,12:15,true,true,true,true,false,false,false,0400 L159
+1196,270,650,1,ACC,LEC,001,08:55,10:10,true,true,true,true,false,false,false,0400 L159
+1196,270,719,1,DHH,LEC,001,09:00,13:00,false,true,true,true,false,false,false,0153 0566
+1196,270,723,1,HDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,270,729,1,ZDD,LEC,001,08:55,12:15,false,true,true,true,false,false,false,0400 L185
+1196,270,737,1,ZDD,SEM,001,,,false,false,false,false,false,false,false,ONLINE
+1196,270,777,1,DDD,LEC,001,08:55,12:15,false,true,true,true,false,false,false,0154 0301
+1196,270,908,1,ZDD,SEM,001,,,false,false,false,false,false,false,false,ONLINE
+1196,271,201,1,ADD,LEC,001,08:55,11:20,true,true,true,true,false,false,false,0085 2255
+1196,271,275,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,271,601,1,DHH,FLD,002,,,false,false,false,false,false,false,false,ONLINE
+1196,271,603,1,DHH,FLD,002,,,false,false,false,false,false,false,false,ONLINE
+1196,272,240,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,272,277,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,272,277,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,272,277,1,DHH,LEC,003,,,false,false,false,false,false,false,false,ONLINE
+1196,272,277,1,DHH,LEC,004,,,false,false,false,false,false,false,false,ONLINE
+1196,272,277,1,DHH,LEC,005,,,false,false,false,false,false,false,false,ONLINE
+1196,272,277,1,DHH,LEC,006,,,false,false,false,false,false,false,false,ONLINE
+1196,272,277,1,DHH,LEC,007,,,false,false,false,false,false,false,false,ONLINE
+1196,272,277,1,DHH,LEC,008,,,false,false,false,false,false,false,false,ONLINE
+1196,272,277,1,DHH,LEC,009,,,false,false,false,false,false,false,false,ONLINE
+1196,272,357,1,DDD,SEM,001,12:00,15:00,false,true,true,true,false,false,false,0153 0131
+1196,272,510,1,CGG,FLD,001,08:00,12:00,true,true,true,true,true,false,false,OFF CAMPUS
+1196,272,510,1,CGG,FLD,002,08:00,12:00,true,true,true,true,true,false,false,OFF CAMPUS
+1196,272,510,1,CGG,FLD,003,08:00,12:00,true,true,true,true,true,false,false,OFF CAMPUS
+1196,272,537,1,DHH,SEM,001,,,false,false,false,false,false,false,false,ONLINE
+1196,272,620,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,272,620,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,272,630,1,CJJ,LEC,008,,,false,false,false,false,false,false,false,OFF CAMPUS
+1196,272,630,1,GFF,LEC,004,,,false,false,false,false,false,false,false,OFF CAMPUS
+1196,272,630,1,GFF,LEC,005,,,false,false,false,false,false,false,false,OFF CAMPUS
+1196,272,630,1,GFF,LEC,006,,,false,false,false,false,false,false,false,OFF CAMPUS
+1196,272,630,1,GFF,LEC,007,,,false,false,false,false,false,false,false,OFF CAMPUS
+1196,272,630,1,HFF,LEC,045,,,false,false,false,false,false,false,false,OFF CAMPUS
+1196,272,630,1,ZLL,LEC,009,,,false,false,false,false,false,false,false,OFF CAMPUS
+1196,272,635,1,JCC,LEC,001,09:00,11:30,true,true,false,true,false,false,false,0153 0566
+1196,272,672,1,BFF,SEM,001,13:00,16:15,true,false,false,true,false,false,false,0153 0267
+1196,272,672,1,BFF,SEM,002,13:00,16:15,true,false,false,true,false,false,false,0153 0243
+1196,272,672,1,BFF,SEM,003,13:00,16:15,true,false,false,true,false,false,false,0153 0215
+1196,272,675,1,BLL,SEM,001,13:00,16:00,true,true,false,true,false,false,false,0153 0215
+1196,272,675,1,BLL,SEM,002,13:00,16:00,true,true,false,true,false,false,false,0153 0267
+1196,272,675,1,BLL,SEM,003,13:00,16:00,true,true,false,true,false,false,false,0153 0243
+1196,272,675,1,DHH,SEM,005,,,false,true,true,true,false,false,false,0153 0229
+1196,272,675,1,JBB,SEM,001,09:00,12:15,true,true,false,true,true,false,false,0153 0267
+1196,272,675,1,JBB,SEM,002,,,false,false,false,false,false,false,false,0153 0336
+1196,272,713,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,272,719,1,DHH,LEC,001,09:00,13:00,false,true,true,true,false,false,false,0153 0566
+1196,272,731,1,DHH,LEC,001,13:00,16:00,true,true,true,true,true,false,false,ONLINE
+1196,272,735,1,JCC,SEM,001,09:00,11:30,true,false,true,false,true,false,false,0153 0236
+1196,272,747,1,DHH,SEM,001,09:00,12:30,false,true,false,true,false,false,false,0153 0243
+1196,272,747,1,DHH,SEM,002,09:00,12:30,false,true,false,true,false,false,false,0153 0402
+1196,272,747,1,DHH,SEM,003,09:00,12:30,false,true,false,true,false,false,false,0153 0215
+1196,272,747,1,DHH,SEM,004,09:00,12:30,false,true,false,true,false,false,false,0153 0267
+1196,272,976,1,DDD,SEM,001,12:30,15:00,false,true,false,true,false,false,false,0153 0438
+1196,292,375,1,YAA,SEM,001,09:00,17:00,true,true,true,true,true,false,false,0118 0134
+1196,296,101,1,AFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,296,102,1,GFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,296,300,1,CFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,296,300,1,HDD,LEC,002,11:00,13:30,true,true,true,true,true,false,false,0140 2335
+1196,296,301,1,ZHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,296,302,1,GFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,296,306,1,ACC,LEC,001,09:00,12:00,true,true,true,true,false,false,false,0140 2180
+1196,296,310,1,AFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,296,320,1,ACC,LEC,001,09:00,12:00,true,true,true,true,true,false,false,0140 1170
+1196,296,321,1,GFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,296,410,1,GFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,296,449,1,DDD,LEC,001,14:10,16:40,true,true,true,true,false,false,false,0400 L177
+1196,296,521,1,GFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,296,522,1,AFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,305,502,1,AFF,LEC,001,16:45,19:45,false,true,false,true,false,false,false,0400 0151
+1196,305,640,1,DDD,LEC,001,13:00,16:00,false,true,false,false,false,false,false,0046 4308
+1196,305,640,1,DDD,LEC,002,13:00,16:00,false,false,false,true,false,false,false,0046 4308
+1196,305,703,1,CII,LEC,001,13:00,17:00,false,true,true,true,true,false,false,0408 1213
+1196,305,703,1,CII,LEC,002,13:00,17:00,false,true,true,true,true,false,false,0408 2255
+1196,305,703,1,CII,LEC,003,,,false,false,false,false,false,false,false,ONLINE
+1196,305,703,2,CII,LEC,001,13:00,17:00,true,true,true,true,false,false,false,0408 1213
+1196,305,703,2,CII,LEC,002,13:00,17:00,true,true,true,true,false,false,false,0408 2255
+1196,305,703,2,CII,LEC,003,13:00,17:00,false,true,true,true,true,false,false,ONLINE
+1196,305,703,3,CII,LEC,003,13:00,17:00,true,true,true,true,false,false,false,ONLINE
+1196,305,719,1,DHH,LEC,001,09:00,13:00,false,true,true,true,false,false,false,0153 0566
+1196,305,735,1,CII,LEC,001,08:00,12:00,false,true,true,true,true,false,false,0408 3418
+1196,305,735,2,CII,LEC,001,13:00,17:00,true,true,true,true,false,false,false,0408 3418
+1196,305,736,1,AFF,LEC,001,16:45,19:45,true,false,true,false,false,false,false,0400 0151
+1196,305,815,1,DHH,LEC,001,,,false,false,false,false,false,false,false,OFF CAMPUS
+1196,305,832,2,CII,SEM,001,08:00,12:00,true,true,true,true,false,false,false,0408 3418
+1196,305,832,3,CII,SEM,001,08:00,12:00,true,true,true,true,false,false,false,0408 3418
+1196,305,835,2,CII,LEC,001,08:00,12:00,true,true,true,true,false,false,false,0154 0218
+1196,305,835,4,CII,LEC,001,08:00,12:00,true,true,true,true,false,false,false,0154 0218
+1196,305,860,1,CII,LEC,001,08:00,17:00,true,true,true,true,true,false,false,0408 2321
+1196,305,860,2,CII,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,305,882,1,CFF,LEC,001,09:00,15:00,false,false,false,false,false,true,false,
+1196,305,882,2,CFF,LEC,001,16:00,19:00,false,false,false,false,true,false,false,
+1196,305,883,1,AFF,SEM,001,16:45,19:45,false,true,false,true,false,false,false,0400 0151
+1196,305,910,1,CII,LEC,001,08:00,17:00,true,true,true,true,true,false,false,
+1196,305,940,1,CII,LEC,001,08:00,17:00,true,true,true,true,true,false,false,0153 0566
+1196,305,940,2,CII,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,305,940,2,CII,LEC,002,13:00,17:00,true,true,true,true,false,false,false,0400 L150
+1196,305,940,3,CII,LEC,002,08:00,12:00,false,true,true,true,true,false,false,0400 L150
+1196,305,940,4,CII,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,310,140,1,ADD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,310,150,1,AFF,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,310,150,1,BDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,310,150,1,DDD,LEC,003,,,false,false,false,false,false,false,false,ONLINE
+1196,310,200,1,DFF,LEC,001,13:30,16:00,true,true,false,true,false,false,false,0057 3425
+1196,310,340,1,CDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,310,412,1,ADD,LEC,001,09:00,12:00,false,true,true,true,false,false,false,0400 L177
+1196,310,600,1,DDD,LEC,001,13:00,16:00,false,true,true,false,true,false,false,0154 0212
+1196,310,719,1,DHH,LEC,001,09:00,13:00,false,true,true,true,false,false,false,0153 0566
+1196,315,301,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,315,320,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,315,321,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,315,711,1,DHH,SEM,001,,,false,false,false,false,false,false,false,ONLINE
+1196,315,719,1,DHH,LEC,001,09:00,13:00,false,true,true,true,false,false,false,0153 0566
+1196,315,723,1,HDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,315,737,1,ZDD,SEM,001,,,false,false,false,false,false,false,false,ONLINE
+1196,315,745,1,DHH,SEM,001,,,false,false,false,false,false,false,false,ONLINE
+1196,315,752,1,DHH,SEM,001,,,false,false,false,false,false,false,false,ONLINE
+1196,315,840,1,BHH,FLD,001,,,false,false,false,false,false,false,false,ONLINE
+1196,320,203,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,320,210,1,JDD,LAB,001,09:00,09:50,true,true,true,true,true,false,false,
+1196,320,210,2,JDD,LAB,001,10:30,11:30,true,true,true,true,true,false,false,
+1196,320,210,3,JDD,LAB,001,13:30,16:30,true,true,true,true,true,false,false,
+1196,320,220,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,320,230,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,320,270,1,DHH,LAB,001,14:25,15:15,true,false,true,false,true,false,false,0408 3654
+1196,320,270,1,DHH,LAB,002,,,false,false,false,false,false,false,false,ONLINE
+1196,320,271,1,DHH,LAB,001,14:25,15:15,true,false,true,false,true,false,false,0408 3654
+1196,320,320,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,320,332,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,320,355,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,320,355,1,DHH,LEC,003,,,false,false,false,false,false,false,false,ONLINE
+1196,320,435,1,DHH,LEC,001,14:35,15:50,true,true,true,true,false,false,false,0046 6102
+1196,320,512,1,ACC,LAB,301,09:00,12:00,true,true,true,true,true,false,false,
+1196,320,512,1,ACC,LEC,001,14:00,15:00,true,true,true,true,true,false,false,0408 3444
+1196,320,524,1,DHH,LEC,001,14:35,16:10,true,false,true,false,true,false,false,0404 0312
+1196,320,532,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,320,697,1,ALL,SEM,001,10:00,12:00,false,true,false,true,false,false,false,0404 0312
+1196,320,714,1,DHH,LEC,003,,,false,false,false,false,false,false,false,ONLINE
+1196,346,201,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,346,202,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,346,303,1,DHH,LEC,001,08:55,10:10,true,true,true,true,false,false,false,0407 1152
+1196,346,303,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,346,307,1,DHH,LAB,001,11:00,12:50,false,true,false,true,false,false,false,0408 1313
+1196,348,275,1,AFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,348,397,1,AHH,LEC,003,09:30,10:45,true,true,true,true,false,false,false,0408 2321
+1196,348,397,1,BII,LEC,004,,,false,false,false,false,false,false,false,ONLINE
+1196,348,397,1,BII,LEC,005,,,false,false,false,false,false,false,false,ONLINE
+1196,348,397,1,BII,LEC,009,,,false,false,false,false,false,false,false,ONLINE
+1196,348,397,1,EHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,348,397,1,EHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,348,397,1,ZDD,LEC,006,10:00,12:40,true,true,true,true,false,false,false,0404 0410A
+1196,348,397,1,ZDD,LEC,007,13:30,15:50,true,true,true,true,false,false,false,0408 2309
+1196,348,616,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,348,700,1,DHH,SEM,001,,,false,false,false,false,false,false,false,ONLINE
+1196,348,701,1,DHH,SEM,001,,,false,false,false,false,false,false,false,ONLINE
+1196,348,708,1,DHH,SEM,001,,,false,false,false,false,false,false,false,ONLINE
+1196,348,710,1,DJJ,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,348,785,1,DHH,SEM,001,,,false,false,false,false,false,false,false,ONLINE
+1196,351,110,1,DHH,LEC,001,13:00,15:00,false,true,false,true,false,false,false,0018 7115
+1196,351,110,2,DHH,LEC,001,11:00,12:00,true,true,true,true,true,false,false,0018 7115
+1196,351,110,3,DHH,LEC,001,10:00,11:00,true,true,true,true,true,false,false,0018 7115
+1196,351,110,4,DHH,LEC,001,09:00,10:00,true,true,true,true,true,false,false,0018 7115
+1196,351,113,1,JDD,LEC,003,10:00,12:00,true,true,true,true,true,false,false,0400 L173
+1196,351,113,1,JDD,LEC,004,10:00,12:00,true,true,true,true,true,false,false,0400 L151
+1196,351,113,2,JDD,LEC,001,10:00,12:00,true,true,true,true,true,false,false,0400 L185
+1196,351,113,2,JDD,LEC,002,10:00,12:00,true,true,true,true,true,false,false,0400 L150
+1196,351,117,1,DHH,LEC,002,13:00,13:50,true,true,true,true,true,false,false,0400 L173
+1196,351,118,1,DHH,LEC,001,09:00,09:50,true,true,true,true,true,false,false,0018 4208
+1196,351,118,1,DHH,LEC,002,10:20,11:10,true,true,true,true,true,false,false,0140 1080
+1196,351,118,1,DHH,LEC,003,11:00,11:50,true,true,true,true,true,false,false,0482 0499
+1196,351,118,1,DHH,LEC,004,12:00,12:50,true,true,true,true,true,false,false,0482 0378
+1196,351,118,1,DHH,LEC,005,13:00,13:50,true,true,true,true,true,false,false,0018 4208
+1196,351,118,1,DHH,LEC,006,09:00,09:50,true,true,true,true,true,false,false,0400 L185
+1196,351,118,1,DHH,LEC,007,10:00,10:50,true,true,true,true,true,false,false,0140 2165
+1196,351,118,1,DHH,LEC,008,11:00,11:50,true,true,true,true,true,false,false,0482 0391
+1196,351,118,1,DHH,LEC,009,12:00,12:50,true,true,true,true,true,false,false,0482 0374
+1196,351,118,1,DHH,LEC,010,13:05,13:55,true,true,true,true,true,false,false,0400 L177
+1196,351,118,1,DHH,LEC,011,14:00,14:50,true,true,true,true,true,false,false,0400 0151
+1196,351,118,1,DHH,LEC,012,15:00,15:50,true,true,true,true,true,false,false,0400 0151
+1196,351,118,1,DHH,LEC,013,11:00,11:50,true,true,true,true,true,false,false,0140 2165
+1196,351,118,1,DHH,LEC,014,12:00,12:50,true,true,true,true,true,false,false,0056 0214
+1196,351,118,1,DHH,LEC,015,13:00,13:50,true,true,true,true,true,false,false,0140 2195
+1196,351,328,1,DHH,LEC,002,10:30,12:00,true,false,true,false,false,false,false,0018 4208
+1196,351,328,2,DHH,LEC,002,09:00,12:00,false,false,false,false,true,false,false,0018 6144
+1196,351,370,1,DHH,LEC,001,10:30,12:00,true,true,true,false,false,false,false,0400 L185
+1196,351,370,1,HEE,LEC,002,14:30,16:00,true,true,true,true,false,false,false,0400 L155
+1196,351,370,1,HEE,LEC,003,14:30,16:00,true,true,true,true,false,false,false,0400 L151
+1196,351,370,2,DHH,LEC,001,10:30,12:00,true,true,true,false,false,false,false,0400 L177
+1196,352,100,1,DHH,LEC,001,08:55,10:10,true,true,true,true,false,false,false,0018 7105
+1196,352,100,1,DHH,LEC,002,08:55,10:10,true,true,true,true,false,false,false,0018 6176
+1196,352,145,1,DHH,DIS,301,,,false,false,false,false,false,false,false,ONLINE
+1196,352,145,1,DHH,DIS,302,,,false,false,false,false,false,false,false,ONLINE
+1196,352,145,1,DHH,DIS,303,,,false,false,false,false,false,false,false,ONLINE
+1196,352,145,1,DHH,DIS,304,,,false,false,false,false,false,false,false,ONLINE
+1196,352,145,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,352,156,1,DDD,LEC,001,08:55,11:25,true,true,true,true,false,false,false,0482 0374
+1196,352,200,1,DEE,SEM,001,08:55,10:10,false,true,false,true,false,false,false,0018 6110
+1196,352,200,1,DEE,SEM,002,10:20,11:35,false,true,false,true,false,false,false,0018 6110
+1196,352,201,1,DHH,LEC,001,10:10,11:35,true,true,true,true,false,false,false,0018 6108
+1196,352,245,1,HDD,LEC,001,10:20,12:50,true,true,true,true,false,false,false,0018 7105
+1196,352,319,1,ZDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,352,361,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,352,408,1,DHH,LEC,001,18:00,20:00,false,true,false,true,false,false,false,0018 7105
+1196,352,651,1,ACC,LEC,001,,,false,false,false,false,false,false,false,OFF CAMPUS
+1196,355,201,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,359,341,1,ADD,LEC,001,08:55,11:20,true,true,true,true,false,false,false,0085 3190B
+1196,359,501,1,ZAA,LEC,001,10:00,14:00,true,true,true,true,true,false,false,0085 3186
+1196,359,501,2,ZAA,LEC,001,10:00,14:00,true,true,true,true,true,false,false,0085 1135
+1196,359,601,1,DHH,FLD,002,,,false,false,false,false,false,false,false,ONLINE
+1196,359,626,1,AHH,LEC,001,08:55,11:45,false,true,false,true,false,false,false,0085 3131
+1196,359,626,2,AHH,LEC,001,13:10,16:00,false,true,false,true,false,false,false,0085 3131
+1196,360,102,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,360,106,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,360,112,1,DHH,LEC,001,10:00,12:15,true,false,true,false,false,false,false,0053 0110
+1196,360,113,1,ZDD,LEC,001,10:00,12:30,true,true,true,true,false,false,false,0053 0350
+1196,360,201,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,360,260,1,ZHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,360,306,1,ADD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,360,307,1,ZDD,LEC,001,09:30,12:00,true,true,true,true,false,false,false,0140 2165
+1196,360,324,1,AHH,LEC,003,,,false,false,false,false,false,false,false,ONLINE
+1196,360,360,1,BDD,LEC,002,13:10,15:10,true,true,true,true,true,false,false,0114 A228
+1196,360,367,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,360,371,1,DHH,LEC,001,13:00,14:15,true,true,true,true,false,false,false,0053 0380
+1196,360,375,1,DDD,FLD,001,09:00,16:00,true,true,true,false,false,false,false,
+1196,360,377,1,ALL,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,360,377,1,ZMM,LEC,070,,,false,false,false,false,false,false,false,ONLINE
+1196,360,400,1,DDD,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,360,402,1,ZDD,LEC,002,13:00,16:10,false,true,true,true,false,false,false,0469 2637
+1196,360,411,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,360,413,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,360,441,1,HDD,LEC,002,08:55,11:35,true,true,true,true,false,false,false,0018 5193
+1196,360,449,1,DDD,LEC,001,14:10,16:40,true,true,true,true,false,false,false,0400 L177
+1196,360,651,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,360,719,1,DHH,FLD,001,12:00,14:00,true,false,false,false,false,false,false,0080 0101
+1196,360,843,1,DHH,LEC,001,09:00,11:30,false,true,false,true,false,false,false,0053 0110
+1196,360,951,1,DHH,LEC,001,13:00,15:00,true,false,false,false,false,false,false,0053 0110
+1196,360,951,2,DHH,LEC,001,13:00,16:30,false,false,true,false,false,false,false,0053 0110
+1196,360,974,1,BBB,SEM,001,09:00,13:00,true,true,true,true,false,false,false,0053 0110
+1196,360,974,1,BBB,SEM,002,09:00,15:00,true,true,true,true,false,false,false,0053 0175
+1196,360,975,1,DHH,SEM,001,13:00,14:35,false,true,false,false,false,false,false,0060 1510
+1196,360,978,1,DHH,LEC,002,15:00,16:15,false,false,true,false,false,false,false,0053 0380
+1196,380,100,1,DFF,LEC,002,13:30,15:00,true,true,true,true,true,false,false,0404 0410A
+1196,380,210,1,HDD,LEC,003,,,false,false,false,false,false,false,false,ONLINE
+1196,380,490,1,AFF,LEC,003,,,false,false,false,false,false,false,false,ONLINE
+1196,390,120,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,396,248,1,DHH,LEC,001,09:00,10:15,true,true,true,true,false,false,false,0070 0010
+1196,396,250,1,ZDD,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,396,360,1,BDD,LEC,002,13:10,15:10,true,true,true,true,true,false,false,0114 A228
+1196,396,371,1,DHH,LEC,001,13:00,14:15,true,true,true,true,false,false,false,0053 0380
+1196,396,402,1,FDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,396,424,1,YBB,FLD,001,,,false,false,false,false,false,false,false,OFF CAMPUS
+1196,396,460,1,AHH,LAB,301,12:30,16:30,false,true,false,true,false,false,false,0402 0341
+1196,396,460,1,AHH,LEC,001,09:30,12:00,false,true,false,true,false,false,false,0402 0341
+1196,396,651,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,400,101,1,DDD,LEC,001,08:55,10:55,true,true,true,true,true,false,false,0470 0130
+1196,400,101,2,DDD,LEC,001,13:10,14:25,true,true,true,true,false,false,false,0482 0378
+1196,400,102,1,HDD,LEC,001,08:55,10:55,true,true,true,true,true,false,false,0482 0374
+1196,400,102,2,HDD,LEC,001,13:10,14:25,true,true,true,true,false,false,false,0482 0355
+1196,400,615,1,DHH,LEC,001,13:20,16:10,false,true,true,true,false,false,false,0482 0720
+1196,400,623,1,DHH,LEC,002,09:00,11:50,false,true,true,true,false,false,false,0482 0720
+1196,412,133,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,412,375,1,HDD,SEM,001,09:30,12:30,true,true,true,true,false,false,false,0476 0245
+1196,412,466,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,412,578,1,DHH,LAB,001,07:45,08:35,false,false,false,false,true,false,false,0476 0245
+1196,412,993,1,DHH,SEM,001,15:30,16:30,false,false,true,false,false,false,false,0082 1111
+1196,416,170,1,DDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,416,260,1,BDD,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,416,340,1,FDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,416,342,1,JDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,416,370,1,ALL,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,416,370,1,ZMM,LEC,070,,,false,false,false,false,false,false,false,ONLINE
+1196,416,371,1,DHH,LEC,001,13:00,14:15,true,true,true,true,false,false,false,0053 0380
+1196,416,377,1,ALL,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,416,377,1,ZMM,LEC,070,,,false,false,false,false,false,false,false,ONLINE
+1196,416,378,1,ZMM,LEC,070,,,false,false,false,false,false,false,false,ONLINE
+1196,416,572,1,ZMM,LEC,070,,,false,false,false,false,false,false,false,ONLINE
+1196,416,574,1,ZMM,LEC,070,,,false,false,false,false,false,false,false,ONLINE
+1196,416,575,1,ZMM,LEC,070,,,false,false,false,false,false,false,false,ONLINE
+1196,416,576,1,ZMM,LEC,070,,,false,false,false,false,false,false,false,ONLINE
+1196,416,579,1,ZMM,LEC,070,,,false,false,false,false,false,false,false,ONLINE
+1196,416,777,1,ZMM,LEC,070,,,false,false,false,false,false,false,false,ONLINE
+1196,416,778,1,ZMM,LEC,070,,,false,false,false,false,false,false,false,ONLINE
+1196,418,371,1,DHH,LEC,001,13:00,14:15,true,true,true,true,false,false,false,0053 0380
+1196,420,102,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,420,106,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,420,371,1,DHH,LEC,001,13:00,14:15,true,true,true,true,false,false,false,0053 0380
+1196,420,411,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,424,267,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,425,331,1,DDD,LEC,001,08:30,13:00,true,true,true,true,true,false,false,0482 0478
+1196,425,332,1,HDD,LEC,001,08:30,13:00,true,true,true,true,true,false,false,0482 0478
+1196,425,351,1,DDD,LEC,001,08:30,13:00,true,true,true,true,true,false,false,0400 0151
+1196,425,351,1,DDD,LEC,003,08:30,13:00,true,true,true,true,true,false,false,0400 0345
+1196,425,352,1,HDD,LEC,001,08:30,13:00,true,true,true,true,true,false,false,0400 0151
+1196,425,352,1,HDD,LEC,003,08:30,13:00,true,true,true,true,true,false,false,0400 0345
+1196,425,429,1,DHH,LEC,001,08:00,13:00,true,true,true,true,true,false,false,0482 0474
+1196,425,431,1,DDD,LEC,001,08:30,13:00,true,true,true,true,true,false,false,0056 0224
+1196,425,432,1,HDD,LEC,001,08:30,13:00,true,true,true,true,true,false,false,0056 0224
+1196,425,451,1,DDD,LEC,001,08:30,13:00,true,true,true,true,true,false,false,0085 1125
+1196,425,452,1,HDD,LEC,001,08:30,13:00,true,true,true,true,true,false,false,0085 1125
+1196,425,529,1,DHH,LEC,001,08:00,13:00,true,true,true,true,true,false,false,0482 0474
+1196,425,551,1,DDD,LEC,001,08:30,13:00,true,true,true,true,true,false,false,0400 L155
+1196,425,552,1,HDD,LEC,001,08:30,13:00,true,true,true,true,true,false,false,0400 L155
+1196,448,201,1,ACC,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,448,201,1,ACC,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,448,201,1,ADD,LEC,003,09:00,12:00,true,true,true,true,false,false,false,0048 B215
+1196,448,201,1,DCC,LEC,004,,,false,false,false,false,false,false,false,ONLINE
+1196,448,223,1,DDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,448,223,1,HDD,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,448,223,1,HDD,LEC,003,,,false,false,false,false,false,false,false,ONLINE
+1196,448,225,1,ACC,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,448,225,1,DDD,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,448,227,1,ACC,SEM,002,09:00,12:00,true,true,true,true,true,false,false,0452 0202
+1196,448,227,1,DDD,SEM,003,,,false,false,false,false,false,false,false,ONLINE
+1196,448,227,1,HDD,SEM,004,,,false,false,false,false,false,false,false,ONLINE
+1196,448,229,1,HDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,448,245,1,DDD,LEC,001,13:00,16:00,true,true,true,true,false,false,false,0140 2185
+1196,448,260,1,BDD,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,448,306,1,DDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,448,403,1,ADD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,448,412,1,ADD,LEC,001,09:00,12:00,false,true,true,true,false,false,false,0400 L177
+1196,448,426,1,DDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,456,206,1,ZDD,LEC,001,09:50,12:20,true,true,true,true,false,false,false,0057 2335
+1196,456,250,1,ADD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,490,1,1,CJJ,FLD,001,,,false,false,false,false,false,false,false,OFF CAMPUS
+1196,490,1,1,CJJ,FLD,002,,,false,false,false,false,false,false,false,OFF CAMPUS
+1196,490,313,1,DHH,DIS,301,11:35,12:35,false,false,false,false,true,false,false,0407 2109
+1196,490,313,1,DHH,LEC,001,10:00,12:00,false,true,false,true,false,false,false,0407 1156
+1196,490,348,1,DHH,LAB,001,11:00,11:50,false,true,false,true,false,false,false,0407 1153
+1196,490,349,1,DHH,LEC,001,09:55,10:45,true,true,true,true,true,false,false,0407 1153
+1196,490,512,1,ZDD,LEC,001,08:55,10:55,true,true,true,true,false,false,false,0407 1163
+1196,490,512,2,ZDD,LEC,001,08:55,10:20,false,false,false,false,true,false,false,0407 1163
+1196,490,516,1,DHH,LEC,001,13:00,15:30,false,true,false,true,false,false,false,0407 1164
+1196,490,524,1,DHH,LEC,001,14:35,16:10,true,false,true,false,true,false,false,0404 0312
+1196,490,575,1,DJJ,LEC,001,18:00,19:30,true,false,false,false,false,false,false,ONLINE
+1196,490,632,1,DHH,LEC,001,10:20,11:35,true,true,true,true,false,false,false,0054 0346
+1196,490,702,1,CJJ,FLD,001,,,false,false,false,false,false,false,false,OFF CAMPUS
+1196,494,140,1,DHH,LEC,001,,,true,true,true,true,true,true,true,ONLINE
+1196,494,140,1,DHH,LEC,002,,,true,true,true,true,true,true,true,ONLINE
+1196,494,140,1,DHH,LEC,003,,,true,true,true,true,true,true,true,ONLINE
+1196,494,140,1,DHH,LEC,004,,,true,true,true,true,true,true,true,ONLINE
+1196,494,140,1,DHH,LEC,005,,,true,true,true,true,true,true,true,ONLINE
+1196,494,140,1,DHH,LEC,006,,,true,true,true,true,true,true,true,ONLINE
+1196,494,140,1,DHH,LEC,007,,,true,true,true,true,true,true,true,ONLINE
+1196,494,141,1,MAA,LEC,001,08:00,17:00,true,true,true,true,true,true,true,0048 B135
+1196,494,141,1,MAA,LEC,002,08:00,17:00,true,true,true,true,true,true,true,0055 2112
+1196,494,141,1,MAA,LEC,003,08:00,17:00,true,true,true,true,true,true,true,0055 2104
+1196,494,141,1,MAA,LEC,004,08:00,17:00,true,true,true,true,true,true,true,0048 B113
+1196,494,141,1,MAA,LEC,005,08:00,17:00,true,true,true,true,true,true,true,0048 B123
+1196,494,141,1,MAA,LEC,006,08:00,17:00,true,true,true,true,true,true,true,0048 B119
+1196,494,141,1,MAA,LEC,007,08:00,17:00,true,true,true,true,true,true,true,0048 B105
+1196,494,350,1,ZDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,494,421,1,ZAA,FLD,001,,,true,true,true,true,true,false,false,
+1196,495,330,1,GBB,LEC,001,09:00,16:00,true,true,true,true,true,false,false,
+1196,495,330,1,GBB,LEC,002,09:00,16:00,true,true,true,true,true,false,false,
+1196,495,330,1,GBB,LEC,003,09:00,16:00,true,true,true,true,true,false,false,
+1196,496,601,1,DHH,LEC,001,13:20,14:10,false,true,false,true,false,false,false,
+1196,496,601,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,498,202,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,498,815,1,AEE,SEM,001,17:45,21:00,false,false,false,true,false,false,false,0085 4198
+1196,498,815,2,AEE,SEM,001,10:00,15:00,false,false,false,false,false,true,false,0085 4198
+1196,502,121,1,DFF,DIS,301,09:30,10:20,false,true,false,true,false,false,false,0046 6125
+1196,502,121,1,DFF,DIS,302,10:30,11:20,false,true,false,true,false,false,false,0046 6125
+1196,502,121,1,DFF,DIS,303,09:30,10:20,false,true,false,true,false,false,false,0046 4322
+1196,502,121,1,DFF,DIS,304,10:30,11:20,false,true,false,true,false,false,false,0046 4322
+1196,502,121,1,DFF,DIS,305,09:30,10:20,false,true,false,true,false,false,false,0046 5322
+1196,502,121,1,DFF,DIS,306,10:30,11:20,false,true,false,true,false,false,false,0046 5322
+1196,502,121,1,DFF,DIS,307,09:30,10:20,false,true,false,true,false,false,false,0046 6224
+1196,502,121,1,DFF,DIS,308,10:30,11:20,false,true,false,true,false,false,false,0046 6224
+1196,502,121,1,DFF,DIS,309,09:30,10:20,false,true,false,true,false,false,false,0046 6314
+1196,502,121,1,DFF,DIS,310,10:30,11:20,false,true,false,true,false,false,false,0046 6314
+1196,502,121,1,DFF,DIS,311,09:30,10:20,false,true,false,true,false,false,false,0046 6322
+1196,502,121,1,DFF,DIS,312,10:30,11:20,false,true,false,true,false,false,false,0046 6322
+1196,502,121,1,DFF,DIS,313,09:30,10:20,false,true,false,true,false,false,false,0046 6228
+1196,502,121,1,DFF,DIS,314,10:30,11:20,false,true,false,true,false,false,false,0046 6228
+1196,502,121,1,DFF,DIS,315,09:30,10:20,false,true,false,true,false,false,false,0018 7121
+1196,502,121,1,DFF,DIS,316,10:30,11:20,false,true,false,true,false,false,false,0018 7121
+1196,502,121,1,DFF,DIS,317,09:30,10:20,false,true,false,true,false,false,false,0018 7111
+1196,502,121,1,DFF,DIS,318,10:30,11:20,false,true,false,true,false,false,false,0018 7111
+1196,502,121,1,DFF,DIS,319,09:30,10:20,false,true,false,true,false,false,false,0018 7109
+1196,502,121,1,DFF,DIS,320,10:30,11:20,false,true,false,true,false,false,false,0018 7109
+1196,502,121,1,DFF,LEC,001,09:30,11:30,true,true,true,true,true,false,false,0054 0145
+1196,502,145,1,DDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,502,260,1,DHH,FLD,001,,,false,false,false,false,false,false,false,ONLINE
+1196,502,260,1,DHH,FLD,002,,,false,false,false,false,false,false,false,ONLINE
+1196,502,260,1,DHH,FLD,003,,,false,false,false,false,false,false,false,ONLINE
+1196,503,100,1,DDD,LEC,001,13:30,15:00,true,true,true,true,true,false,false,0404 0410
+1196,503,150,1,HBB,LEC,001,13:30,15:00,true,true,true,true,true,false,false,0404 0410
+1196,503,260,1,BJJ,SEM,002,09:00,11:00,true,false,false,false,false,false,false,0102 0110
+1196,503,260,1,BJJ,SEM,003,09:00,11:00,true,false,false,false,false,false,false,0102 0117
+1196,503,660,1,AKK,SEM,003,11:00,12:00,false,true,false,false,false,false,false,0102 0110
+1196,503,660,1,ZFF,SEM,001,14:00,16:00,false,false,true,false,false,false,false,
+1196,503,660,1,ZFF,SEM,002,09:00,11:00,false,false,false,true,false,false,false,
+1196,503,675,1,ZNN,LEC,001,,,false,false,false,false,false,false,false,0102 0117
+1196,504,101,1,ZDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,504,434,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,510,267,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,512,150,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,512,162,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,512,175,1,ZDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,512,350,1,ACC,LEC,001,12:05,15:15,true,true,true,true,false,false,false,0545 2195
+1196,512,475,1,ADD,LEC,001,12:05,15:15,true,true,true,true,false,false,false,0545 2195
+1196,512,475,1,CDD,LEC,003,09:00,13:00,true,true,true,true,false,false,false,0545 2116
+1196,512,475,1,ZDD,LEC,002,09:00,13:00,true,true,true,true,false,false,false,0545 2111
+1196,520,250,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,520,371,1,DHH,LEC,001,13:00,14:15,true,true,true,true,false,false,false,0053 0380
+1196,520,375,1,DAA,LEC,001,,,true,true,true,true,true,false,false,OFF CAMPUS
+1196,520,375,1,IAA,LEC,004,,,true,true,true,true,true,false,false,OFF CAMPUS
+1196,525,260,1,BDD,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,528,850,1,AMM,LEC,001,18:00,20:00,true,false,true,false,false,false,false,0430 5229
+1196,528,854,1,DJJ,FLD,006,09:00,10:00,false,false,false,true,false,false,false,
+1196,528,940,1,AMM,SEM,001,18:00,20:00,false,true,false,true,false,false,false,0430 5229
+1196,528,945,1,ACC,LEC,001,08:00,17:00,true,true,true,true,true,false,false,0430 3250
+1196,535,131,1,DDD,LEC,002,08:55,11:20,true,true,true,true,false,false,false,0046 4308
+1196,535,425,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,535,426,1,DDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,535,440,1,ZDD,LEC,001,13:00,15:25,true,true,true,true,false,false,false,0046 4308
+1196,544,202,1,CHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,544,202,1,CHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,544,341,1,GEE,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,544,341,1,ZCC,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,544,490,1,AFF,LEC,003,,,false,false,false,false,false,false,false,ONLINE
+1196,544,603,1,BHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,544,603,1,BHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,544,613,1,AMM,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,544,614,1,AMM,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,544,620,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,544,620,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,544,640,1,ADD,LEC,007,,,false,false,false,false,false,false,false,ONLINE
+1196,544,640,1,ADD,LEC,008,,,false,false,false,false,false,false,false,ONLINE
+1196,544,640,1,DEE,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,544,640,1,DEE,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,544,640,1,GEE,LEC,005,,,false,false,false,false,false,false,false,ONLINE
+1196,544,640,1,GEE,LEC,006,,,false,false,false,false,false,false,false,ONLINE
+1196,544,640,1,ZCC,LEC,003,,,false,false,false,false,false,false,false,ONLINE
+1196,544,640,1,ZCC,LEC,004,,,false,false,false,false,false,false,false,ONLINE
+1196,544,644,1,BHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,544,644,1,BHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,544,755,1,EHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,544,755,1,EHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,551,329,1,HDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,551,360,1,AII,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,551,373,1,HDD,LEC,001,14:30,17:00,true,true,true,true,false,false,false,0482 0155
+1196,600,132,1,DHH,LEC,001,10:20,11:35,true,true,true,true,false,false,false,0048 B235
+1196,600,141,1,DFF,LEC,001,14:30,15:50,true,true,true,true,true,false,false,0057 2425
+1196,600,211,1,DHH,DIS,301,11:45,12:35,true,true,true,true,false,false,false,0048 B211
+1196,600,211,1,DHH,LEC,001,10:20,11:35,true,true,true,true,false,false,false,0048 B211
+1196,600,221,1,DHH,DIS,301,10:20,11:10,true,true,true,true,false,false,false,0057 1313
+1196,600,221,1,DHH,LEC,001,08:55,10:10,true,true,true,true,false,false,false,0057 1313
+1196,600,222,1,DHH,DIS,301,10:20,11:10,true,true,true,true,false,false,false,0048 B317
+1196,600,222,1,DHH,DIS,302,10:20,11:10,true,true,true,true,false,false,false,0048 B341
+1196,600,222,1,DHH,LEC,001,08:55,10:10,true,true,true,true,false,false,false,0048 B239
+1196,600,234,1,DHH,DIS,301,11:45,12:35,true,true,true,true,false,false,false,0048 B321
+1196,600,234,1,DHH,DIS,302,11:45,12:35,true,true,true,true,false,false,false,0048 B325
+1196,600,234,1,DHH,LEC,001,10:20,11:35,true,true,true,true,false,false,false,0470 0113
+1196,600,240,1,DHH,LEC,001,13:00,14:15,true,true,true,true,false,false,false,0048 B239
+1196,600,319,1,DHH,LEC,001,08:55,10:10,true,true,true,true,false,false,false,0046 6102
+1196,600,320,1,DHH,DIS,301,13:35,14:25,true,false,true,false,false,false,false,0055 2223
+1196,600,320,1,DHH,DIS,302,13:35,14:25,false,true,false,true,false,false,false,0482 0115
+1196,600,320,1,DHH,LEC,001,14:35,15:50,true,true,true,true,false,false,false,0048 B239
+1196,600,340,1,DHH,LEC,001,10:20,11:35,true,true,true,true,false,false,false,0046 6102
+1196,600,421,1,DHH,LEC,001,13:00,14:15,true,true,true,true,false,false,false,0048 B219
+1196,600,431,1,DHH,LEC,001,10:20,11:35,true,true,true,true,false,false,false,0048 B239
+1196,600,435,1,DHH,LEC,001,14:35,15:50,true,true,true,true,false,false,false,0046 6102
+1196,600,521,1,DHH,LEC,001,13:00,14:15,true,true,true,true,false,false,false,0048 B309
+1196,600,521,1,DHH,LEC,002,11:30,12:45,true,true,true,true,false,false,false,0048 B309
+1196,600,632,1,DHH,LEC,001,10:20,11:35,true,true,true,true,false,false,false,0054 0346
+1196,604,314,2,ACC,LAB,301,13:00,17:00,true,true,true,true,true,false,false,0118 0209
+1196,604,314,2,ACC,LEC,001,08:00,12:00,true,true,true,true,true,false,false,0118 0209
+1196,604,315,1,CCC,LAB,301,13:00,17:00,true,true,true,true,true,false,false,0118 0209
+1196,604,315,1,CCC,LEC,001,08:00,12:00,true,true,true,true,true,false,false,0118 0209
+1196,604,503,1,ACC,LAB,301,13:00,17:00,true,true,true,true,true,false,false,0118 0212
+1196,604,503,1,ACC,LEC,001,08:00,12:00,true,true,true,true,true,false,false,0118 0212
+1196,604,508,1,YCC,LAB,301,13:00,17:00,true,true,true,true,true,false,false,0118 0212
+1196,604,508,1,YCC,LEC,001,08:00,12:00,true,true,true,true,true,false,false,0118 0212
+1196,604,511,1,CCC,LAB,301,13:00,17:00,true,true,true,true,true,false,false,0118 0212
+1196,604,511,1,CCC,LEC,001,08:00,12:00,true,true,true,true,true,false,false,0118 0212
+1196,604,512,1,YCC,LAB,301,13:00,17:00,true,true,true,true,true,false,false,0118 0209
+1196,604,512,1,YCC,LEC,001,08:00,12:00,true,true,true,true,true,false,false,0118 0209
+1196,612,201,1,JDD,DIS,301,14:00,15:15,true,true,true,true,true,false,false,0481 M1051
+1196,612,201,1,JDD,LAB,601,10:00,11:30,true,true,true,true,true,false,false,0407 2158
+1196,612,201,1,JDD,LEC,001,09:00,09:50,true,true,true,true,true,false,false,0407 2158
+1196,612,201,2,JDD,DIS,301,14:00,15:15,true,true,true,true,true,false,false,0481 M1053
+1196,612,231,1,ACC,LAB,001,08:30,12:00,true,true,true,true,true,false,false,0407 1255
+1196,612,240,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,612,273,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,612,306,1,DHH,LEC,001,08:55,10:10,true,true,true,true,false,false,false,0407 1152
+1196,612,306,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,612,307,1,DHH,LAB,001,11:00,12:50,false,true,false,true,false,false,false,0408 1313
+1196,612,342,1,DHH,LEC,001,11:00,12:30,true,true,true,true,false,false,false,0407 1143
+1196,612,346,1,DHH,LEC,001,15:00,16:15,true,true,true,true,false,false,false,0407 2145
+1196,612,346,2,DHH,LEC,001,15:00,16:15,true,true,true,true,false,false,false,0407 1156
+1196,612,361,1,DHH,LEC,001,10:30,12:00,true,true,true,true,false,false,false,0408 3349
+1196,612,361,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,612,361,2,DHH,LEC,001,10:30,12:00,true,true,true,true,false,false,false,0407 2109
+1196,612,364,1,DHH,LEC,001,09:00,10:15,true,true,true,true,false,false,false,0407 1143
+1196,612,364,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,612,364,2,DHH,LEC,001,09:00,10:15,true,true,true,true,false,false,false,0407 1255
+1196,612,370,1,DHH,LAB,301,12:30,14:15,true,true,true,true,false,false,false,0407 2148
+1196,612,370,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,612,417,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,612,418,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,612,446,1,DHH,LEC,003,,,false,false,false,false,false,false,false,ONLINE
+1196,612,512,1,ZDD,LEC,001,08:55,10:55,true,true,true,true,false,false,false,0407 1163
+1196,612,512,2,ZDD,LEC,001,08:55,10:20,false,false,false,false,true,false,false,0407 1163
+1196,612,532,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,612,601,1,DHH,LEC,063,08:00,09:15,true,true,true,true,false,false,false,0408 3349
+1196,612,601,1,ZDD,LEC,061,15:00,17:00,true,true,true,true,false,false,false,0407 1235
+1196,612,601,2,DHH,LEC,063,13:00,17:00,true,true,true,true,false,false,false,0408 2324
+1196,612,601,2,ZDD,LEC,061,08:00,09:15,true,true,true,true,false,false,false,0408 3349
+1196,612,764,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,616,993,1,DHH,SEM,001,15:30,16:30,false,false,true,false,false,false,false,0082 1111
+1196,623,667,1,ZNN,FLD,001,07:30,17:00,true,true,true,true,true,false,false,0093 1076
+1196,623,668,1,ZNN,FLD,001,07:30,17:00,true,true,true,true,true,false,false,0093 1076
+1196,623,669,1,ZNN,FLD,001,07:30,17:00,true,true,true,true,true,false,false,0093 1076
+1196,623,670,1,ZNN,FLD,001,08:00,17:00,true,true,true,true,true,false,false,
+1196,623,672,1,ZNN,FLD,001,09:30,17:00,true,true,true,true,true,false,false,
+1196,623,674,1,ZNN,FLD,001,08:00,17:00,true,true,true,true,true,false,false,OFF CAMPUS
+1196,623,675,1,ZNN,LEC,001,07:30,17:00,true,true,true,true,true,false,false,0093 1076
+1196,623,675,1,ZNN,LEC,002,15:00,23:59,true,true,true,true,true,false,false,0093 1076
+1196,623,675,1,ZNN,LEC,003,08:00,17:00,true,true,true,true,true,false,false,0093 2259
+1196,623,675,1,ZNN,LEC,010,08:00,17:00,true,true,true,true,true,false,false,OFF CAMPUS
+1196,623,678,1,ZNN,FLD,001,07:30,17:00,true,true,true,true,true,false,false,0093 1076
+1196,623,678,1,ZNN,FLD,002,07:30,17:00,true,true,true,true,true,false,false,0093 1076
+1196,623,679,1,ZNN,FLD,001,07:30,17:00,true,true,true,true,true,false,false,0093 1076
+1196,632,705,1,AHH,SEM,001,16:00,19:00,false,true,false,false,false,false,false,0044 2334
+1196,633,430,1,DDD,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,636,350,1,DHH,LEC,003,,,false,false,false,false,false,false,false,ONLINE
+1196,640,102,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,660,43,1,DDD,LAB,002,19:00,21:00,true,false,false,false,false,false,false,0469 1341
+1196,660,43,2,DDD,LAB,002,19:00,21:00,false,false,false,true,false,false,false,0469 1341
+1196,660,113,1,DDD,LEC,001,19:00,20:30,true,false,false,true,false,false,false,0469 2330
+1196,660,151,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,660,318,1,DFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,660,319,1,ZDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,660,497,1,DHH,LAB,001,16:00,18:00,false,true,false,true,false,false,false,0048 B337
+1196,682,675,1,DHH,LEC,015,,,false,false,false,false,false,false,false,OFF CAMPUS
+1196,682,701,1,DHH,LEC,001,15:00,17:00,true,false,false,false,false,false,false,1480 1220
+1196,684,412,1,DHH,LEC,001,08:50,09:40,true,true,true,true,true,false,false,0407 1164
+1196,684,412,2,DHH,LEC,001,13:20,14:10,true,true,true,true,true,false,false,0408 3349
+1196,691,407,1,ZDD,SEM,001,,,false,false,false,false,false,false,false,ONLINE
+1196,691,441,1,AHH,SEM,001,,,false,false,false,false,false,false,false,ONLINE
+1196,691,446,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,691,447,1,DHH,SEM,002,,,false,false,false,false,false,false,false,ONLINE
+1196,691,453,1,CHH,SEM,001,,,false,false,false,false,false,false,false,ONLINE
+1196,691,454,1,DHH,SEM,002,,,false,false,false,false,false,false,false,ONLINE
+1196,691,490,1,CFF,LEC,005,,,false,false,false,false,false,false,false,ONLINE
+1196,691,490,1,ZHH,LEC,007,,,false,false,false,false,false,false,false,ONLINE
+1196,692,105,1,AHH,DIS,304,,,false,false,false,false,false,false,false,ONLINE
+1196,692,105,1,AHH,DIS,305,,,false,false,false,false,false,false,false,ONLINE
+1196,692,105,1,AHH,DIS,306,,,false,false,false,false,false,false,false,ONLINE
+1196,692,105,1,AHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,692,313,1,EII,LEC,003,08:00,10:30,true,false,false,false,false,false,false,0044 1231
+1196,692,313,2,EII,LEC,003,08:00,09:15,false,false,false,true,false,false,false,0044 1231
+1196,692,315,1,EII,LEC,003,09:45,11:45,false,false,false,true,false,false,false,0044 1231
+1196,692,316,1,EII,LAB,301,11:30,14:30,true,false,false,false,false,false,false,
+1196,692,316,1,EII,LAB,302,11:30,14:30,true,false,false,false,false,false,false,
+1196,692,316,1,EII,LAB,303,11:30,14:30,true,false,false,false,false,false,false,
+1196,692,316,1,EII,LAB,304,11:30,14:30,true,false,false,false,false,false,false,
+1196,692,316,1,EII,LAB,305,11:30,14:30,true,false,false,false,false,false,false,
+1196,692,316,2,EII,LAB,301,06:00,16:00,false,true,false,false,false,false,false,
+1196,692,316,2,EII,LAB,302,06:00,16:00,false,true,false,false,false,false,false,
+1196,692,316,2,EII,LAB,303,06:00,16:00,false,true,false,false,false,false,false,
+1196,692,316,2,EII,LAB,304,06:00,16:00,false,true,false,false,false,false,false,
+1196,692,316,2,EII,LAB,305,06:00,16:00,false,true,false,false,false,false,false,
+1196,692,316,3,EII,LAB,301,06:00,16:00,false,false,true,false,false,false,false,
+1196,692,316,3,EII,LAB,302,06:00,16:00,false,false,true,false,false,false,false,
+1196,692,316,3,EII,LAB,303,06:00,16:00,false,false,true,false,false,false,false,
+1196,692,316,3,EII,LAB,304,06:00,16:00,false,false,true,false,false,false,false,
+1196,692,316,3,EII,LAB,305,06:00,16:00,false,false,true,false,false,false,false,
+1196,692,316,4,EII,LAB,301,08:00,12:00,false,false,false,false,true,false,false,
+1196,692,316,4,EII,LAB,302,08:00,12:00,false,false,false,false,true,false,false,
+1196,692,316,4,EII,LAB,303,08:00,12:00,false,false,false,false,true,false,false,
+1196,692,316,4,EII,LAB,304,08:00,12:00,false,false,false,false,true,false,false,
+1196,692,316,4,EII,LAB,305,08:00,12:00,false,false,false,false,true,false,false,
+1196,692,317,1,ZEE,LEC,003,08:00,11:00,false,true,false,true,false,false,false,0044 1227
+1196,692,318,1,ZEE,LEC,003,08:00,12:00,true,false,true,false,false,false,false,0044 1227
+1196,692,436,1,FFF,FLD,003,,,false,false,false,false,false,false,false,ONLINE
+1196,692,436,1,ZDD,FLD,002,,,false,false,false,false,false,false,false,ONLINE
+1196,692,511,1,ALL,SEM,001,14:00,16:00,false,true,false,false,false,false,false,0044 2305
+1196,692,590,1,EDD,SEM,002,,,false,false,false,false,false,false,false,ONLINE
+1196,692,590,1,ZDD,SEM,001,13:00,16:00,false,true,false,false,false,false,false,0044 2312
+1196,692,590,1,ZDD,SEM,003,,,false,false,false,false,false,false,false,ONLINE
+1196,692,657,1,AFF,LEC,001,09:00,12:00,false,true,false,false,false,false,false,0044 2305
+1196,692,705,1,AHH,SEM,001,16:00,19:00,false,true,false,false,false,false,false,0044 2334
+1196,692,708,1,ZFF,SEM,002,,,false,false,false,false,false,false,false,ONLINE
+1196,692,764,1,DHH,LEC,001,13:00,16:00,false,true,false,false,false,false,false,0044 2305
+1196,692,772,1,AII,SEM,001,13:00,16:00,false,true,false,false,false,false,false,0044 2309
+1196,692,802,1,AHH,SEM,001,09:00,11:00,true,false,false,false,false,false,false,0044 2342
+1196,692,807,1,CHH,SEM,001,09:00,11:00,false,true,false,false,false,false,false,0044 2334
+1196,692,847,1,BJJ,SEM,001,12:30,14:30,false,true,false,false,false,false,false,0044 2324
+1196,692,906,1,BJJ,SEM,001,10:00,12:00,false,true,false,false,false,false,false,
+1196,692,906,1,ZII,SEM,003,13:00,15:00,false,false,false,true,false,false,false,
+1196,694,132,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,694,350,1,ZDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,694,375,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,694,421,1,ZAA,FLD,001,,,true,true,true,true,true,false,false,
+1196,694,431,1,DHH,LEC,003,,,false,false,false,false,false,false,false,ONLINE
+1196,694,651,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,694,652,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,694,875,1,BEE,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,695,100,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,695,662,1,ALL,FLD,001,08:00,17:00,true,true,true,true,true,false,false,0450 3130
+1196,695,813,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,695,814,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,700,675,1,DHH,LEC,001,08:30,17:30,true,true,true,true,true,false,false,OFF CAMPUS
+1196,700,675,1,DHH,LEC,002,08:30,17:30,true,true,true,true,true,false,false,OFF CAMPUS
+1196,703,660,1,ZNN,FLD,001,13:15,17:30,true,true,true,true,true,false,false,
+1196,703,675,1,ZNN,LEC,001,08:00,10:00,true,true,true,true,true,false,false,0093 2350
+1196,703,675,2,ZNN,LEC,001,10:00,12:00,true,true,true,true,true,false,false,0093 2220
+1196,732,105,1,AHH,DIS,304,,,false,false,false,false,false,false,false,ONLINE
+1196,732,105,1,AHH,DIS,305,,,false,false,false,false,false,false,false,ONLINE
+1196,732,105,1,AHH,DIS,306,,,false,false,false,false,false,false,false,ONLINE
+1196,732,105,1,AHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,736,211,1,HDD,LEC,002,08:55,11:35,true,true,true,true,false,false,false,0140 1190
+1196,736,241,1,DDD,LEC,001,13:10,15:50,true,true,true,true,false,false,false,0018 5181
+1196,736,243,1,ZDD,LEC,001,08:55,11:35,true,true,true,true,false,false,false,0018 5193
+1196,736,304,1,ZHH,LEC,001,13:10,15:50,false,true,false,true,false,false,false,0085 1125
+1196,736,341,1,ZDD,LEC,002,13:10,15:50,true,true,true,true,false,false,false,0018 4281
+1196,736,441,1,HDD,LEC,002,08:55,11:35,true,true,true,true,false,false,false,0018 5193
+1196,736,501,1,ZDD,LEC,001,13:10,15:50,true,true,true,true,false,false,false,0018 5193
+1196,741,100,1,ZDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,741,121,1,ACC,LAB,001,09:00,13:15,true,true,true,true,true,false,false,0032 0249
+1196,741,168,1,GFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,741,237,1,BEE,LEC,001,14:00,17:30,true,true,true,true,false,false,false,0032 0510
+1196,741,268,1,GFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,741,318,1,DFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,742,100,1,DFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,742,119,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,742,123,1,DEE,LEC,001,09:00,10:40,true,false,true,false,true,false,false,
+1196,742,123,1,DHH,LEC,002,10:30,12:10,false,true,false,true,false,false,false,
+1196,742,125,1,CHH,LAB,002,09:00,10:35,false,true,false,true,false,false,false,0031 1108
+1196,742,200,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,742,300,1,AMM,FLD,002,,,false,true,false,true,false,false,false,
+1196,742,300,1,CHH,FLD,001,,,false,true,false,true,false,false,false,
+1196,742,312,1,AHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,742,314,1,DHH,LAB,301,11:00,13:00,true,false,true,false,false,false,false,0031 1108
+1196,742,314,1,DHH,LAB,302,13:00,15:00,true,false,true,false,false,false,false,0031 1108
+1196,742,314,1,DHH,LEC,001,08:30,10:50,true,false,true,false,false,false,false,0031 1190
+1196,742,318,1,AHH,LAB,301,10:10,12:00,true,false,true,false,false,false,false,0031 2081
+1196,742,318,1,AHH,LEC,001,08:00,09:50,true,false,true,false,false,false,false,0031 2081
+1196,742,350,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,742,360,1,BHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,742,361,1,CHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,745,501,1,BII,LAB,001,09:00,12:00,false,true,false,true,false,false,false,0450 4150
+1196,745,521,1,EHH,LAB,301,10:00,12:00,true,false,false,false,false,false,false,0450 5150
+1196,745,521,1,EHH,LEC,001,14:30,16:20,true,false,false,false,false,false,false,0450 5235
+1196,745,521,2,EHH,LAB,301,15:30,17:30,false,false,false,true,false,false,false,0450 5150
+1196,745,521,3,EHH,LAB,302,12:15,14:15,true,false,false,false,false,false,false,0450 5150
+1196,745,521,4,EHH,LAB,302,13:15,15:15,false,false,false,true,false,false,false,0450 5150
+1196,745,538,1,BII,SEM,001,12:30,14:20,false,false,true,false,false,false,false,0450 5235
+1196,745,542,1,EHH,SEM,001,15:30,17:30,false,false,true,false,false,false,false,0450 5235
+1196,745,668,1,EHH,LAB,301,10:00,12:00,false,false,true,false,false,false,false,0450 4150
+1196,745,668,1,EHH,LAB,302,12:15,14:15,false,false,true,false,false,false,false,0450 4150
+1196,745,668,1,EHH,LEC,001,14:10,16:00,false,true,false,false,false,false,false,0450 5235
+1196,745,668,2,EHH,LEC,001,14:30,15:20,false,false,true,false,false,false,false,0450 5235
+1196,745,675,1,EHH,LAB,301,13:15,15:15,false,false,false,true,false,false,false,0450 4150
+1196,745,675,1,EHH,LAB,302,15:30,17:30,false,false,false,true,false,false,false,0450 4150
+1196,745,675,2,EHH,LEC,001,12:10,14:00,false,true,false,false,false,false,false,0450 5235
+1196,745,675,3,EHH,LEC,001,12:10,13:00,false,false,false,true,false,false,false,0450 5235
+1196,745,678,1,CCC,LAB,301,15:15,17:15,false,false,true,false,false,false,false,0450 4150
+1196,745,678,1,CCC,LAB,302,13:00,15:00,false,false,true,false,false,false,false,0450 4150
+1196,745,678,1,CCC,LEC,001,09:00,11:50,false,true,false,true,false,false,false,0450 5235
+1196,745,678,2,CCC,LAB,301,13:00,15:00,true,false,false,false,false,false,false,0450 4150
+1196,745,678,2,CCC,LAB,302,15:15,17:15,true,false,false,false,false,false,false,0450 4150
+1196,745,679,1,CCC,LAB,301,15:15,17:15,false,false,false,true,false,false,false,0450 4150
+1196,745,679,1,CCC,LAB,302,15:15,17:15,false,true,false,false,false,false,false,0450 4150
+1196,745,679,1,CCC,LEC,001,09:00,10:50,true,false,true,false,true,false,false,0450 5235
+1196,745,679,2,CCC,LAB,301,13:00,15:00,false,true,false,false,false,false,false,0450 4150
+1196,745,679,2,CCC,LAB,302,13:00,15:00,false,false,false,true,false,false,false,0450 4150
+1196,745,701,1,ZDD,FLD,002,08:00,16:30,true,true,true,true,true,false,false,OFF CAMPUS
+1196,745,702,1,GII,FLD,001,08:00,16:30,true,true,true,true,true,false,false,OFF CAMPUS
+1196,750,550,1,HEE,LEC,001,09:55,11:50,true,true,true,true,true,false,false,1480 1309
+1196,750,616,1,ZDD,LEC,001,13:20,14:10,true,true,true,true,true,false,false,1480 1309
+1196,750,619,1,DHH,LAB,301,14:25,17:25,true,false,true,false,false,false,false,1480 1150
+1196,750,619,1,DHH,LEC,001,13:20,14:10,true,true,true,true,false,false,false,1480 1309
+1196,750,670,1,ZDD,LEC,001,08:50,11:50,true,true,true,true,true,false,false,1480 1309
+1196,750,716,1,CCC,LEC,001,08:00,15:00,true,true,true,true,true,false,false,1480 1309
+1196,750,729,1,DHH,FLD,001,07:00,17:00,true,true,true,true,true,false,false,OFF CAMPUS
+1196,750,739,1,DHH,FLD,001,07:00,17:00,true,true,true,true,true,false,false,OFF CAMPUS
+1196,750,749,1,DHH,FLD,001,07:00,17:00,true,true,true,true,true,false,false,OFF CAMPUS
+1196,750,759,1,DHH,FLD,001,07:00,17:00,true,true,true,true,true,false,false,OFF CAMPUS
+1196,754,103,1,DHH,DIS,301,10:20,11:10,true,true,true,true,false,false,false,0055 2104
+1196,754,103,1,DHH,DIS,302,10:20,11:10,true,true,true,true,false,false,false,0056 0214
+1196,754,103,1,DHH,LAB,601,12:15,14:10,true,false,true,false,false,false,false,0055 4320
+1196,754,103,1,DHH,LAB,602,12:15,14:10,false,true,false,true,false,false,false,0055 4320
+1196,754,103,1,DHH,LEC,001,08:55,09:45,true,true,true,true,false,false,false,0055 2103
+1196,754,104,1,DHH,DIS,301,10:20,11:10,true,true,true,true,false,false,false,0055 2124
+1196,754,104,1,DHH,DIS,302,10:20,11:10,true,true,true,true,false,false,false,0055 2116
+1196,754,104,1,DHH,LAB,601,12:15,14:10,true,false,true,false,false,false,false,0055 3320
+1196,754,104,1,DHH,LAB,602,12:15,14:10,false,true,false,true,false,false,false,0055 3320
+1196,754,104,1,DHH,LEC,001,08:55,09:45,true,true,true,true,false,false,false,0055 2241
+1196,754,202,1,DHH,DIS,301,11:45,12:35,true,true,true,true,false,false,false,0055 2104
+1196,754,202,1,DHH,DIS,302,11:45,12:35,true,true,true,true,false,false,false,0055 2108
+1196,754,202,1,DHH,LAB,601,13:45,16:40,true,false,true,false,false,false,false,0055 3314
+1196,754,202,1,DHH,LAB,602,14:35,17:30,false,true,false,true,false,false,false,0055 3314
+1196,754,202,1,DHH,LEC,001,10:20,11:10,true,true,true,true,false,false,false,0055 2103
+1196,754,241,1,DHH,DIS,301,11:00,11:50,false,true,false,true,false,false,false,0055 2223
+1196,754,241,1,DHH,LEC,001,09:55,10:45,true,true,true,true,false,false,false,0055 2223
+1196,766,123,1,DHH,LAB,301,,,false,false,false,false,false,false,false,ONLINE
+1196,766,123,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,766,559,1,DHH,LAB,301,08:00,17:00,false,false,false,true,false,false,false,
+1196,766,559,1,DHH,LEC,001,08:00,12:00,false,false,false,false,true,false,false,0114 0187
+1196,778,104,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,778,120,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,778,140,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,778,160,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,778,170,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,778,260,1,BDD,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,778,315,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,778,359,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,778,401,1,HDD,SEM,001,08:55,11:25,true,true,true,true,false,false,false,0545 4008
+1196,778,414,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,778,434,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,778,449,1,DDD,LEC,001,14:10,16:40,true,true,true,true,false,false,false,0400 L177
+1196,778,461,1,HDD,SEM,001,08:55,11:25,true,true,true,true,false,false,false,0048 B135
+1196,782,301,1,DDD,LEC,001,08:55,11:25,true,true,true,true,true,false,false,0154 0212
+1196,782,301,2,DDD,LEC,001,13:00,15:30,true,true,true,true,true,false,false,0482 0382
+1196,782,302,1,HDD,LEC,001,08:55,11:25,true,true,true,true,true,false,false,0482 0594
+1196,782,302,2,HDD,LEC,001,13:00,15:30,true,true,true,true,true,false,false,0482 0382
+1196,810,705,1,AHH,SEM,001,16:00,19:00,false,true,false,false,false,false,false,0044 2334
+1196,810,713,1,JAA,LEC,001,09:00,12:00,true,true,true,true,true,false,false,0039 0758
+1196,820,202,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,820,210,1,DHH,LAB,301,16:00,16:50,true,false,true,false,false,false,false,0470 0210
+1196,820,210,1,DHH,LAB,302,16:00,16:50,false,true,false,true,false,false,false,0470 0210
+1196,820,210,1,DHH,LEC,001,14:30,15:45,true,true,true,true,false,false,false,0470 0107
+1196,820,225,1,DHH,LAB,301,,,false,false,false,false,false,false,false,ONLINE
+1196,820,225,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,820,349,1,DHH,LEC,001,09:55,10:45,true,true,true,true,true,false,false,0407 1153
+1196,820,405,1,DHH,LEC,001,13:00,14:15,true,true,true,true,false,false,false,0470 0107
+1196,820,453,1,DHH,DIS,301,,,false,false,false,false,false,false,false,ONLINE
+1196,820,453,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,820,523,1,ZDD,LEC,001,08:30,10:45,true,true,true,true,true,false,false,0402 0119
+1196,820,532,1,DHH,DIS,301,,,false,false,false,false,false,false,false,ONLINE
+1196,820,532,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,820,601,1,DHH,LEC,002,11:00,12:15,true,true,true,true,false,false,false,0470 0115
+1196,820,729,1,ZDD,LEC,001,08:55,12:15,false,true,true,true,false,false,false,0400 L185
+1196,826,827,1,DHH,FLD,001,,,false,false,false,false,false,false,false,0512 0110
+1196,856,400,1,ADD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,856,501,1,ZDD,LEC,001,13:10,15:50,true,true,true,true,false,false,false,0018 5193
+1196,864,211,1,HDD,LEC,001,08:55,11:20,true,true,true,true,false,false,false,0057 1333
+1196,864,248,1,DHH,LEC,001,09:00,10:15,true,true,true,true,false,false,false,0070 0010
+1196,864,260,1,BDD,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,864,357,1,DHH,LEC,001,13:10,14:25,true,true,true,true,false,false,false,0046 6116
+1196,864,360,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,864,375,1,DHH,LEC,001,13:30,16:00,false,true,false,true,false,false,false,0402 0123
+1196,864,997,1,DHH,SEM,001,12:20,14:15,false,true,false,false,false,false,false,0046 6101
+1196,872,101,1,DDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,872,102,1,HDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,872,404,1,DDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,872,404,1,HDD,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,872,430,1,DDD,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,872,496,1,AFF,LEC,003,,,false,false,false,false,false,false,false,ONLINE
+1196,888,101,1,DHH,LEC,001,08:50,10:45,true,true,true,true,true,false,false,0482 0499
+1196,888,102,1,DHH,LEC,001,12:05,14:10,true,true,true,true,true,false,false,0482 0499
+1196,888,117,1,DHH,LEC,001,08:50,10:45,true,true,true,true,true,false,false,0482 0391
+1196,888,118,1,DHH,LEC,001,12:05,14:10,true,true,true,true,true,false,false,0482 0391
+1196,896,105,1,AHH,DIS,304,,,false,false,false,false,false,false,false,ONLINE
+1196,896,105,1,AHH,DIS,305,,,false,false,false,false,false,false,false,ONLINE
+1196,896,105,1,AHH,DIS,306,,,false,false,false,false,false,false,false,ONLINE
+1196,896,105,1,AHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,896,612,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,896,612,1,EHH,LEC,030,,,false,false,false,false,false,false,false,ONLINE
+1196,896,644,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,896,646,1,EGG,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,896,650,1,AII,LEC,030,,,false,false,false,false,false,false,false,ONLINE
+1196,896,673,1,BJJ,LEC,010,18:00,20:00,false,true,false,true,false,false,false,0453 0220
+1196,896,800,1,JDD,SEM,101,09:00,11:30,false,false,false,false,false,true,false,0453 0315B
+1196,896,800,1,JDD,SEM,102,09:00,11:30,false,false,false,false,false,true,false,0450 1010
+1196,896,800,1,JDD,SEM,103,09:00,11:30,false,false,false,false,false,true,false,0450 3130
+1196,896,800,1,JDD,SEM,104,09:00,11:30,false,false,false,false,false,true,false,0450 3150
+1196,896,800,1,JDD,SEM,105,09:00,11:30,false,false,false,false,false,true,false,0450 1210
+1196,896,800,1,JDD,SEM,201,09:00,11:30,false,false,false,false,false,true,false,OFF CAMPUS
+1196,896,800,1,JDD,SEM,202,09:00,11:30,false,false,false,false,false,true,false,OFF CAMPUS
+1196,896,800,1,JDD,SEM,203,09:00,11:30,false,false,false,false,false,true,false,OFF CAMPUS
+1196,896,861,1,JDD,LEC,030,,,false,false,false,false,false,false,false,ONLINE
+1196,900,131,1,DDD,LEC,002,08:55,11:20,true,true,true,true,false,false,false,0046 4308
+1196,900,134,1,HDD,LEC,001,13:10,15:35,true,true,true,true,false,false,false,0046 6112
+1196,900,138,1,DFF,LEC,002,13:30,15:00,true,true,true,true,true,false,false,0056 0214
+1196,900,200,1,DHH,DIS,301,,,false,false,false,false,false,false,false,ONLINE
+1196,900,200,1,DHH,DIS,302,,,false,false,false,false,false,false,false,ONLINE
+1196,900,200,1,DHH,DIS,303,,,false,false,false,false,false,false,false,ONLINE
+1196,900,200,1,DHH,DIS,304,,,false,false,false,false,false,false,false,ONLINE
+1196,900,200,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,900,211,1,HDD,LEC,001,08:55,11:20,true,true,true,true,false,false,false,0057 1333
+1196,900,248,1,DHH,LEC,001,09:00,10:15,true,true,true,true,false,false,false,0070 0010
+1196,900,260,1,BDD,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,900,357,1,DHH,LEC,001,13:10,14:25,true,true,true,true,false,false,false,0046 6116
+1196,900,360,1,DHH,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,900,425,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,900,440,1,ZDD,LEC,001,13:00,15:25,true,true,true,true,false,false,false,0046 4308
+1196,900,453,1,DHH,DIS,301,,,false,false,false,false,false,false,false,ONLINE
+1196,900,453,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,900,647,1,BHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,900,901,1,DHH,SEM,001,15:00,17:30,false,false,false,false,true,false,false,
+1196,900,997,1,DHH,SEM,001,12:20,14:15,false,true,false,false,false,false,false,0046 6101
+1196,908,324,1,AHH,LEC,003,,,false,false,false,false,false,false,false,ONLINE
+1196,912,101,2,AFF,LEC,001,13:10,15:40,true,true,true,true,false,false,false,0482 0355
+1196,912,203,1,AFF,LEC,001,09:00,11:00,true,true,true,true,false,false,false,0482 0378
+1196,912,204,2,GFF,LEC,001,09:00,11:00,true,true,true,true,false,false,false,0482 0378
+1196,912,224,1,DFF,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,912,260,1,BDD,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,912,311,1,ZDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,912,361,1,DDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,912,446,1,ZDD,LEC,001,09:00,11:30,true,true,true,true,false,false,false,0482 0382
+1196,932,301,1,DHH,DIS,311,14:45,15:35,false,true,false,true,false,false,false,0056 0222
+1196,932,301,1,DHH,DIS,312,14:45,15:35,false,true,false,true,false,false,false,0056 0115
+1196,932,301,1,DHH,LEC,001,13:10,14:25,true,true,true,true,false,false,false,0482 0114
+1196,932,311,1,DHH,LEC,001,13:10,14:25,true,true,true,true,false,false,false,0451A0133
+1196,932,324,1,DHH,DIS,311,10:20,11:10,false,true,false,true,false,false,false,0482 0114
+1196,932,324,1,DHH,LEC,001,08:55,10:10,true,true,true,true,false,false,false,0482 0114
+1196,932,327,1,ACC,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,932,327,1,HCC,LEC,003,,,false,false,false,false,false,false,false,ONLINE
+1196,932,371,1,DHH,DIS,311,13:10,14:00,false,true,false,true,false,false,false,0056 0224
+1196,932,371,1,DHH,DIS,312,13:10,14:00,false,true,false,true,false,false,false,0056 0222
+1196,932,371,1,DHH,LEC,001,11:45,13:00,true,true,true,true,false,false,false,0050 0272
+1196,932,431,1,DHH,LEC,001,10:20,11:35,true,true,true,true,false,false,false,0048 B239
+1196,932,479,1,DHH,LEC,001,11:45,12:35,true,true,true,true,false,false,false,0154 0212
+1196,932,632,1,DHH,LEC,001,10:20,11:35,true,true,true,true,false,false,false,0054 0346
+1196,932,679,1,DDD,LEC,001,08:55,10:10,true,true,true,true,false,false,false,0056 0115
+1196,932,679,1,HDD,LEC,002,08:55,10:10,true,true,true,true,false,false,false,0056 0222
+1196,938,642,1,ZNN,FLD,001,08:00,17:00,true,true,true,true,true,false,false,0093 2010
+1196,938,644,1,ZNN,FLD,001,07:30,17:00,true,true,true,true,true,false,false,0093 1154
+1196,938,645,1,ZNN,FLD,001,07:30,17:00,true,true,true,true,true,false,false,0093 1154
+1196,938,646,1,ZNN,FLD,001,07:30,18:00,true,true,true,true,true,false,false,0093 1076
+1196,938,647,1,ZNN,FLD,001,07:30,17:00,true,true,true,true,true,false,false,0093 1137
+1196,938,675,1,ZNN,FLD,001,07:30,17:00,true,true,true,true,true,false,false,
+1196,938,675,1,ZNN,FLD,005,08:00,17:00,true,true,true,true,true,false,false,
+1196,938,675,1,ZNN,FLD,006,07:30,17:00,true,true,true,true,true,false,false,
+1196,938,741,1,ZNN,FLD,001,07:30,17:00,true,true,true,true,true,false,false,0093 1154
+1196,938,743,1,ZNN,FLD,001,07:30,18:00,true,true,true,true,true,false,false,
+1196,938,748,1,ZNN,FLD,001,07:30,17:00,true,true,true,true,true,false,false,
+1196,942,150,1,DHH,LEC,001,10:00,12:30,true,false,true,false,false,false,false,0545 1153
+1196,942,161,1,DHH,LAB,001,,,false,false,false,false,false,false,false,0545 2165
+1196,942,219,1,DEE,LAB,001,,,false,false,false,false,false,false,false,ONLINE
+1196,942,372,1,DHH,LEC,001,13:00,16:00,true,false,false,true,false,false,false,0545 4032
+1196,942,431,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,942,501,1,HDD,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,944,306,1,ACC,LEC,001,09:00,12:00,true,true,true,true,false,false,false,0140 2180
+1196,944,449,1,DDD,LEC,001,14:10,16:40,true,true,true,true,false,false,false,0400 L177
+1196,944,719,1,DHH,FLD,001,12:00,14:00,true,false,false,false,false,false,false,0080 0101
+1196,944,843,1,DHH,LEC,001,09:00,11:30,false,true,false,true,false,false,false,0053 0110
+1196,963,103,1,DHH,DIS,301,,,false,false,false,false,false,false,false,ONLINE
+1196,963,103,1,DHH,DIS,302,,,false,false,false,false,false,false,false,ONLINE
+1196,963,103,1,DHH,DIS,303,,,false,false,false,false,false,false,false,ONLINE
+1196,963,103,1,DHH,DIS,304,,,false,false,false,false,false,false,false,ONLINE
+1196,963,103,1,DHH,DIS,305,,,false,false,false,false,false,false,false,ONLINE
+1196,963,103,1,DHH,DIS,306,,,false,false,false,false,false,false,false,ONLINE
+1196,963,103,1,DHH,DIS,307,,,false,false,false,false,false,false,false,ONLINE
+1196,963,103,1,DHH,DIS,308,,,false,false,false,false,false,false,false,ONLINE
+1196,963,103,1,DHH,DIS,309,,,false,false,false,false,false,false,false,ONLINE
+1196,963,103,1,DHH,DIS,312,,,false,false,false,false,false,false,false,ONLINE
+1196,963,103,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,963,200,1,DHH,DIS,301,,,false,false,false,false,false,false,false,ONLINE
+1196,963,200,1,DHH,DIS,302,,,false,false,false,false,false,false,false,ONLINE
+1196,963,200,1,DHH,DIS,303,,,false,false,false,false,false,false,false,ONLINE
+1196,963,200,1,DHH,DIS,304,,,false,false,false,false,false,false,false,ONLINE
+1196,963,200,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,963,245,1,DDD,LEC,001,13:00,16:00,true,true,true,true,false,false,false,0140 2185
+1196,963,320,1,BDD,LEC,002,09:10,12:00,true,true,true,true,false,false,false,0085 4235
+1196,963,425,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,970,101,1,ZHH,DIS,301,09:15,10:05,true,false,true,false,false,false,false,0402 0241
+1196,970,101,1,ZHH,DIS,302,09:15,10:05,false,true,false,true,false,false,false,0402 0241
+1196,970,101,1,ZHH,LEC,001,08:15,09:05,true,true,true,true,true,false,false,0402 0168
+1196,970,102,1,ZDD,LAB,001,09:15,12:15,true,false,true,false,true,false,false,0402 0251
+1196,970,102,1,ZDD,LAB,002,09:15,12:15,true,false,true,false,true,false,false,0402 0241
+1196,970,260,1,ZHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,970,304,1,ZHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,970,360,1,BDD,LEC,002,13:10,15:10,true,true,true,true,true,false,false,0114 A228
+1196,970,410,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
+1196,970,450,1,BDD,LEC,002,,,false,false,false,false,false,false,false,ONLINE
+1196,970,460,1,AHH,LAB,301,12:30,16:30,false,true,false,true,false,false,false,0402 0341
+1196,970,460,1,AHH,LEC,001,09:30,12:00,false,true,false,true,false,false,false,0402 0341
+1196,970,523,1,ZDD,LEC,001,08:30,10:45,true,true,true,true,true,false,false,0402 0119
+1196,970,651,1,DHH,LEC,001,,,false,false,false,false,false,false,false,ONLINE
