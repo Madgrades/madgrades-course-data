@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  clean-and-tables:
+    name: clean/ and tables/ match raw/ and the extractor
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # Regenerates clean/ and tables/ from the committed raw/ with the pinned extractor, then
+      # compares them with the committed files, including files that shouldn't exist.
+      - name: Regenerate
+        run: |
+          mkdir -p "$RUNNER_TEMP/regen"
+          run() { docker compose run --rm -u "$(id -u):$(id -g)" -v "$RUNNER_TEMP/regen:/regen" extractor "$@"; }
+          run clean --strict -o /regen/clean raw
+          run normalize -o /regen/tables /regen/clean
+      - name: Compare
+        run: |
+          diff -r --brief clean "$RUNNER_TEMP/regen/clean"
+          diff -r --brief tables "$RUNNER_TEMP/regen/tables"
+
+  raw:
+    name: raw/ matches the PDF archive and the extractor
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: Madgrades/madgrades-pdf-archive
+          path: .pdf-archive
+          persist-credentials: false
+      - name: Regenerate
+        env:
+          PDF_ARCHIVE: .pdf-archive
+        run: |
+          mkdir -p "$RUNNER_TEMP/regen"
+          docker compose run --rm -u "$(id -u):$(id -g)" -v "$RUNNER_TEMP/regen:/regen" \
+            extractor extract -o /regen/raw /archive/grades /archive/dir
+      - name: Compare
+        run: diff -r --brief raw "$RUNNER_TEMP/regen/raw"
