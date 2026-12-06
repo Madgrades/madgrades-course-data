@@ -1,0 +1,69 @@
+name: Raw
+
+# Checks raw/ against the PDF archive and the pinned extractor. The check is skipped when the exact
+# same inputs already passed: its cache key is the content hash of raw/, the PDF archive, the
+# extractor image digest and this workflow. It also runs daily, since a new report in the PDF
+# archive changes what raw/ should hold.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  raw:
+    name: raw/ matches the PDF archive and the extractor
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Fingerprint the inputs
+        id: inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          archive=$(gh api repos/Madgrades/madgrades-pdf-archive/commits/HEAD --jq .commit.tree.sha)
+          image=$(grep -o 'sha256:[0-9a-f]*' compose.yaml)
+          workflow=$(git hash-object .github/workflows/raw.yml)
+          echo "archive=$archive" >> "$GITHUB_OUTPUT"
+          echo "key=raw-$(git rev-parse HEAD:raw)-$archive-${image#sha256:}-$workflow" >> "$GITHUB_OUTPUT"
+      - name: Look for a passing run with the same inputs
+        id: verified
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .verified
+          key: ${{ steps.inputs.outputs.key }}
+          lookup-only: true
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.verified.outputs.cache-hit != 'true'
+        with:
+          repository: Madgrades/madgrades-pdf-archive
+          path: .pdf-archive
+          persist-credentials: false
+      - name: Regenerate
+        if: steps.verified.outputs.cache-hit != 'true'
+        env:
+          PDF_ARCHIVE: .pdf-archive
+        run: |
+          test "$(git -C .pdf-archive rev-parse 'HEAD^{tree}')" = "${{ steps.inputs.outputs.archive }}"
+          mkdir -p "$RUNNER_TEMP/regen"
+          docker compose run --rm -u "$(id -u):$(id -g)" -v "$RUNNER_TEMP/regen:/regen" \
+            extractor extract -o /regen/raw /archive/grades /archive/dir
+      - name: Compare
+        if: steps.verified.outputs.cache-hit != 'true'
+        run: |
+          diff -r --brief raw "$RUNNER_TEMP/regen/raw"
+          mkdir .verified && echo "${{ steps.inputs.outputs.key }}" > .verified/key
+      - name: Record the passing inputs
+        if: steps.verified.outputs.cache-hit != 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .verified
+          key: ${{ steps.inputs.outputs.key }}
