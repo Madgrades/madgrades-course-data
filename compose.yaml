@@ -1,0 +1,9 @@
+# The madgrades-extractor version that produces this repo's data, pinned by digest. Dependabot opens
+# a PR when the extractor's image changes; regenerate the data on that branch (see README.md).
+services:
+  extractor:
+    image: ghcr.io/madgrades/madgrades-extractor:latest@sha256:8de5c21f754c43ef19f03d32287291994e03c5603daa474f10cb68d140bfe2f4
+    volumes:
+      - .:/work
+      # A madgrades-pdf-archive checkout, for extract.
+      - ${PDF_ARCHIVE:-../madgrades-pdf-archive}:/archive:ro
