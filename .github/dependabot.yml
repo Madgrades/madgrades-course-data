@@ -1,0 +1,12 @@
+version: 2
+updates:
+  # Opens a PR when the madgrades-extractor image changes. CI fails on it until the data is
+  # regenerated on that branch (see README.md), so the PR shows how the new extractor changes it.
+  - package-ecosystem: docker-compose
+    directory: /
+    schedule:
+      interval: weekly
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
