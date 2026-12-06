@@ -1,0 +1,56 @@
+name: Clean and tables
+
+# Checks clean/ and tables/ against raw/ and the pinned extractor. The check is skipped when the
+# exact same inputs already passed: its cache key is the content hash of raw/, clean/, tables/,
+# the extractor image digest and this workflow.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  clean-and-tables:
+    name: clean/ and tables/ match raw/ and the extractor
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Fingerprint the inputs
+        id: inputs
+        run: |
+          image=$(grep -o 'sha256:[0-9a-f]*' compose.yaml)
+          workflow=$(git hash-object .github/workflows/tables.yml)
+          echo "key=tables-$(git rev-parse HEAD:raw HEAD:clean HEAD:tables | tr '\n' '-')${image#sha256:}-$workflow" >> "$GITHUB_OUTPUT"
+      - name: Look for a passing run with the same inputs
+        id: verified
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .verified
+          key: ${{ steps.inputs.outputs.key }}
+          lookup-only: true
+      # Regenerates clean/ and tables/ from the committed raw/ with the pinned extractor, then
+      # compares them with the committed files, including files that shouldn't exist.
+      - name: Regenerate
+        if: steps.verified.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p "$RUNNER_TEMP/regen"
+          run() { docker compose run --rm -u "$(id -u):$(id -g)" -v "$RUNNER_TEMP/regen:/regen" extractor "$@"; }
+          run clean --strict -o /regen/clean raw
+          run normalize -o /regen/tables /regen/clean
+      - name: Compare
+        if: steps.verified.outputs.cache-hit != 'true'
+        run: |
+          diff -r --brief clean "$RUNNER_TEMP/regen/clean"
+          diff -r --brief tables "$RUNNER_TEMP/regen/tables"
+          mkdir .verified && echo "${{ steps.inputs.outputs.key }}" > .verified/key
+      - name: Record the passing inputs
+        if: steps.verified.outputs.cache-hit != 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .verified
+          key: ${{ steps.inputs.outputs.key }}
