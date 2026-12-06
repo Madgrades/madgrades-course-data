@@ -17,8 +17,7 @@ $base[0] + {
       }]}
     }]
     + [
-      {path: "madgrades.sqlite", description: "Every table in one SQLite database, with typed columns and indexes for joins."},
-      {path: "datapackage.json", description: "A Data Package (datapackage.org) descriptor of the CSVs."}
+      {path: "madgrades.sqlite", description: "Every table in one SQLite database, with typed columns and indexes for joins."}
     ]
   )
 }
