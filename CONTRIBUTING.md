@@ -24,7 +24,7 @@ docker compose run --rm -u "$(id -u):$(id -g)" extractor clean --strict -o clean
 docker compose run --rm -u "$(id -u):$(id -g)" extractor normalize -o tables clean
 ```
 
-Commit all three directories. CI regenerates them and fails if anything differs.
+Commit all three directories. CI regenerates them and fails if anything differs. Each check is skipped when exactly the same inputs (the data, the extractor image and the PDF archive) already passed, and the `raw/` check also runs daily to catch new reports in the archive.
 
 When the extractor is updated, Dependabot opens a pull request that bumps `compose.yaml`. Regenerate on that branch so the pull request shows how the data changes.
 
