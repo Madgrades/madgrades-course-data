@@ -37,8 +37,12 @@ jobs:
           jq --slurpfile base kaggle/dataset-metadata.json --rawfile description kaggle/description.md \
             -f kaggle/metadata.jq "$RUNNER_TEMP/dataset/datapackage.json" \
             > "$RUNNER_TEMP/dataset/dataset-metadata.json"
+      # kaggle 2.2.5 imports six without declaring it as a dependency.
       - name: Install the Kaggle CLI
-        run: pipx install kaggle==2.2.5
+        run: |
+          pipx install kaggle==2.2.5
+          pipx inject kaggle six==1.17.0
+          kaggle --version
       - name: Publish a new dataset version
         env:
           MESSAGE: Update from ${{ github.sha }}
