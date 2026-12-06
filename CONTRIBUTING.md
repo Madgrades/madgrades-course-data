@@ -27,3 +27,11 @@ docker compose run --rm -u "$(id -u):$(id -g)" extractor normalize -o tables cle
 Commit all three directories. CI regenerates them and fails if anything differs.
 
 When the extractor is updated, Dependabot opens a pull request that bumps `compose.yaml`. Regenerate on that branch so the pull request shows how the data changes.
+
+## Kaggle
+
+When `tables/` changes on `main`, CI publishes it as a new version of the [Kaggle dataset](https://www.kaggle.com/datasets/Madgrades/uw-madison-courses), along with the getting-started notebook in `kaggle/notebook/`. The extractor's `export` command builds the files, and [`kaggle/metadata.jq`](kaggle/metadata.jq) adds Kaggle's metadata. To preview a release:
+
+```bash
+docker compose run --rm -u "$(id -u):$(id -g)" extractor export -o export tables
+```
