@@ -49,15 +49,7 @@ jobs:
         run: kaggle datasets version -p "$RUNNER_TEMP/dataset" -m "${MESSAGE:0:60}" -r skip
       - name: Publish the getting-started notebook
         run: kaggle kernels push -p kaggle/notebook
-      # Versions carry files and column descriptions; the description, sources and update frequency
-      # are dataset-level metadata, set separately. The license is left as Kaggle has it, since
-      # the metadata update rejects changing it.
+      # Versions carry files and column descriptions; the description, license, sources and update
+      # frequency are dataset-level metadata, set separately.
       - name: Update the dataset's metadata
-        run: |
-          kaggle datasets metadata Madgrades/uw-madison-courses -p "$RUNNER_TEMP/current"
-          echo "Current license: $(jq -c '.licenses' "$RUNNER_TEMP/current/dataset-metadata.json")"
-          jq -s '.[1] + {licenses: .[0].licenses}' \
-            "$RUNNER_TEMP/current/dataset-metadata.json" "$RUNNER_TEMP/dataset/dataset-metadata.json" \
-            > "$RUNNER_TEMP/metadata.json"
-          mv "$RUNNER_TEMP/metadata.json" "$RUNNER_TEMP/dataset/dataset-metadata.json"
-          kaggle datasets metadata Madgrades/uw-madison-courses -p "$RUNNER_TEMP/dataset" --update
+        run: kaggle datasets metadata Madgrades/uw-madison-courses -p "$RUNNER_TEMP/dataset" --update

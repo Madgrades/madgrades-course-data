@@ -44,4 +44,4 @@ The data is generated, so fixes go into the extractor. To report an error, or to
 
 ## License
 
-[CC BY 4.0](LICENSE) © The Madgrades contributors.
+[CC0 1.0](LICENSE): public domain.
