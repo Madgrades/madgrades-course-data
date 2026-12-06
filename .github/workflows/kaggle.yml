@@ -37,6 +37,8 @@ jobs:
           jq --slurpfile base kaggle/dataset-metadata.json --rawfile description kaggle/description.md \
             -f kaggle/metadata.jq "$RUNNER_TEMP/dataset/datapackage.json" \
             > "$RUNNER_TEMP/dataset/dataset-metadata.json"
+          # Kaggle reads a datapackage.json as metadata rather than uploading it.
+          rm "$RUNNER_TEMP/dataset/datapackage.json"
       # kaggle 2.2.5 imports six without declaring it as a dependency.
       - name: Install the Kaggle CLI
         run: |
