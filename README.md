@@ -27,6 +27,8 @@ Sections with 5 or fewer grades are redacted by the registrar. Their grades are 
 
 ## Usage
 
+The tables are also on [Kaggle](https://www.kaggle.com/datasets/Madgrades/uw-madison-courses), combined into one CSV per table and a SQLite database, with a [getting-started notebook](https://www.kaggle.com/code/madgrades/getting-started-with-uw-madison-grades).
+
 The CSVs work with any tool. For example, the average section GPA by term with [DuckDB](https://duckdb.org):
 
 ```sql

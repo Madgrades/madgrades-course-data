@@ -1,0 +1,44 @@
+name: Kaggle
+
+# Publishes tables/ as a new version of the Kaggle dataset, and the getting-started notebook, when
+# they change on main. Needs the KAGGLE_USERNAME and KAGGLE_KEY secrets, from an API token of the
+# account that owns the dataset.
+on:
+  push:
+    branches: [main]
+    paths: [tables/**, kaggle/**, .github/workflows/kaggle.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kaggle
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: Publish to Kaggle
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build the dataset
+        run: python3 kaggle/build.py "$RUNNER_TEMP/dataset"
+      - name: Install the Kaggle CLI
+        run: pipx install kaggle==2.2.5
+      - name: Publish a new dataset version
+        env:
+          MESSAGE: Update from ${{ github.sha }}
+        run: kaggle datasets version -p "$RUNNER_TEMP/dataset" -m "${MESSAGE:0:60}" -r skip
+      # Versions carry files and column descriptions; the update frequency and sources are
+      # dataset-level metadata, set separately.
+      - name: Update the dataset's metadata
+        run: kaggle datasets metadata Madgrades/uw-madison-courses -p "$RUNNER_TEMP/dataset" --update
+      - name: Publish the getting-started notebook
+        run: kaggle kernels push -p kaggle/notebook

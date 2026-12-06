@@ -1,0 +1,18 @@
+{
+  "id": "Madgrades/uw-madison-courses",
+  "title": "UW-Madison Courses and Grades, 1996-2026",
+  "subtitle": "Grade distributions, sections, schedules and instructors for every term",
+  "keywords": [
+    "education",
+    "universities and colleges",
+    "tabular",
+    "sqlite"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "expectedUpdateFrequency": "quarterly",
+  "userSpecifiedSources": "Percentage Distribution of Grades Reports and Departmental Instructional Reports published by the [UW–Madison Office of the Registrar](https://registrar.wisc.edu/), collected in [madgrades-pdf-archive](https://github.com/Madgrades/madgrades-pdf-archive) and extracted with [madgrades-extractor](https://github.com/Madgrades/madgrades-extractor). The full history of the data is in [madgrades-course-data](https://github.com/Madgrades/madgrades-course-data)."
+}
