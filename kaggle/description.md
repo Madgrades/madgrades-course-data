@@ -6,7 +6,7 @@ UW–Madison's registrar publishes grade distribution reports and Departmental I
 
 ## Files
 
-Each table comes as a CSV, and all of them together as `madgrades.sqlite`, with typed columns and indexes for joins.
+Each table comes as a CSV, and all of them together as `course-data.sqlite`, with typed columns and indexes for joins.
 
 - **grades**: each section's grade distribution, as percentages and counts.
 - **sections**: each section of a course, with its enrollment (summer 2006 on).
