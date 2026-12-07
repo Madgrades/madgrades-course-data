@@ -17,7 +17,7 @@ $base[0] + {
       }]}
     }]
     + [
-      {path: "madgrades.sqlite", description: "Every table in one SQLite database, with typed columns and indexes for joins."}
+      {path: "course-data.sqlite", description: "Every table in one SQLite database, with typed columns and indexes for joins."}
     ]
   )
 }
