@@ -51,6 +51,19 @@ jobs:
         run: kaggle datasets version -p "$RUNNER_TEMP/dataset" -m "${MESSAGE:0:60}" -r skip
       - name: Publish the getting-started notebook
         run: kaggle kernels push -p kaggle/notebook
+      # Kaggle creates a version after the upload returns, and the metadata step is refused until
+      # the dataset has the new version's files, so wait for it to be ready.
+      - name: Wait for the new version
+        run: |
+          sleep 15
+          for _ in $(seq 1 60); do
+            status=$(kaggle datasets status Madgrades/uw-madison-courses | tr -d "[:space:]" | tr "[:upper:]" "[:lower:]")
+            echo "$status"
+            if [ "$status" = "ready" ]; then exit 0; fi
+            sleep 10
+          done
+          echo "The new version was still not ready after 10 minutes." >&2
+          exit 1
       # Versions carry files and column descriptions; the description, license, sources and update
       # frequency are dataset-level metadata, set separately.
       - name: Update the dataset's metadata
