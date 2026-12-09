@@ -1,25 +1,23 @@
 name: Raw
 
-# Checks raw/ against the PDF archive and the pinned extractor. The check is skipped when the exact
-# same inputs already passed: its cache key is the content hash of raw/, the PDF archive, the
-# extractor image digest and this workflow. It also runs daily, since a new report in the PDF
-# archive changes what raw/ should hold.
+# Checks raw/ against the pinned PDF archive commit (pdf-archive.rev) and the pinned extractor.
+# The check is skipped when the exact same inputs already passed: its cache key is the content
+# hash of raw/, the PDF archive tree, the extractor image digest and this workflow.
 on:
   push:
     branches: [main]
   pull_request:
-  schedule:
-    - cron: "17 9 * * *"
   workflow_dispatch:
 
-permissions:
-  contents: read
+permissions: {}
 
 jobs:
   raw:
     name: raw/ matches the PDF archive and the extractor
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -29,9 +27,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          archive=$(gh api repos/Madgrades/madgrades-pdf-archive/commits/HEAD --jq .commit.tree.sha)
+          rev=$(tr -d '[:space:]' < pdf-archive.rev)
+          archive=$(gh api "repos/Madgrades/madgrades-pdf-archive/commits/$rev" --jq .commit.tree.sha)
           image=$(grep -o 'sha256:[0-9a-f]*' compose.yaml)
           workflow=$(git hash-object .github/workflows/raw.yml)
+          echo "rev=$rev" >> "$GITHUB_OUTPUT"
           echo "archive=$archive" >> "$GITHUB_OUTPUT"
           echo "key=raw-$(git rev-parse HEAD:raw)-$archive-${image#sha256:}-$workflow" >> "$GITHUB_OUTPUT"
       - name: Look for a passing run with the same inputs
@@ -45,6 +45,7 @@ jobs:
         if: steps.verified.outputs.cache-hit != 'true'
         with:
           repository: Madgrades/madgrades-pdf-archive
+          ref: ${{ steps.inputs.outputs.rev }}
           path: .pdf-archive
           persist-credentials: false
       - name: Regenerate
@@ -67,3 +68,21 @@ jobs:
         with:
           path: .verified
           key: ${{ steps.inputs.outputs.key }}
+
+  status:
+    name: Report to the pull request
+    needs: raw
+    if: always() && github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      statuses: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          STATE: ${{ needs.raw.result == 'success' && 'success' || 'failure' }}
+        run: |
+          gh api -X POST "repos/$GITHUB_REPOSITORY/statuses/$GITHUB_SHA" -f state="$STATE" \
+            -f context="Raw / raw/ matches the PDF archive and the extractor" \
+            -f target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            -f description="Regenerated raw/ against the pinned PDF archive commit"
