@@ -1,0 +1,125 @@
+name: Vet PR
+
+# Runs deterministic data-quality gates and narrow-scope checks on pull requests,
+# posts a Markdown scorecard comment on same-repo PRs, and enables auto-merge only
+# for same-repo bot data-sync PRs that pass every gate.
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: vet-pr-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  vet:
+    name: Vet course data changes
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    outputs:
+      all_gates_passed: ${{ steps.vet.outputs.all_gates_passed }}
+      auto_merge_eligible: ${{ steps.vet.outputs.auto_merge_eligible }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Run vetting unit tests
+        run: python3 -I -m unittest discover -s scripts -p 'test_*.py' -v
+
+      - name: Run course data vetting scorecard
+        id: vet
+        env:
+          BASE_REF: ${{ github.base_ref || 'main' }}
+        run: |
+          python3 -I scripts/vet_pr.py \
+            --repo . \
+            --base-ref "origin/$BASE_REF" \
+            --head-ref HEAD \
+            --markdown-out "$RUNNER_TEMP/scorecard.md" \
+            --json-out "$RUNNER_TEMP/summary.json" \
+            --no-fail
+          cat "$RUNNER_TEMP/scorecard.md" >> "$GITHUB_STEP_SUMMARY"
+          python3 -I - "$RUNNER_TEMP/summary.json" <<'PY' >> "$GITHUB_OUTPUT"
+          import json, sys
+          data = json.load(open(sys.argv[1], encoding="utf-8"))
+          print(f"all_gates_passed={'true' if data['all_gates_passed'] else 'false'}")
+          print(f"auto_merge_eligible={'true' if data['auto_merge_eligible'] else 'false'}")
+          PY
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: vet-scorecard
+          path: |
+            ${{ runner.temp }}/scorecard.md
+            ${{ runner.temp }}/summary.json
+          retention-days: 1
+
+      - name: Enforce data-quality gates
+        if: steps.vet.outputs.all_gates_passed != 'true'
+        run: |
+          echo "::error::One or more data-quality vetting gates failed. See the scorecard in the job summary."
+          exit 1
+
+  comment-and-automerge:
+    name: Post scorecard and evaluate auto-merge
+    needs: vet
+    # Never run with write permissions for fork pull requests or non-PR triggers.
+    if: >-
+      always() &&
+      github.event_name == 'pull_request' &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: vet-scorecard
+          path: ${{ runner.temp }}/vet-scorecard
+
+      - name: Post or update scorecard comment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          marker="<!-- madgrades-vet-pr-scorecard -->"
+          existing_id=$(gh api "repos/$GH_REPO/issues/$PR_NUMBER/comments" --paginate \
+            --jq ".[] | select(.user.login == \"github-actions[bot]\" and (.body | contains(\"$marker\"))) | .id" \
+            | head -n 1 || true)
+          if [ -n "$existing_id" ]; then
+            gh api -X PATCH "repos/$GH_REPO/issues/comments/$existing_id" \
+              -F "body=@$RUNNER_TEMP/vet-scorecard/scorecard.md" >/dev/null
+          else
+            gh pr comment "$PR_NUMBER" --body-file "$RUNNER_TEMP/vet-scorecard/scorecard.md"
+          fi
+
+      - name: Enable auto-merge for approved bot data-sync PRs
+        if: >-
+          needs.vet.result == 'success' &&
+          needs.vet.outputs.all_gates_passed == 'true' &&
+          needs.vet.outputs.auto_merge_eligible == 'true' &&
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.event.pull_request.head.ref == 'sync/pdf-archive' &&
+          github.event.pull_request.user.login == 'github-actions[bot]'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          # Defense-in-depth: re-verify via GitHub API that every changed file is a data path.
+          non_data=$(gh api "repos/$GH_REPO/pulls/$PR_NUMBER/files" --paginate --jq '.[].filename' \
+            | grep -Ev '^(raw/|clean/|tables/|kaggle/|pdf-archive\.rev$)' || true)
+          if [ -n "$non_data" ]; then
+            echo "::error::Refusing auto-merge: non-data files found in PR: $non_data"
+            exit 1
+          fi
+          gh pr merge "$PR_NUMBER" --auto --squash --delete-branch
