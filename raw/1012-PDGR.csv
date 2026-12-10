@@ -2306,7 +2306,7 @@ Term Code,Academic Group Code,Subject Short Description,Subject Code,Subject Abb
 1012,EGR,CIVIL AND ENVIRONMENTAL EN,240,CIV ENGR,Topics-Geotechnical Engr,639,001,2,***,,,,,,,,,,.,.,.,.,.,.,.,110,8
 1012,EGR,CIVIL AND ENVIRONMENTAL EN,240,CIV ENGR,Highway Bridges,641,001,13,3.615,76.9,15.4,.,.,.,.,7.7,.,.,.,.,.,.,.,.,.,110,9
 1012,EGR,CIVIL AND ENVIRONMENTAL EN,240,CIV ENGR,Topic-Survey & Photogramtry,659,002,6,3.167,16.7,.,83.3,.,.,.,.,.,.,.,.,.,.,.,.,.,110,10
-1012,EGR,CIVIL AND ENVIRONMENTAL EN,240,CIV ENGR,Topics:Constructn Engr&Mgmt,694,001,15,3.727,46.7,13.3,13.3,.,.,.,.,20.0,.,.,.,.,.,.,6.7,.,110,11
+1012,EGR,CIVIL AND ENVIRONMENTAL EN,240,CIV ENGR,,694,001,15,3.727,46.7,13.3,13.3,.,.,.,.,20.0,.,.,.,.,.,.,6.7,.,110,11
 1012,EGR,CIVIL AND ENVIRONMENTAL EN,240,CIV ENGR,Topics:Constructn Engr&Mgmt,698,001,10,3.600,40.0,40.0,20.0,.,.,.,.,.,.,.,.,.,.,.,.,.,110,12
 1012,EGR,CIVIL AND ENVIRONMENTAL EN,240,CIV ENGR,Topics:Constructn Engr&Mgmt,698,002,9,3.667,44.4,44.4,11.1,.,.,.,.,.,.,.,.,.,.,.,.,.,110,13
 1012,EGR,CIVIL AND ENVIRONMENTAL EN,240,CIV ENGR,Topics:Constructn Engr&Mgmt,698,003,26,3.731,80.8,.,11.5,.,7.7,.,.,.,.,.,.,.,.,.,.,.,110,14
@@ -2659,8 +2659,8 @@ Term Code,Academic Group Code,Subject Short Description,Subject Code,Subject Abb
 1012,EGR,ENGR MECHANICS & ASTRONA,346,E M A,Mechanics of Materials Lab,307,007,2,***,,,,,,,,,,.,.,.,.,.,.,.,120,29
 1012,EGR,ENGR MECHANICS & ASTRONA,346,E M A,Mechanics of Materials Lab,307,008,8,3.188,12.5,12.5,75.0,.,.,.,.,.,.,.,.,.,.,.,.,.,120,30
 1012,EGR,ENGR MECHANICS & ASTRONA,346,E M A,Design Probs in Engineering,469,001,16,2.844,12.5,12.5,31.3,18.8,25.0,.,.,.,.,.,.,.,.,.,.,.,120,32
-1012,EGR,ENGR MECHANICS & ASTRONA,346,E M A,Adv Mech of Materials I,489,005,1,***,,,,,,,,,,.,.,.,.,.,.,.,120,33
-1012,EGR,ENGR MECHANICS & ASTRONA,346,E M A,Adv Mech of Materials I,489,018,1,***,,,,,,,,,,.,.,.,.,.,.,.,120,34
+1012,EGR,ENGR MECHANICS & ASTRONA,346,E M A,,489,005,1,***,,,,,,,,,,.,.,.,.,.,.,.,120,33
+1012,EGR,ENGR MECHANICS & ASTRONA,346,E M A,,489,018,1,***,,,,,,,,,,.,.,.,.,.,.,.,120,34
 1012,EGR,ENGR MECHANICS & ASTRONA,346,E M A,Adv Mech of Materials I,506,001,34,3.265,26.5,26.5,26.5,14.7,5.9,.,.,.,.,.,.,.,.,.,.,.,120,36
 1012,EGR,ENGR MECHANICS & ASTRONA,346,E M A,Aerodynamics,521,001,32,2.547,9.4,6.3,25.0,28.1,21.9,6.3,3.1,.,.,.,.,.,.,.,.,.,120,37
 1012,EGR,ENGR MECHANICS & ASTRONA,346,E M A,Advanced Dynamics,542,001,21,2.905,19.0,9.5,42.9,9.5,9.5,9.5,.,.,.,.,.,.,.,.,.,.,120,38
@@ -3233,7 +3233,7 @@ Term Code,Academic Group Code,Subject Short Description,Subject Code,Subject Abb
 1012,HEC,FAM & CONSUMER COMMUNICA,464,FAM COM,Internship,601,035,1,***,,,,,,,,,,.,.,.,.,.,.,.,143,12
 1012,HEC,FAM & CONSUMER COMMUNICA,464,FAM COM,Independent Study,699,015,4,***,,,,,,,,,,.,.,.,.,.,.,.,143,14
 1012,HEC,INTERDIS COURSES (SOHE),498,INTER-HE,"Alcohol: Behav, Culture & Sci",111,001,3,***,,,,,,,,,,.,.,.,.,.,.,.,144,6
-1012,HEC,INTERDIS COURSES (SOHE),498,INTER-HE,Independent Study,150,001,24,3.083,12.5,20.8,37.5,29.2,.,.,.,.,.,.,.,.,.,.,.,.,144,7
+1012,HEC,INTERDIS COURSES (SOHE),498,INTER-HE,,150,001,24,3.083,12.5,20.8,37.5,29.2,.,.,.,.,.,.,.,.,.,.,.,.,144,7
 1012,HEC,INTERDIS COURSES (SOHE),498,INTER-HE,Independent Study,299,003,1,***,,,,,,,,,,.,.,.,.,.,.,.,144,8
 1012,HEC,INTERDIS COURSES (SOHE),498,INTER-HE,Independent Study,299,004,12,3.875,83.3,8.3,8.3,.,.,.,.,.,.,.,.,.,.,.,.,.,144,9
 1012,HEC,INTERDIS COURSES (SOHE),498,INTER-HE,,350,001,17,3.324,35.3,52.9,.,.,.,5.9,5.9,.,.,.,.,.,.,.,.,.,144,11
