@@ -52,7 +52,7 @@ New reports reach the data, and the Madgrades API, with no one acting, and stop 
 
 1. [madgrades-pdf-archive](https://github.com/Madgrades/madgrades-pdf-archive) collects the registrar's new PDFs.
 2. Every day, [`sync-pdf-archive.yml`](.github/workflows/sync-pdf-archive.yml) checks the archive. When it has moved, the workflow regenerates `raw/`, `clean/` and `tables/` with the pinned extractor and opens a pull request from `sync/pdf-archive` that updates them and `pdf-archive.rev`.
-3. Three checks run on it: `raw/` and `clean/`/`tables/` must match a fresh regeneration, and [`vet-pr.yml`](.github/workflows/vet-pr.yml) scores the data (row counts, percentages, GPAs, joins) against the terms before it. When every gate passes and the pull request only changes data, the vet job enables auto-merge, and `main`'s branch rules make GitHub wait for all three checks.
+3. Four checks run on it: `raw/` and `clean/`/`tables/` must match a fresh regeneration, the Guide catalog's and DAPIR's three layers must match one regenerated end to end from the archive ([`sources.yml`](.github/workflows/sources.yml)), and [`vet-pr.yml`](.github/workflows/vet-pr.yml) scores the data (row counts, percentages, GPAs, joins) against the terms before it. When every gate passes and the pull request only changes data, the vet job enables auto-merge, and `main`'s branch rules make GitHub wait for all four checks.
 4. After the merge, the sync workflow starts `main`'s checks and the Kaggle publish.
 5. [madgrades-course-db](https://github.com/Madgrades/madgrades-course-db) picks up the new `main` the same way, builds and checks its database, and publishes a release, which the API loads within the hour.
 

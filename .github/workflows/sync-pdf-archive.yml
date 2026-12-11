@@ -144,6 +144,7 @@ jobs:
         run: |
           gh workflow run raw.yml --repo "$GITHUB_REPOSITORY" --ref sync/pdf-archive
           gh workflow run tables.yml --repo "$GITHUB_REPOSITORY" --ref sync/pdf-archive
+          gh workflow run sources.yml --repo "$GITHUB_REPOSITORY" --ref sync/pdf-archive
           gh workflow run vet-pr.yml --repo "$GITHUB_REPOSITORY" --ref sync/pdf-archive
           echo "pr_number=$PR_NUMBER" >> "$GITHUB_OUTPUT"
           echo "head_sha=$HEAD_SHA" >> "$GITHUB_OUTPUT"
@@ -172,7 +173,8 @@ jobs:
         id: merge
         run: |
           required='["raw/ matches the PDF archive and the extractor",
-            "clean/ and tables/ match raw/ and the extractor", "Vet course data changes"]'
+            "clean/ and tables/ match raw/ and the extractor",
+            "clean/ catalog and DAPIR tables match the PDF archive and the extractor", "Vet course data changes"]'
           idle=0
           # Up to 160 minutes: the raw check alone can take an hour.
           for _ in $(seq 1 160); do
