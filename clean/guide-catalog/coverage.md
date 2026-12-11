@@ -4,28 +4,29 @@ Requisites read fully have every phrase in the tree; partly read ones keep the p
 
 | Edition | Courses | Description | Designations | Last taught | Requisites | Full | Partial | Unparsed | Unresolved refs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2017-18-fall | 9139 | 7963 | 7916 | 8659 | 8589 | 1903 (22.2%) | 1537 | 5149 | 136 |
-| 2017-18-spring | 9152 | 7978 | 7936 | 8727 | 8663 | 3654 (42.2%) | 1181 | 3828 | 133 |
-| 2018-19-fall | 9209 | 9206 | 7962 | 7224 | 5776 | 5214 (90.3%) | 334 | 228 | 71 |
-| 2018-19-spring | 9220 | 9217 | 7968 | 8705 | 6150 | 5628 (91.5%) | 356 | 166 | 80 |
-| 2019-20-fall | 9119 | 9116 | 7878 | 8562 | 6354 | 5821 (91.6%) | 366 | 167 | 181 |
-| 2019-20-spring | 9194 | 9191 | 7954 | 8658 | 6766 | 6230 (92.1%) | 375 | 161 | 188 |
-| 2020-21-fall | 9302 | 9299 | 8145 | 8649 | 7014 | 6449 (91.9%) | 398 | 167 | 193 |
-| 2020-21-spring | 9267 | 9264 | 8125 | 8684 | 7119 | 6577 (92.4%) | 390 | 152 | 196 |
-| 2021-22-fall | 9185 | 9182 | 8061 | 8592 | 7167 | 6646 (92.7%) | 382 | 139 | 200 |
-| 2021-22-spring | 9148 | 9147 | 8018 | 8608 | 7563 | 7196 (95.1%) | 249 | 118 | 190 |
-| 2022-23-fall | 9128 | 9128 | 8004 | 8565 | 8106 | 7831 (96.6%) | 188 | 87 | 171 |
-| 2022-23-spring | 9171 | 9110 | 8046 | 8664 | 8133 | 7855 (96.6%) | 192 | 86 | 171 |
-| 2023-24-fall | 9165 | 9104 | 8006 | 8629 | 8116 | 7986 (98.4%) | 115 | 15 | 176 |
-| 2023-24-spring | 9198 | 9138 | 8036 | 8720 | 8138 | 8018 (98.5%) | 107 | 13 | 167 |
-| 2024-25-fall | 9278 | 9219 | 8104 | 8725 | 8189 | 8079 (98.7%) | 99 | 11 | 162 |
-| 2024-25-spring | 9267 | 9208 | 8109 | 8789 | 8169 | 8063 (98.7%) | 95 | 11 | 163 |
-| 2025-26-fall | 8935 | 8879 | 7817 | 8369 | 7838 | 7734 (98.7%) | 94 | 10 | 157 |
-| 2025-26-spring | 8885 | 8829 | 7792 | 8385 | 7781 | 7675 (98.6%) | 95 | 11 | 163 |
-| 2026-27-fall | 8952 | 8902 | 8224 | 8380 | 7815 | 7707 (98.6%) | 95 | 13 | 199 |
-| 2026-27-spring | 8930 | 8881 | 8207 | 8448 | 7792 | 7703 (98.9%) | 75 | 14 | 113 |
+| 2017-18.1 | 9139 | 7963 | 7916 | 8659 | 8589 | 1903 (22.2%) | 1537 | 5149 | 136 |
+| 2017-18.2 | 9152 | 7978 | 7936 | 8727 | 8663 | 3654 (42.2%) | 1181 | 3828 | 133 |
+| 2017-18.3 | 9139 | 7963 | 7916 | 8659 | 8589 | 1903 (22.2%) | 1537 | 5149 | 136 |
+| 2018-19.1 | 9209 | 9206 | 7962 | 7224 | 5776 | 5214 (90.3%) | 334 | 228 | 71 |
+| 2018-19.2 | 9220 | 9217 | 7968 | 8705 | 6150 | 5628 (91.5%) | 356 | 166 | 80 |
+| 2019-20.1 | 9119 | 9116 | 7878 | 8562 | 6354 | 5821 (91.6%) | 366 | 167 | 181 |
+| 2019-20.2 | 9194 | 9191 | 7954 | 8658 | 6766 | 6230 (92.1%) | 375 | 161 | 188 |
+| 2020-21.1 | 9302 | 9299 | 8145 | 8649 | 7014 | 6449 (91.9%) | 398 | 167 | 193 |
+| 2020-21.2 | 9267 | 9264 | 8125 | 8684 | 7119 | 6577 (92.4%) | 390 | 152 | 196 |
+| 2021-22.1 | 9185 | 9182 | 8061 | 8592 | 7167 | 6646 (92.7%) | 382 | 139 | 200 |
+| 2021-22.2 | 9148 | 9147 | 8018 | 8608 | 7563 | 7196 (95.1%) | 249 | 118 | 190 |
+| 2022-23.1 | 9128 | 9128 | 8004 | 8565 | 8106 | 7831 (96.6%) | 188 | 87 | 171 |
+| 2022-23.2 | 9171 | 9110 | 8046 | 8664 | 8133 | 7855 (96.6%) | 192 | 86 | 171 |
+| 2023-24.1 | 9165 | 9104 | 8006 | 8629 | 8116 | 7986 (98.4%) | 115 | 15 | 176 |
+| 2023-24.2 | 9198 | 9138 | 8036 | 8720 | 8138 | 8018 (98.5%) | 107 | 13 | 167 |
+| 2024-25.1 | 9278 | 9219 | 8104 | 8725 | 8189 | 8079 (98.7%) | 99 | 11 | 162 |
+| 2024-25.2 | 9267 | 9208 | 8109 | 8789 | 8169 | 8063 (98.7%) | 95 | 11 | 163 |
+| 2025-26.1 | 8935 | 8879 | 7817 | 8369 | 7838 | 7734 (98.7%) | 94 | 10 | 157 |
+| 2025-26.2 | 8885 | 8829 | 7792 | 8385 | 7781 | 7675 (98.6%) | 95 | 11 | 163 |
+| 2026-27.1 | 8952 | 8902 | 8224 | 8380 | 7815 | 7707 (98.6%) | 95 | 13 | 199 |
+| 2026-27.2 | 8930 | 8881 | 8207 | 8448 | 7792 | 7703 (98.9%) | 75 | 14 | 113 |
 
-## 2017-18-fall: most common unread phrases
+## 2017-18.1: most common unread phrases
 
 - 1655: `cons inst`
 - 775: `Grad st`
@@ -192,7 +193,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - ZOOLOGY 109, in AGRONOMY/BOTANY/HORT 340
 - ZOOLOGY 116, in AGRONOMY/BOTANY/HORT 340
 
-## 2017-18-spring: most common unread phrases
+## 2017-18.2: most common unread phrases
 
 - 1212: `cons inst`
 - 408: `equiv`
@@ -222,8 +223,8 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
-- MD GENET: 13 entries, 2017-18-fall had 23
-- PSYCH: 113 entries, 2017-18-fall had 126
+- MD GENET: 13 entries, 2017-18.1 had 23
+- PSYCH: 113 entries, 2017-18.1 had 126
 
 Requisite courses in neither this edition nor Madgrades' offerings:
 
@@ -361,7 +362,179 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - ZOOLOGY 109, in AGRONOMY/BOTANY/HORT 340
 - ZOOLOGY 116, in AGRONOMY/BOTANY/HORT 340
 
-## 2018-19-fall: most common unread phrases
+## 2017-18.3: most common unread phrases
+
+- 1655: `cons inst`
+- 775: `Grad st`
+- 642: `Cons inst`
+- 459: `equiv`
+- 272: `Jr st`
+- 242: `So st`
+- 240: `Open to Fr`
+- 180: `N`
+- 172: `Sr st`
+- 150: `Nth yr Med st`
+- 123: `Grad st cons inst`
+- 121: `Jr`
+- 110: `determined by instr`
+- 102: `Open to Freshmen`
+- 73: `N credits of introductory literature`
+- 73: `con reg`
+- 50: `Enrollment in a UW-Madison resident study abroad program`
+- 47: `Vet Med st`
+- 43: `Jr st cons inst`
+- 36: `So`
+- 33: `Grad st in Music Perf cons inst`
+- 31: `Nth sem crse`
+- 29: `Sr`
+- 27: `Com Dis N`
+- 27: `Nst sem crse`
+
+Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
+
+- MD GENET: 23 entries, 2017-18.2 had 13
+- PSYCH: 126 entries, 2017-18.2 had 113
+
+Requisite courses in neither this edition nor Madgrades' offerings:
+
+- AFRICAN 470, in AFRICAN 955
+- ANTHRO 101, in AMER IND/ANTHRO/FOLKLORE/GEN&WS 437
+- ANTHRO 107, in ANTHRO 302, ANTHRO 303, ANTHRO 411, ANTHRO 458, ANTHRO 601, ANTHRO 641
+- ANTHRO 112, in AMER IND/ANTHRO 355, ANTHRO 370
+- ANTHRO 204, in ANTHRO 307, ANTHRO/FOLKLORE 344
+- ART 418, in ART 511
+- BOTANY 466, in ENTOM/GENETICS/ZOOLOGY 624, GENETICS 662, NTP 655
+- C&E SOC 181, in A A E/C&E SOC/SOC 340
+- CBE 153, in B M E/CBE 560, CBE 361
+- CEE 310, in BSE 464, E M A 521
+- CEE 450, in LAND ARC 353
+- CHEM 221, in CIV ENGR 500
+- CI 550, in CURRIC 363
+- CI 810, in CURRIC 811
+- CI 811, in CURRIC 812
+- CIV ENGR 316, in CIV ENGR 426
+- COM ARTS 276, in COM ARTS 272, COM ARTS 273
+- COMP SCI 509, in COMP SCI 787
+- E C E 170, in E C E 270
+- E C E 301, in E C E 545
+- E C E 351, in E C E 370
+- E C E 444, in E C E 545, E C E 744
+- E C E 516, in M E 747
+- E C E 722, in E C E 723
+- E M A 214, in E M A 202, E M A 405, E M A 506, E M A 519, E M A/M E 570, G L E/GEOSCI/M S & E 474, M S & E 441
+- E M A 221, in ASTRON/E M A 550, E M A 405, E M A 469, E M A 542, E M A 545
+- E M A 304, in CIV ENGR/G L E 291, CIV ENGR/G L E 330, E M A 405, E M A 506, E M A 519, E M A/M E 570, E M A 605, G L E/GEOSCI/M S & E 474
+- E M A 306, in E M A 405
+- E P D 160, in E P D 265
+- E P D 306, in E P D 355
+- E P D 530, in E P D 604
+- ECE-PHYSICS 546, in E C E/PHYSICS 746
+- ENGL 511, in ENGL 411
+- FINANCE 921, in FINANCE 970, FINANCE 971
+- GENETICS 160, in AGRONOMY/HORT 360
+- GENETICS 304, in HORT/PATH-BIO 500
+- GEOG 123, in ATM OCN/ENVIR ST/GEOG 331, ENVIR ST/GEOG 127
+- GEOG 124, in ATM OCN/ENVIR ST/GEOG 331, ENVIR ST/GEOG 127
+- GEOG 125, in GEOG 321
+- GEOSCI 101, in GEOG/GEOSCI 320, GEOG/GEOSCI 420, GEOSCI 202, GEOSCI 203, GEOSCI 204, GEOSCI 430
+- GEOSCI 109, in GEOG/GEOSCI 320, GEOG/GEOSCI 420, GEOSCI 202, GEOSCI 203, GEOSCI 204
+- GEOSCI 540, in GEOSCI/ZOOLOGY 541
+- GERMAN 238, in GERMAN 367
+- GERMAN 601, in GERMAN 677
+- GWS 102, in GEN&WS 534
+- GWS 103, in GEN&WS 534, GEN&WS/INTL ST 535
+- GWS 441, in GEN&WS/SOC 611
+- GWS 445, in GEN&WS/SOC 611
+- GWS 477, in GEN&WS/SOC 611
+- HORT 122, in AGRONOMY/HORT/SOIL SCI 326
+- IE 315, in I SY E/M E 510, I SY E 615
+- IE 320, in I SY E 615
+- IE 321, in I SY E 615
+- IE 323, in I SY E/M E 510, I SY E 615
+- IE 349, in I SY E/M E 510, I SY E/PSYCH 549, I SY E 555, I SY E 556, I SY E/PSYCH 652, I SY E/PSYCH 653
+- IE 516, in C&E SOC/I SY E/N E/SOC 708
+- IE 605, in I SY E/M E 641
+- ILS 132, in GEOG 321
+- IS 300, in ACCT I S/LAW 329, ECON/FINANCE 300
+- IS 630, in ACCT I S 600, ACCT I S 601
+- IS 702, in ACCT I S 770
+- ITALIAN 205, in ITALIAN 230, ITALIAN 311, ITALIAN 321, ITALIAN 322
+- L I S 450, in CURRIC/L I S 620, L I S 651, L I S 826, L I S 879
+- L I S 451, in L I S 651
+- L I S 551, in L I S 651, L I S 853
+- L SC COM 100, in LSC 270
+- L SC COM 111, in LSC 270, LSC 320, LSC 532
+- L SC COM 212, in LSC 270, LSC 320, LSC 532
+- L SC COM 350, in LSC 450
+- LS SC COM 100, in LSC 360
+- LS SC COM 111, in LSC 360
+- LS SC COM 212, in LSC 360
+- M E 232, in M E 535
+- M E 311, in M S & E 461
+- M E 376, in M E 445
+- M H R 720, in M H R 870
+- M S & E 370, in M S & E 461, M E/M S & E 462
+- MARKETING 300, in MARKETNG 355, MARKETNG 427, MARKETNG 430, MARKETNG 450
+- MARKETING 310, in MARKETNG 450
+- MARKETING 700, in MARKETNG 737, MARKETNG 755
+- MARKETING 710, in MARKETNG 815
+- MATH 312, in ACT SCI 655
+- MED SC-M 810, in PEDIAT 963, PEDIAT 973
+- MUSIC 281, in MUSIC 211
+- NEEP 271, in E M A/E P 476, N E 412
+- NEEP 305, in MED PHYS/N E 506
+- NEEP 405, in MED PHYS/N E 506, N E 406, N E 412, N E 536, N E 550, N E 555, N E 705
+- NEEP 408, in MED PHYS/N E 506
+- NEEP 411, in N E 412, N E 536, N E 550
+- NTP 523, in NTP 655, ZOOLOGY 555
+- OIM 410, in I SY E/OTM 578
+- OIM 700, in OTM 758, OTM 875
+- OIM 705, in FINANCE 757
+- OIM 709, in OTM 710
+- OIM 750, in OTM 751
+- OIM 770, in OTM 861
+- PA 400, in PHY ASST 670
+- PA 401, in PHY ASST 670
+- PEDIATRICS 812, in PEDIAT 963
+- PHILOS 103, in PHILOS 503
+- PHM PRAC 421, in PHM PRAC 551
+- PHM SCI 471, in PHARMACY 640
+- PHM SCI 472, in PHARMACY 640
+- PHM SCI 473, in PHARMACY 640
+- PHM SCI 474, in PHARMACY 640
+- PHS 552, in B M I/POP HLTH 652
+- PHS 651, in B M I/POP HLTH 652
+- PHS 785, in POP HLTH 714
+- PHS 879, in POP HLTH 714
+- PHYS 103, in ATM OCN/GEOG 323
+- PHYS 201, in ATM OCN/GEOG 323
+- PHYS 207, in ATM OCN/GEOG 323
+- PHYSIOL 501, in PHM SCI 401
+- POLI SCI 103, in INTL ST/POLI SCI 325, INTL ST/POLI SCI 431, POLI SCI 343, POLI SCI 345, POLI SCI 347, POLI SCI 348, POLI SCI 350, POLI SCI 351, POLI SCI 354, POLI SCI 359, POLI SCI 529
+- POLI SCI 106, in INTL ST/POLI SCI 325, LCA/POLI SCI 326, POLI SCI 321, POLI SCI 322, POLI SCI 332, POLI SCI 347, POLI SCI 432, POLI SCI 437, POLI SCI 438, POLI SCI 529, POLI SCI 534, POLI SCI 635, POLI SCI 637
+- POLI SCI 186, in LCA/POLI SCI 326, POLI SCI 321, POLI SCI 322, POLI SCI 347, POLI SCI 432, POLI SCI 438, POLI SCI 635, POLI SCI 637
+- POLI SCI 209, in AFROAMER/POLI SCI 519, POLI SCI 265, POLI SCI 266, POLI SCI 360, POLI SCI 361, POLI SCI 421, POLI SCI 460, POLI SCI 560, POLI SCI 561
+- POLI SCI 404, in POLI SCI 411, POLI SCI 412
+- POLI SCI 517, in GEN&WS 547
+- POLI SCI 551, in C&E SOC/SOC 365, POLI SCI 552
+- PS 700, in POLI SCI 701
+- PSYCH 530, in PSYCH 503, PSYCH 504, PSYCH 583, PSYCH 584
+- PSYCH 560, in COM ARTS/HDFS/JOURN/LSC 616, HDFS 425, HDFS 464, HDFS 471, HDFS/INTER-HE 650, HDFS 662, HDFS 663, PSYCH 502, PSYCH 503, PSYCH 582, PSYCH 583
+- RELIG ST 103, in POLI SCI/RELIG ST 433
+- RP & SE 340, in RP & SE 870
+- S&A PHM 510, in S&A PHM 511
+- SCAND ST 402, in SCAND ST 501
+- SOIL SCI 130, in AGRONOMY/HORT/SOIL SCI 326
+- ST 408, in SCAND ST 511
+- STAT 313, in ECON/GEN BUS/STAT 775
+- STAT 314, in I SY E/MATH/OTM/STAT 632, STAT 849
+- STAT 731, in STAT 732
+- STAT 831, in STAT 732
+- THEATRE 200, in CURRIC/THEATRE 426
+- ZOOLOGY 109, in AGRONOMY/BOTANY/HORT 340
+- ZOOLOGY 116, in AGRONOMY/BOTANY/HORT 340
+
+## 2018-19.1: most common unread phrases
 
 - 111: `Nth year Law students`
 - 111: `excludes LLMI`
@@ -391,13 +564,16 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
-- ANATOMY: 7 entries, 2017-18-spring had 18
-- DS: 85 entries, 2017-18-spring had 76
-- LCA: 66 entries, 2017-18-spring had 82
-- NEURODPT: 10 entries, 2017-18-spring had 3
-- NTP: 19 entries, 2017-18-spring had 26
-- PHMCOL-M: 11 entries, 2017-18-spring had 18
-- PHYSIOL: 6 entries, 2017-18-spring had 17
+- ANATOMY: 7 entries, 2017-18.3 had 20
+- DS: 85 entries, 2017-18.3 had 73
+- JOURN: 85 entries, 2017-18.3 had 76
+- LCA: 66 entries, 2017-18.3 had 83
+- MD GENET: 11 entries, 2017-18.3 had 23
+- NEURODPT: 10 entries, 2017-18.3 had 3
+- NTP: 19 entries, 2017-18.3 had 25
+- NURSING: 117 entries, 2017-18.3 had 104
+- PHMCOL-M: 11 entries, 2017-18.3 had 17
+- PHYSIOL: 6 entries, 2017-18.3 had 19
 
 Cross-listed copies that disagree (the fuller copy is kept):
 
@@ -478,7 +654,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - SOC 359, in C&E SOC/SOC 361
 - STAT 224, in CIV ENGR 515, ECON/FINANCE 300, I SY E 516, MATH/STAT 310, M E/STAT 424, STAT 303, STAT 333
 
-## 2018-19-spring: most common unread phrases
+## 2018-19.2: most common unread phrases
 
 - 111: `Nth year Law students`
 - 111: `excludes LLMI`
@@ -508,11 +684,11 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
-- ASIAN: 22 entries, 2018-19-fall had 16
-- GNS: 14 entries, 2018-19-fall had 2
-- LCA: 38 entries, 2018-19-fall had 66
-- LCA LANG: 138 entries, 2018-19-fall had 156
-- PATH: 18 entries, 2018-19-fall had 31
+- ASIAN: 22 entries, 2018-19.1 had 16
+- GNS: 14 entries, 2018-19.1 had 2
+- LCA: 38 entries, 2018-19.1 had 66
+- LCA LANG: 138 entries, 2018-19.1 had 156
+- PATH: 18 entries, 2018-19.1 had 31
 
 Requisite courses in neither this edition nor Madgrades' offerings:
 
@@ -597,7 +773,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - ZOOLOGY 104, in ENVIR ST/ZOOLOGY 510
 - ZOOLOGY 466, in ENTOM/GENETICS/ZOOLOGY 624
 
-## 2019-20-fall: most common unread phrases
+## 2019-20.1: most common unread phrases
 
 - 106: `Nth year Law students`
 - 106: `excludes LLMI`
@@ -627,12 +803,12 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
-- ASIAN: 109 entries, 2018-19-spring had 22
-- B M I: 36 entries, 2018-19-spring had 30
-- FISC: 40 entries, 2018-19-spring had 34
-- GNS: 27 entries, 2018-19-spring had 14
-- MED SC-M: 40 entries, 2018-19-spring had 46
-- MEDIEVAL: 47 entries, 2018-19-spring had 55
+- ASIAN: 109 entries, 2018-19.2 had 22
+- B M I: 36 entries, 2018-19.2 had 30
+- FISC: 40 entries, 2018-19.2 had 34
+- GNS: 27 entries, 2018-19.2 had 14
+- MED SC-M: 40 entries, 2018-19.2 had 46
+- MEDIEVAL: 47 entries, 2018-19.2 had 55
 
 Requisite courses in neither this edition nor Madgrades' offerings:
 
@@ -818,7 +994,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - ZOOLOGY 104, in ENVIR ST/ZOOLOGY 510
 - ZOOLOGY 466, in ENTOM/GENETICS/ZOOLOGY 624
 
-## 2019-20-spring: most common unread phrases
+## 2019-20.2: most common unread phrases
 
 - 106: `Nth year Law students`
 - 106: `excludes LLMI`
@@ -1037,7 +1213,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - STATS 301, in AN SCI/NUTR SCI 626
 - ZOOLOGY 466, in ENTOM/GENETICS/ZOOLOGY 624
 
-## 2020-21-fall: most common unread phrases
+## 2020-21.1: most common unread phrases
 
 - 104: `Nth year Law students`
 - 104: `excludes LLMI`
@@ -1067,11 +1243,11 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
-- KINES: 125 entries, 2019-20-spring had 101
-- MICROBIO: 42 entries, 2019-20-spring had 53
-- OCC THER: 57 entries, 2019-20-spring had 32
-- PHM SCI: 44 entries, 2019-20-spring had 38
-- PUBLHLTH: 18 entries, 2019-20-spring had 12
+- KINES: 125 entries, 2019-20.2 had 101
+- MICROBIO: 42 entries, 2019-20.2 had 53
+- OCC THER: 57 entries, 2019-20.2 had 32
+- PHM SCI: 44 entries, 2019-20.2 had 38
+- PUBLHLTH: 18 entries, 2019-20.2 had 12
 
 Cross-listed copies that disagree (the fuller copy is kept):
 
@@ -1285,7 +1461,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - STAT 224, in CIV ENGR/I SY E/N E 460, CIV ENGR 515, ECON/FINANCE 300, I SY E 315, I SY E 350, I SY E/M E 512, I SY E/M E 513, I SY E/N E 574, I SY E 620, MATH/STAT 310
 - STATS 301, in AN SCI/NUTR SCI 626
 
-## 2020-21-spring: most common unread phrases
+## 2020-21.2: most common unread phrases
 
 - 104: `Nth year Law students`
 - 104: `excludes LLMI`
@@ -1315,9 +1491,9 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
-- OBS&GYN: 15 entries, 2020-21-fall had 24
-- PEDIAT: 36 entries, 2020-21-fall had 42
-- SURGERY: 24 entries, 2020-21-fall had 41
+- OBS&GYN: 15 entries, 2020-21.1 had 24
+- PEDIAT: 36 entries, 2020-21.1 had 42
+- SURGERY: 24 entries, 2020-21.1 had 41
 
 Cross-listed copies that disagree (the fuller copy is kept):
 
@@ -1541,7 +1717,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - STAT 511, in B M I/COMP SCI 567
 - STATS 301, in AN SCI/NUTR SCI 626
 
-## 2021-22-fall: most common unread phrases
+## 2021-22.1: most common unread phrases
 
 - 96: `Nth year Law students`
 - 96: `excludes LLMI`
@@ -1571,12 +1747,12 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
-- MED HIST: 52 entries, 2020-21-spring had 59
-- NURSING: 109 entries, 2020-21-spring had 125
-- PHARMACY: 19 entries, 2020-21-spring had 12
-- POP HLTH: 62 entries, 2020-21-spring had 74
-- REAL EST: 35 entries, 2020-21-spring had 29
-- SR MED: 21 entries, 2020-21-spring had 47
+- MED HIST: 52 entries, 2020-21.2 had 59
+- NURSING: 109 entries, 2020-21.2 had 125
+- PHARMACY: 19 entries, 2020-21.2 had 12
+- POP HLTH: 62 entries, 2020-21.2 had 74
+- REAL EST: 35 entries, 2020-21.2 had 29
+- SR MED: 21 entries, 2020-21.2 had 47
 
 Cross-listed copies that disagree (the fuller copy is kept):
 
@@ -1804,7 +1980,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - STAT 511, in B M I/COMP SCI 567
 - STATS 301, in AN SCI/NUTR SCI 626
 
-## 2021-22-spring: most common unread phrases
+## 2021-22.2: most common unread phrases
 
 - 53: `Satisﬁed Communications A requirement`
 - 33: `Satisﬁed Quantitative Reasoning QR A requirement`
@@ -1834,8 +2010,8 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
-- COMP LIT: 11 entries, 2021-22-fall had 33
-- E A STDS: 1 entries, 2021-22-fall had 20
+- COMP LIT: 11 entries, 2021-22.1 had 33
+- E A STDS: 1 entries, 2021-22.1 had 20
 
 Cross-listed copies that disagree (the fuller copy is kept):
 
@@ -2052,7 +2228,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - STAT 511, in B M I/COMP SCI 567
 - STATS 301, in AN SCI/NUTR SCI 626
 
-## 2022-23-fall: most common unread phrases
+## 2022-23.1: most common unread phrases
 
 - 71: `Satisﬁed Communications A requirement`
 - 33: `Satisﬁed Quantitative Reasoning QR A requirement`
@@ -2082,9 +2258,9 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
-- ED POL: 84 entries, 2021-22-spring had 75
-- MED SC-M: 31 entries, 2021-22-spring had 45
-- PEDIAT: 31 entries, 2021-22-spring had 40
+- ED POL: 84 entries, 2021-22.2 had 75
+- MED SC-M: 31 entries, 2021-22.2 had 45
+- PEDIAT: 31 entries, 2021-22.2 had 40
 
 Cross-listed copies that disagree (the fuller copy is kept):
 
@@ -2280,7 +2456,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - STAT 511, in B M I/COMP SCI 567
 - THEATRE 263, in THEATRE 365
 
-## 2022-23-spring: most common unread phrases
+## 2022-23.2: most common unread phrases
 
 - 70: `Satisﬁed Communications A requirement`
 - 34: `Satisﬁed Quantitative Reasoning QR A requirement`
@@ -2310,8 +2486,8 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
-- GENECSLR: 16 entries, 2022-23-fall had 9
-- PEDIAT: 25 entries, 2022-23-fall had 31
+- GENECSLR: 16 entries, 2022-23.1 had 9
+- PEDIAT: 25 entries, 2022-23.1 had 31
 
 Requisite courses in neither this edition nor Madgrades' offerings:
 
@@ -2487,7 +2663,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - STAT 511, in B M I/COMP SCI 567
 - THEATRE 263, in THEATRE 365
 
-## 2023-24-fall: most common unread phrases
+## 2023-24.1: most common unread phrases
 
 - 12: `ASIALANG N E ASIAN N or E ASIAN N`
 - 7: `Students may not be CONC[] with ENGL N`
@@ -2517,9 +2693,9 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
-- ED POL: 97 entries, 2022-23-spring had 86
-- GEN BUS: 65 entries, 2022-23-spring had 51
-- M H R: 68 entries, 2022-23-spring had 60
+- ED POL: 97 entries, 2022-23.2 had 86
+- GEN BUS: 65 entries, 2022-23.2 had 51
+- M H R: 68 entries, 2022-23.2 had 60
 
 Requisite courses in neither this edition nor Madgrades' offerings:
 
@@ -2700,7 +2876,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - STAT 224, in CIV ENGR/I SY E/N E 460, CIV ENGR 515, ECON/FINANCE 300, I SY E/M E 512, I SY E/N E 574, I SY E 620
 - THEATRE 263, in THEATRE 365
 
-## 2023-24-spring: most common unread phrases
+## 2023-24.2: most common unread phrases
 
 - 12: `ASIALANG N E ASIAN N or E ASIAN N`
 - 7: `Students may not be CONC[] with ENGL N`
@@ -2898,7 +3074,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - STAT 511, in B M I/COMP SCI 567
 - THEATRE 263, in THEATRE 365
 
-## 2024-25-fall: most common unread phrases
+## 2024-25.1: most common unread phrases
 
 - 11: `ASIALANG N E ASIAN N or E ASIAN N`
 - 7: `Students may not be CONC[] with ENGL N`
@@ -2928,8 +3104,8 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
-- CNSR SCI: 53 entries, 2023-24-spring had 44
-- LAW: 118 entries, 2023-24-spring had 102
+- CNSR SCI: 53 entries, 2023-24.2 had 44
+- LAW: 118 entries, 2023-24.2 had 102
 
 Requisite courses in neither this edition nor Madgrades' offerings:
 
@@ -3096,7 +3272,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - STAT 511, in B M I/COMP SCI 567
 - THEATRE 263, in THEATRE 365
 
-## 2024-25-spring: most common unread phrases
+## 2024-25.2: most common unread phrases
 
 - 11: `ASIALANG N E ASIAN N or E ASIAN N`
 - 7: `Students may not be CONC[] with ENGL N`
@@ -3126,8 +3302,8 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
-- BIOCHEM: 49 entries, 2024-25-fall had 55
-- OCC THER: 40 entries, 2024-25-fall had 59
+- BIOCHEM: 49 entries, 2024-25.1 had 55
+- OCC THER: 40 entries, 2024-25.1 had 59
 
 Requisite courses in neither this edition nor Madgrades' offerings:
 
@@ -3295,7 +3471,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - SURG SCI 812, in OBS&GYN 956
 - THEATRE 263, in THEATRE 365
 
-## 2025-26-fall: most common unread phrases
+## 2025-26.1: most common unread phrases
 
 - 10: `ASIALANG N E ASIAN N or E ASIAN N`
 - 6: `Students may not be CONC[] with ENGL N`
@@ -3325,28 +3501,28 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
-- AFRICAN: 87 entries, 2024-25-spring had 104
-- AMER IND: 45 entries, 2024-25-spring had 38
-- BIOMDSCI: 18 entries, 2024-25-spring had 3
-- CBE: 48 entries, 2024-25-spring had 55
-- CHICLA: 50 entries, 2024-25-spring had 44
-- CURRIC: 192 entries, 2024-25-spring had 219
-- DANCE: 94 entries, 2024-25-spring had 85
-- ENTOM: 40 entries, 2024-25-spring had 46
-- F&W ECOL: 71 entries, 2024-25-spring had 81
-- FOLKLORE: 42 entries, 2024-25-spring had 54
-- FRENCH: 77 entries, 2024-25-spring had 88
-- HEBR-BIB: 17 entries, 2024-25-spring had 27
-- HIST SCI: 56 entries, 2024-25-spring had 68
-- HISTORY: 236 entries, 2024-25-spring had 268
-- LITTRANS: 82 entries, 2024-25-spring had 92
-- MARKETNG: 62 entries, 2024-25-spring had 56
-- MED SC-V: 36 entries, 2024-25-spring had 25
-- MEDIEVAL: 35 entries, 2024-25-spring had 41
-- NTP: 11 entries, 2024-25-spring had 17
-- SOIL SCI: 46 entries, 2024-25-spring had 54
-- SPANISH: 85 entries, 2024-25-spring had 101
-- URB R PL: 59 entries, 2024-25-spring had 66
+- AFRICAN: 87 entries, 2024-25.2 had 104
+- AMER IND: 45 entries, 2024-25.2 had 38
+- BIOMDSCI: 18 entries, 2024-25.2 had 3
+- CBE: 48 entries, 2024-25.2 had 55
+- CHICLA: 50 entries, 2024-25.2 had 44
+- CURRIC: 192 entries, 2024-25.2 had 219
+- DANCE: 94 entries, 2024-25.2 had 85
+- ENTOM: 40 entries, 2024-25.2 had 46
+- F&W ECOL: 71 entries, 2024-25.2 had 81
+- FOLKLORE: 42 entries, 2024-25.2 had 54
+- FRENCH: 77 entries, 2024-25.2 had 88
+- HEBR-BIB: 17 entries, 2024-25.2 had 27
+- HIST SCI: 56 entries, 2024-25.2 had 68
+- HISTORY: 236 entries, 2024-25.2 had 268
+- LITTRANS: 82 entries, 2024-25.2 had 92
+- MARKETNG: 62 entries, 2024-25.2 had 56
+- MED SC-V: 36 entries, 2024-25.2 had 25
+- MEDIEVAL: 35 entries, 2024-25.2 had 41
+- NTP: 11 entries, 2024-25.2 had 17
+- SOIL SCI: 46 entries, 2024-25.2 had 54
+- SPANISH: 85 entries, 2024-25.2 had 101
+- URB R PL: 59 entries, 2024-25.2 had 66
 
 Requisite courses in neither this edition nor Madgrades' offerings:
 
@@ -3508,7 +3684,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - THEATRE 263, in THEATRE 365
 - ZOOLOGY 625, in ZOOLOGY 555
 
-## 2025-26-spring: most common unread phrases
+## 2025-26.2: most common unread phrases
 
 - 10: `ASIALANG N E ASIAN N or E ASIAN N`
 - 6: `Students may not be CONC[] with ENGL N`
@@ -3538,10 +3714,10 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
-- CRB: 22 entries, 2025-26-fall had 28
-- FISC: 33 entries, 2025-26-fall had 39
-- GENETICS: 57 entries, 2025-26-fall had 73
-- PHARMACY: 29 entries, 2025-26-fall had 23
+- CRB: 22 entries, 2025-26.1 had 28
+- FISC: 33 entries, 2025-26.1 had 39
+- GENETICS: 57 entries, 2025-26.1 had 73
+- PHARMACY: 29 entries, 2025-26.1 had 23
 
 Requisite courses in neither this edition nor Madgrades' offerings:
 
@@ -3709,7 +3885,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - THEATRE 263, in THEATRE 365
 - ZOOLOGY 625, in ZOOLOGY 555
 
-## 2026-27-fall: most common unread phrases
+## 2026-27.1: most common unread phrases
 
 - 10: `ASIALANG N E ASIAN N or E ASIAN N`
 - 6: `Students may not be CONC[] with ENGL N`
@@ -3739,14 +3915,14 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
-- AMER IND: 53 entries, 2025-26-spring had 47
-- F&W ECOL: 60 entries, 2025-26-spring had 67
-- FRENCH: 63 entries, 2025-26-spring had 77
-- ILS: 43 entries, 2025-26-spring had 37
-- LACIS: 26 entries, 2025-26-spring had 20
-- PHM PRAC: 45 entries, 2025-26-spring had 55
-- PHM SCI: 60 entries, 2025-26-spring had 46
-- SOC WORK: 87 entries, 2025-26-spring had 99
+- AMER IND: 53 entries, 2025-26.2 had 47
+- F&W ECOL: 60 entries, 2025-26.2 had 67
+- FRENCH: 63 entries, 2025-26.2 had 77
+- ILS: 43 entries, 2025-26.2 had 37
+- LACIS: 26 entries, 2025-26.2 had 20
+- PHM PRAC: 45 entries, 2025-26.2 had 55
+- PHM SCI: 60 entries, 2025-26.2 had 46
+- SOC WORK: 87 entries, 2025-26.2 had 99
 
 Cross-listed copies that disagree (the fuller copy is kept):
 
@@ -3955,7 +4131,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - SURG SCI 812, in OBS&GYN 956
 - THEATRE 263, in THEATRE 365
 
-## 2026-27-spring: most common unread phrases
+## 2026-27.2: most common unread phrases
 
 - 6: `Students may not be CONC[] with ENGL N`
 - 5: `Students required to take the MSN ESLAT cannot enroll until the ESL N requiremen`

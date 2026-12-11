@@ -18,12 +18,20 @@ Most people want [`tables/`](tables): relational tables with one row per key, jo
 - `offerings/<term>.csv` lists the courses offered each term, with their titles and cross-listings.
 - `sections/<term>.csv`, `meetings/<term>.csv` and `teachings/<term>.csv` describe each section, when and where it meets, and who teaches it.
 - `grades/<term>.csv` has each section's grade distribution.
+- `catalog_course/<edition>.csv`, `catalog_listing/<edition>.csv`, `catalog_designation/<edition>.csv`, `catalog_requisite/<edition>.csv` (each requisite as text, status and parsed tree) and `catalog_requisite_edge/<edition>.csv` have every course in a Guide catalog edition: its title, credits, description, learning outcomes, requisites, the page and column it is printed on, its cross-listings, its designations, and each course its requisites name.
+- `dapir_rank/<edition>.csv` has DAPIR's 100 largest courses for an academic year, by fall, spring and both.
+
+An `<edition>` is an academic year and its edition number in the PDF archive's manifest, such as `2025-26.1` for the fall catalog and `2025-26.2` for its spring update. Each row of those tables starts with the archive's `edition_id` (`guide-catalog:ay:2025-26:1`) and the `period_id` it describes: `ay:2025-26` for an academic year, or `term:1262` for one term's list.
 
 Sections with 5 or fewer grades are redacted by the registrar. Their grades are blank, meaning unknown, rather than zero. The reports don't say which courses are cross-listed, so `offerings` infers it. The extractor's [README](https://github.com/Madgrades/madgrades-extractor#normalizing-optional) describes every table and column.
 
 ### Clean and raw files
 
-[`clean/`](clean) has each report's rows as printed, but with the same columns and types for every term. It also has two sources read straight from the archive, one folder per edition: `clean/guide-catalog/<year>-<fall|spring>/` has every course in that Guide catalog edition (title, credits, description, requisites as text and as a parsed tree, designations, last taught), and `clean/dapir-top-100/<year>/` has DAPIR's 100 largest courses for each academic year, by fall, spring and both. The extractor's [output docs](https://github.com/Madgrades/madgrades-extractor/blob/main/docs/output.md#catalog) describe their columns. [`raw/`](raw) is the extractor's output, faithful to each PDF.
+[`clean/`](clean) has each report's rows as printed, but with the same columns and types for every term. `clean/guide-catalog/<edition>/` has a catalog edition's courses with their requisites read into a tree (`requisites.jsonl`) and a coverage report, and `clean/dapir-top-100/<edition>.csv` a workbook's ranked rows. The extractor's [output docs](https://github.com/Madgrades/madgrades-extractor/blob/main/docs/output.md#catalog) describe their columns.
+
+[`raw/`](raw) is the extractor's output, faithful to each PDF or workbook. `raw/guide-catalog/<edition>/entries.csv` has one row per printed catalog entry: its page and column, the header, credits and description as printed, and each labelled field with its label; `toc.csv` has the table of contents' subject lines. `raw/dapir-top-100/<edition>.csv` has every row of every sheet by row number and column letter.
+
+Only `raw/` is read from the archive. `clean/` is derived from `raw/` alone and `tables/` from `clean/` alone.
 
 ## Usage
 
