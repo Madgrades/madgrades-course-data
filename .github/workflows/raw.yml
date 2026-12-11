@@ -69,6 +69,10 @@ jobs:
           path: .verified
           key: ${{ steps.inputs.outputs.key }}
 
+  # Pull requests the sync workflow opens with the Actions token start no pull_request runs, so it
+  # dispatches this workflow on their branch. A dispatched run's checks don't show on the pull
+  # request, so its result goes on the commit as a status named like the job, which is the name
+  # the branch rules require.
   status:
     name: Report to the pull request
     needs: raw
@@ -83,6 +87,6 @@ jobs:
           STATE: ${{ needs.raw.result == 'success' && 'success' || 'failure' }}
         run: |
           gh api -X POST "repos/$GITHUB_REPOSITORY/statuses/$GITHUB_SHA" -f state="$STATE" \
-            -f context="Raw / raw/ matches the PDF archive and the extractor" \
+            -f context="raw/ matches the PDF archive and the extractor" \
             -f target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
             -f description="Regenerated raw/ against the pinned PDF archive commit"
