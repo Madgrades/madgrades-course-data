@@ -5995,6 +5995,8 @@ guide-catalog:ay:2023-24:2,ay:2023-24,NUTR SCI 332,CHEM 115,one_of
 guide-catalog:ay:2023-24:2,ay:2023-24,NUTR SCI 332,BIOLOGY/BOTANY/ZOOLOGY 151,one_of
 guide-catalog:ay:2023-24:2,ay:2023-24,NUTR SCI 332,BIOLOGY/ZOOLOGY 101,one_of
 guide-catalog:ay:2023-24:2,ay:2023-24,NUTR SCI 332,BIOCORE 381,one_of
+guide-catalog:ay:2023-24:2,ay:2023-24,NUTR SCI 431,ANAT&PHY 335,required
+guide-catalog:ay:2023-24:2,ay:2023-24,NUTR SCI 431,NUTR SCI 332,required
 guide-catalog:ay:2023-24:2,ay:2023-24,NUTR SCI 499,NUTR SCI 431,required
 guide-catalog:ay:2023-24:2,ay:2023-24,NUTR SCI 499,BIOCHEM/NUTR SCI 510,required
 guide-catalog:ay:2023-24:2,ay:2023-24,NUTR SCI 500,NUTR SCI 431,required
@@ -6608,6 +6610,11 @@ guide-catalog:ay:2023-24:2,ay:2023-24,PSYCHIAT 931,MED SC-M 812,required
 guide-catalog:ay:2023-24:2,ay:2023-24,PSYCHIAT 931,MED SC-M 813,required
 guide-catalog:ay:2023-24:2,ay:2023-24,PSYCH 205,PSYCH 202,required
 guide-catalog:ay:2023-24:2,ay:2023-24,PSYCH 210,PSYCH 202,required
+guide-catalog:ay:2023-24:2,ay:2023-24,PSYCH 225,PSYCH 202,required
+guide-catalog:ay:2023-24:2,ay:2023-24,PSYCH 225,PSYCH 210,one_of
+guide-catalog:ay:2023-24:2,ay:2023-24,PSYCH 225,STAT 302,one_of
+guide-catalog:ay:2023-24:2,ay:2023-24,PSYCH 225,STAT 324,one_of
+guide-catalog:ay:2023-24:2,ay:2023-24,PSYCH 225,STAT 371,one_of
 guide-catalog:ay:2023-24:2,ay:2023-24,PSYCH 311,PSYCH 202,required
 guide-catalog:ay:2023-24:2,ay:2023-24,PSYCH 380,PSYCH 225,required
 guide-catalog:ay:2023-24:2,ay:2023-24,PSYCH 401,PSYCH 202,required

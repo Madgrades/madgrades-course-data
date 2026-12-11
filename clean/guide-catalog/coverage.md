@@ -4,27 +4,27 @@ Requisites read fully have every phrase in the tree; partly read ones keep the p
 
 | Edition | Courses | Description | Designations | Last taught | Requisites | Full | Partial | Unparsed | Unresolved refs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2017-18.1 | 9139 | 7963 | 7916 | 8659 | 8589 | 1903 (22.2%) | 1537 | 5149 | 136 |
-| 2017-18.2 | 9152 | 7978 | 7936 | 8727 | 8663 | 3654 (42.2%) | 1181 | 3828 | 133 |
-| 2017-18.3 | 9139 | 7963 | 7916 | 8659 | 8589 | 1903 (22.2%) | 1537 | 5149 | 136 |
-| 2018-19.1 | 9209 | 9206 | 7962 | 7224 | 5776 | 5214 (90.3%) | 334 | 228 | 71 |
-| 2018-19.2 | 9220 | 9217 | 7968 | 8705 | 6150 | 5628 (91.5%) | 356 | 166 | 80 |
-| 2019-20.1 | 9119 | 9116 | 7878 | 8562 | 6354 | 5821 (91.6%) | 366 | 167 | 181 |
-| 2019-20.2 | 9194 | 9191 | 7954 | 8658 | 6766 | 6230 (92.1%) | 375 | 161 | 188 |
-| 2020-21.1 | 9302 | 9299 | 8145 | 8649 | 7014 | 6449 (91.9%) | 398 | 167 | 193 |
-| 2020-21.2 | 9267 | 9264 | 8125 | 8684 | 7119 | 6577 (92.4%) | 390 | 152 | 196 |
-| 2021-22.1 | 9185 | 9182 | 8061 | 8592 | 7167 | 6646 (92.7%) | 382 | 139 | 200 |
-| 2021-22.2 | 9148 | 9147 | 8018 | 8608 | 7563 | 7196 (95.1%) | 249 | 118 | 190 |
-| 2022-23.1 | 9128 | 9128 | 8004 | 8565 | 8106 | 7831 (96.6%) | 188 | 87 | 171 |
-| 2022-23.2 | 9171 | 9110 | 8046 | 8664 | 8133 | 7855 (96.6%) | 192 | 86 | 171 |
-| 2023-24.1 | 9165 | 9104 | 8006 | 8629 | 8116 | 7986 (98.4%) | 115 | 15 | 176 |
-| 2023-24.2 | 9198 | 9138 | 8036 | 8720 | 8138 | 8018 (98.5%) | 107 | 13 | 167 |
-| 2024-25.1 | 9278 | 9219 | 8104 | 8725 | 8189 | 8079 (98.7%) | 99 | 11 | 162 |
-| 2024-25.2 | 9267 | 9208 | 8109 | 8789 | 8169 | 8063 (98.7%) | 95 | 11 | 163 |
-| 2025-26.1 | 8935 | 8879 | 7817 | 8369 | 7838 | 7734 (98.7%) | 94 | 10 | 157 |
-| 2025-26.2 | 8885 | 8829 | 7792 | 8385 | 7781 | 7675 (98.6%) | 95 | 11 | 163 |
-| 2026-27.1 | 8952 | 8902 | 8224 | 8380 | 7815 | 7707 (98.6%) | 95 | 13 | 199 |
-| 2026-27.2 | 8930 | 8881 | 8207 | 8448 | 7792 | 7703 (98.9%) | 75 | 14 | 113 |
+| 2017-18.1 | 9139 | 7963 | 7916 | 8659 | 8589 | 1922 (22.4%) | 1533 | 5134 | 136 |
+| 2017-18.2 | 9152 | 7978 | 7936 | 8727 | 8663 | 3677 (42.4%) | 1179 | 3807 | 133 |
+| 2017-18.3 | 9139 | 7963 | 7916 | 8659 | 8589 | 1922 (22.4%) | 1533 | 5134 | 136 |
+| 2018-19.1 | 9209 | 9206 | 7962 | 7224 | 5776 | 5261 (91.1%) | 315 | 200 | 71 |
+| 2018-19.2 | 9220 | 9217 | 7968 | 8705 | 6150 | 5727 (93.1%) | 291 | 132 | 80 |
+| 2019-20.1 | 9119 | 9116 | 7878 | 8562 | 6354 | 5924 (93.2%) | 301 | 129 | 181 |
+| 2019-20.2 | 9194 | 9191 | 7954 | 8658 | 6766 | 6340 (93.7%) | 303 | 123 | 188 |
+| 2020-21.1 | 9302 | 9299 | 8145 | 8649 | 7014 | 6577 (93.8%) | 316 | 121 | 193 |
+| 2020-21.2 | 9267 | 9264 | 8125 | 8684 | 7119 | 6711 (94.3%) | 305 | 103 | 196 |
+| 2021-22.1 | 9185 | 9182 | 8061 | 8592 | 7167 | 6786 (94.7%) | 294 | 87 | 200 |
+| 2021-22.2 | 9148 | 9147 | 8018 | 8608 | 7563 | 7345 (97.1%) | 158 | 60 | 190 |
+| 2022-23.1 | 9128 | 9128 | 8004 | 8565 | 8106 | 7969 (98.3%) | 120 | 17 | 171 |
+| 2022-23.2 | 9171 | 9110 | 8046 | 8664 | 8133 | 7997 (98.3%) | 120 | 16 | 171 |
+| 2023-24.1 | 9165 | 9104 | 8006 | 8629 | 8116 | 7988 (98.4%) | 113 | 15 | 176 |
+| 2023-24.2 | 9198 | 9138 | 8036 | 8720 | 8138 | 8020 (98.6%) | 105 | 13 | 167 |
+| 2024-25.1 | 9278 | 9219 | 8104 | 8725 | 8189 | 8081 (98.7%) | 97 | 11 | 162 |
+| 2024-25.2 | 9267 | 9208 | 8109 | 8789 | 8169 | 8065 (98.7%) | 93 | 11 | 163 |
+| 2025-26.1 | 8935 | 8879 | 7817 | 8369 | 7838 | 7736 (98.7%) | 92 | 10 | 157 |
+| 2025-26.2 | 8885 | 8829 | 7792 | 8385 | 7781 | 7677 (98.7%) | 93 | 11 | 163 |
+| 2026-27.1 | 8952 | 8902 | 8224 | 8380 | 7815 | 7709 (98.6%) | 93 | 13 | 199 |
+| 2026-27.2 | 8930 | 8881 | 8207 | 8448 | 7792 | 7705 (98.9%) | 73 | 14 | 113 |
 
 ## 2017-18.1: most common unread phrases
 
@@ -346,8 +346,8 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - POLI SCI 404, in POLI SCI 104
 - POLI SCI 517, in GEN&WS 547
 - POLI SCI 551, in C&E SOC/SOC 365, POLI SCI 552
-- PSYCH 201, in PSYCH 210, PSYCH 311, PSYCH 403, PSYCH 405, PSYCH 413, PSYCH 428, PSYCH/SOC 456, PSYCH 460, PSYCH 464, PSYCH 501, PSYCH 502, PSYCH 520, PSYCH 532
-- PSYCH 281, in PSYCH 202, PSYCH 210, PSYCH 311, PSYCH 403, PSYCH 405, PSYCH 406, PSYCH 413, PSYCH 414, PSYCH 428, PSYCH 449, PSYCH 450, PSYCH 454, PSYCH/SOC 456, PSYCH 460, PSYCH 464, PSYCH 501, PSYCH 502, PSYCH 505, PSYCH 513, PSYCH 520, PSYCH 532
+- PSYCH 201, in PSYCH 210, PSYCH 225, PSYCH 311, PSYCH 403, PSYCH 405, PSYCH 413, PSYCH 428, PSYCH/SOC 456, PSYCH 460, PSYCH 464, PSYCH 501, PSYCH 502, PSYCH 520, PSYCH 532
+- PSYCH 281, in PSYCH 202, PSYCH 210, PSYCH 225, PSYCH 311, PSYCH 403, PSYCH 405, PSYCH 406, PSYCH 413, PSYCH 414, PSYCH 428, PSYCH 449, PSYCH 450, PSYCH 454, PSYCH/SOC 456, PSYCH 460, PSYCH 464, PSYCH 501, PSYCH 502, PSYCH 505, PSYCH 513, PSYCH 520, PSYCH 532
 - PSYCH 285, in PSYCH 601
 - PSYCH 507, in PSYCH 526
 - PSYCH 528, in PSYCH 503
@@ -540,15 +540,12 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - 111: `excludes LLMI`
 - 20: `completion of CREDITS:N PHILOS`
 - 19: `Graduate student in iSchool Masters program`
-- 19: `Satisﬁed Quantitative Reasoning QR A requirement`
 - 16: `Completion of introductory Sociology course C&E SOC/SOC/C&E SOC N or SOC N or C&`
-- 12: `Satisﬁed Communications A requirement`
 - 11: `N`
 - 11: `higher`
 - 10: `Undergrad music majors only`
 - 10: `later`
 - 9: `Admitted to undergraduate Nursing program`
-- 9: `MATH N does not fulﬁll the requisite`
 - 9: `PSYCH N PSYCH N or PSYCH N`
 - 7: `Not open to music majors`
 - 7: `special student`
@@ -556,11 +553,14 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - 6: `Psych PSYCH N`
 - 6: `SedN`
 - 5: `Biology/ZOOLOGY/BIOLOGY N`
-- 5: `ENGL N -N before Fall N`
+- 5: `ENGL N -N prior to Fall N`
 - 5: `ENGLISH N in Fall N`
-- 4: `Grade of C in MATH N`
+- 5: `English N prior to Fall N`
 - 4: `MUSIC N is co-requisite for MUSIC N`
 - 4: `Must have taken RPSE N`
+- 4: `Soc/Community & Environmental SOC/C&E SOC N`
+- 4: `not open to students who have taken CHEM N`
+- 3: `COM ARTS N is a prerequisite for this course`
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
@@ -640,9 +640,9 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - POLI SCI 209, in AFROAMER/POLI SCI 519, POLI SCI 265, POLI SCI 266, POLI SCI 360, POLI SCI 361, POLI SCI 421, POLI SCI 460, POLI SCI 503, POLI SCI 537, POLI SCI 561
 - POLI SCI 404, in POLI SCI 104
 - POLI SCI 551, in C&E SOC/SOC 361, C&E SOC/SOC 365, POLI SCI 552
-- PSYCH 201, in PSYCH 210, PSYCH 413, PSYCH/SOC 456, PSYCH 502, PSYCH 508, PSYCH 520
+- PSYCH 201, in PSYCH 210, PSYCH 225, PSYCH 413, PSYCH/SOC 456, PSYCH 502, PSYCH 508, PSYCH 520
 - PSYCH 280, in C&E SOC/SOC 361, C&E SOC/SOC 365
-- PSYCH 281, in PSYCH 202, PSYCH 210, PSYCH 406, PSYCH 413, PSYCH 414, PSYCH 449, PSYCH 450, PSYCH 454, PSYCH/SOC 456, PSYCH 502, PSYCH 505, PSYCH 508, PSYCH 512, PSYCH 513, PSYCH 520
+- PSYCH 281, in PSYCH 202, PSYCH 210, PSYCH 225, PSYCH 406, PSYCH 413, PSYCH 414, PSYCH 449, PSYCH 450, PSYCH 454, PSYCH/SOC 456, PSYCH 502, PSYCH 505, PSYCH 508, PSYCH 512, PSYCH 513, PSYCH 520
 - PSYCH 285, in PSYCH 430, PSYCH/ZOOLOGY 550, PSYCH 601
 - PSYCH 350, in PSYCH 508
 - PSYCH 507, in PSYCH 508, PSYCH 526
@@ -658,14 +658,10 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 - 111: `Nth year Law students`
 - 111: `excludes LLMI`
-- 38: `classiﬁed as an intended major for these programs`
-- 23: `Satisﬁed Communications A requirement`
 - 20: `completion of CREDITS:N PHILOS`
-- 19: `Satisﬁed Quantitative Reasoning QR A requirement`
 - 16: `Completion of introductory Sociology course SOC/C&E SOC N or SOC N or SOC/C&E SO`
 - 10: `PSYCH N PSYCH N or PSYCH N`
 - 9: `Admitted to undergraduate Nursing program`
-- 9: `MATH N does not fulﬁll the requisite`
 - 8: `Students may not be CONC[] with ENGL N`
 - 7: `special student`
 - 7: `the following: PSYCH N`
@@ -674,13 +670,17 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - 6: `higher`
 - 5: `N`
 - 4: `Community & Environmental SOC/C&E SOC N`
-- 4: `Grade of C in MATH N`
 - 4: `Must have taken RPSE N`
 - 4: `Not open to students who have taken SOC N`
-- 4: `Pre-Elementary Education`
-- 4: `Pre-Special Education`
 - 4: `not open to students who have taken CHEM N`
 - 3: `COM ARTS N is a prerequisite for this course`
+- 3: `ENVIR ST`
+- 3: `Freshman`
+- 3: `GEOG`
+- 3: `Gender & Women's Studies SOC N`
+- 3: `Junior`
+- 3: `Must have taken PHYSICS N`
+- 3: `N credits of PHILOS`
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
@@ -753,9 +753,9 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - POLI SCI 209, in AFROAMER/POLI SCI 519, POLI SCI 265, POLI SCI 266, POLI SCI 360, POLI SCI 361, POLI SCI 421, POLI SCI 460, POLI SCI 503, POLI SCI 537, POLI SCI 561
 - POLI SCI 404, in POLI SCI 104
 - POLI SCI 551, in C&E SOC/SOC 361, C&E SOC/SOC 365, POLI SCI 552
-- PSYCH 201, in PSYCH 210, PSYCH 413, PSYCH/SOC 456, PSYCH 502, PSYCH 508, PSYCH 520, PSYCH 521
+- PSYCH 201, in PSYCH 210, PSYCH 225, PSYCH 413, PSYCH/SOC 456, PSYCH 502, PSYCH 508, PSYCH 520, PSYCH 521
 - PSYCH 280, in C&E SOC/SOC 361, C&E SOC/SOC 365
-- PSYCH 281, in PSYCH 202, PSYCH 210, PSYCH 406, PSYCH 413, PSYCH 414, PSYCH 449, PSYCH 450, PSYCH 454, PSYCH/SOC 456, PSYCH 502, PSYCH 505, PSYCH 508, PSYCH 512, PSYCH 513, PSYCH 520, PSYCH 521
+- PSYCH 281, in PSYCH 202, PSYCH 210, PSYCH 225, PSYCH 406, PSYCH 413, PSYCH 414, PSYCH 449, PSYCH 450, PSYCH 454, PSYCH/SOC 456, PSYCH 502, PSYCH 505, PSYCH 508, PSYCH 512, PSYCH 513, PSYCH 520, PSYCH 521
 - PSYCH 285, in PSYCH 430, PSYCH/ZOOLOGY 550, PSYCH 601
 - PSYCH 507, in PSYCH 508, PSYCH 526
 - PSYCH 509, in PSYCH 526
@@ -777,15 +777,11 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 - 106: `Nth year Law students`
 - 106: `excludes LLMI`
-- 38: `classiﬁed as an intended major for these programs`
-- 25: `Satisﬁed Communications A requirement`
-- 22: `Satisﬁed Quantitative Reasoning QR A requirement`
 - 20: `completion of CREDITS:N PHILOS`
 - 14: `Completion of introductory Sociology course SOC/C&E SOC N or SOC N or SOC/C&E SO`
 - 13: `ASIALANG N E ASIAN N or E ASIAN N`
 - 10: `PSYCH N PSYCH N or PSYCH N`
 - 9: `Admitted to undergraduate Nursing program`
-- 9: `MATH N does not fulﬁll the requisite`
 - 8: `Students may not be CONC[] with ENGL N`
 - 7: `the following: PSYCH N`
 - 6: `Psych PSYCH N`
@@ -794,12 +790,16 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - 5: `N`
 - 5: `special student`
 - 4: `Community & Environmental SOC/C&E SOC N`
-- 4: `Grade of C in MATH N`
 - 4: `Must have taken RPSE N`
 - 4: `Not open to students who have taken SOC N`
-- 4: `Pre-Elementary Education`
-- 4: `Pre-Special Education`
 - 4: `not open to students who have taken CHEM N`
+- 3: `ENVIR ST`
+- 3: `Freshman`
+- 3: `GEOG`
+- 3: `Gender & Women's Studies SOC N`
+- 3: `Junior`
+- 3: `Must have taken PHYSICS N`
+- 3: `N credits of PHILOS`
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
@@ -973,9 +973,9 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - POP HLTH 780, in PUBLHLTH 786
 - POP HLTH 787, in PUBLHLTH 788
 - POP HLTH 788, in POP HLTH 781
-- PSYCH 201, in PSYCH 210, PSYCH 413, PSYCH/SOC 456, PSYCH 502, PSYCH 508, PSYCH 520, PSYCH 521
+- PSYCH 201, in PSYCH 210, PSYCH 225, PSYCH 413, PSYCH/SOC 456, PSYCH 502, PSYCH 508, PSYCH 520, PSYCH 521
 - PSYCH 280, in C&E SOC/SOC 361, C&E SOC/SOC 365
-- PSYCH 281, in PSYCH 202, PSYCH 210, PSYCH 406, PSYCH 413, PSYCH 414, PSYCH 449, PSYCH 450, PSYCH 454, PSYCH/SOC 456, PSYCH 502, PSYCH 505, PSYCH 508, PSYCH 512, PSYCH 513, PSYCH 520, PSYCH 521
+- PSYCH 281, in PSYCH 202, PSYCH 210, PSYCH 225, PSYCH 406, PSYCH 413, PSYCH 414, PSYCH 449, PSYCH 450, PSYCH 454, PSYCH/SOC 456, PSYCH 502, PSYCH 505, PSYCH 508, PSYCH 512, PSYCH 513, PSYCH 520, PSYCH 521
 - PSYCH 285, in PSYCH 430, PSYCH/ZOOLOGY 550, PSYCH 601
 - PSYCH 507, in PSYCH 508, PSYCH 526
 - PSYCH 509, in PSYCH 526
@@ -998,15 +998,11 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 - 106: `Nth year Law students`
 - 106: `excludes LLMI`
-- 38: `classiﬁed as an intended major for these programs`
-- 25: `Satisﬁed Communications A requirement`
-- 25: `Satisﬁed Quantitative Reasoning QR A requirement`
 - 20: `completion of CREDITS:N PHILOS`
 - 14: `Completion of introductory Sociology course SOC/C&E SOC N or SOC N or SOC/C&E SO`
 - 13: `ASIALANG N E ASIAN N or E ASIAN N`
 - 10: `PSYCH N PSYCH N or PSYCH N`
 - 9: `Admitted to undergraduate Nursing program`
-- 9: `MATH N does not fulﬁll the requisite`
 - 8: `Students may not be CONC[] with ENGL N`
 - 7: `the following: PSYCH N`
 - 6: `SedN`
@@ -1015,12 +1011,16 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - 5: `N`
 - 5: `special student`
 - 4: `Community & Environmental SOC/C&E SOC N`
-- 4: `Grade of C in MATH N`
 - 4: `Must have taken RPSE N`
 - 4: `Not open to students who have taken SOC N`
-- 4: `Pre-Elementary Education`
-- 4: `Pre-Special Education`
 - 4: `not open to students who have taken CHEM N`
+- 3: `E C E N may not enroll`
+- 3: `ENVIR ST`
+- 3: `GEOG`
+- 3: `Junior`
+- 3: `N credits of PHILOS`
+- 3: `Students with credit for E C E N`
+- 3: `one class in HISTORY`
 
 Requisite courses in neither this edition nor Madgrades' offerings:
 
@@ -1196,9 +1196,9 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - POP HLTH 780, in PUBLHLTH 786
 - POP HLTH 787, in PUBLHLTH 788
 - POP HLTH 788, in POP HLTH 781
-- PSYCH 201, in PSYCH 210, PSYCH 413, PSYCH/SOC 456, PSYCH 502, PSYCH 508, PSYCH 520, PSYCH 521
+- PSYCH 201, in PSYCH 210, PSYCH 225, PSYCH 413, PSYCH/SOC 456, PSYCH 502, PSYCH 508, PSYCH 520, PSYCH 521
 - PSYCH 280, in C&E SOC/SOC 361, C&E SOC/SOC 365
-- PSYCH 281, in PSYCH 202, PSYCH 210, PSYCH 406, PSYCH 413, PSYCH 414, PSYCH 449, PSYCH 450, PSYCH 454, PSYCH/SOC 456, PSYCH 502, PSYCH 505, PSYCH 508, PSYCH 513, PSYCH 520, PSYCH 521
+- PSYCH 281, in PSYCH 202, PSYCH 210, PSYCH 225, PSYCH 406, PSYCH 413, PSYCH 414, PSYCH 449, PSYCH 450, PSYCH 454, PSYCH/SOC 456, PSYCH 502, PSYCH 505, PSYCH 508, PSYCH 513, PSYCH 520, PSYCH 521
 - PSYCH 285, in PSYCH 430, PSYCH/ZOOLOGY 550, PSYCH 601
 - PSYCH 507, in PSYCH 508, PSYCH 526
 - PSYCH 509, in PSYCH 512, PSYCH 526
@@ -1217,15 +1217,11 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 - 104: `Nth year Law students`
 - 104: `excludes LLMI`
-- 41: `Satisﬁed Communications A requirement`
-- 38: `classiﬁed as an intended major for these programs`
-- 26: `Satisﬁed Quantitative Reasoning QR A requirement`
 - 19: `completion of CREDITS:N PHILOS`
 - 14: `ASIALANG N E ASIAN N or E ASIAN N`
 - 14: `Completion of introductory Sociology course SOC/C&E SOC N or SOC N or SOC/C&E SO`
 - 10: `PSYCH N PSYCH N or PSYCH N`
 - 9: `Admitted to undergraduate Nursing program`
-- 9: `MATH N does not fulﬁll the requisite`
 - 8: `Students may not be CONC[] with ENGL N`
 - 7: `the following: PSYCH N`
 - 6: `Admitted to Summer Immersion Language Institute SILI`
@@ -1236,10 +1232,14 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - 5: `N`
 - 5: `graduate/professsional standing`
 - 5: `one course in HISTORY`
-- 5: `satisﬁed Quantitative Reasoning QR A requirement`
 - 5: `special student`
 - 4: `Community & Environmental SOC/C&E SOC N`
-- 4: `Grade of C in MATH N`
+- 4: `Not open to students who have taken SOC N`
+- 4: `not open to students who have taken CHEM N`
+- 3: `E C E N may not enroll`
+- 3: `ENVIR ST`
+- 3: `GEOG`
+- 3: `Grad`
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
@@ -1446,9 +1446,9 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - POP HLTH 780, in PUBLHLTH 786
 - POP HLTH 787, in PUBLHLTH 788
 - POP HLTH 788, in POP HLTH 781
-- PSYCH 201, in PSYCH 210, PSYCH 413, PSYCH/SOC 456, PSYCH 502, PSYCH 508, PSYCH 520, PSYCH 521
+- PSYCH 201, in PSYCH 210, PSYCH 225, PSYCH 413, PSYCH/SOC 456, PSYCH 502, PSYCH 508, PSYCH 520, PSYCH 521
 - PSYCH 280, in C&E SOC/SOC 361, C&E SOC/SOC 365
-- PSYCH 281, in PSYCH 202, PSYCH 210, PSYCH 406, PSYCH 413, PSYCH 414, PSYCH 449, PSYCH 450, PSYCH 454, PSYCH/SOC 456, PSYCH 502, PSYCH 505, PSYCH 508, PSYCH 513, PSYCH 520, PSYCH 521
+- PSYCH 281, in PSYCH 202, PSYCH 210, PSYCH 225, PSYCH 406, PSYCH 413, PSYCH 414, PSYCH 449, PSYCH 450, PSYCH 454, PSYCH/SOC 456, PSYCH 502, PSYCH 505, PSYCH 508, PSYCH 513, PSYCH 520, PSYCH 521
 - PSYCH 285, in PSYCH 430, PSYCH/ZOOLOGY 550, PSYCH 601
 - PSYCH 507, in PSYCH 508, PSYCH 526
 - PSYCH 509, in PSYCH 512, PSYCH 526
@@ -1465,29 +1465,29 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 - 104: `Nth year Law students`
 - 104: `excludes LLMI`
-- 43: `Satisﬁed Communications A requirement`
-- 38: `classiﬁed as an intended major for these programs`
-- 27: `Satisﬁed Quantitative Reasoning QR A requirement`
 - 19: `completion of CREDITS:N PHILOS`
 - 14: `ASIALANG N E ASIAN N or E ASIAN N`
 - 14: `Completion of introductory Sociology course SOC/C&E SOC N or SOC N or SOC/C&E SO`
 - 9: `Admitted to undergraduate Nursing program`
-- 9: `MATH N does not fulﬁll the requisite`
 - 8: `Students may not be CONC[] with ENGL N`
 - 6: `Admitted to Summer Immersion Language Institute SILI`
-- 6: `Pre-Special Education`
 - 6: `SedN`
 - 5: `Freshman`
 - 5: `Graduate/professsional standing`
 - 5: `higher`
 - 5: `one course in HISTORY`
-- 5: `satisﬁed Quantitative Reasoning QR A requirement`
 - 5: `special student`
 - 4: `Community & Environmental SOC/C&E SOC N`
-- 4: `Grade of C in MATH N`
 - 4: `Not open to students who have taken SOC N`
-- 4: `Pre-Elementary Education`
 - 4: `doctoral minor`
+- 4: `graduate/professsional standing`
+- 4: `not open to students who have taken CHEM N`
+- 3: `E C E N may not enroll`
+- 3: `ENVIR ST`
+- 3: `GEOG`
+- 3: `Grad`
+- 3: `HIST SCI`
+- 3: `INTEREGR N formerly E P D N`
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
@@ -1721,29 +1721,29 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 - 96: `Nth year Law students`
 - 96: `excludes LLMI`
-- 47: `Satisﬁed Communications A requirement`
-- 32: `classiﬁed as an intended major for these programs`
-- 30: `Satisﬁed Quantitative Reasoning QR A requirement`
 - 20: `completion of CREDITS:N PHILOS`
 - 14: `ASIALANG N E ASIAN N or E ASIAN N`
 - 14: `Completion of introductory Sociology course SOC/C&E SOC N or SOC N or SOC/C&E SO`
-- 9: `MATH N does not fulﬁll the requisite`
 - 8: `Students may not be CONC[] with ENGL N`
 - 7: `Admitted to Summer Immersion Language Institute SILI`
-- 7: `satisﬁed Quantitative Reasoning QR A requirement`
-- 6: `Pre-Special Education`
 - 6: `SedN`
 - 5: `Graduate/professsional standing`
 - 5: `higher`
 - 5: `one course in HISTORY`
 - 5: `special student`
 - 4: `Freshman`
-- 4: `Grade of C in MATH N`
-- 4: `Pre-Elementary Education`
 - 4: `doctoral minor`
 - 4: `not open to students who have taken CHEM N`
 - 3: `Community Environmental SOC/C&E SOC N`
 - 3: `E C E N may not enroll`
+- 3: `ENVIR ST`
+- 3: `GEOG`
+- 3: `Grad`
+- 3: `HIST SCI`
+- 3: `INTEREGR N formerly E P D N`
+- 3: `N credits of PHILOS`
+- 3: `Not open to students who have taken SOC N`
+- 3: `Professional student`
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
@@ -1982,20 +1982,12 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 ## 2021-22.2: most common unread phrases
 
-- 53: `Satisﬁed Communications A requirement`
-- 33: `Satisﬁed Quantitative Reasoning QR A requirement`
-- 31: `classiﬁed as an intended major for these programs`
 - 12: `ASIALANG N E ASIAN N or E ASIAN N`
 - 12: `Completion of introductory Sociology course SOC/C&E SOC N or SOC N or SOC/C&E SO`
 - 8: `Students may not be CONC[] with ENGL N`
-- 8: `satisﬁed Quantitative Reasoning QR A requirement`
-- 7: `MATH N does not fulﬁll the requisite`
-- 6: `Pre-Special Education`
 - 5: `Graduate/professsional standing`
 - 5: `one course in HISTORY`
 - 4: `Freshman`
-- 4: `Grade of C in MATH N`
-- 4: `Pre-Elementary Education`
 - 4: `not open to students who have taken CHEM N`
 - 3: `Community Environmental SOC/C&E SOC N`
 - 3: `E C E N may not enroll`
@@ -2005,8 +1997,16 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - 3: `INTEREGR N formerly E P D N`
 - 3: `Not open to students who have taken SOC N`
 - 3: `Students with credit for E C E N`
-- 3: `classiﬁed as pre-Music: Education BM`
 - 3: `doctoral minor`
+- 3: `graduate/professsional standing`
+- 3: `higher`
+- 3: `one class in HISTORY`
+- 3: `the capstone certificate in French Studies`
+- 2: `CHEM N Student Group Required`
+- 2: `COM ARTS N is a prereq for the course`
+- 2: `ECON`
+- 2: `Forest`
+- 2: `Freshmen`
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
@@ -2230,31 +2230,31 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 ## 2022-23.1: most common unread phrases
 
-- 71: `Satisﬁed Communications A requirement`
-- 33: `Satisﬁed Quantitative Reasoning QR A requirement`
 - 12: `ASIALANG N E ASIAN N or E ASIAN N`
-- 9: `satisﬁed Quantitative Reasoning QR A requirement`
 - 8: `Students may not be CONC[] with ENGL N`
-- 7: `MATH N does not fulﬁll the requisite`
-- 6: `Pre-Special Education`
 - 5: `Graduate/professsional standing`
 - 4: `ENVIR ST`
 - 4: `GEOG`
-- 4: `Grade of C in MATH N`
 - 4: `HIST SCI`
-- 4: `Pre-Elementary Education`
 - 4: `Students required to take the MSN ESLAT cannot enroll until the ESL N requiremen`
 - 3: `E C E N may not enroll`
 - 3: `INTEREGR N formerly E P D N`
 - 3: `Students with credit for E C E N`
 - 3: `Two from: COM ARTS N`
 - 3: `doctoral minor`
-- 3: `satisﬁed Communications A requirement`
 - 2: `ECON`
 - 2: `FOLKLORE`
 - 2: `Freshman`
 - 2: `Grad`
 - 2: `Not open to students PROGRAM:Nursing|Physician Assistant|Doctor of Pharmacy prog`
+- 2: `POLI SCI`
+- 2: `Personal Enrichment Program`
+- 2: `Professional student`
+- 2: `RELIG ST`
+- 2: `SOC`
+- 2: `in the Professional`
+- 2: `placed out of MATH N`
+- 2: `sophomore`
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
@@ -2458,31 +2458,31 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 
 ## 2022-23.2: most common unread phrases
 
-- 70: `Satisﬁed Communications A requirement`
-- 34: `Satisﬁed Quantitative Reasoning QR A requirement`
 - 12: `ASIALANG N E ASIAN N or E ASIAN N`
-- 9: `satisﬁed Quantitative Reasoning QR A requirement`
 - 8: `Students may not be CONC[] with ENGL N`
-- 7: `MATH N does not fulﬁll the requisite`
-- 6: `Pre-Special Education`
 - 5: `Graduate/professsional standing`
 - 4: `ENVIR ST`
 - 4: `GEOG`
-- 4: `Grade of C in MATH N`
 - 4: `HIST SCI`
-- 4: `Pre-Elementary Education`
 - 4: `Students required to take the MSN ESLAT cannot enroll until the ESL N requiremen`
-- 4: `ﬁrst year transfer students only`
 - 3: `E C E N may not enroll`
 - 3: `INTEREGR N formerly E P D N`
 - 3: `Students with credit for E C E N`
 - 3: `Two from: COM ARTS N`
 - 3: `doctoral minor`
-- 3: `satisﬁed Communications A requirement`
 - 2: `ECON`
 - 2: `FOLKLORE`
 - 2: `Freshman`
 - 2: `Grad`
+- 2: `Not open to students PROGRAM:Nursing|Physician Assistant|Doctor of Pharmacy prog`
+- 2: `POLI SCI`
+- 2: `Personal Enrichment Program`
+- 2: `Professional student`
+- 2: `RELIG ST`
+- 2: `SOC`
+- 2: `concurrent`
+- 2: `in the Professional`
+- 2: `placed out of MATH N`
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
@@ -3267,7 +3267,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - SOIL SCI 325, in GEOG/SOIL SCI 525
 - SPANISH 206, in SPANISH 207
 - STAT 224, in CIV ENGR 515, ECON/FINANCE 300, I SY E/M E 512, I SY E/N E 574, I SY E 620
-- STAT 302, in COMP SCI 566, ECON/FINANCE 300, ECON 400, ECON 666, MATH/STAT 310, M E/STAT 424, SOC 362, STAT 303, STAT 333
+- STAT 302, in COMP SCI 566, ECON/FINANCE 300, ECON 400, ECON 666, MATH/STAT 310, M E/STAT 424, PSYCH 225, SOC 362, STAT 303, STAT 333
 - STAT 327, in STAT 333
 - STAT 511, in B M I/COMP SCI 567
 - THEATRE 263, in THEATRE 365
@@ -3296,7 +3296,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - 1: `CONC[OCC THER N] is required`
 - 1: `CONC[] either one`
 - 1: `Completion of CNSR SCI N`
-- 1: `E Asian ASIALANG N`
+- 1: `E Asian ASIALANG N prior to Fall N`
 - 1: `EGRG`
 - 1: `FOLKLORE`
 
@@ -3465,7 +3465,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - SLAVIC 302, in SLAVIC 470
 - SOIL SCI 325, in GEOG/SOIL SCI 525
 - STAT 224, in CIV ENGR 515, ECON/FINANCE 300, I SY E/M E 512, I SY E/N E 574, I SY E 620
-- STAT 302, in COMP SCI 566, ECON/FINANCE 300, ECON 400, ECON 666, MATH/STAT 310, M E/STAT 424, SOC 362, STAT 303, STAT 333
+- STAT 302, in COMP SCI 566, ECON/FINANCE 300, ECON 400, ECON 666, MATH/STAT 310, M E/STAT 424, PSYCH 225, SOC 362, STAT 303, STAT 333
 - STAT 327, in STAT 333
 - STAT 511, in B M I/COMP SCI 567
 - SURG SCI 812, in OBS&GYN 956
@@ -3496,7 +3496,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - 1: `CONC[] either one`
 - 1: `Complete N credits from ENGL N`
 - 1: `Completion of CNSR SCI N`
-- 1: `E Asian ASIALANG N`
+- 1: `E Asian ASIALANG N prior to Fall N`
 - 1: `EGRG`
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
@@ -3677,7 +3677,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - SLAVIC 302, in SLAVIC 470
 - SOIL SCI 325, in GEOG/SOIL SCI 525
 - STAT 224, in CIV ENGR 515, ECON/FINANCE 300, I SY E/M E 512, I SY E/N E 574, I SY E 620
-- STAT 302, in ECON/FINANCE 300, ECON 400, ECON 666, MATH/STAT 310, M E/STAT 424, SOC 362, STAT 303, STAT 333
+- STAT 302, in ECON/FINANCE 300, ECON 400, ECON 666, MATH/STAT 310, M E/STAT 424, PSYCH 225, SOC 362, STAT 303, STAT 333
 - STAT 327, in STAT 333
 - STAT 511, in B M I/COMP SCI 567
 - SURG SCI 812, in OBS&GYN 956
@@ -3709,7 +3709,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - 1: `CONC[] either one`
 - 1: `Complete N credits from ENGL N`
 - 1: `Completion of CNSR SCI N`
-- 1: `E Asian ASIALANG N`
+- 1: `E Asian ASIALANG N prior to Fall N`
 - 1: `EGRG`
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
@@ -3878,7 +3878,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - SLAVIC 302, in SLAVIC 470
 - SOIL SCI 325, in GEOG/SOIL SCI 525
 - STAT 224, in CIV ENGR 515, ECON/FINANCE 300, I SY E/M E 512, I SY E/N E 574, I SY E 620
-- STAT 302, in ECON/FINANCE 300, ECON 400, ECON 666, MATH/STAT 310, M E/STAT 424, SOC 362, STAT 303, STAT 333
+- STAT 302, in ECON/FINANCE 300, ECON 400, ECON 666, MATH/STAT 310, M E/STAT 424, PSYCH 225, SOC 362, STAT 303, STAT 333
 - STAT 327, in STAT 333
 - STAT 511, in B M I/COMP SCI 567
 - SURG SCI 812, in OBS&GYN 956
@@ -3910,7 +3910,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - 1: `CONC[] either one`
 - 1: `Complete N credits from ENGL N`
 - 1: `Completion of CNSR SCI N`
-- 1: `E Asian ASIALANG N`
+- 1: `E Asian ASIALANG N prior to Fall N`
 - 1: `EGRG`
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
