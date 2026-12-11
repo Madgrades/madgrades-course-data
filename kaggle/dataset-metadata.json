@@ -12,5 +12,11 @@
     }
   ],
   "expectedUpdateFrequency": "quarterly",
-  "userSpecifiedSources": "Percentage Distribution of Grades Reports and Departmental Instructional Reports published by the [UW–Madison Office of the Registrar](https://registrar.wisc.edu/), collected in [madgrades-pdf-archive](https://github.com/Madgrades/madgrades-pdf-archive) and extracted with [madgrades-extractor](https://github.com/Madgrades/madgrades-extractor). The full history of the data is in [madgrades-course-data](https://github.com/Madgrades/madgrades-course-data)."
+  "userSpecifiedSources": "Percentage Distribution of Grades Reports and Departmental Instructional Reports published by the [UW–Madison Office of the Registrar](https://registrar.wisc.edu/), collected in [madgrades-pdf-archive](https://github.com/Madgrades/madgrades-pdf-archive) and extracted with [madgrades-extractor](https://github.com/Madgrades/madgrades-extractor). The full history of the data is in [madgrades-course-data](https://github.com/Madgrades/madgrades-course-data).",
+  "collaborators": [
+    {
+      "username": "keenant",
+      "role": "writer"
+    }
+  ]
 }
