@@ -1,8 +1,11 @@
 name: Clean and tables
 
-# Checks clean/ and tables/ against raw/ and the pinned extractor. The check is skipped when the
-# exact same inputs already passed: its cache key is the content hash of raw/, clean/, tables/,
-# the extractor image digest and this workflow.
+# Checks clean/ and tables/ against raw/ and the pinned extractor. This job has no PDF archive and
+# no release assets: scripts/derive-layers.sh runs each step seeing only the layer before it, with
+# no network, and scripts/check-layers.py checks every clean and tables source has one in the layer
+# before. The regeneration is skipped when the exact same inputs already passed: its cache key is
+# the content hash of raw/, clean/, tables/, the extractor image digest, this workflow and the two
+# scripts.
 on:
   push:
     branches: [main]
@@ -26,8 +29,10 @@ jobs:
         id: inputs
         run: |
           image=$(grep -o 'sha256:[0-9a-f]*' compose.yaml)
-          workflow=$(git hash-object .github/workflows/tables.yml)
+          workflow=$(git hash-object .github/workflows/tables.yml scripts/derive-layers.sh scripts/check-layers.py | tr '\n' '-')
           echo "key=tables-$(git rev-parse HEAD:raw HEAD:clean HEAD:tables | tr '\n' '-')${image#sha256:}-$workflow" >> "$GITHUB_OUTPUT"
+      - name: Each source comes from the layer before
+        run: python3 -I scripts/check-layers.py
       - name: Look for a passing run with the same inputs
         id: verified
         uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
@@ -39,16 +44,11 @@ jobs:
       # compares them with the committed files, including files that shouldn't exist.
       - name: Regenerate
         if: steps.verified.outputs.cache-hit != 'true'
-        run: |
-          mkdir -p "$RUNNER_TEMP/regen"
-          run() { docker compose run --rm -u "$(id -u):$(id -g)" -v "$RUNNER_TEMP/regen:/regen" extractor "$@"; }
-          run clean --strict -o /regen/clean raw
-          run normalize -o /regen/tables /regen/clean
+        run: scripts/derive-layers.sh raw "$RUNNER_TEMP/regen"
       - name: Compare
         if: steps.verified.outputs.cache-hit != 'true'
         run: |
-          # The catalog and DAPIR tables come from the archive, not raw/: sources.yml checks them.
-          diff -r --brief -x guide-catalog -x dapir-top-100 clean "$RUNNER_TEMP/regen/clean"
+          diff -r --brief clean "$RUNNER_TEMP/regen/clean"
           diff -r --brief tables "$RUNNER_TEMP/regen/tables"
           mkdir .verified && echo "${{ steps.inputs.outputs.key }}" > .verified/key
       - name: Record the passing inputs

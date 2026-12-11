@@ -2,7 +2,7 @@
 # a PR when the extractor's image changes; regenerate the data on that branch (see README.md).
 services:
   extractor:
-    image: ghcr.io/madgrades/madgrades-extractor:latest@sha256:725011c7a4cd4c832cc34a6b1a05149e317af0cf22643ab54511d717351f1f77
+    image: ghcr.io/madgrades/madgrades-extractor:latest@sha256:64f368f0c55de652f26c6a3a606b78a3439558f305dec17e374aad98defacd24
     volumes:
       - .:/work
       # A madgrades-pdf-archive checkout, for extract.

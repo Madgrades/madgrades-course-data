@@ -16,19 +16,19 @@ You'll need Docker and a [madgrades-pdf-archive](https://github.com/Madgrades/ma
 docker compose run --rm -u "$(id -u):$(id -g)" extractor extract -o raw /archive/grades /archive/dir
 ```
 
-```bash
-docker compose run --rm -u "$(id -u):$(id -g)" extractor clean --strict -o clean raw
-```
+The Guide catalog PDFs are the archive's release assets and the DAPIR workbooks are in its checkout. This script downloads each courses PDF into the checkout, checks its sha256, names each edition from the archive's manifest (such as `2025-26.1`) and writes their raw layers into `raw/guide-catalog/` and `raw/dapir-top-100/`:
 
 ```bash
-docker compose run --rm -u "$(id -u):$(id -g)" extractor normalize -o tables clean
+scripts/regen-sources.sh ../madgrades-pdf-archive .
 ```
 
-The catalog and DAPIR tables in `clean/guide-catalog/` and `clean/dapir-top-100/` come straight from the archive, not from `raw/`. The script downloads each catalog edition's courses PDF from the archive's release assets into the checkout, checks its sha256, and runs the extractor's `catalog` and `dapir-top100` commands:
+Then derive `clean/` from `raw/` and `tables/` from `clean/`. The script runs each step in a container that sees only the layer before it, with no network and no archive:
 
 ```bash
-scripts/regen-sources.sh ../madgrades-pdf-archive clean
+scripts/derive-layers.sh raw .
 ```
+
+`scripts/check-layers.py` checks that every source in `clean/` and `tables/` has one in the layer before; CI runs it with the clean and tables check.
 
 Commit all three directories. CI regenerates them and fails if anything differs. Each check is skipped when exactly the same inputs (the data, the extractor image and the PDF archive) already passed, and a daily workflow checks `madgrades-pdf-archive` for new reports and opens a pull request to update `pdf-archive.rev` and regenerate the data.
 

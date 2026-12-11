@@ -30,7 +30,7 @@ jobs:
           rev=$(tr -d '[:space:]' < pdf-archive.rev)
           archive=$(gh api "repos/Madgrades/madgrades-pdf-archive/commits/$rev" --jq .commit.tree.sha)
           image=$(grep -o 'sha256:[0-9a-f]*' compose.yaml)
-          workflow=$(git hash-object .github/workflows/raw.yml)
+          workflow=$(git hash-object .github/workflows/raw.yml scripts/regen-sources.sh | tr '\n' '-')
           echo "rev=$rev" >> "$GITHUB_OUTPUT"
           echo "archive=$archive" >> "$GITHUB_OUTPUT"
           echo "key=raw-$(git rev-parse HEAD:raw)-$archive-${image#sha256:}-$workflow" >> "$GITHUB_OUTPUT"
@@ -57,6 +57,8 @@ jobs:
           mkdir -p "$RUNNER_TEMP/regen"
           docker compose run --rm -u "$(id -u):$(id -g)" -v "$RUNNER_TEMP/regen:/regen" \
             extractor extract -o /regen/raw /archive/grades /archive/dir
+          # The Guide catalog PDFs are release assets; the DAPIR workbooks are in the checkout.
+          scripts/regen-sources.sh .pdf-archive "$RUNNER_TEMP/regen"
       - name: Compare
         if: steps.verified.outputs.cache-hit != 'true'
         run: |

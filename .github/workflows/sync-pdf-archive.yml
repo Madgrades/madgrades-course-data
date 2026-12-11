@@ -87,9 +87,8 @@ jobs:
           mkdir -p "$RUNNER_TEMP/regen"
           run() { docker compose run --rm -u "$(id -u):$(id -g)" -v "$RUNNER_TEMP/regen:/regen" extractor "$@"; }
           run extract -o /regen/raw /archive/grades /archive/dir
-          run clean --strict -o /regen/clean /regen/raw
-          run normalize -o /regen/tables /regen/clean
-          scripts/regen-sources.sh .pdf-archive "$RUNNER_TEMP/regen/clean"
+          scripts/regen-sources.sh .pdf-archive "$RUNNER_TEMP/regen"
+          scripts/derive-layers.sh "$RUNNER_TEMP/regen/raw" "$RUNNER_TEMP/regen"
           rm -rf .pdf-archive
       - name: Update working tree and write summary
         if: steps.check.outputs.changed == 'true'
