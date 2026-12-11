@@ -24,6 +24,12 @@ docker compose run --rm -u "$(id -u):$(id -g)" extractor clean --strict -o clean
 docker compose run --rm -u "$(id -u):$(id -g)" extractor normalize -o tables clean
 ```
 
+The catalog and DAPIR tables in `clean/guide-catalog/` and `clean/dapir-top-100/` come straight from the archive, not from `raw/`. The script downloads each catalog edition's courses PDF from the archive's release assets into the checkout, checks its sha256, and runs the extractor's `catalog` and `dapir-top100` commands:
+
+```bash
+scripts/regen-sources.sh ../madgrades-pdf-archive clean
+```
+
 Commit all three directories. CI regenerates them and fails if anything differs. Each check is skipped when exactly the same inputs (the data, the extractor image and the PDF archive) already passed, and a daily workflow checks `madgrades-pdf-archive` for new reports and opens a pull request to update `pdf-archive.rev` and regenerate the data.
 
 When the extractor is updated, Dependabot opens a pull request that bumps `compose.yaml`. Regenerate on that branch so the pull request shows how the data changes.

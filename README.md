@@ -23,7 +23,7 @@ Sections with 5 or fewer grades are redacted by the registrar. Their grades are 
 
 ### Clean and raw files
 
-[`clean/`](clean) has each report's rows as printed, but with the same columns and types for every term. [`raw/`](raw) is the extractor's output, faithful to each PDF.
+[`clean/`](clean) has each report's rows as printed, but with the same columns and types for every term. It also has two sources read straight from the archive, one folder per edition: `clean/guide-catalog/<year>-<fall|spring>/` has every course in that Guide catalog edition (title, credits, description, requisites as text and as a parsed tree, designations, last taught), and `clean/dapir-top-100/<year>/` has DAPIR's 100 largest courses for each academic year, by fall, spring and both. The extractor's [output docs](https://github.com/Madgrades/madgrades-extractor/blob/main/docs/output.md#catalog) describe their columns. [`raw/`](raw) is the extractor's output, faithful to each PDF.
 
 ## Usage
 

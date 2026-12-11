@@ -47,7 +47,8 @@ jobs:
       - name: Compare
         if: steps.verified.outputs.cache-hit != 'true'
         run: |
-          diff -r --brief clean "$RUNNER_TEMP/regen/clean"
+          # The catalog and DAPIR tables come from the archive, not raw/: sources.yml checks them.
+          diff -r --brief -x guide-catalog -x dapir-top-100 clean "$RUNNER_TEMP/regen/clean"
           diff -r --brief tables "$RUNNER_TEMP/regen/tables"
           mkdir .verified && echo "${{ steps.inputs.outputs.key }}" > .verified/key
       - name: Record the passing inputs
