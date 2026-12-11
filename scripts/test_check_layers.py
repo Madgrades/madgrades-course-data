@@ -26,6 +26,13 @@ class CheckLayersTest(unittest.TestCase):
             "tables/catalog_requisite_edge/2025-26.1.csv",
             "raw/dapir-top-100/2025-26.1.csv", "clean/dapir-top-100/2025-26.1.csv",
             "tables/dapir_rank/2025-26.1.csv",
+            "raw/guide-programs/2025-26.1/table_lines.csv",
+            "clean/guide-programs/2025-26.1/programs.csv", "tables/program/2025-26.1.csv",
+            "tables/program_requirement_group/2025-26.1.csv",
+            "tables/program_requirement_item/2025-26.1.csv",
+            "tables/program_requirement_range/2025-26.1.csv",
+            "raw/cdr-major-codes/2025-26.1.csv", "clean/cdr-major-codes/2025-26.1.csv",
+            "tables/cdr_major/2025-26.1.csv", "tables/program_cip/2025-26.1.csv",
         ):
             self.touch(path)
 
@@ -65,6 +72,21 @@ class CheckLayersTest(unittest.TestCase):
         self.assertTrue(any("madgrades-pdf-archive" in p for p in check_layers.check(self.repo)))
         self.touch(".github/workflows/tables.yml", "run: extractor clean raw\n")
         self.assertTrue(any("derive-layers.sh" in p for p in check_layers.check(self.repo)))
+
+
+    def test_a_cip_link_needs_its_programs_edition(self):
+        self.touch("tables/program_cip/2024-25.1.csv")
+        self.assertIn(
+            "tables/program_cip/2024-25.1 has no source in clean/guide-programs",
+            check_layers.check(self.repo),
+        )
+
+    def test_cip_links_need_a_cdr_list(self):
+        for path in ("raw/cdr-major-codes", "clean/cdr-major-codes", "tables/cdr_major"):
+            (self.repo / path / "2025-26.1.csv").unlink()
+        self.assertEqual(
+            ["tables/program_cip has no source in clean/cdr-major-codes"], check_layers.check(self.repo)
+        )
 
 
 if __name__ == "__main__":

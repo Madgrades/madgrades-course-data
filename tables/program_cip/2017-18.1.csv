@@ -1,0 +1,217 @@
+edition_id,period_id,program,name,kind,degree,cdr_edition_id,cip_code,major_code,status,reason
+guide-catalog:ay:2017-18:1,ay:2017-18,1,"Agricultural Business Management, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,01.0101,01121,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,2,"Agricultural and Applied Economics, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,01.0103,01111,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,5,"Individual Major, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,30.9999,99994,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,6,"Agronomy, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,01.1102,01021,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,7,"Animal Sciences, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,01.0901,01041,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,8,"Poultry Science, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BS
+guide-catalog:ay:2017-18:1,ay:2017-18,9,"Biology, B.S. (CALS)",major,BS,cdr-major-codes:ay:2025-26:1,26.0101,04011,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,10,"Microbiology, B.S. (CALS)",major,BS,cdr-major-codes:ay:2025-26:1,26.0502,04111,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,11,"Biochemistry, B.S. (CALS)",major,BS,cdr-major-codes:ay:2025-26:1,26.0202,04141,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,12,"Biological Systems Engineering, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,14.0301,09031,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,13,"Community and Environmental Sociology, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,45.1103,22082,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,14,"Dairy Science, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,01.0905,01051,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,15,"Entomology, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,26.0702,04211,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,16,"Food Science, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,01.1001,01131,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,17,"Forest Science, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,03.0502,01142,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,18,"Wildlife Ecology, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,03.0601,01071,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,19,"Genetics, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BS
+guide-catalog:ay:2017-18:1,ay:2017-18,20,"Horticulture, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,01.1103,01081,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,21,"Landscape Architecture, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BS
+guide-catalog:ay:2017-18:1,ay:2017-18,22,"Landscape Architecture, BSLA",major,BSLA,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BSLA
+guide-catalog:ay:2017-18:1,ay:2017-18,23,"Life Sciences Communication, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,01.0802,01013,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,25,"Nutritional Sciences, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,30.1901,04241,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,26,"Nutritional Sciences, B.S. Dietetics",major,BS,cdr-major-codes:ay:2025-26:1,30.1901,04241,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,27,"Plant Pathology, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,26.0305,04041,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,28,"Environmental Sciences, B.S. (CALS)",major,BS,cdr-major-codes:ay:2025-26:1,03.0104,49621,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,29,"Soil Science, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,01.1201,01031,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,30,"Biomedical Engineering, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,14.0501,09051,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,31,"Chemical Engineering, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,14.0701,09061,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,32,"Civil Engineering, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,14.0801,09081,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,33,"Geological Engineering, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,14.3901,09071,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,34,"Computer Engineering, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,14.0901,09080,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,35,"Electrical Engineering, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,14.1001,09091,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,38,"Naval Science, BNS",major,BNS,cdr-major-codes:ay:2025-26:1,14.9999,18021,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,39,"Engineering Mechanics, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,14.1101,09211,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,40,"Engineering Physics, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,14.1201,09214,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,43,"Nuclear Engineering, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,14.2301,09201,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,46,"Industrial Engineering, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,14.3501,09131,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,47,"Materials Science and Engineering, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,14.1801,09151,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,50,"Mechanical Engineering, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,14.1901,09101,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,51,"African Languages and Literature, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BA
+guide-catalog:ay:2017-18:1,ay:2017-18,52,"African Languages and Literature, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BS
+guide-catalog:ay:2017-18:1,ay:2017-18,53,"Afro-American Studies, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BA
+guide-catalog:ay:2017-18:1,ay:2017-18,54,"Afro-American Studies, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BS
+guide-catalog:ay:2017-18:1,ay:2017-18,57,"Anthropology, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,45.0201,22021,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,58,"Anthropology, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,45.0201,22021,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,60,"Art History, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,50.0703,10031,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,61,"Art History, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,50.0703,10031,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,65,"Chinese, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,16.0301,11071,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,66,"Chinese, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,16.0301,11071,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,68,"Japanese, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,16.0302,11081,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,69,"Japanese, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,16.0302,11081,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,70,"Languages and Cultures of Asia, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BA
+guide-catalog:ay:2017-18:1,ay:2017-18,71,"Languages and Cultures of Asia, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BS
+guide-catalog:ay:2017-18:1,ay:2017-18,72,"Astronomy–Physics, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,40.0202,19121,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,73,"Astronomy–Physics, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,40.0202,19121,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,74,"Atmospheric and Oceanic Sciences, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,40.0401,19131,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,75,"Atmospheric and Oceanic Sciences, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,40.0401,19131,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,76,"Environmental Sciences, B.A. (L&S)",major,BA,cdr-major-codes:ay:2025-26:1,03.0104,49621,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,77,"Environmental Sciences, B.S. (L&S)",major,BS,cdr-major-codes:ay:2025-26:1,03.0104,49621,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,78,"Microbiology, B.A. (L&S)",major,BA,cdr-major-codes:ay:2025-26:1,26.0502,04111,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,79,"Microbiology, B.S. (L&S)",major,BS,cdr-major-codes:ay:2025-26:1,26.0502,04111,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,80,"Biochemistry, B.A. (L&S)",major,BA,cdr-major-codes:ay:2025-26:1,26.0202,04141,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,81,"Biochemistry, B.S. (L&S)",major,BS,cdr-major-codes:ay:2025-26:1,26.0202,04141,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,83,"Botany, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,26.0301,04021,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,84,"Botany, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,26.0301,04021,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,85,"Conservation Biology, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,26.1307,04511,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,86,"Conservation Biology, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,26.1307,04511,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,87,"Chemistry, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,40.0501,19051,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,88,"Chemistry, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,40.0501,19051,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,90,"Classical Humanities, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,16.1200,49031,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,91,"Classical Humanities, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,16.1200,49031,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,93,"Classics, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,16.1200,15041,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,94,"Classics, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,16.1200,15041,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,95,"Latin, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,16.1203,11091,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,96,"Latin, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,16.1203,11091,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,97,"Communication Arts, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,09.0101,06031,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,98,"Communication Arts, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,09.0101,06031,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,100,"Communication Sciences and Disorders, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,51.0204,12201,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,101,"Communication Sciences and Disorders, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,51.0204,12201,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,102,"Comparative Literature and Folklore Studies, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BA
+guide-catalog:ay:2017-18:1,ay:2017-18,103,"Comparative Literature and Folklore Studies, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BS
+guide-catalog:ay:2017-18:1,ay:2017-18,105,"Computer Sciences, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,11.0101,07011,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,106,"Computer Sciences, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,11.0101,07011,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,108,"Economics, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,45.0601,22041,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,109,"Economics, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,45.0601,22041,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,110,"English, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,23.0101,15011,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,111,"English, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,23.0101,15011,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,114,"French, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,16.0901,11021,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,115,"French, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,16.0901,11021,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,117,"Italian, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,16.0902,11041,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,118,"Italian, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,16.0902,11041,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,120,"Gender and Women's Studies, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,05.0207,49994,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,121,"Gender and Women's Studies, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,05.0207,49994,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,124,"Cartography and Geographic Information Systems, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BA
+guide-catalog:ay:2017-18:1,ay:2017-18,125,"Cartography and Geographic Information Systems, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BS
+guide-catalog:ay:2017-18:1,ay:2017-18,126,"Geography, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,30.4401,22061,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,127,"Geography, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,30.4401,22061,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,128,"Geology and Geophysics, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,40.0601,19162,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,129,"Geology and Geophysics, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,40.0601,19162,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,131,"German, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,16.0500,11031,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,132,"German, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,16.0500,11031,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,134,"Polish, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,16.0407,11152,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,135,"Polish, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,16.0407,11152,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,136,"Russian, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,16.0402,11061,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,137,"Russian, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,16.0402,11061,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,138,"Scandinavian Studies, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,05.0111,11141,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,139,"Scandinavian Studies, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,05.0111,11141,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,142,"History and History of Science, Medicine, and Technology, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BA
+guide-catalog:ay:2017-18:1,ay:2017-18,143,"History and History of Science, Medicine, and Technology, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BS
+guide-catalog:ay:2017-18:1,ay:2017-18,144,"History of Science, Medicine, and Technology, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BA
+guide-catalog:ay:2017-18:1,ay:2017-18,145,"History of Science, Medicine, and Technology, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BS
+guide-catalog:ay:2017-18:1,ay:2017-18,146,"History, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,54.0101,22051,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,147,"History, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,54.0101,22051,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,150,"Asian Studies, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BA
+guide-catalog:ay:2017-18:1,ay:2017-18,151,"Asian Studies, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BS
+guide-catalog:ay:2017-18:1,ay:2017-18,155,"International Studies, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,30.2001,22101,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,156,"International Studies, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,30.2001,22101,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,157,"Latin American, Caribbean, and Iberian Studies, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BA
+guide-catalog:ay:2017-18:1,ay:2017-18,158,"Latin American, Caribbean, and Iberian Studies, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BS
+guide-catalog:ay:2017-18:1,ay:2017-18,165,"Legal Studies, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,22.0000,49801,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,166,"Legal Studies, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,22.0000,49801,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,167,"Individual Major, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,30.9999,99994,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,168,"Individual Major, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,30.9999,99994,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,169,"Linguistics, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,16.0102,15051,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,170,"Linguistics, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,16.0102,15051,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,171,"Applied Mathematics, Engineering, and Physics, B.S. AMEP",major,BS,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BS
+guide-catalog:ay:2017-18:1,ay:2017-18,172,"Mathematics, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,27.0101,17011,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,173,"Mathematics, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,27.0101,17011,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,175,"Music, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,50.0901,10051,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,176,"Music, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,50.0901,10051,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,177,"Music: Education, B.M.",option,BM,cdr-major-codes:ay:2025-26:1,50.0901,10051,inherited,
+guide-catalog:ay:2017-18:1,ay:2017-18,178,"Music: Performance, B.M.",option,BM,cdr-major-codes:ay:2025-26:1,50.0901,10051,inherited,
+guide-catalog:ay:2017-18:1,ay:2017-18,179,"Jewish Studies, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,38.0206,22512,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,180,"Jewish Studies, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,38.0206,22512,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,182,"Philosophy, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,38.0101,15091,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,183,"Philosophy, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,38.0101,15091,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,184,"Physics, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,40.0801,19021,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,185,"Physics, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,40.0801,19021,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,188,"Political Science, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,45.1001,22071,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,189,"Political Science, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,45.1001,22071,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,190,"Psychology, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,42.0101,20011,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,191,"Psychology, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,42.0101,20011,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,192,"Religious Studies, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,38.0201,23051,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,193,"Religious Studies, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,38.0201,23051,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,195,"Journalism, JBA",major,JBA,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a JBA
+guide-catalog:ay:2017-18:1,ay:2017-18,196,"Journalism, JBS",major,JBS,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a JBS
+guide-catalog:ay:2017-18:1,ay:2017-18,197,"Social Welfare, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,44.0701,21042,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,198,"Social Welfare, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,44.0701,21042,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,199,"Social Work, BSW",major,BSW,cdr-major-codes:ay:2025-26:1,44.0701,21041,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,201,"Sociology, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,45.1101,22081,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,202,"Sociology, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,45.1101,22081,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,203,"Portuguese, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,16.0904,11052,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,204,"Portuguese, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,16.0904,11052,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,206,"Spanish, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,16.0905,11051,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,207,"Spanish, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,16.0905,11051,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,208,"Statistics, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,27.0501,17021,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,209,"Statistics, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,27.0501,17021,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,210,"Biology, B.A. (L&S)",major,BA,cdr-major-codes:ay:2025-26:1,26.0101,04011,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,211,"Biology, B.S. (L&S)",major,BS,cdr-major-codes:ay:2025-26:1,26.0101,04011,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,212,"Molecular Biology, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BA
+guide-catalog:ay:2017-18:1,ay:2017-18,213,"Molecular Biology, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BS
+guide-catalog:ay:2017-18:1,ay:2017-18,214,"Neurobiology, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,26.1501,04251,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,215,"Neurobiology, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,26.1501,04251,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,216,"Zoology, B.A.",major,BA,cdr-major-codes:ay:2025-26:1,26.0701,04071,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,217,"Zoology, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,26.0701,04071,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,220,"Business: Accounting, BBA",major,BBA,cdr-major-codes:ay:2025-26:1,52.0301,05021,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,221,"Business: Actuarial Science, BBA",major,BBA,cdr-major-codes:ay:2025-26:1,52.1304,05032,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,222,"Business: Risk Management and Insurance, BBA",major,BBA,cdr-major-codes:ay:2025-26:1,52.1701,05121,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,224,"Business: International Business, BBA",major,BBA,cdr-major-codes:ay:2025-26:1,52.1101,05131,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,225,"Business: Finance, Investment, and Banking, BBA",major,BBA,cdr-major-codes:ay:2025-26:1,52.0801,05041,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,226,"Business: Management and Human Resources, BBA",major,BBA,cdr-major-codes:ay:2025-26:1,52.0201,05062,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,228,"Business: Marketing, BBA",major,BBA,cdr-major-codes:ay:2025-26:1,52.1401,05091,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,229,"Business: Information Systems, BBA",major,BBA,cdr-major-codes:ay:2025-26:1,52.1201,07021,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,230,"Business: Operations and Technology Management, BBA",major,BBA,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BBA
+guide-catalog:ay:2017-18:1,ay:2017-18,231,"Business: Real Estate and Urban Land Economics, BBA",major,BBA,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BBA
+guide-catalog:ay:2017-18:1,ay:2017-18,232,"Art Education, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,13.1302,08311,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,233,"Art, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,50.0701,10021,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,234,"Art, BFA",major,BFA,cdr-major-codes:ay:2025-26:1,50.0701,10021,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,238,"Chinese, BSE",major,BSE,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BSE
+guide-catalog:ay:2017-18:1,ay:2017-18,239,"Communication Sciences and Disorders, BSE",major,BSE,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BSE
+guide-catalog:ay:2017-18:1,ay:2017-18,242,"Elementary Education, BSE",major,BSE,cdr-major-codes:ay:2025-26:1,13.1202,08021,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,245,"French, BSE",major,BSE,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BSE
+guide-catalog:ay:2017-18:1,ay:2017-18,246,"French, SED Minor",major,SED,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a SED
+guide-catalog:ay:2017-18:1,ay:2017-18,248,"German, BSE",major,BSE,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BSE
+guide-catalog:ay:2017-18:1,ay:2017-18,249,"German, SED Minor",major,SED,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a SED
+guide-catalog:ay:2017-18:1,ay:2017-18,251,"Italian, BSE",major,BSE,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BSE
+guide-catalog:ay:2017-18:1,ay:2017-18,252,"Italian, SED Minor",major,SED,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a SED
+guide-catalog:ay:2017-18:1,ay:2017-18,253,"Japanese, BSE",major,BSE,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BSE
+guide-catalog:ay:2017-18:1,ay:2017-18,254,"Latin, BSE",major,BSE,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BSE
+guide-catalog:ay:2017-18:1,ay:2017-18,255,"Latin, SED Minor",major,SED,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a SED
+guide-catalog:ay:2017-18:1,ay:2017-18,261,"Portuguese, BSE",major,BSE,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BSE
+guide-catalog:ay:2017-18:1,ay:2017-18,262,"Portuguese, SED Minor",major,SED,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a SED
+guide-catalog:ay:2017-18:1,ay:2017-18,267,"Spanish, BSE",major,BSE,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BSE
+guide-catalog:ay:2017-18:1,ay:2017-18,268,"Spanish, SED Minor",major,SED,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a SED
+guide-catalog:ay:2017-18:1,ay:2017-18,269,"Dance, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,50.0301,10081,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,270,"Dance, BFA",major,BFA,cdr-major-codes:ay:2025-26:1,50.0301,10081,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,274,"Individual Major, BSE",major,BSE,cdr-major-codes:ay:2025-26:1,30.9999,99994,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,275,"Education Studies, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,13.0901,08241,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,278,"Athletic Training, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BS
+guide-catalog:ay:2017-18:1,ay:2017-18,280,"Kinesiology, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,31.0505,08354,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,281,"Physical Education, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,13.1314,08350,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,282,"Rehabilitation Psychology, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,51.2310,08262,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,283,"Special Education, BSE",major,BSE,cdr-major-codes:ay:2025-26:1,13.1001,08181,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,284,"Theatre and Drama, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,50.0501,10071,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,285,"Community and Nonproﬁt Leadership, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BS
+guide-catalog:ay:2017-18:1,ay:2017-18,286,"Personal Finance, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,52.0804,05241,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,287,"Retailing and Consumer Behavior, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,,,unlinked,no MSN bachelors major named so grants a BS
+guide-catalog:ay:2017-18:1,ay:2017-18,288,"Interior Architecture, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,50.0408,02031,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,289,"Textiles and Fashion Design, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,19.0901,13030,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,290,"Human Development and Family Studies, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,19.0701,13051,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,291,"Individual Major, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,30.9999,99994,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,292,"Nursing, BSN",major,BSN,cdr-major-codes:ay:2025-26:1,51.3801,12031,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,293,"Nursing, BSN (Accelerated Program)",major,BSN,cdr-major-codes:ay:2025-26:1,51.3801,12031,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,294,"Nursing, BSN (Collaborative Program)",major,BSN,cdr-major-codes:ay:2025-26:1,51.3801,12031,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,295,"Pharmaceutical Sciences, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,51.2010,12117,linked,
+guide-catalog:ay:2017-18:1,ay:2017-18,296,"Pharmacology and Toxicology, B.S.",major,BS,cdr-major-codes:ay:2025-26:1,26.1007,04093,linked,

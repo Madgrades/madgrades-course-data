@@ -22,6 +22,12 @@ CATALOG_TABLES = (
     "catalog_requisite",
     "catalog_requisite_edge",
 )
+PROGRAM_TABLES = (
+    "program",
+    "program_requirement_group",
+    "program_requirement_item",
+    "program_requirement_range",
+)
 EDITION = re.compile(r"^[0-9]{4}-[0-9]{2}\.[0-9]+$")
 
 
@@ -67,17 +73,39 @@ def check(repo: Path) -> list[str]:
     same("clean/dapir-top-100", dapir, "raw/dapir-top-100", stems(raw / "dapir-top-100"))
     same("tables/dapir_rank", stems(tables / "dapir_rank"), "clean/dapir-top-100", dapir)
 
-    for name in sorted(dirs(raw / "guide-catalog") | stems(raw / "dapir-top-100")):
+    # The Guide's programs, from the same editions' undergraduate PDFs, laid out like the catalog.
+    programs = dirs(clean / "guide-programs")
+    same("clean/guide-programs", programs, "raw/guide-programs", dirs(raw / "guide-programs"))
+    for table in PROGRAM_TABLES:
+        same(f"tables/{table}", stems(tables / table), "clean/guide-programs", programs)
+
+    # The CDR major codes lists: a file per edition in each layer.
+    cdr = stems(clean / "cdr-major-codes")
+    same("clean/cdr-major-codes", cdr, "raw/cdr-major-codes", stems(raw / "cdr-major-codes"))
+    same("tables/cdr_major", stems(tables / "cdr_major"), "clean/cdr-major-codes", cdr)
+    # The CIP links join the two clean sources: one per programs edition, when a list exists.
+    if cdr:
+        same("tables/program_cip", stems(tables / "program_cip"), "clean/guide-programs", programs)
+    elif stems(tables / "program_cip"):
+        problems.append("tables/program_cip has no source in clean/cdr-major-codes")
+
+    sources = ("guide-catalog", "guide-programs", "cdr-major-codes", "dapir-top-100")
+    for name in sorted(
+        dirs(raw / "guide-catalog") | dirs(raw / "guide-programs") | stems(raw / "cdr-major-codes")
+        | stems(raw / "dapir-top-100")
+    ):
         if not EDITION.match(name):
             problems.append(f"raw source {name} is not named for an edition, like 2025-26.1")
 
-    known_clean = {"grades", "dir", "guide-catalog", "dapir-top-100"}
-    known_tables = set(GRADE_TABLES) | {"offerings", "dapir_rank", *CATALOG_TABLES}
+    known_clean = {"grades", "dir", *sources}
+    known_tables = set(GRADE_TABLES) | {
+        "offerings", "dapir_rank", "cdr_major", "program_cip", *CATALOG_TABLES, *PROGRAM_TABLES
+    }
     for name in sorted(dirs(clean) - known_clean):
         problems.append(f"clean/{name} is no source this check knows: add its layer rule")
     for name in sorted(dirs(tables) - known_tables):
         problems.append(f"tables/{name} is no source this check knows: add its layer rule")
-    for name in sorted(dirs(raw) - {"guide-catalog", "dapir-top-100"}):
+    for name in sorted(dirs(raw) - set(sources)):
         problems.append(f"raw/{name} is no source this check knows: add its layer rule")
 
     # The derived layers' check must derive through derive-layers.sh, without the archive.
