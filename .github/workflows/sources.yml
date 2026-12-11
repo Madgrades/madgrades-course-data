@@ -1,0 +1,68 @@
+name: Catalog and DAPIR
+
+# Checks clean/guide-catalog/ and clean/dapir-top-100/ against the PDF archive and the pinned
+# extractor. The catalog PDFs are release assets of the archive, downloaded and checked against
+# their sha256. The check is skipped when the exact same inputs already passed: its cache key is
+# the content hash of both folders, the PDF archive, the extractor image digest, the script and
+# this workflow. It also runs daily, like raw.yml, to catch new editions.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "47 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sources:
+    name: clean/ catalog and DAPIR tables match the PDF archive and the extractor
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Fingerprint the inputs
+        id: inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          archive=$(gh api repos/Madgrades/madgrades-pdf-archive/commits/HEAD --jq .sha)
+          tree=$(gh api "repos/Madgrades/madgrades-pdf-archive/commits/$archive" --jq .commit.tree.sha)
+          data=$(git rev-parse HEAD:clean/guide-catalog HEAD:clean/dapir-top-100 | tr '\n' '-')
+          image=$(grep -o 'sha256:[0-9a-f]*' compose.yaml)
+          code=$(git hash-object .github/workflows/sources.yml scripts/regen-sources.sh | tr '\n' '-')
+          echo "archive=$archive" >> "$GITHUB_OUTPUT"
+          echo "key=sources-$data$tree-${image#sha256:}-$code" >> "$GITHUB_OUTPUT"
+      - name: Look for a passing run with the same inputs
+        id: verified
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .verified
+          key: ${{ steps.inputs.outputs.key }}
+          lookup-only: true
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.verified.outputs.cache-hit != 'true'
+        with:
+          repository: Madgrades/madgrades-pdf-archive
+          ref: ${{ steps.inputs.outputs.archive }}
+          path: .pdf-archive
+          persist-credentials: false
+      - name: Regenerate
+        if: steps.verified.outputs.cache-hit != 'true'
+        run: scripts/regen-sources.sh .pdf-archive "$RUNNER_TEMP/regen"
+      - name: Compare
+        if: steps.verified.outputs.cache-hit != 'true'
+        run: |
+          diff -r --brief clean/guide-catalog "$RUNNER_TEMP/regen/guide-catalog"
+          diff -r --brief clean/dapir-top-100 "$RUNNER_TEMP/regen/dapir-top-100"
+          mkdir .verified && echo "${{ steps.inputs.outputs.key }}" > .verified/key
+      - name: Record the passing inputs
+        if: steps.verified.outputs.cache-hit != 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .verified
+          key: ${{ steps.inputs.outputs.key }}

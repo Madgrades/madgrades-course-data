@@ -89,6 +89,7 @@ jobs:
           run extract -o /regen/raw /archive/grades /archive/dir
           run clean --strict -o /regen/clean /regen/raw
           run normalize -o /regen/tables /regen/clean
+          scripts/regen-sources.sh .pdf-archive "$RUNNER_TEMP/regen/clean"
           rm -rf .pdf-archive
       - name: Update working tree and write summary
         if: steps.check.outputs.changed == 'true'
