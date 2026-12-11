@@ -16,7 +16,7 @@ You'll need Docker and a [madgrades-pdf-archive](https://github.com/Madgrades/ma
 docker compose run --rm -u "$(id -u):$(id -g)" extractor extract -o raw /archive/grades /archive/dir
 ```
 
-The Guide catalog PDFs are the archive's release assets and the DAPIR workbooks are in its checkout. This script downloads each courses PDF into the checkout, checks its sha256, names each edition from the archive's manifest (such as `2025-26.1`) and writes their raw layers into `raw/guide-catalog/` and `raw/dapir-top-100/`:
+The Guide catalog PDFs are the archive's release assets and the DAPIR workbooks are in its checkout. This script downloads each courses and undergraduate PDF into the checkout, checks its sha256, names each edition from the archive's manifest (such as `2025-26.1`) and writes their raw layers into `raw/guide-catalog/`, `raw/guide-programs/`, `raw/cdr-major-codes/` and `raw/dapir-top-100/`:
 
 ```bash
 scripts/regen-sources.sh ../madgrades-pdf-archive .

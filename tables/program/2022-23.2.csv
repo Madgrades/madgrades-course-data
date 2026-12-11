@@ -1,0 +1,421 @@
+edition_id,period_id,program,name,kind,degree,qualifier,parent,option,page,found
+guide-catalog:ay:2022-23:2,ay:2022-23,1,"Agricultural and Applied Economics, B.S.",major,BS,,,,52,true
+guide-catalog:ay:2022-23:2,ay:2022-23,2,"Agricultural Business Management, B.S.",major,BS,,,,56,true
+guide-catalog:ay:2022-23:2,ay:2022-23,3,"Business Management for Agricultural and Life Sciences, Certiﬁcate",certificate,Certificate,,,,60,true
+guide-catalog:ay:2022-23:2,ay:2022-23,4,"Development Economics, Certiﬁcate",certificate,Certificate,,,,62,true
+guide-catalog:ay:2022-23:2,ay:2022-23,5,"Individual Major, B.S.",major,BS,,,,64,true
+guide-catalog:ay:2022-23:2,ay:2022-23,6,"Agronomy, B.S.",major,BS,,,,68,true
+guide-catalog:ay:2022-23:2,ay:2022-23,7,"Animal Sciences, B.S.",major,BS,,,,73,true
+guide-catalog:ay:2022-23:2,ay:2022-23,8,"Dairy Science, B.S.",major,BS,,,,79,true
+guide-catalog:ay:2022-23:2,ay:2022-23,9,"Biology, B.S. (CALS)",major,BS,(CALS),,,85,true
+guide-catalog:ay:2022-23:2,ay:2022-23,10,Biology: Evolutionary Biology,option,BS,(CALS),Biology,Evolutionary Biology,93,true
+guide-catalog:ay:2022-23:2,ay:2022-23,11,Biology: Plant Biology,option,BS,(CALS),Biology,Plant Biology,99,true
+guide-catalog:ay:2022-23:2,ay:2022-23,12,"Microbiology, B.S. (CALS)",major,BS,(CALS),,,102,true
+guide-catalog:ay:2022-23:2,ay:2022-23,13,"Biochemistry, B.S. (CALS)",major,BS,(CALS),,,109,true
+guide-catalog:ay:2022-23:2,ay:2022-23,14,"Biological Systems Engineering, B.S.",major,BS,,,,118,true
+guide-catalog:ay:2022-23:2,ay:2022-23,15,Biological Systems Engineering: Food and Bioprocess Engineering,option,BS,,Biological Systems Engineering,Food and Bioprocess Engineering,124,true
+guide-catalog:ay:2022-23:2,ay:2022-23,16,Biological Systems Engineering: Machinery Systems Engineering,option,BS,,Biological Systems Engineering,Machinery Systems Engineering,126,true
+guide-catalog:ay:2022-23:2,ay:2022-23,17,Biological Systems Engineering: Natural Resources and Environmental Engineering,option,BS,,Biological Systems Engineering,Natural Resources and Environmental Engineering,128,true
+guide-catalog:ay:2022-23:2,ay:2022-23,18,"Community and Environmental Sociology, B.S.",major,BS,,,,130,true
+guide-catalog:ay:2022-23:2,ay:2022-23,19,"Food Systems, Certiﬁcate",certificate,Certificate,,,,134,true
+guide-catalog:ay:2022-23:2,ay:2022-23,20,"Entomology, B.S.",major,BS,,,,136,true
+guide-catalog:ay:2022-23:2,ay:2022-23,21,"Global Health, B.S.",major,BS,,,,141,true
+guide-catalog:ay:2022-23:2,ay:2022-23,22,"Global Health, Certiﬁcate",certificate,Certificate,,,,148,true
+guide-catalog:ay:2022-23:2,ay:2022-23,23,"Food Science, B.S.",major,BS,,,,152,true
+guide-catalog:ay:2022-23:2,ay:2022-23,24,"Science of Fermented Food and Beverages, Certiﬁcate",certificate,Certificate,,,,157,true
+guide-catalog:ay:2022-23:2,ay:2022-23,25,"Forest Science, B.S.",major,BS,,,,159,true
+guide-catalog:ay:2022-23:2,ay:2022-23,26,"Wildlife Ecology, B.S.",major,BS,,,,166,true
+guide-catalog:ay:2022-23:2,ay:2022-23,27,"Genetics and Genomics, B.S.",major,BS,,,,172,true
+guide-catalog:ay:2022-23:2,ay:2022-23,28,"Horticulture, B.S.",major,BS,,,,178,true
+guide-catalog:ay:2022-23:2,ay:2022-23,29,"Life Sciences Communication, B.S.",major,BS,,,,186,true
+guide-catalog:ay:2022-23:2,ay:2022-23,30,"Science Communication, Certiﬁcate",certificate,Certificate,,,,192,true
+guide-catalog:ay:2022-23:2,ay:2022-23,31,"Nutritional Sciences, B.S.",major,BS,,,,194,true
+guide-catalog:ay:2022-23:2,ay:2022-23,32,"Nutritional Sciences, B.S. Nutrition and Dietetics",major,BS,Nutrition and Dietetics,,,199,true
+guide-catalog:ay:2022-23:2,ay:2022-23,33,"Organic Agriculture, Certiﬁcate",certificate,Certificate,,,,205,true
+guide-catalog:ay:2022-23:2,ay:2022-23,34,"Plant Pathology, B.S.",major,BS,,,,207,true
+guide-catalog:ay:2022-23:2,ay:2022-23,35,"Environmental Sciences, B.S. (CALS)",major,BS,(CALS),,,214,true
+guide-catalog:ay:2022-23:2,ay:2022-23,36,"Soil Science, B.S.",major,BS,,,,223,true
+guide-catalog:ay:2022-23:2,ay:2022-23,37,"Biology in Engineering for Engineering Majors, Certiﬁcate",certificate,Certificate,,,,242,true
+guide-catalog:ay:2022-23:2,ay:2022-23,38,"Biomedical Engineering, B.S.",major,BS,,,,244,true
+guide-catalog:ay:2022-23:2,ay:2022-23,39,"Chemical Engineering, B.S.",major,BS,,,,252,true
+guide-catalog:ay:2022-23:2,ay:2022-23,40,"Civil Engineering, B.S.",major,BS,,,,259,true
+guide-catalog:ay:2022-23:2,ay:2022-23,41,Civil Engineering: Construction Engineering and Management,option,BS,,Civil Engineering,Construction Engineering and Management,265,true
+guide-catalog:ay:2022-23:2,ay:2022-23,42,Civil Engineering: Environmental Engineering,option,BS,,Civil Engineering,Environmental Engineering,267,true
+guide-catalog:ay:2022-23:2,ay:2022-23,43,"Environmental Engineering, B.S.",major,BS,,,,269,true
+guide-catalog:ay:2022-23:2,ay:2022-23,44,"Geological Engineering, B.S.",major,BS,,,,274,true
+guide-catalog:ay:2022-23:2,ay:2022-23,45,"Computer Engineering, B.S.",major,BS,,,,281,true
+guide-catalog:ay:2022-23:2,ay:2022-23,46,"Computer Engineering: Machine Learning and Data Science, B.S.",option,BS,,Computer Engineering,Machine Learning and Data Science,286,true
+guide-catalog:ay:2022-23:2,ay:2022-23,47,"Electrical Engineering, B.S.",major,BS,,,,287,true
+guide-catalog:ay:2022-23:2,ay:2022-23,48,"Electrical Engineering: Machine Learning and Data Science, B.S.",option,BS,,Electrical Engineering,Machine Learning and Data Science,293,true
+guide-catalog:ay:2022-23:2,ay:2022-23,49,"International Engineering, Certiﬁcate",certificate,Certificate,,,,295,true
+guide-catalog:ay:2022-23:2,ay:2022-23,50,"Naval Science, BNS",major,BNS,,,,296,true
+guide-catalog:ay:2022-23:2,ay:2022-23,51,"Technical Communication, Certiﬁcate",certificate,Certificate,,,,298,true
+guide-catalog:ay:2022-23:2,ay:2022-23,52,"Engineering for Energy Sustainability, Certiﬁcate",certificate,Certificate,,,,301,true
+guide-catalog:ay:2022-23:2,ay:2022-23,53,"Engineering Mechanics, B.S.",major,BS,,,,303,true
+guide-catalog:ay:2022-23:2,ay:2022-23,54,Engineering Mechanics: Aerospace Engineering,option,BS,,Engineering Mechanics,Aerospace Engineering,309,true
+guide-catalog:ay:2022-23:2,ay:2022-23,55,Engineering Mechanics: Astronautics,option,BS,,Engineering Mechanics,Astronautics,311,true
+guide-catalog:ay:2022-23:2,ay:2022-23,56,"Engineering Physics, B.S.",major,BS,,,,314,true
+guide-catalog:ay:2022-23:2,ay:2022-23,57,"Nuclear Engineering Materials, Certiﬁcate",certificate,Certificate,,,,320,true
+guide-catalog:ay:2022-23:2,ay:2022-23,58,"Nuclear Engineering, B.S.",major,BS,,,,320,true
+guide-catalog:ay:2022-23:2,ay:2022-23,59,Nuclear Engineering: Radiation Sciences,option,BS,,Nuclear Engineering,Radiation Sciences,326,true
+guide-catalog:ay:2022-23:2,ay:2022-23,60,"Industrial Engineering, B.S.",major,BS,,,,330,true
+guide-catalog:ay:2022-23:2,ay:2022-23,61,"Materials Science and Engineering, B.S.",major,BS,,,,336,true
+guide-catalog:ay:2022-23:2,ay:2022-23,62,"Engineering Thermal Energy Systems, Certiﬁcate",certificate,Certificate,,,,342,true
+guide-catalog:ay:2022-23:2,ay:2022-23,63,"Manufacturing Engineering, Certiﬁcate",certificate,Certificate,,,,343,true
+guide-catalog:ay:2022-23:2,ay:2022-23,64,"Mechanical Engineering, B.S.",major,BS,,,,344,true
+guide-catalog:ay:2022-23:2,ay:2022-23,65,"Afro-American Studies, B.A.",major,BA,,,,380,true
+guide-catalog:ay:2022-23:2,ay:2022-23,66,"Afro-American Studies, B.S.",major,BS,,,,384,true
+guide-catalog:ay:2022-23:2,ay:2022-23,67,"Afro-American Studies, Certiﬁcate",certificate,Certificate,,,,388,true
+guide-catalog:ay:2022-23:2,ay:2022-23,68,"African Cultural Studies, B.A.",major,BA,,,,390,true
+guide-catalog:ay:2022-23:2,ay:2022-23,69,"African Cultural Studies, B.S.",major,BS,,,,395,true
+guide-catalog:ay:2022-23:2,ay:2022-23,70,"American Indian Studies, Certiﬁcate",certificate,Certificate,,,,401,true
+guide-catalog:ay:2022-23:2,ay:2022-23,71,"Anthropology, B.A.",major,BA,,,,404,true
+guide-catalog:ay:2022-23:2,ay:2022-23,72,"Anthropology, B.S.",major,BS,,,,409,true
+guide-catalog:ay:2022-23:2,ay:2022-23,73,"Archaeology, Certiﬁcate",certificate,Certificate,,,,414,true
+guide-catalog:ay:2022-23:2,ay:2022-23,74,"Art History, B.A.",major,BA,,,,417,true
+guide-catalog:ay:2022-23:2,ay:2022-23,75,"Art History, B.S.",major,BS,,,,425,true
+guide-catalog:ay:2022-23:2,ay:2022-23,76,"Art History, Certiﬁcate",certificate,Certificate,,,,433,true
+guide-catalog:ay:2022-23:2,ay:2022-23,77,"Material Culture Studies, Certiﬁcate",certificate,Certificate,,,,436,true
+guide-catalog:ay:2022-23:2,ay:2022-23,78,"Asian American Studies, Certiﬁcate",certificate,Certificate,,,,440,true
+guide-catalog:ay:2022-23:2,ay:2022-23,79,"Asian Languages and Cultures, B.A.",major,BA,,,,445,true
+guide-catalog:ay:2022-23:2,ay:2022-23,80,Asian Languages and Cultures: East Asian Studies,option,BA,,Asian Languages and Cultures,East Asian Studies,453,true
+guide-catalog:ay:2022-23:2,ay:2022-23,81,Asian Languages and Cultures: South Asian Studies,option,BA,,Asian Languages and Cultures,South Asian Studies,455,false
+guide-catalog:ay:2022-23:2,ay:2022-23,82,Asian Languages and Cultures: Southeast Asian Studies,option,BA,,Asian Languages and Cultures,Southeast Asian Studies,456,false
+guide-catalog:ay:2022-23:2,ay:2022-23,83,"Asian Languages and Cultures, B.S.",major,BS,,,,457,true
+guide-catalog:ay:2022-23:2,ay:2022-23,84,Asian Languages and Cultures: East Asian Studies,option,BS,,Asian Languages and Cultures,East Asian Studies,466,true
+guide-catalog:ay:2022-23:2,ay:2022-23,85,Asian Languages and Cultures: South Asian Studies,option,BS,,Asian Languages and Cultures,South Asian Studies,468,true
+guide-catalog:ay:2022-23:2,ay:2022-23,86,Asian Languages and Cultures: Southeast Asian Studies,option,BS,,Asian Languages and Cultures,Southeast Asian Studies,469,false
+guide-catalog:ay:2022-23:2,ay:2022-23,87,"Chinese Professional Communication, Certiﬁcate",certificate,Certificate,,,,470,false
+guide-catalog:ay:2022-23:2,ay:2022-23,88,"Chinese, B.A.",major,BA,,,,474,true
+guide-catalog:ay:2022-23:2,ay:2022-23,89,"Chinese, B.S.",major,BS,,,,481,true
+guide-catalog:ay:2022-23:2,ay:2022-23,90,"Japanese Professional Communication, Certiﬁcate",certificate,Certificate,,,,488,true
+guide-catalog:ay:2022-23:2,ay:2022-23,91,"Japanese, B.A.",major,BA,,,,492,true
+guide-catalog:ay:2022-23:2,ay:2022-23,92,"Japanese, B.S.",major,BS,,,,497,true
+guide-catalog:ay:2022-23:2,ay:2022-23,93,"Astronomy–Physics, B.A.",major,BA,,,,503,true
+guide-catalog:ay:2022-23:2,ay:2022-23,94,"Astronomy–Physics, B.S.",major,BS,,,,507,true
+guide-catalog:ay:2022-23:2,ay:2022-23,95,"Atmospheric and Oceanic Sciences, B.A.",major,BA,,,,512,true
+guide-catalog:ay:2022-23:2,ay:2022-23,96,"Atmospheric and Oceanic Sciences, B.S.",major,BS,,,,517,true
+guide-catalog:ay:2022-23:2,ay:2022-23,97,"Environmental Sciences, B.A. (L&S)",major,BA,(L&S),,,522,true
+guide-catalog:ay:2022-23:2,ay:2022-23,98,"Environmental Sciences, B.S. (L&S)",major,BS,(L&S),,,530,true
+guide-catalog:ay:2022-23:2,ay:2022-23,99,"Biology Core Curriculum Honors, Certiﬁcate",certificate,Certificate,,,,538,true
+guide-catalog:ay:2022-23:2,ay:2022-23,100,"Botany, B.A.",major,BA,,,,541,true
+guide-catalog:ay:2022-23:2,ay:2022-23,101,"Botany, B.S.",major,BS,,,,546,true
+guide-catalog:ay:2022-23:2,ay:2022-23,102,"Conservation Biology, B.A.",major,BA,,,,550,true
+guide-catalog:ay:2022-23:2,ay:2022-23,103,"Conservation Biology, B.S.",major,BS,,,,557,true
+guide-catalog:ay:2022-23:2,ay:2022-23,104,"Criminal Justice, Certiﬁcate",certificate,Certificate,,,,564,true
+guide-catalog:ay:2022-23:2,ay:2022-23,105,"Legal Studies, B.A.",major,BA,,,,566,true
+guide-catalog:ay:2022-23:2,ay:2022-23,106,"Legal Studies, B.S.",major,BS,,,,573,true
+guide-catalog:ay:2022-23:2,ay:2022-23,107,"Chemistry, B.A.",major,BA,,,,581,true
+guide-catalog:ay:2022-23:2,ay:2022-23,108,"Chemistry, B.S.",major,BS,,,,589,true
+guide-catalog:ay:2022-23:2,ay:2022-23,109,"Chicana/o and Latina/o Studies, Certiﬁcate",certificate,Certificate,,,,597,true
+guide-catalog:ay:2022-23:2,ay:2022-23,110,"Classical Humanities, B.A.",major,BA,,,,600,true
+guide-catalog:ay:2022-23:2,ay:2022-23,111,"Classical Humanities, B.S.",major,BS,,,,605,true
+guide-catalog:ay:2022-23:2,ay:2022-23,112,"Classical Studies, Certiﬁcate",certificate,Certificate,,,,610,true
+guide-catalog:ay:2022-23:2,ay:2022-23,113,"Classics, B.A.",major,BA,,,,612,true
+guide-catalog:ay:2022-23:2,ay:2022-23,114,"Classics, B.S.",major,BS,,,,616,true
+guide-catalog:ay:2022-23:2,ay:2022-23,115,"Latin, B.A.",major,BA,,,,620,true
+guide-catalog:ay:2022-23:2,ay:2022-23,116,"Latin, B.S.",major,BS,,,,624,true
+guide-catalog:ay:2022-23:2,ay:2022-23,117,"Communication Arts, B.A.",major,BA,,,,628,true
+guide-catalog:ay:2022-23:2,ay:2022-23,118,Communication Arts: Communication Science and Rhetorical Studies,option,BA,,Communication Arts,Communication Science and Rhetorical Studies,632,true
+guide-catalog:ay:2022-23:2,ay:2022-23,119,Communication Arts: Radio-Television-Film,option,BA,,Communication Arts,Radio-Television-Film,636,true
+guide-catalog:ay:2022-23:2,ay:2022-23,120,"Communication Arts, B.S.",major,BS,,,,639,true
+guide-catalog:ay:2022-23:2,ay:2022-23,121,Communication Arts: Communication Science and Rhetorical Studies,option,BS,,Communication Arts,Communication Science and Rhetorical Studies,643,true
+guide-catalog:ay:2022-23:2,ay:2022-23,122,Communication Arts: Radio-Television-Film,option,BS,,Communication Arts,Radio-Television-Film,647,true
+guide-catalog:ay:2022-23:2,ay:2022-23,123,"Digital Cinema Production, Certiﬁcate",certificate,Certificate,,,,651,true
+guide-catalog:ay:2022-23:2,ay:2022-23,124,"Digital Studies, Certiﬁcate",certificate,Certificate,,,,652,true
+guide-catalog:ay:2022-23:2,ay:2022-23,125,"Communication Sciences and Disorders, B.A.",major,BA,,,,656,true
+guide-catalog:ay:2022-23:2,ay:2022-23,126,"Communication Sciences and Disorders, B.S.",major,BS,,,,661,true
+guide-catalog:ay:2022-23:2,ay:2022-23,127,"Computer Sciences, B.A.",major,BA,,,,665,true
+guide-catalog:ay:2022-23:2,ay:2022-23,128,"Computer Sciences, B.S.",major,BS,,,,671,true
+guide-catalog:ay:2022-23:2,ay:2022-23,129,"Computer Sciences, Certiﬁcate",certificate,Certificate,,,,676,true
+guide-catalog:ay:2022-23:2,ay:2022-23,130,"Economic Analytics, Certiﬁcate",certificate,Certificate,,,,679,true
+guide-catalog:ay:2022-23:2,ay:2022-23,131,"Economics, B.A.",major,BA,,,,682,true
+guide-catalog:ay:2022-23:2,ay:2022-23,132,Economics: Mathematical Emphasis,option,BA,,Economics,Mathematical Emphasis,688,true
+guide-catalog:ay:2022-23:2,ay:2022-23,133,"Economics, B.S.",major,BS,,,,690,true
+guide-catalog:ay:2022-23:2,ay:2022-23,134,Economics: Mathematical Emphasis,option,BS,,Economics,Mathematical Emphasis,696,true
+guide-catalog:ay:2022-23:2,ay:2022-23,135,"English, B.A.",major,BA,,,,699,false
+guide-catalog:ay:2022-23:2,ay:2022-23,136,English: Emphasis on Creative Writing,option,BA,,English,Emphasis on Creative Writing,704,true
+guide-catalog:ay:2022-23:2,ay:2022-23,137,English: English Language and Linguistics,option,BA,,English,English Language and Linguistics,705,true
+guide-catalog:ay:2022-23:2,ay:2022-23,138,"English, B.S.",major,BS,,,,707,true
+guide-catalog:ay:2022-23:2,ay:2022-23,139,English: Emphasis on Creative Writing,option,BS,,English,Emphasis on Creative Writing,712,true
+guide-catalog:ay:2022-23:2,ay:2022-23,140,English: English Language and Linguistics,option,BS,,English,English Language and Linguistics,713,true
+guide-catalog:ay:2022-23:2,ay:2022-23,141,"Health and the Humanities, Certiﬁcate",certificate,Certificate,,,,716,true
+guide-catalog:ay:2022-23:2,ay:2022-23,142,"Teaching English to Speakers of Other Languages, Certiﬁcate",certificate,Certificate,,,,718,true
+guide-catalog:ay:2022-23:2,ay:2022-23,143,"French, B.A.",major,BA,,,,728,true
+guide-catalog:ay:2022-23:2,ay:2022-23,144,"French, B.S.",major,BS,,,,733,true
+guide-catalog:ay:2022-23:2,ay:2022-23,145,"French, Certiﬁcate",certificate,Certificate,,,,737,true
+guide-catalog:ay:2022-23:2,ay:2022-23,146,"Italian, B.A.",major,BA,,,,739,false
+guide-catalog:ay:2022-23:2,ay:2022-23,147,"Italian, B.S.",major,BS,,,,743,true
+guide-catalog:ay:2022-23:2,ay:2022-23,148,"Italian, Certiﬁcate",certificate,Certificate,,,,746,true
+guide-catalog:ay:2022-23:2,ay:2022-23,149,"Gender and Women's Studies, B.A.",major,BA,,,,748,false
+guide-catalog:ay:2022-23:2,ay:2022-23,150,"Gender and Women's Studies, B.S.",major,BS,,,,755,true
+guide-catalog:ay:2022-23:2,ay:2022-23,151,"Gender and Women's Studies, Certiﬁcate",certificate,Certificate,,,,763,true
+guide-catalog:ay:2022-23:2,ay:2022-23,152,"LGBTQ+ Studies, Certiﬁcate",certificate,Certificate,,,,766,true
+guide-catalog:ay:2022-23:2,ay:2022-23,153,"Cartography and Geographic Information Systems, B.A.",major,BA,,,,769,true
+guide-catalog:ay:2022-23:2,ay:2022-23,154,"Cartography and Geographic Information Systems, B.S.",major,BS,,,,774,true
+guide-catalog:ay:2022-23:2,ay:2022-23,155,"Geography, B.A.",major,BA,,,,778,true
+guide-catalog:ay:2022-23:2,ay:2022-23,156,Geography: Human Geography,option,BA,,Geography,Human Geography,782,true
+guide-catalog:ay:2022-23:2,ay:2022-23,157,Geography: People-Environment Geography,option,BA,,Geography,People-Environment Geography,783,true
+guide-catalog:ay:2022-23:2,ay:2022-23,158,Geography: Physical Geography: Earth Systems and Environmental Processes,option,BA,,Geography,Physical Geography: Earth Systems and Environmental Processes,784,true
+guide-catalog:ay:2022-23:2,ay:2022-23,159,"Geography, B.S.",major,BS,,,,784,true
+guide-catalog:ay:2022-23:2,ay:2022-23,160,Geography: Human Geography,option,BS,,Geography,Human Geography,788,true
+guide-catalog:ay:2022-23:2,ay:2022-23,161,Geography: People-Environment Geography,option,BS,,Geography,People-Environment Geography,789,true
+guide-catalog:ay:2022-23:2,ay:2022-23,162,Geography: Physical Geography: Earth Systems and Environmental Processes,option,BS,,Geography,Physical Geography: Earth Systems and Environmental Processes,790,false
+guide-catalog:ay:2022-23:2,ay:2022-23,163,"Geology and Geophysics, B.A.",major,BA,,,,791,true
+guide-catalog:ay:2022-23:2,ay:2022-23,164,"Geology and Geophysics, B.S.",major,BS,,,,796,true
+guide-catalog:ay:2022-23:2,ay:2022-23,165,"East Central European Languages, Literatures, and Cultures, Certiﬁcate",certificate,Certificate,,,,802,true
+guide-catalog:ay:2022-23:2,ay:2022-23,166,"Folklore, Certiﬁcate",certificate,Certificate,,,,804,true
+guide-catalog:ay:2022-23:2,ay:2022-23,167,"German, B.A.",major,BA,,,,806,true
+guide-catalog:ay:2022-23:2,ay:2022-23,168,"German, B.S.",major,BS,,,,811,true
+guide-catalog:ay:2022-23:2,ay:2022-23,169,"German, Certiﬁcate",certificate,Certificate,,,,815,true
+guide-catalog:ay:2022-23:2,ay:2022-23,170,"Polish, B.A.",major,BA,,,,817,true
+guide-catalog:ay:2022-23:2,ay:2022-23,171,"Polish, B.S.",major,BS,,,,820,true
+guide-catalog:ay:2022-23:2,ay:2022-23,172,"Russian, B.A.",major,BA,,,,824,true
+guide-catalog:ay:2022-23:2,ay:2022-23,173,"Russian, B.S.",major,BS,,,,828,true
+guide-catalog:ay:2022-23:2,ay:2022-23,174,"Scandinavian Studies, B.A.",major,BA,,,,831,true
+guide-catalog:ay:2022-23:2,ay:2022-23,175,"Scandinavian Studies, B.S.",major,BS,,,,835,true
+guide-catalog:ay:2022-23:2,ay:2022-23,176,"Scandinavian Studies, Certiﬁcate",certificate,Certificate,,,,839,true
+guide-catalog:ay:2022-23:2,ay:2022-23,177,"History, B.A.",major,BA,,,,842,true
+guide-catalog:ay:2022-23:2,ay:2022-23,178,"History, B.S.",major,BS,,,,855,true
+guide-catalog:ay:2022-23:2,ay:2022-23,179,"History, Certiﬁcate",certificate,Certificate,,,,867,true
+guide-catalog:ay:2022-23:2,ay:2022-23,180,"Medieval Studies, Certiﬁcate",certificate,Certificate,,,,870,true
+guide-catalog:ay:2022-23:2,ay:2022-23,181,"Information Science, B.A.",major,BA,,,,873,true
+guide-catalog:ay:2022-23:2,ay:2022-23,182,"Information Science, B.S.",major,BS,,,,877,true
+guide-catalog:ay:2022-23:2,ay:2022-23,183,"African Studies, Certiﬁcate",certificate,Certificate,,,,882,true
+guide-catalog:ay:2022-23:2,ay:2022-23,184,"East Asian Studies, Certiﬁcate",certificate,Certificate,,,,886,true
+guide-catalog:ay:2022-23:2,ay:2022-23,185,"European Studies, Certiﬁcate",certificate,Certificate,,,,890,true
+guide-catalog:ay:2022-23:2,ay:2022-23,186,"International Studies, B.A.",major,BA,,,,900,true
+guide-catalog:ay:2022-23:2,ay:2022-23,187,International Studies: Culture in an Age of Globalization,option,BA,,International Studies,Culture in an Age of Globalization,908,true
+guide-catalog:ay:2022-23:2,ay:2022-23,188,International Studies: Global Security,option,BA,,International Studies,Global Security,919,false
+guide-catalog:ay:2022-23:2,ay:2022-23,189,International Studies: Politics and Policy in the Global Economy,option,BA,,International Studies,Politics and Policy in the Global Economy,929,true
+guide-catalog:ay:2022-23:2,ay:2022-23,190,"International Studies, B.S.",major,BS,,,,939,true
+guide-catalog:ay:2022-23:2,ay:2022-23,191,International Studies: Culture in an Age of Globalization,option,BS,,International Studies,Culture in an Age of Globalization,946,true
+guide-catalog:ay:2022-23:2,ay:2022-23,192,International Studies: Global Security,option,BS,,International Studies,Global Security,958,true
+guide-catalog:ay:2022-23:2,ay:2022-23,193,International Studies: Politics and Policy in the Global Economy,option,BS,,International Studies,Politics and Policy in the Global Economy,968,true
+guide-catalog:ay:2022-23:2,ay:2022-23,194,"Latin American, Caribbean, and Iberian Studies, B.A.",major,BA,,,,978,true
+guide-catalog:ay:2022-23:2,ay:2022-23,195,"Latin American, Caribbean, and Iberian Studies, B.S.",major,BS,,,,983,true
+guide-catalog:ay:2022-23:2,ay:2022-23,196,"Middle East Studies, Certiﬁcate",certificate,Certificate,,,,989,true
+guide-catalog:ay:2022-23:2,ay:2022-23,197,"Russian, East European, and Central Asian Studies, Certiﬁcate",certificate,Certificate,,,,993,true
+guide-catalog:ay:2022-23:2,ay:2022-23,198,"South Asian Studies, Certiﬁcate",certificate,Certificate,,,,996,true
+guide-catalog:ay:2022-23:2,ay:2022-23,199,"Southeast Asian Studies, Certiﬁcate",certificate,Certificate,,,,1000,true
+guide-catalog:ay:2022-23:2,ay:2022-23,200,"Integrated Liberal Studies, Certiﬁcate",certificate,Certificate,,,,1002,true
+guide-catalog:ay:2022-23:2,ay:2022-23,201,"Biology, B.A. (L&S)",major,BA,(L&S),,,1009,true
+guide-catalog:ay:2022-23:2,ay:2022-23,202,Biology: Evolutionary Biology,option,BA,(L&S),Biology,Evolutionary Biology,1017,true
+guide-catalog:ay:2022-23:2,ay:2022-23,203,Biology: Plant Biology,option,BA,(L&S),Biology,Plant Biology,1023,true
+guide-catalog:ay:2022-23:2,ay:2022-23,204,"Biology, B.S. (L&S)",major,BS,(L&S),,,1028,true
+guide-catalog:ay:2022-23:2,ay:2022-23,205,Biology: Evolutionary Biology,option,BS,(L&S),Biology,Evolutionary Biology,1036,true
+guide-catalog:ay:2022-23:2,ay:2022-23,206,Biology: Plant Biology,option,BS,(L&S),Biology,Plant Biology,1042,true
+guide-catalog:ay:2022-23:2,ay:2022-23,207,"Molecular and Cell Biology, B.A.",major,BA,,,,1045,true
+guide-catalog:ay:2022-23:2,ay:2022-23,208,"Molecular and Cell Biology, B.S.",major,BS,,,,1051,true
+guide-catalog:ay:2022-23:2,ay:2022-23,209,"Neurobiology, B.A.",major,BA,,,,1056,true
+guide-catalog:ay:2022-23:2,ay:2022-23,210,"Neurobiology, B.S.",major,BS,,,,1063,true
+guide-catalog:ay:2022-23:2,ay:2022-23,211,"Zoology, B.A.",major,BA,,,,1070,true
+guide-catalog:ay:2022-23:2,ay:2022-23,212,"Zoology, B.S.",major,BS,,,,1075,true
+guide-catalog:ay:2022-23:2,ay:2022-23,213,"Health Policy, Certiﬁcate",certificate,Certificate,,,,1080,true
+guide-catalog:ay:2022-23:2,ay:2022-23,214,"Public Policy, Certiﬁcate",certificate,Certificate,,,,1083,true
+guide-catalog:ay:2022-23:2,ay:2022-23,215,"Linguistics, B.A.",major,BA,,,,1086,true
+guide-catalog:ay:2022-23:2,ay:2022-23,216,"Linguistics, B.S.",major,BS,,,,1090,true
+guide-catalog:ay:2022-23:2,ay:2022-23,217,"Applied Social Science, BLS",major,BLS,,,,1095,true
+guide-catalog:ay:2022-23:2,ay:2022-23,218,"Biochemistry, B.A. (L&S)",major,BA,(L&S),,,1098,true
+guide-catalog:ay:2022-23:2,ay:2022-23,219,"Biochemistry, B.S. (L&S)",major,BS,(L&S),,,1106,true
+guide-catalog:ay:2022-23:2,ay:2022-23,220,"Individual Major, B.A.",major,BA,,,,1116,true
+guide-catalog:ay:2022-23:2,ay:2022-23,221,"Individual Major, B.S.",major,BS,,,,1119,true
+guide-catalog:ay:2022-23:2,ay:2022-23,222,"Microbiology, B.A. (L&S)",major,BA,(L&S),,,1123,true
+guide-catalog:ay:2022-23:2,ay:2022-23,223,"Microbiology, B.S. (L&S)",major,BS,(L&S),,,1127,true
+guide-catalog:ay:2022-23:2,ay:2022-23,224,"Applied Mathematics, Engineering, and Physics, B.S. AMEP",major,BS,AMEP,,,1132,true
+guide-catalog:ay:2022-23:2,ay:2022-23,225,"Mathematics, B.A.",major,BA,,,,1136,true
+guide-catalog:ay:2022-23:2,ay:2022-23,226,Mathematics: Mathematics for Data and Risk Analysis,option,BA,,Mathematics,Mathematics for Data and Risk Analysis,1143,true
+guide-catalog:ay:2022-23:2,ay:2022-23,227,Mathematics: Mathematics for Economics and Finance,option,BA,,Mathematics,Mathematics for Economics and Finance,1145,true
+guide-catalog:ay:2022-23:2,ay:2022-23,228,Mathematics: Mathematics for Programming and Computing,option,BA,,Mathematics,Mathematics for Programming and Computing,1147,true
+guide-catalog:ay:2022-23:2,ay:2022-23,229,Mathematics: Mathematics for Secondary Education,option,BA,,Mathematics,Mathematics for Secondary Education,1150,true
+guide-catalog:ay:2022-23:2,ay:2022-23,230,Mathematics: Mathematics for the Physical and Biological Sciences,option,BA,,Mathematics,Mathematics for the Physical and Biological Sciences,1151,true
+guide-catalog:ay:2022-23:2,ay:2022-23,231,"Mathematics, B.S.",major,BS,,,,1155,true
+guide-catalog:ay:2022-23:2,ay:2022-23,232,Mathematics: Mathematics for Data and Risk Analysis,option,BS,,Mathematics,Mathematics for Data and Risk Analysis,1162,true
+guide-catalog:ay:2022-23:2,ay:2022-23,233,Mathematics: Mathematics for Economics and Finance,option,BS,,Mathematics,Mathematics for Economics and Finance,1164,true
+guide-catalog:ay:2022-23:2,ay:2022-23,234,Mathematics: Mathematics for Programming and Computing,option,BS,,Mathematics,Mathematics for Programming and Computing,1166,true
+guide-catalog:ay:2022-23:2,ay:2022-23,235,Mathematics: Mathematics for Secondary Education,option,BS,,Mathematics,Mathematics for Secondary Education,1169,true
+guide-catalog:ay:2022-23:2,ay:2022-23,236,Mathematics: Mathematics for the Physical and Biological Sciences,option,BS,,Mathematics,Mathematics for the Physical and Biological Sciences,1170,true
+guide-catalog:ay:2022-23:2,ay:2022-23,237,"Mathematics, Certiﬁcate",certificate,Certificate,,,,1174,true
+guide-catalog:ay:2022-23:2,ay:2022-23,238,"Music, B.A.",major,BA,,,,1178,true
+guide-catalog:ay:2022-23:2,ay:2022-23,239,Music: Performance,option,BA,,Music,Performance,1187,true
+guide-catalog:ay:2022-23:2,ay:2022-23,240,"Music, B.S.",major,BS,,,,1191,true
+guide-catalog:ay:2022-23:2,ay:2022-23,241,Music: Performance,option,BS,,Music,Performance,1200,true
+guide-catalog:ay:2022-23:2,ay:2022-23,242,"Music: Education, B.M.",option,BM,,Music,Education,1204,true
+guide-catalog:ay:2022-23:2,ay:2022-23,243,"Music: Performance, B.M.",option,BM,,Music,Performance,1216,true
+guide-catalog:ay:2022-23:2,ay:2022-23,244,"Music: Performance: Brass, Percussion, Woodwinds, B.M.",option,BM,,Music,"Performance: Brass, Percussion, Woodwinds",1224,true
+guide-catalog:ay:2022-23:2,ay:2022-23,245,"Music: Performance: Composition, B.M.",option,BM,,Music,Performance: Composition,1225,true
+guide-catalog:ay:2022-23:2,ay:2022-23,246,"Music: Performance: Guitar, B.M.",option,BM,,Music,Performance: Guitar,1227,true
+guide-catalog:ay:2022-23:2,ay:2022-23,247,"Music: Performance: Jazz, B.M.",option,BM,,Music,Performance: Jazz,1228,true
+guide-catalog:ay:2022-23:2,ay:2022-23,248,"Music: Performance: Organ, B.M.",option,BM,,Music,Performance: Organ,1229,true
+guide-catalog:ay:2022-23:2,ay:2022-23,249,"Music: Performance: Piano, B.M.",option,BM,,Music,Performance: Piano,1230,true
+guide-catalog:ay:2022-23:2,ay:2022-23,250,"Music: Performance: Strings, B.M.",option,BM,,Music,Performance: Strings,1230,true
+guide-catalog:ay:2022-23:2,ay:2022-23,251,"Music: Performance: Voice, B.M.",option,BM,,Music,Performance: Voice,1232,true
+guide-catalog:ay:2022-23:2,ay:2022-23,252,"Jewish Studies, B.A.",major,BA,,,,1234,true
+guide-catalog:ay:2022-23:2,ay:2022-23,253,"Jewish Studies, B.S.",major,BS,,,,1239,true
+guide-catalog:ay:2022-23:2,ay:2022-23,254,"Jewish Studies, Certiﬁcate",certificate,Certificate,,,,1244,true
+guide-catalog:ay:2022-23:2,ay:2022-23,255,"Philosophy, B.A.",major,BA,,,,1248,true
+guide-catalog:ay:2022-23:2,ay:2022-23,256,"Philosophy, B.S.",major,BS,,,,1252,true
+guide-catalog:ay:2022-23:2,ay:2022-23,257,"Physics, B.A.",major,BA,,,,1257,true
+guide-catalog:ay:2022-23:2,ay:2022-23,258,"Physics, B.S.",major,BS,,,,1265,true
+guide-catalog:ay:2022-23:2,ay:2022-23,259,"Physics, Certiﬁcate",certificate,Certificate,,,,1273,true
+guide-catalog:ay:2022-23:2,ay:2022-23,260,"Landscape and Urban Studies, B.A.",major,BA,,,,1276,true
+guide-catalog:ay:2022-23:2,ay:2022-23,261,"Landscape and Urban Studies, B.S.",major,BS,,,,1281,true
+guide-catalog:ay:2022-23:2,ay:2022-23,262,"Landscape Architecture, BLA",major,BLA,,,,1286,true
+guide-catalog:ay:2022-23:2,ay:2022-23,263,"Political Economy, Philosophy, and Politics, Certiﬁcate",certificate,Certificate,,,,1290,true
+guide-catalog:ay:2022-23:2,ay:2022-23,264,"Political Science, B.A.",major,BA,,,,1292,true
+guide-catalog:ay:2022-23:2,ay:2022-23,265,"Political Science, B.S.",major,BS,,,,1298,true
+guide-catalog:ay:2022-23:2,ay:2022-23,266,"Political Science, Certiﬁcate",certificate,Certificate,,,,1304,true
+guide-catalog:ay:2022-23:2,ay:2022-23,267,"Psychology, B.A.",major,BA,,,,1306,true
+guide-catalog:ay:2022-23:2,ay:2022-23,268,"Psychology, B.S.",major,BS,,,,1310,true
+guide-catalog:ay:2022-23:2,ay:2022-23,269,"Religious Studies, B.A.",major,BA,,,,1316,true
+guide-catalog:ay:2022-23:2,ay:2022-23,270,"Religious Studies, B.S.",major,BS,,,,1320,true
+guide-catalog:ay:2022-23:2,ay:2022-23,271,"Religious Studies, Certiﬁcate",certificate,Certificate,,,,1324,true
+guide-catalog:ay:2022-23:2,ay:2022-23,272,"Social Welfare, B.A.",major,BA,,,,1327,true
+guide-catalog:ay:2022-23:2,ay:2022-23,273,"Social Welfare, B.S.",major,BS,,,,1334,true
+guide-catalog:ay:2022-23:2,ay:2022-23,274,"Social Work, BSW",major,BSW,,,,1341,true
+guide-catalog:ay:2022-23:2,ay:2022-23,275,"Journalism, JBA",major,JBA,,,,1353,true
+guide-catalog:ay:2022-23:2,ay:2022-23,276,"Journalism, JBS",major,JBS,,,,1357,true
+guide-catalog:ay:2022-23:2,ay:2022-23,277,"Sports Communication, Certiﬁcate",certificate,Certificate,,,,1361,true
+guide-catalog:ay:2022-23:2,ay:2022-23,278,"Integrated Studies in Science, Engineering, and Society, Certiﬁcate",certificate,Certificate,,,,1363,true
+guide-catalog:ay:2022-23:2,ay:2022-23,279,"Sociology, B.A.",major,BA,,,,1366,true
+guide-catalog:ay:2022-23:2,ay:2022-23,280,Sociology: Concentration in Analysis and Research,option,BA,,Sociology,Concentration in Analysis and Research,1371,true
+guide-catalog:ay:2022-23:2,ay:2022-23,281,"Sociology, B.S.",major,BS,,,,1373,true
+guide-catalog:ay:2022-23:2,ay:2022-23,282,Sociology: Concentration in Analysis and Research,option,BS,,Sociology,Concentration in Analysis and Research,1378,true
+guide-catalog:ay:2022-23:2,ay:2022-23,283,"Portuguese, B.A.",major,BA,,,,1380,true
+guide-catalog:ay:2022-23:2,ay:2022-23,284,"Portuguese, B.S.",major,BS,,,,1383,true
+guide-catalog:ay:2022-23:2,ay:2022-23,285,"Spanish Studies for Business Students, Certiﬁcate",certificate,Certificate,,,,1386,true
+guide-catalog:ay:2022-23:2,ay:2022-23,286,"Spanish, B.A.",major,BA,,,,1388,true
+guide-catalog:ay:2022-23:2,ay:2022-23,287,"Spanish, B.S.",major,BS,,,,1392,true
+guide-catalog:ay:2022-23:2,ay:2022-23,288,"Data Science, B.A.",major,BA,,,,1396,true
+guide-catalog:ay:2022-23:2,ay:2022-23,289,"Data Science, B.S.",major,BS,,,,1400,true
+guide-catalog:ay:2022-23:2,ay:2022-23,290,"Data Science, Certiﬁcate",certificate,Certificate,,,,1405,true
+guide-catalog:ay:2022-23:2,ay:2022-23,291,"Statistics, B.A.",major,BA,,,,1406,true
+guide-catalog:ay:2022-23:2,ay:2022-23,292,"Statistics, B.S.",major,BS,,,,1411,true
+guide-catalog:ay:2022-23:2,ay:2022-23,293,"Environmental Studies, Certiﬁcate",certificate,Certificate,,,,1417,true
+guide-catalog:ay:2022-23:2,ay:2022-23,294,"Sustainability, Certiﬁcate",certificate,Certificate,,,,1422,true
+guide-catalog:ay:2022-23:2,ay:2022-23,295,"Accounting, Certiﬁcate",certificate,Certificate,,,,1439,true
+guide-catalog:ay:2022-23:2,ay:2022-23,296,"Business: Accounting, BBA",major,BBA,,Business,Accounting,1441,true
+guide-catalog:ay:2022-23:2,ay:2022-23,297,"Business Fundamentals, Summer Certiﬁcate",certificate,Summer Certificate,,,,1446,true
+guide-catalog:ay:2022-23:2,ay:2022-23,298,"Business, Certiﬁcate",certificate,Certificate,,,,1447,true
+guide-catalog:ay:2022-23:2,ay:2022-23,299,"Consulting, Certiﬁcate",certificate,Certificate,,,,1449,true
+guide-catalog:ay:2022-23:2,ay:2022-23,300,"International Business, Certiﬁcate",certificate,Certificate,,,,1450,true
+guide-catalog:ay:2022-23:2,ay:2022-23,301,"Supply Chain Management, Certiﬁcate",certificate,Certificate,,,,1450,true
+guide-catalog:ay:2022-23:2,ay:2022-23,302,"Business: Finance, Investment, and Banking, BBA",major,BBA,,Business,"Finance, Investment, and Banking",1452,true
+guide-catalog:ay:2022-23:2,ay:2022-23,303,"Business: International Business, BBA",major,BBA,,Business,International Business,1457,true
+guide-catalog:ay:2022-23:2,ay:2022-23,304,"Business Administration: Human Resources, BBA",major,BBA,,Business Administration,Human Resources,1475,true
+guide-catalog:ay:2022-23:2,ay:2022-23,305,"Business Administration: Management, BBA",major,BBA,,Business Administration,Management,1476,true
+guide-catalog:ay:2022-23:2,ay:2022-23,306,"Business: Management and Human Resources, BBA",major,BBA,,Business,Management and Human Resources,1478,true
+guide-catalog:ay:2022-23:2,ay:2022-23,307,Business: Management and Human Resources: Entrepreneurship,option,BBA,,Business: Management and Human Resources,Entrepreneurship,1484,true
+guide-catalog:ay:2022-23:2,ay:2022-23,308,Business: Management and Human Resources: Entrepreneurship/Human Resources,option,BBA,,Business: Management and Human Resources,Entrepreneurship/Human Resources,1485,true
+guide-catalog:ay:2022-23:2,ay:2022-23,309,Business: Management and Human Resources: Entrepreneurship/Management,option,BBA,,Business: Management and Human Resources,Entrepreneurship/Management,1486,true
+guide-catalog:ay:2022-23:2,ay:2022-23,310,Business: Management and Human Resources: Human Resources,option,BBA,,Business: Management and Human Resources,Human Resources,1487,true
+guide-catalog:ay:2022-23:2,ay:2022-23,311,Business: Management and Human Resources: Management,option,BBA,,Business: Management and Human Resources,Management,1488,true
+guide-catalog:ay:2022-23:2,ay:2022-23,312,Business: Management and Human Resources: Management/Human Resources,option,BBA,,Business: Management and Human Resources,Management/Human Resources,1489,true
+guide-catalog:ay:2022-23:2,ay:2022-23,313,"Entrepreneurship, Certiﬁcate",certificate,Certificate,,,,1490,true
+guide-catalog:ay:2022-23:2,ay:2022-23,314,"Business Administration: Marketing, BBA",major,BBA,,Business Administration,Marketing,1492,true
+guide-catalog:ay:2022-23:2,ay:2022-23,315,"Business: Marketing, BBA",major,BBA,,Business,Marketing,1493,true
+guide-catalog:ay:2022-23:2,ay:2022-23,316,"Business: Information Systems, BBA",major,BBA,,Business,Information Systems,1497,true
+guide-catalog:ay:2022-23:2,ay:2022-23,317,"Business: Operations and Technology Management, BBA",major,BBA,,Business,Operations and Technology Management,1500,true
+guide-catalog:ay:2022-23:2,ay:2022-23,318,"Business: Supply Chain Management, BBA",major,BBA,,Business,Supply Chain Management,1504,true
+guide-catalog:ay:2022-23:2,ay:2022-23,319,"Business: Real Estate and Urban Land Economics, BBA",major,BBA,,Business,Real Estate and Urban Land Economics,1507,true
+guide-catalog:ay:2022-23:2,ay:2022-23,320,"Business: Actuarial Science, BBA",major,BBA,,Business,Actuarial Science,1511,true
+guide-catalog:ay:2022-23:2,ay:2022-23,321,"Business: Risk Management and Insurance, BBA",major,BBA,,Business,Risk Management and Insurance,1515,true
+guide-catalog:ay:2022-23:2,ay:2022-23,322,"Art Education, B.S.",major,BS,,,,1549,true
+guide-catalog:ay:2022-23:2,ay:2022-23,323,"Art Studio, Certiﬁcate",certificate,Certificate,,,,1558,true
+guide-catalog:ay:2022-23:2,ay:2022-23,324,"Art, B.S.",major,BS,,,,1561,true
+guide-catalog:ay:2022-23:2,ay:2022-23,325,"Art: Graphic Design, B.S.",option,BS,,Art,Graphic Design,1567,true
+guide-catalog:ay:2022-23:2,ay:2022-23,326,"Art, BFA",major,BFA,,,,1569,true
+guide-catalog:ay:2022-23:2,ay:2022-23,327,"Art: Graphic Design, BFA",option,BFA,,Art,Graphic Design,1578,true
+guide-catalog:ay:2022-23:2,ay:2022-23,328,"Graphic Design, Certiﬁcate",certificate,Certificate,,,,1584,true
+guide-catalog:ay:2022-23:2,ay:2022-23,329,"Arts and Teaching, Certiﬁcate",certificate,Certificate,,,,1586,true
+guide-catalog:ay:2022-23:2,ay:2022-23,330,"Biology, Minor",minor,Minor,,,,1587,false
+guide-catalog:ay:2022-23:2,ay:2022-23,331,"Chemistry, Minor",minor,Minor,,,,1589,true
+guide-catalog:ay:2022-23:2,ay:2022-23,332,"Chinese, BSE",major,BSE,,,,1590,true
+guide-catalog:ay:2022-23:2,ay:2022-23,333,"Communication Sciences and Disorders, BSE",major,BSE,,,,1601,true
+guide-catalog:ay:2022-23:2,ay:2022-23,334,"Early Childhood Education, Minor",minor,Minor,,,,1607,true
+guide-catalog:ay:2022-23:2,ay:2022-23,335,"Earth Science, Minor",minor,Minor,,,,1608,true
+guide-catalog:ay:2022-23:2,ay:2022-23,336,"Economics, Minor",minor,Minor,,,,1608,true
+guide-catalog:ay:2022-23:2,ay:2022-23,337,"Elementary Education, BSE",major,BSE,,,,1609,true
+guide-catalog:ay:2022-23:2,ay:2022-23,338,Elementary Education: Early Childhood/English as a Second Language,option,BSE,,Elementary Education,Early Childhood/English as a Second Language,1618,true
+guide-catalog:ay:2022-23:2,ay:2022-23,339,Elementary Education: Kindergarten - 9th Grade,option,BSE,,Elementary Education,Kindergarten - 9th Grade,1619,true
+guide-catalog:ay:2022-23:2,ay:2022-23,340,Elementary Education: Kindergarten - 9th Grade/Special Education Kindergarten - 12th Grade Dual Certiﬁcation,option,BSE,,Elementary Education,Kindergarten - 9th Grade/Special Education Kindergarten - 12th Grade Dual Certiﬁcation,1624,true
+guide-catalog:ay:2022-23:2,ay:2022-23,341,Elementary Education: Middle Childhood through Early Adolescence/Content-focused Minor,option,BSE,,Elementary Education,Middle Childhood through Early Adolescence/Content-focused Minor,1626,true
+guide-catalog:ay:2022-23:2,ay:2022-23,342,Elementary Education: Middle Childhood through Early Adolescence/English as a Second Language,option,BSE,,Elementary Education,Middle Childhood through Early Adolescence/English as a Second Language,1628,true
+guide-catalog:ay:2022-23:2,ay:2022-23,343,Elementary Education: Middle Childhood through Early Adolescence/Special Education Dual Cert,option,BSE,,Elementary Education,Middle Childhood through Early Adolescence/Special Education Dual Cert,1630,true
+guide-catalog:ay:2022-23:2,ay:2022-23,344,"English as a Second Language, Minor",minor,Minor,,,,1632,true
+guide-catalog:ay:2022-23:2,ay:2022-23,345,"English Language Arts, Minor",minor,Minor,,,,1632,true
+guide-catalog:ay:2022-23:2,ay:2022-23,346,"English, Minor",minor,Minor,,,,1634,true
+guide-catalog:ay:2022-23:2,ay:2022-23,347,"French, BSE",major,BSE,,,,1635,true
+guide-catalog:ay:2022-23:2,ay:2022-23,348,"French, SED Minor",major,SED,Minor,,,1647,true
+guide-catalog:ay:2022-23:2,ay:2022-23,349,"Game Design, Certiﬁcate",certificate,Certificate,,,,1648,true
+guide-catalog:ay:2022-23:2,ay:2022-23,350,"Geography, Minor",minor,Minor,,,,1649,true
+guide-catalog:ay:2022-23:2,ay:2022-23,351,"German, BSE",major,BSE,,,,1651,true
+guide-catalog:ay:2022-23:2,ay:2022-23,352,"German, SED Minor",major,SED,Minor,,,1663,true
+guide-catalog:ay:2022-23:2,ay:2022-23,353,"History, Minor",minor,Minor,,,,1664,true
+guide-catalog:ay:2022-23:2,ay:2022-23,354,"Italian, BSE",major,BSE,,,,1668,true
+guide-catalog:ay:2022-23:2,ay:2022-23,355,"Italian, SED Minor",major,SED,Minor,,,1679,true
+guide-catalog:ay:2022-23:2,ay:2022-23,356,"Japanese, BSE",major,BSE,,,,1680,true
+guide-catalog:ay:2022-23:2,ay:2022-23,357,"Latin, BSE",major,BSE,,,,1692,true
+guide-catalog:ay:2022-23:2,ay:2022-23,358,"Mathematics and Science Dual, Minor",minor,Minor,,,,1703,true
+guide-catalog:ay:2022-23:2,ay:2022-23,359,"Mathematics Specialized, Minor",minor,Minor,,,,1705,true
+guide-catalog:ay:2022-23:2,ay:2022-23,360,"Mathematics, Minor",minor,Minor,,,,1705,true
+guide-catalog:ay:2022-23:2,ay:2022-23,361,"Physics, Minor",minor,Minor,,,,1706,true
+guide-catalog:ay:2022-23:2,ay:2022-23,362,"Political Science, Minor",minor,Minor,,,,1707,true
+guide-catalog:ay:2022-23:2,ay:2022-23,363,"Portuguese, BSE",major,BSE,,,,1709,true
+guide-catalog:ay:2022-23:2,ay:2022-23,364,"Portuguese, SED Minor",major,SED,Minor,,,1721,true
+guide-catalog:ay:2022-23:2,ay:2022-23,365,"Preparing to Teach Abroad, Certiﬁcate",certificate,Certificate,,,,1722,true
+guide-catalog:ay:2022-23:2,ay:2022-23,366,"Psychology, Minor",minor,Minor,,,,1723,true
+guide-catalog:ay:2022-23:2,ay:2022-23,367,"Science Specialized, Minor",minor,Minor,,,,1724,true
+guide-catalog:ay:2022-23:2,ay:2022-23,368,"Social Studies, Minor",minor,Minor,,,,1724,true
+guide-catalog:ay:2022-23:2,ay:2022-23,369,"Sociology, Minor",minor,Minor,,,,1733,true
+guide-catalog:ay:2022-23:2,ay:2022-23,370,"Spanish, BSE",major,BSE,,,,1736,true
+guide-catalog:ay:2022-23:2,ay:2022-23,371,"Spanish, SED Minor",major,SED,Minor,,,1747,true
+guide-catalog:ay:2022-23:2,ay:2022-23,372,"Dance Studies, Certiﬁcate",certificate,Certificate,,,,1748,true
+guide-catalog:ay:2022-23:2,ay:2022-23,373,"Dance, B.S.",major,BS,,,,1750,true
+guide-catalog:ay:2022-23:2,ay:2022-23,374,"Dance, BFA",major,BFA,,,,1756,true
+guide-catalog:ay:2022-23:2,ay:2022-23,375,"Dance, Certiﬁcate",certificate,Certificate,,,,1762,true
+guide-catalog:ay:2022-23:2,ay:2022-23,376,"Introductory Studies in Dance/Movement Therapy, Certiﬁcate",certificate,Certificate,,,,1763,true
+guide-catalog:ay:2022-23:2,ay:2022-23,377,"Pilates, Certiﬁcate",certificate,Certificate,,,,1764,true
+guide-catalog:ay:2022-23:2,ay:2022-23,378,"Individual Major, BSE",major,BSE,,,,1764,true
+guide-catalog:ay:2022-23:2,ay:2022-23,379,"Education Studies, B.S.",major,BS,,,,1769,true
+guide-catalog:ay:2022-23:2,ay:2022-23,380,"Educational Policy Studies, Certiﬁcate",certificate,Certificate,,,,1775,true
+guide-catalog:ay:2022-23:2,ay:2022-23,381,"Global Cultures, Languages, and Education, Certiﬁcate",certificate,Certificate,,,,1776,true
+guide-catalog:ay:2022-23:2,ay:2022-23,382,"International Development and Education, Certiﬁcate",certificate,Certificate,,,,1778,true
+guide-catalog:ay:2022-23:2,ay:2022-23,383,"Social Justice and Education, Certiﬁcate",certificate,Certificate,,,,1779,true
+guide-catalog:ay:2022-23:2,ay:2022-23,384,"Education and Educational Services, Certiﬁcate",certificate,Certificate,,,,1781,true
+guide-catalog:ay:2022-23:2,ay:2022-23,385,"Athletic Healthcare, Certiﬁcate",certificate,Certificate,,,,1783,true
+guide-catalog:ay:2022-23:2,ay:2022-23,386,"Health Education, Minor",minor,Minor,,,,1784,true
+guide-catalog:ay:2022-23:2,ay:2022-23,387,"Health Promotion and Health Equity, B.S.",major,BS,,,,1785,true
+guide-catalog:ay:2022-23:2,ay:2022-23,388,"Kinesiology, B.S.",major,BS,,,,1790,true
+guide-catalog:ay:2022-23:2,ay:2022-23,389,Kinesiology: Exercise & Movement Science,option,BS,,Kinesiology,Exercise & Movement Science,1796,true
+guide-catalog:ay:2022-23:2,ay:2022-23,390,"Physical Education, B.S.",major,BS,,,,1797,true
+guide-catalog:ay:2022-23:2,ay:2022-23,391,"Promoting Activity for Diverse Abilities, Certiﬁcate",certificate,Certificate,,,,1806,true
+guide-catalog:ay:2022-23:2,ay:2022-23,392,"Disability Rights and Services, Certiﬁcate",certificate,Certificate,,,,1807,true
+guide-catalog:ay:2022-23:2,ay:2022-23,393,"Rehabilitation Psychology, B.S.",major,BS,,,,1808,true
+guide-catalog:ay:2022-23:2,ay:2022-23,394,"Special Education, BSE",major,BSE,,,,1813,true
+guide-catalog:ay:2022-23:2,ay:2022-23,395,"Special Education: Early Childhood Special Education Birth - Grade 3, BSE",option,BSE,,Special Education,Early Childhood Special Education Birth - Grade 3,1822,true
+guide-catalog:ay:2022-23:2,ay:2022-23,396,"Special Education: Early Childhood Special Education/ Special Education Dual Certiﬁcation Birth-Grade 12, BSE",option,BSE,,Special Education,Early Childhood Special Education/ Special Education Dual Certification Birth-Grade 12,1824,true
+guide-catalog:ay:2022-23:2,ay:2022-23,397,"Special Education: Kindergarten - 9th Grade/Special Education Kindergarten - 12th Grade Dual Certiﬁcation, BSE",option,BSE,,Special Education,Kindergarten - 9th Grade/Special Education Kindergarten - 12th Grade Dual Certification,1825,true
+guide-catalog:ay:2022-23:2,ay:2022-23,398,"Special Education: Middle Childhood through Early Adolescence/Elementary Education Dual Cert, BSE",option,BSE,,Special Education,Middle Childhood through Early Adolescence/Elementary Education Dual Cert,1827,true
+guide-catalog:ay:2022-23:2,ay:2022-23,399,"Special Education: Special Education Cross Categorical K-12, BSE",option,BSE,,Special Education,Special Education Cross Categorical K-12,1828,false
+guide-catalog:ay:2022-23:2,ay:2022-23,400,"Theatre and Drama, B.S.",major,BS,,,,1830,true
+guide-catalog:ay:2022-23:2,ay:2022-23,401,Theatre and Drama: Acting,option,BS,,Theatre and Drama,Acting,1836,true
+guide-catalog:ay:2022-23:2,ay:2022-23,402,"Theatre, Certiﬁcate",certificate,Certificate,,,,1837,true
+guide-catalog:ay:2022-23:2,ay:2022-23,403,"Community and Nonproﬁt Leadership, B.S.",major,BS,,,,1845,true
+guide-catalog:ay:2022-23:2,ay:2022-23,404,"Consumer Behavior and Marketplace Studies, B.S.",major,BS,,,,1849,true
+guide-catalog:ay:2022-23:2,ay:2022-23,405,"Consumer Finance and Financial Planning, B.S.",major,BS,,,,1853,true
+guide-catalog:ay:2022-23:2,ay:2022-23,406,"Consumer Marketplace Studies, B.S.",major,BS,,,,1856,true
+guide-catalog:ay:2022-23:2,ay:2022-23,407,"Personal Finance, B.S.",major,BS,,,,1858,true
+guide-catalog:ay:2022-23:2,ay:2022-23,408,"Personal Finance: Financial Planning, B.S.",option,BS,,Personal Finance,Financial Planning,1862,true
+guide-catalog:ay:2022-23:2,ay:2022-23,409,"Interior Architecture, B.S.",major,BS,,,,1864,true
+guide-catalog:ay:2022-23:2,ay:2022-23,410,"Textiles and Design, Certiﬁcate",certificate,Certificate,,,,1868,true
+guide-catalog:ay:2022-23:2,ay:2022-23,411,"Textiles and Fashion Design, B.S.",major,BS,,,,1870,true
+guide-catalog:ay:2022-23:2,ay:2022-23,412,Textiles and Fashion Design: FIT (Fashion Institute of Technology),option,BS,,Textiles and Fashion Design,FIT (Fashion Institute of Technology),1874,true
+guide-catalog:ay:2022-23:2,ay:2022-23,413,"Human Development and Family Studies, B.S.",major,BS,,,,1875,true
+guide-catalog:ay:2022-23:2,ay:2022-23,414,"Design Strategy, Certiﬁcate",certificate,Certificate,,,,1879,true
+guide-catalog:ay:2022-23:2,ay:2022-23,415,"Individual Major, B.S.",major,BS,,,,1882,true
+guide-catalog:ay:2022-23:2,ay:2022-23,416,"Nursing, BSN",major,BSN,,,,1893,true
+guide-catalog:ay:2022-23:2,ay:2022-23,417,"Nursing, BSN (Accelerated Program)",major,BSN,(Accelerated Program),,,1897,true
+guide-catalog:ay:2022-23:2,ay:2022-23,418,"Nursing, BSN (Collaborative Program)",major,BSN,(Collaborative Program),,,1901,true
+guide-catalog:ay:2022-23:2,ay:2022-23,419,"Pharmaceutical Sciences, B.S.",major,BS,,,,1907,true
+guide-catalog:ay:2022-23:2,ay:2022-23,420,"Pharmacology and Toxicology, B.S.",major,BS,,,,1909,true

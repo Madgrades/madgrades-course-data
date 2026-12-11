@@ -1,0 +1,372 @@
+program,name,kind,degree,qualifier,parent,option,page,found
+1,"Agricultural and Applied Economics, B.S.",major,BS,,,,42,true
+2,"Agricultural Business Management, B.S.",major,BS,,,,46,true
+3,"Business Management for Agricultural and Life Sciences, Certiﬁcate",certificate,Certificate,,,,50,true
+4,"Development Economics, Certiﬁcate",certificate,Certificate,,,,51,true
+5,"Individual Major, B.S.",major,BS,,,,54,true
+6,"Landscape Architecture, BSLA",major,BSLA,,,,57,true
+7,"Agronomy, B.S.",major,BS,,,,63,true
+8,"Animal Sciences, B.S.",major,BS,,,,69,true
+9,"Biology, B.S. (CALS)",major,BS,(CALS),,,74,true
+10,Biology: Evolutionary Biology,option,BS,(CALS),Biology,Evolutionary Biology,83,true
+11,Biology: Plant Biology,option,BS,(CALS),Biology,Plant Biology,89,true
+12,"Microbiology, B.S. (CALS)",major,BS,(CALS),,,92,true
+13,"Biochemistry, B.S. (CALS)",major,BS,(CALS),,,97,true
+14,"Biological Systems Engineering, B.S.",major,BS,,,,106,true
+15,Biological Systems Engineering: Food and Bioprocess Engineering,option,BS,,Biological Systems Engineering,Food and Bioprocess Engineering,115,true
+16,Biological Systems Engineering: Machinery Systems Engineering,option,BS,,Biological Systems Engineering,Machinery Systems Engineering,116,false
+17,Biological Systems Engineering: Natural Resources and Environmental Engineering,option,BS,,Biological Systems Engineering,Natural Resources and Environmental Engineering,117,false
+18,"Community and Environmental Sociology, B.S.",major,BS,,,,118,false
+19,"Food Systems, Certiﬁcate",certificate,Certificate,,,,122,true
+20,"Dairy Science, B.S.",major,BS,,,,124,true
+21,"Entomology, B.S.",major,BS,,,,128,true
+22,"Food Science, B.S.",major,BS,,,,133,true
+23,"Science of Fermented Food and Beverages, Certiﬁcate",certificate,Certificate,,,,137,true
+24,"Forest Science, B.S.",major,BS,,,,139,true
+25,"Wildlife Ecology, B.S.",major,BS,,,,147,true
+26,"Genetics and Genomics, B.S.",major,BS,,,,153,true
+27,"Horticulture, B.S.",major,BS,,,,159,true
+28,"Life Sciences Communication, B.S.",major,BS,,,,166,true
+29,"Global Health, Certiﬁcate",certificate,Certificate,,,,170,true
+30,"Nutritional Sciences, B.S.",major,BS,,,,175,true
+31,"Nutritional Sciences, B.S. Nutrition and Dietetics",major,BS,Nutrition and Dietetics,,,180,true
+32,"Plant Pathology, B.S.",major,BS,,,,186,true
+33,"Environmental Sciences, B.S. (CALS)",major,BS,(CALS),,,192,true
+34,"Soil Science, B.S.",major,BS,,,,200,true
+35,"Biology in Engineering for Engineering Majors, Certiﬁcate",certificate,Certificate,,,,218,true
+36,"Biomedical Engineering, B.S.",major,BS,,,,220,true
+37,"Chemical Engineering, B.S.",major,BS,,,,228,true
+38,"Civil Engineering, B.S.",major,BS,,,,235,true
+39,Civil Engineering: Construction Engineering and Management,option,BS,,Civil Engineering,Construction Engineering and Management,240,true
+40,Civil Engineering: Environmental Engineering,option,BS,,Civil Engineering,Environmental Engineering,241,true
+41,"Geological Engineering, B.S.",major,BS,,,,242,true
+42,"Computer Engineering, B.S.",major,BS,,,,249,true
+43,"Electrical Engineering, B.S.",major,BS,,,,254,true
+44,"International Engineering, Certiﬁcate",certificate,Certificate,,,,260,true
+45,"Naval Science, BNS",major,BNS,,,,261,true
+46,"Technical Communication, Certiﬁcate",certificate,Certificate,,,,262,true
+47,"Technical Japanese Studies for Undergraduates, Certiﬁcate",certificate,Certificate,,,,265,true
+48,"Engineering for Energy Sustainability, Certiﬁcate",certificate,Certificate,,,,266,true
+49,"Engineering Mechanics, B.S.",major,BS,,,,269,true
+50,Engineering Mechanics: Astronautics,option,BS,,Engineering Mechanics,Astronautics,274,true
+51,"Engineering Physics, B.S.",major,BS,,,,276,true
+52,"Nuclear Engineering Materials, Certiﬁcate",certificate,Certificate,,,,281,true
+53,"Nuclear Engineering, B.S.",major,BS,,,,282,true
+54,"Industrial Engineering, B.S.",major,BS,,,,290,true
+55,"Materials Science and Engineering, B.S.",major,BS,,,,296,true
+56,"Engineering Thermal Energy Systems, Certiﬁcate",certificate,Certificate,,,,301,true
+57,"Manufacturing Engineering, Certiﬁcate",certificate,Certificate,,,,302,true
+58,"Mechanical Engineering, B.S.",major,BS,,,,304,true
+59,"African Cultural Studies, B.A.",major,BA,,,,358,true
+60,"African Cultural Studies, B.S.",major,BS,,,,363,true
+61,"Afro-American Studies, B.A.",major,BA,,,,369,true
+62,"Afro-American Studies, B.S.",major,BS,,,,373,true
+63,"Afro-American Studies, Certiﬁcate",certificate,Certificate,,,,377,true
+64,"American Indian Studies, Certiﬁcate",certificate,Certificate,,,,379,true
+65,"Anthropology, B.A.",major,BA,,,,382,true
+66,"Anthropology, B.S.",major,BS,,,,388,true
+67,"Archaeology, Certiﬁcate",certificate,Certificate,,,,393,true
+68,"Art History, B.A.",major,BA,,,,396,true
+69,"Art History, B.S.",major,BS,,,,405,true
+70,"Art History, Certiﬁcate",certificate,Certificate,,,,414,true
+71,"Material Culture Studies, Certiﬁcate",certificate,Certificate,,,,416,true
+72,"Asian American Studies, Certiﬁcate",certificate,Certificate,,,,420,true
+73,"Asian Languages and Cultures, B.A.",major,BA,,,,424,true
+74,Asian Languages and Cultures: East Asian Studies,option,BA,,Asian Languages and Cultures,East Asian Studies,432,true
+75,Asian Languages and Cultures: South Asian Studies,option,BA,,Asian Languages and Cultures,South Asian Studies,435,true
+76,Asian Languages and Cultures: Southeast Asian Studies,option,BA,,Asian Languages and Cultures,Southeast Asian Studies,436,true
+77,"Asian Languages and Cultures, B.S.",major,BS,,,,438,true
+78,Asian Languages and Cultures: East Asian Studies,option,BS,,Asian Languages and Cultures,East Asian Studies,446,true
+79,Asian Languages and Cultures: South Asian Studies,option,BS,,Asian Languages and Cultures,South Asian Studies,449,true
+80,Asian Languages and Cultures: Southeast Asian Studies,option,BS,,Asian Languages and Cultures,Southeast Asian Studies,450,false
+81,"Chinese Professional Communications, Certiﬁcate",certificate,Certificate,,,,452,false
+82,"Chinese, B.A.",major,BA,,,,456,true
+83,"Chinese, B.S.",major,BS,,,,463,true
+84,"Japanese Professional Communication, Certiﬁcate",certificate,Certificate,,,,470,true
+85,"Japanese, B.A.",major,BA,,,,473,true
+86,"Japanese, B.S.",major,BS,,,,480,true
+87,"Astronomy–Physics, B.A.",major,BA,,,,487,true
+88,"Astronomy–Physics, B.S.",major,BS,,,,490,true
+89,"Atmospheric and Oceanic Sciences, B.A.",major,BA,,,,494,true
+90,"Atmospheric and Oceanic Sciences, B.S.",major,BS,,,,499,true
+91,"Environmental Sciences, B.A. (L&S)",major,BA,(L&S),,,505,true
+92,"Environmental Sciences, B.S. (L&S)",major,BS,(L&S),,,513,true
+93,"Biology Core Curriculum Honors, Certiﬁcate",certificate,Certificate,,,,521,true
+94,"Botany, B.A.",major,BA,,,,523,true
+95,"Botany, B.S.",major,BS,,,,528,true
+96,"Conservation Biology, B.A.",major,BA,,,,532,true
+97,"Conservation Biology, B.S.",major,BS,,,,538,true
+98,"Criminal Justice, Certiﬁcate",certificate,Certificate,,,,546,true
+99,"Legal Studies, B.A.",major,BA,,,,548,true
+100,"Legal Studies, B.S.",major,BS,,,,554,true
+101,"Chemistry, B.A.",major,BA,,,,562,true
+102,"Chemistry, B.S.",major,BS,,,,569,true
+103,"Chicana/o and Latina/o Studies, Certiﬁcate",certificate,Certificate,,,,577,true
+104,"Classical Humanities, B.A.",major,BA,,,,580,true
+105,"Classical Humanities, B.S.",major,BS,,,,586,true
+106,"Classical Studies, Certiﬁcate",certificate,Certificate,,,,591,true
+107,"Classics, B.A.",major,BA,,,,593,true
+108,"Classics, B.S.",major,BS,,,,598,true
+109,"Latin, B.A.",major,BA,,,,602,true
+110,"Latin, B.S.",major,BS,,,,606,true
+111,"Communication Arts, B.A.",major,BA,,,,611,true
+112,Communication Arts: Communication Science and Rhetorical Studies,option,BA,,Communication Arts,Communication Science and Rhetorical Studies,615,true
+113,Communication Arts: Radio-Television-Film,option,BA,,Communication Arts,Radio-Television-Film,617,true
+114,Communication Arts: Radio-TV-Film/Communication Science and Rhetorical Studies,option,BA,,Communication Arts,Radio-TV-Film/Communication Science and Rhetorical Studies,619,true
+115,"Communication Arts, B.S.",major,BS,,,,619,true
+116,Communication Arts: Communication Science and Rhetorical Studies,option,BS,,Communication Arts,Communication Science and Rhetorical Studies,623,true
+117,Communication Arts: Radio-Television-Film,option,BS,,Communication Arts,Radio-Television-Film,625,true
+118,Communication Arts: Radio-TV-Film/Communication Science and Rhetorical Studies,option,BS,,Communication Arts,Radio-TV-Film/Communication Science and Rhetorical Studies,627,true
+119,"Digital Cinema Production, Certiﬁcate",certificate,Certificate,,,,627,false
+120,"Digital Studies, Certiﬁcate",certificate,Certificate,,,,629,true
+121,"Communication Sciences and Disorders, B.A.",major,BA,,,,633,true
+122,"Communication Sciences and Disorders, B.S.",major,BS,,,,637,true
+123,"Comparative Literature and Folklore Studies, B.A.",major,BA,,,,642,true
+124,"Comparative Literature and Folklore Studies, B.S.",major,BS,,,,646,true
+125,"Computer Sciences, B.A.",major,BA,,,,651,true
+126,"Computer Sciences, B.S.",major,BS,,,,656,true
+127,"Computer Sciences, Certiﬁcate",certificate,Certificate,,,,661,true
+128,"Economics, B.A.",major,BA,,,,664,true
+129,Economics: Mathematical Emphasis,option,BA,,Economics,Mathematical Emphasis,669,true
+130,"Economics, B.S.",major,BS,,,,670,true
+131,Economics: Mathematical Emphasis,option,BS,,Economics,Mathematical Emphasis,675,true
+132,"English, B.A.",major,BA,,,,678,false
+133,English: Emphasis on Creative Writing,option,BA,,English,Emphasis on Creative Writing,682,true
+134,"English, B.S.",major,BS,,,,683,true
+135,English: Emphasis on Creative Writing,option,BS,,English,Emphasis on Creative Writing,688,true
+136,"Health and the Humanities, Certiﬁcate",certificate,Certificate,,,,689,true
+137,"Teaching English to Speakers of Other Languages, Certiﬁcate",certificate,Certificate,,,,692,true
+138,"French, B.A.",major,BA,,,,701,true
+139,"French, B.S.",major,BS,,,,707,true
+140,"French, Certiﬁcate",certificate,Certificate,,,,713,true
+141,"Italian, B.A.",major,BA,,,,714,true
+142,"Italian, B.S.",major,BS,,,,718,true
+143,"Italian, Certiﬁcate",certificate,Certificate,,,,723,true
+144,"Gender and Women's Studies, B.A.",major,BA,,,,724,true
+145,"Gender and Women's Studies, B.S.",major,BS,,,,732,true
+146,"Gender and Women's Studies, Certiﬁcate",certificate,Certificate,,,,739,true
+147,"LGBTQ+ Studies, Certiﬁcate",certificate,Certificate,,,,742,true
+148,"Cartography and Geographic Information Systems, B.A.",major,BA,,,,744,true
+149,"Cartography and Geographic Information Systems, B.S.",major,BS,,,,749,true
+150,"Geography, B.A.",major,BA,,,,753,true
+151,Geography: Human Geography,option,BA,,Geography,Human Geography,757,true
+152,Geography: People-Environment Geography,option,BA,,Geography,People-Environment Geography,758,true
+153,Geography: Physical Geography: Earth Systems and Environmental Processes,option,BA,,Geography,Physical Geography: Earth Systems and Environmental Processes,759,true
+154,"Geography, B.S.",major,BS,,,,759,true
+155,Geography: Human Geography,option,BS,,Geography,Human Geography,763,true
+156,Geography: People-Environment Geography,option,BS,,Geography,People-Environment Geography,764,false
+157,Geography: Physical Geography: Earth Systems and Environmental Processes,option,BS,,Geography,Physical Geography: Earth Systems and Environmental Processes,765,true
+158,"Geology and Geophysics, B.A.",major,BA,,,,767,true
+159,"Geology and Geophysics, B.S.",major,BS,,,,771,true
+160,"East Central European Languages, Literatures, and Cultures, Certiﬁcate",certificate,Certificate,,,,776,true
+161,"Folklore, Certiﬁcate",certificate,Certificate,,,,778,true
+162,"German, B.A.",major,BA,,,,780,true
+163,"German, B.S.",major,BS,,,,783,true
+164,"German, Certiﬁcate",certificate,Certificate,,,,787,true
+165,"Polish, B.A.",major,BA,,,,788,true
+166,"Polish, B.S.",major,BS,,,,792,true
+167,"Russian, B.A.",major,BA,,,,795,true
+168,"Russian, B.S.",major,BS,,,,799,true
+169,"Scandinavian Studies, B.A.",major,BA,,,,803,true
+170,"Scandinavian Studies, B.S.",major,BS,,,,806,true
+171,"Scandinavian Studies, Certiﬁcate",certificate,Certificate,,,,810,true
+172,"History and History of Science, Medicine, and Technology, B.A.",major,BA,,,,812,true
+173,"History and History of Science, Medicine, and Technology, B.S.",major,BS,,,,818,true
+174,"History of Science, Medicine, and Technology, B.A.",major,BA,,,,823,true
+175,"History of Science, Medicine, and Technology, B.S.",major,BS,,,,825,true
+176,"History, B.A.",major,BA,,,,828,true
+177,"History, B.S.",major,BS,,,,838,true
+178,"Medieval Studies, Certiﬁcate",certificate,Certificate,,,,848,true
+179,"African Studies, Certiﬁcate",certificate,Certificate,,,,851,true
+180,"Asian Studies, B.A.",major,BA,,,,855,true
+181,"Asian Studies, B.S.",major,BS,,,,860,true
+182,"East Asian Studies, Certiﬁcate",certificate,Certificate,,,,865,true
+183,"European Studies, Certiﬁcate",certificate,Certificate,,,,867,true
+184,"International Studies, B.A.",major,BA,,,,879,true
+185,International Studies: Culture in an Age of Globalization,option,BA,,International Studies,Culture in an Age of Globalization,887,true
+186,International Studies: Global Security,option,BA,,International Studies,Global Security,900,false
+187,International Studies: Politics and Policy in the Global Economy,option,BA,,International Studies,Politics and Policy in the Global Economy,911,true
+188,"International Studies, B.S.",major,BS,,,,922,true
+189,International Studies: Culture in an Age of Globalization,option,BS,,International Studies,Culture in an Age of Globalization,930,true
+190,International Studies: Global Security,option,BS,,International Studies,Global Security,944,true
+191,International Studies: Politics and Policy in the Global Economy,option,BS,,International Studies,Politics and Policy in the Global Economy,955,true
+192,"Latin American, Caribbean, and Iberian Studies, B.A.",major,BA,,,,966,false
+193,"Latin American, Caribbean, and Iberian Studies, B.S.",major,BS,,,,974,true
+194,"Middle East Studies, Certiﬁcate",certificate,Certificate,,,,982,true
+195,"Russian, East European, and Central Asian Studies, Certiﬁcate",certificate,Certificate,,,,986,true
+196,"South Asian Studies, Certiﬁcate",certificate,Certificate,,,,989,true
+197,"Southeast Asian Studies, Certiﬁcate",certificate,Certificate,,,,992,true
+198,"Integrated Liberal Studies, Certiﬁcate",certificate,Certificate,,,,995,true
+199,"Biology, B.A. (L&S)",major,BA,(L&S),,,998,true
+200,Biology: Evolutionary Biology,option,BA,(L&S),Biology,Evolutionary Biology,1006,true
+201,Biology: Plant Biology,option,BA,(L&S),Biology,Plant Biology,1012,true
+202,"Biology, B.S. (L&S)",major,BS,(L&S),,,1015,true
+203,Biology: Evolutionary Biology,option,BS,(L&S),Biology,Evolutionary Biology,1024,true
+204,Biology: Plant Biology,option,BS,(L&S),Biology,Plant Biology,1029,true
+205,"Molecular Biology, B.A.",major,BA,,,,1032,true
+206,"Molecular Biology, B.S.",major,BS,,,,1037,true
+207,"Neurobiology, B.A.",major,BA,,,,1042,true
+208,"Neurobiology, B.S.",major,BS,,,,1049,true
+209,"Zoology, B.A.",major,BA,,,,1055,true
+210,"Zoology, B.S.",major,BS,,,,1061,true
+211,"Public Policy, Certiﬁcate",certificate,Certificate,,,,1066,true
+212,"Linguistics, B.A.",major,BA,,,,1068,true
+213,"Linguistics, B.S.",major,BS,,,,1073,true
+214,"Biochemistry, B.A. (L&S)",major,BA,(L&S),,,1077,true
+215,"Biochemistry, B.S. (L&S)",major,BS,(L&S),,,1086,true
+216,"College of Letters & Science Honors in the Liberal Arts . 1095 Individual Major, B.A.",major,BA,,,,1096,false
+217,"Individual Major, B.S.",major,BS,,,,1100,true
+218,"Microbiology, B.A. (L&S)",major,BA,(L&S),,,1103,true
+219,"Microbiology, B.S. (L&S)",major,BS,(L&S),,,1107,true
+220,"Applied Mathematics, Engineering, and Physics, B.S. AMEP",major,BS,AMEP,,,1113,true
+221,"Mathematics, B.A.",major,BA,,,,1116,true
+222,"Mathematics, B.S.",major,BS,,,,1127,true
+223,"Mathematics, Certiﬁcate",certificate,Certificate,,,,1139,true
+224,"Music, B.A.",major,BA,,,,1142,true
+225,Music: History,option,BA,,Music,History,1150,true
+226,Music: Performance,option,BA,,Music,Performance,1151,true
+227,Music: Theory,option,BA,,Music,Theory,1155,true
+228,"Music, B.S.",major,BS,,,,1156,false
+229,Music: History,option,BS,,Music,History,1164,true
+230,Music: Performance,option,BS,,Music,Performance,1166,true
+231,Music: Theory,option,BS,,Music,Theory,1169,true
+232,"Music: Education, B.M.",option,BM,,Music,Education,1171,true
+233,"Music: Performance, B.M.",option,BM,,Music,Performance,1182,true
+234,"Jewish Studies, B.A.",major,BA,,,,1197,true
+235,Jewish Studies: Jewish Studies and Education,option,BA,,Jewish Studies,Jewish Studies and Education,1202,true
+236,"Jewish Studies, B.S.",major,BS,,,,1203,true
+237,Jewish Studies: Jewish Studies and Education,option,BS,,Jewish Studies,Jewish Studies and Education,1208,true
+238,"Jewish Studies, Certiﬁcate",certificate,Certificate,,,,1209,true
+239,"Philosophy, B.A.",major,BA,,,,1213,true
+240,"Philosophy, B.S.",major,BS,,,,1217,true
+241,"Physics, B.A.",major,BA,,,,1222,true
+242,"Physics, B.S.",major,BS,,,,1230,true
+243,"Physics, Certiﬁcate",certificate,Certificate,,,,1237,true
+244,"Landscape and Urban Studies, B.A.",major,BA,,,,1240,true
+245,"Landscape and Urban Studies, B.S.",major,BS,,,,1245,true
+246,"Landscape Architecture, BLA",major,BLA,,,,1250,true
+247,"Political Economy, Philosophy, and Politics, Certiﬁcate",certificate,Certificate,,,,1253,true
+248,"Political Science, B.A.",major,BA,,,,1254,true
+249,"Political Science, B.S.",major,BS,,,,1260,true
+250,"Psychology, B.A.",major,BA,,,,1267,true
+251,"Psychology, B.S.",major,BS,,,,1271,true
+252,"Religious Studies, B.A.",major,BA,,,,1275,true
+253,"Religious Studies, B.S.",major,BS,,,,1279,true
+254,"Religious Studies, Certiﬁcate",certificate,Certificate,,,,1284,true
+255,"Journalism, JBA",major,JBA,,,,1286,true
+256,"Journalism, JBS",major,JBS,,,,1290,true
+257,"Sports Communication, Certiﬁcate",certificate,Certificate,,,,1294,true
+258,"Social Welfare, B.A.",major,BA,,,,1296,true
+259,"Social Welfare, B.S.",major,BS,,,,1304,true
+260,"Social Work, BSW",major,BSW,,,,1311,true
+261,"Integrated Studies in Science, Engineering, and Society, Certiﬁcate",certificate,Certificate,,,,1321,true
+262,"Sociology, B.A.",major,BA,,,,1324,true
+263,Sociology: Concentration in Analysis and Research,option,BA,,Sociology,Concentration in Analysis and Research,1330,true
+264,"Sociology, B.S.",major,BS,,,,1331,true
+265,Sociology: Concentration in Analysis and Research,option,BS,,Sociology,Concentration in Analysis and Research,1337,true
+266,"Portuguese, B.A.",major,BA,,,,1339,true
+267,"Portuguese, B.S.",major,BS,,,,1342,true
+268,"Spanish Studies for Business Students, Certiﬁcate",certificate,Certificate,,,,1346,true
+269,"Spanish, B.A.",major,BA,,,,1347,true
+270,"Spanish, B.S.",major,BS,,,,1351,true
+271,"Statistics, B.A.",major,BA,,,,1354,true
+272,"Statistics, B.S.",major,BS,,,,1358,true
+273,"Environmental Studies, Certiﬁcate",certificate,Certificate,,,,1362,true
+274,"Sustainability, Certiﬁcate",certificate,Certificate,,,,1368,true
+275,"Business: Accounting, BBA",major,BBA,,Business,Accounting,1381,true
+276,"Business, Certiﬁcate",certificate,Certificate,,,,1385,true
+277,"Supply Chain Management, Certiﬁcate",certificate,Certificate,,,,1387,true
+278,"Business: Finance, Investment, and Banking, BBA",major,BBA,,Business,"Finance, Investment, and Banking",1390,true
+279,"Business: International Business, BBA",major,BBA,,Business,International Business,1394,true
+280,"Business: Management and Human Resources, BBA",major,BBA,,Business,Management and Human Resources,1411,true
+281,Business: Management and Human Resources: Entrepreneurship,option,BBA,,Business: Management and Human Resources,Entrepreneurship,1418,true
+282,Business: Management and Human Resources: Entrepreneurship/Human Resources,option,BBA,,Business: Management and Human Resources,Entrepreneurship/Human Resources,1419,true
+283,Business: Management and Human Resources: Entrepreneurship/Management,option,BBA,,Business: Management and Human Resources,Entrepreneurship/Management,1419,true
+284,Business: Management and Human Resources: Human Resources,option,BBA,,Business: Management and Human Resources,Human Resources,1420,true
+285,Business: Management and Human Resources: Management,option,BBA,,Business: Management and Human Resources,Management,1421,true
+286,Business: Management and Human Resources: Management/Human Resources,option,BBA,,Business: Management and Human Resources,Management/Human Resources,1422,true
+287,"Entrepreneurship, Certiﬁcate",certificate,Certificate,,,,1423,true
+288,"Business: Marketing, BBA",major,BBA,,Business,Marketing,1425,true
+289,"Business: Information Systems, BBA",major,BBA,,Business,Information Systems,1430,true
+290,"Business: Operations and Technology Management, BBA",major,BBA,,Business,Operations and Technology Management,1433,true
+291,"Business: Real Estate and Urban Land Economics, BBA",major,BBA,,Business,Real Estate and Urban Land Economics,1437,true
+292,"Business: Actuarial Science, BBA",major,BBA,,Business,Actuarial Science,1441,true
+293,"Business: Risk Management and Insurance, BBA",major,BBA,,Business,Risk Management and Insurance,1445,true
+294,"Art Education, B.S.",major,BS,,,,1474,true
+295,"Art, B.S.",major,BS,,,,1484,true
+296,"Art, BFA",major,BFA,,,,1491,true
+297,"Studio Art, Certiﬁcate",certificate,Certificate,,,,1501,true
+298,"Biology, Minor",minor,Minor,,,,1504,true
+299,"Chemistry, Minor",minor,Minor,,,,1506,true
+300,"Chinese, BSE",major,BSE,,,,1507,true
+301,"Communication Sciences and Disorders, BSE",major,BSE,,,,1519,true
+302,"Earth Science, Minor",minor,Minor,,,,1525,true
+303,"Economics, Minor",minor,Minor,,,,1525,true
+304,"Elementary Education, BSE",major,BSE,,,,1526,true
+305,Elementary Education: Early Childhood/English as a Second Language,option,BSE,,Elementary Education,Early Childhood/English as a Second Language,1535,true
+306,Elementary Education: Middle Childhood through Early Adolescence/Content-focused Minor,option,BSE,,Elementary Education,Middle Childhood through Early Adolescence/Content-focused Minor,1537,true
+307,Elementary Education: Middle Childhood through Early Adolescence/English as a Second Language,option,BSE,,Elementary Education,Middle Childhood through Early Adolescence/English as a Second Language,1539,true
+308,Elementary Education: Middle Childhood through Early Adolescence/Special Education Dual Cert,option,BSE,,Elementary Education,Middle Childhood through Early Adolescence/Special Education Dual Cert,1541,true
+309,"English Language Arts, Minor",minor,Minor,,,,1543,true
+310,"English, Minor",minor,Minor,,,,1545,true
+311,"French, BSE",major,BSE,,,,1546,true
+312,"French, SED Minor",major,SED,Minor,,,1558,true
+313,"Game Design, Certiﬁcate",certificate,Certificate,,,,1559,true
+314,"Geography, Minor",minor,Minor,,,,1560,true
+315,"German, BSE",major,BSE,,,,1562,true
+316,"German, SED Minor",major,SED,Minor,,,1574,true
+317,"History, Minor",minor,Minor,,,,1575,true
+318,"Italian, BSE",major,BSE,,,,1579,true
+319,"Italian, SED Minor",major,SED,Minor,,,1591,true
+320,"Japanese, BSE",major,BSE,,,,1592,true
+321,"Latin, BSE",major,BSE,,,,1604,true
+322,"Mathematics and Science Dual, Minor",minor,Minor,,,,1615,true
+323,"Mathematics Specialized, Minor",minor,Minor,,,,1618,true
+324,"Mathematics, Minor",minor,Minor,,,,1618,true
+325,"Physics, Minor",minor,Minor,,,,1619,true
+326,"Political Science, Minor",minor,Minor,,,,1619,true
+327,"Portuguese, BSE",major,BSE,,,,1621,true
+328,"Portuguese, SED Minor",major,SED,Minor,,,1634,true
+329,"Psychology, Minor",minor,Minor,,,,1634,true
+330,"Science Specialized, Minor",minor,Minor,,,,1635,true
+331,"Social Studies, Minor",minor,Minor,,,,1635,true
+332,"Sociology, Minor",minor,Minor,,,,1644,true
+333,"Spanish, BSE",major,BSE,,,,1646,true
+334,"Spanish, SED Minor",major,SED,Minor,,,1658,true
+335,"Dance, B.S.",major,BS,,,,1659,true
+336,"Dance, BFA",major,BFA,,,,1665,true
+337,"Dance, Certiﬁcate",certificate,Certificate,,,,1672,true
+338,"Introductory Studies in Dance/Movement Therapy, Certiﬁcate",certificate,Certificate,,,,1673,true
+339,"Pilates, Certiﬁcate",certificate,Certificate,,,,1674,true
+340,"Individual Major, BSE",major,BSE,,,,1675,true
+341,"Education Studies, B.S.",major,BS,,,,1680,true
+342,"Educational Policy Studies, Certiﬁcate",certificate,Certificate,,,,1686,true
+343,"Education and Educational Services, Certiﬁcate",certificate,Certificate,,,,1687,true
+344,"Athletic Training, B.S.",major,BS,,,,1689,true
+345,"Health Education, Minor",minor,Minor,,,,1698,true
+346,"Health Promotion and Health Equity, B.S.",major,BS,,,,1698,true
+347,"Kinesiology, B.S.",major,BS,,,,1715,true
+348,Kinesiology: Exercise & Movement Science,option,BS,,Kinesiology,Exercise & Movement Science,1722,true
+349,"Physical Education, B.S.",major,BS,,,,1723,true
+350,"Promoting Activity for Diverse Abilities, Certiﬁcate",certificate,Certificate,,,,1733,true
+351,"Disability Rights and Services, Certiﬁcate",certificate,Certificate,,,,1735,true
+352,"Rehabilitation Psychology, B.S.",major,BS,,,,1736,true
+353,"Special Education, BSE",major,BSE,,,,1742,true
+354,Special Education: Middle Childhood through Early Adolescence/Elementary Education Dual Cert,option,BSE,,Special Education,Middle Childhood through Early Adolescence/Elementary Education Dual Cert,1753,true
+355,"Theatre and Drama, B.S.",major,BS,,,,1755,false
+356,Theatre and Drama: Undergraduate Specialist in Acting,option,BS,,Theatre and Drama,Undergraduate Specialist in Acting,1760,true
+357,"Community and Nonproﬁt Leadership, B.S.",major,BS,,,,1768,true
+358,"Personal Finance, B.S.",major,BS,,,,1772,true
+359,"Personal Finance: Financial Planning, B.S.",option,BS,,Personal Finance,Financial Planning,1776,true
+360,"Retailing and Consumer Behavior, B.S.",major,BS,,,,1777,true
+361,"Interior Architecture, B.S.",major,BS,,,,1781,true
+362,"Textiles and Design, Certiﬁcate",certificate,Certificate,,,,1785,true
+363,"Textiles and Fashion Design, B.S.",major,BS,,,,1787,true
+364,Textiles and Fashion Design: FIT (Fashion Institute of Technology),option,BS,,Textiles and Fashion Design,FIT (Fashion Institute of Technology),1791,true
+365,"Human Development and Family Studies, B.S.",major,BS,,,,1792,true
+366,"Individual Major, B.S.",major,BS,,,,1796,true
+367,"Nursing, BSN",major,BSN,,,,1806,true
+368,"Nursing, BSN (Accelerated Program)",major,BSN,(Accelerated Program),,,1810,true
+369,"Nursing, BSN (Collaborative Program)",major,BSN,(Collaborative Program),,,1814,true
+370,"Pharmaceutical Sciences, B.S.",major,BS,,,,1821,true
+371,"Pharmacology and Toxicology, B.S.",major,BS,,,,1823,true
