@@ -2,7 +2,12 @@ name: Sync PDF archive
 
 # Daily: check whether Madgrades/madgrades-pdf-archive main has moved past pdf-archive.rev.
 # When it has, regenerate raw/, clean/, and tables/ with the pinned extractor and open a pull
-# request updating pdf-archive.rev and the generated data.
+# request updating pdf-archive.rev and the generated data. The Vet PR workflow enables auto-merge
+# on it, and the follow job starts main's workflows once GitHub merges it.
+#
+# The pull request is opened with the Actions token, so GitHub starts no workflows for it or for
+# its merge. Only workflow_dispatch works with that token, so this workflow dispatches the checks
+# on the pull request's branch, and main's workflows after the merge.
 on:
   schedule:
     - cron: "23 10 * * *"
@@ -44,6 +49,9 @@ jobs:
       contents: write
       pull-requests: write
       actions: write
+    outputs:
+      pr_number: ${{ steps.dispatch.outputs.pr_number }}
+      head_sha: ${{ steps.dispatch.outputs.head_sha }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -125,13 +133,90 @@ jobs:
           body-path: ${{ runner.temp }}/body.md
           assignees: thekeenant
           delete-branch: true
+      # Each dispatched run reports to the pull request as a commit status (see raw.yml).
       - name: Trigger CI checks on PR branch
+        id: dispatch
         if: steps.cpr.outputs.pull-request-operation == 'created' || steps.cpr.outputs.pull-request-operation == 'updated'
         env:
           GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ steps.cpr.outputs.pull-request-number }}
+          HEAD_SHA: ${{ steps.cpr.outputs.pull-request-head-sha }}
         run: |
           gh workflow run raw.yml --repo "$GITHUB_REPOSITORY" --ref sync/pdf-archive
           gh workflow run tables.yml --repo "$GITHUB_REPOSITORY" --ref sync/pdf-archive
+          gh workflow run vet-pr.yml --repo "$GITHUB_REPOSITORY" --ref sync/pdf-archive
+          echo "pr_number=$PR_NUMBER" >> "$GITHUB_OUTPUT"
+          echo "head_sha=$HEAD_SHA" >> "$GITHUB_OUTPUT"
+
+  # A merge made by the Actions token's auto-merge starts no push workflows on main, so this job
+  # waits for it and dispatches them: the raw and tables checks, and the Kaggle publish. It fails
+  # when the pull request won't merge (a check failed, it was closed, or auto-merge was refused),
+  # so a stopped sync shows as a red run as well as an open pull request.
+  follow:
+    name: Follow the pull request to main
+    needs: sync
+    if: needs.sync.outputs.pr_number != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      actions: write
+      pull-requests: read
+      statuses: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      PR_NUMBER: ${{ needs.sync.outputs.pr_number }}
+      HEAD_SHA: ${{ needs.sync.outputs.head_sha }}
+    steps:
+      - name: Wait for the merge
+        id: merge
+        run: |
+          required='["raw/ matches the PDF archive and the extractor",
+            "clean/ and tables/ match raw/ and the extractor", "Vet course data changes"]'
+          idle=0
+          # Up to 160 minutes: the raw check alone can take an hour.
+          for _ in $(seq 1 160); do
+            pr=$(gh api "repos/$GH_REPO/pulls/$PR_NUMBER")
+            if jq -e .merged <<<"$pr" >/dev/null; then
+              echo "#$PR_NUMBER merged as $(jq -r .merge_commit_sha <<<"$pr")."
+              echo "merged=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            if [ "$(jq -r .state <<<"$pr")" = closed ]; then
+              echo "::error::#$PR_NUMBER was closed without merging."
+              exit 1
+            fi
+            if [ "$(jq -r .head.sha <<<"$pr")" != "$HEAD_SHA" ]; then
+              echo "::notice::#$PR_NUMBER moved on from $HEAD_SHA; the run that moved it follows it."
+              exit 0
+            fi
+            statuses=$(gh api "repos/$GH_REPO/commits/$HEAD_SHA/status" --jq .statuses)
+            failed=$(jq -r '[.[] | select(.state == "failure" or .state == "error") | .context] | join(", ")' <<<"$statuses")
+            if [ -n "$failed" ]; then
+              echo "::error::#$PR_NUMBER won't merge: $failed failed."
+              exit 1
+            fi
+            # Every check passed but GitHub hasn't merged: allow a few minutes, then give up,
+            # since the vet job refused auto-merge or the branch rules block the merge.
+            if jq -e --argjson required "$required" \
+                '[.[] | select(.state == "success") | .context] as $ok | all($required[]; IN($ok[]))' \
+                <<<"$statuses" >/dev/null; then
+              idle=$((idle + 1))
+              if [ "$idle" -ge 5 ]; then
+                echo "::error::#$PR_NUMBER passed every check but didn't merge; see its Vet PR run."
+                exit 1
+              fi
+            fi
+            sleep 60
+          done
+          echo "::error::#$PR_NUMBER didn't merge within 160 minutes."
+          exit 1
+      - name: Start main's workflows
+        if: steps.merge.outputs.merged == 'true'
+        run: |
+          gh workflow run raw.yml --ref main
+          gh workflow run tables.yml --ref main
+          gh workflow run kaggle.yml --ref main
 
   # GitHub turns off scheduled workflows in public repos after 60 days without
   # commits. Re-enabling it daily keeps it alive without dummy commits.

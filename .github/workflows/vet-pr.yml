@@ -2,7 +2,8 @@ name: Vet PR
 
 # Runs deterministic data-quality gates and narrow-scope checks on pull requests,
 # posts a Markdown scorecard comment on same-repo PRs, and enables auto-merge only
-# for same-repo bot data-sync PRs that pass every gate.
+# for same-repo bot data-sync PRs that pass every gate. The sync workflow dispatches
+# it on its branch, since its pull requests start no pull_request runs.
 on:
   pull_request:
   workflow_dispatch:
@@ -66,20 +67,71 @@ jobs:
           echo "::error::One or more data-quality vetting gates failed. See the scorecard in the job summary."
           exit 1
 
+  # Pull requests the sync workflow opens with the Actions token start no pull_request runs, so it
+  # dispatches this workflow on their branch. A dispatched run's checks don't show on the pull
+  # request, so its result goes on the commit as a status named like the vet job, which is the
+  # name the branch rules require.
+  status:
+    name: Report to the pull request
+    needs: vet
+    if: always() && github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      statuses: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          STATE: ${{ needs.vet.result == 'success' && 'success' || 'failure' }}
+        run: |
+          gh api -X POST "repos/$GITHUB_REPOSITORY/statuses/$GITHUB_SHA" -f state="$STATE" \
+            -f context="Vet course data changes" \
+            -f target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            -f description="Data-quality gates and narrow data-only scope"
+
   comment-and-automerge:
     name: Post scorecard and evaluate auto-merge
     needs: vet
-    # Never run with write permissions for fork pull requests or non-PR triggers.
+    # Never runs for fork pull requests. A dispatched run only acts on the sync branch's open
+    # pull request, and only when the commit it vetted is still that pull request's head.
     if: >-
       always() &&
-      github.event_name == 'pull_request' &&
-      github.event.pull_request.head.repo.full_name == github.repository
+      needs.vet.outputs.all_gates_passed != '' &&
+      (
+        (github.event_name == 'pull_request' &&
+          github.event.pull_request.head.repo.full_name == github.repository) ||
+        (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/sync/pdf-archive')
+      )
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
       contents: write
       pull-requests: write
     steps:
+      - name: Find the pull request
+        id: pr
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          EVENT_PR: ${{ github.event.pull_request.number }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = pull_request ]; then
+            pr=$(gh api "repos/$GH_REPO/pulls/$EVENT_PR")
+          else
+            pr=$(gh api "repos/$GH_REPO/pulls?head=$GITHUB_REPOSITORY_OWNER:$GITHUB_REF_NAME&state=open" --jq '.[0] // empty')
+            if [ -z "$pr" ]; then
+              echo "::error::No open pull request from $GITHUB_REF_NAME."
+              exit 1
+            fi
+            head=$(jq -r .head.sha <<<"$pr")
+            if [ "$head" != "$GITHUB_SHA" ]; then
+              echo "::error::The pull request's head moved from the vetted $GITHUB_SHA to $head."
+              exit 1
+            fi
+          fi
+          jq -r '"number=\(.number)", "author=\(.user.login)", "head_ref=\(.head.ref)",
+            "head_sha=\(.head.sha)", "head_repo=\(.head.repo.full_name)"' <<<"$pr" >> "$GITHUB_OUTPUT"
+
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: vet-scorecard
@@ -89,7 +141,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
+          PR_NUMBER: ${{ steps.pr.outputs.number }}
         run: |
           marker="<!-- madgrades-vet-pr-scorecard -->"
           existing_id=$(gh api "repos/$GH_REPO/issues/$PR_NUMBER/comments" --paginate \
@@ -102,19 +154,35 @@ jobs:
             gh pr comment "$PR_NUMBER" --body-file "$RUNNER_TEMP/vet-scorecard/scorecard.md"
           fi
 
+      # GitHub merges once the checks the branch rules require pass, so auto-merge is only as safe
+      # as those rules: refuse when main doesn't require a pull request and every check.
       - name: Enable auto-merge for approved bot data-sync PRs
         if: >-
           needs.vet.result == 'success' &&
           needs.vet.outputs.all_gates_passed == 'true' &&
           needs.vet.outputs.auto_merge_eligible == 'true' &&
-          github.event.pull_request.head.repo.full_name == github.repository &&
-          github.event.pull_request.head.ref == 'sync/pdf-archive' &&
-          github.event.pull_request.user.login == 'github-actions[bot]'
+          steps.pr.outputs.head_repo == github.repository &&
+          steps.pr.outputs.head_ref == 'sync/pdf-archive' &&
+          steps.pr.outputs.author == 'github-actions[bot]'
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
+          PR_NUMBER: ${{ steps.pr.outputs.number }}
+          HEAD_SHA: ${{ steps.pr.outputs.head_sha }}
         run: |
+          rules=$(gh api "repos/$GH_REPO/rules/branches/main")
+          if ! jq -e 'any(.[]; .type == "pull_request")' <<<"$rules" >/dev/null; then
+            echo "::error::Refusing auto-merge: main's rules don't require a pull request."
+            exit 1
+          fi
+          for check in "raw/ matches the PDF archive and the extractor" \
+            "clean/ and tables/ match raw/ and the extractor" "Vet course data changes"; do
+            if ! jq -e --arg check "$check" 'any(.[]; .type == "required_status_checks" and
+                any(.parameters.required_status_checks[]; .context == $check))' <<<"$rules" >/dev/null; then
+              echo "::error::Refusing auto-merge: main's rules don't require the check \"$check\"."
+              exit 1
+            fi
+          done
           # Defense-in-depth: re-verify via GitHub API that every changed file is a data path.
           non_data=$(gh api "repos/$GH_REPO/pulls/$PR_NUMBER/files" --paginate --jq '.[].filename' \
             | grep -Ev '^(raw/|clean/|tables/|kaggle/|pdf-archive\.rev$)' || true)
@@ -122,4 +190,4 @@ jobs:
             echo "::error::Refusing auto-merge: non-data files found in PR: $non_data"
             exit 1
           fi
-          gh pr merge "$PR_NUMBER" --auto --squash --delete-branch
+          gh pr merge "$PR_NUMBER" --auto --squash --match-head-commit "$HEAD_SHA"
