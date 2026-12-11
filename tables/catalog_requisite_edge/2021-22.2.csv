@@ -2332,7 +2332,7 @@ guide-catalog:ay:2021-22:2,ay:2021-22,CURRIC/MUSIC 302,CURRIC/MUSIC 337,required
 guide-catalog:ay:2021-22:2,ay:2021-22,CURRIC/MUSIC 303,CURRIC/MUSIC 300,required
 guide-catalog:ay:2021-22:2,ay:2021-22,CURRIC/MUSIC 304,MUS PERF 104,required
 guide-catalog:ay:2021-22:2,ay:2021-22,CURRIC 315,CURRIC 314,required
-guide-catalog:ay:2021-22:2,ay:2021-22,CURRIC 320,CURRIC 319,one_of
+guide-catalog:ay:2021-22:2,ay:2021-22,CURRIC 320,CURRIC 319,required
 guide-catalog:ay:2021-22:2,ay:2021-22,CURRIC 329,CURRIC 328,required
 guide-catalog:ay:2021-22:2,ay:2021-22,CURRIC/MUSIC 337,CURRIC/MUSIC 301,concurrent
 guide-catalog:ay:2021-22:2,ay:2021-22,CURRIC/MUSIC 337,CURRIC/MUSIC 302,concurrent
@@ -4382,10 +4382,14 @@ guide-catalog:ay:2021-22:2,ay:2021-22,MATH 112,MATH 96,one_of
 guide-catalog:ay:2021-22:2,ay:2021-22,MATH 113,MATH 112,one_of
 guide-catalog:ay:2021-22:2,ay:2021-22,MATH 114,MATH 96,one_of
 guide-catalog:ay:2021-22:2,ay:2021-22,MATH 130,MATH 96,one_of
+guide-catalog:ay:2021-22:2,ay:2021-22,MATH 131,MATH 130,required
 guide-catalog:ay:2021-22:2,ay:2021-22,MATH 132,MATH 130,one_of
+guide-catalog:ay:2021-22:2,ay:2021-22,MATH 135,MATH 130,required
 guide-catalog:ay:2021-22:2,ay:2021-22,MATH 135,MATH 112,one_of
 guide-catalog:ay:2021-22:2,ay:2021-22,MATH 135,MATH 114,one_of
 guide-catalog:ay:2021-22:2,ay:2021-22,MATH 135,MATH 171,one_of
+guide-catalog:ay:2021-22:2,ay:2021-22,MATH 136,MATH 135,one_of
+guide-catalog:ay:2021-22:2,ay:2021-22,MATH 138,MATH 136,required
 guide-catalog:ay:2021-22:2,ay:2021-22,MATH 141,MATH 96,one_of
 guide-catalog:ay:2021-22:2,ay:2021-22,MATH 171,MATH 96,one_of
 guide-catalog:ay:2021-22:2,ay:2021-22,MATH 211,MATH 112,one_of
@@ -4398,11 +4402,9 @@ guide-catalog:ay:2021-22:2,ay:2021-22,MATH 217,MATH 171,required
 guide-catalog:ay:2021-22:2,ay:2021-22,MATH 221,MATH 114,one_of
 guide-catalog:ay:2021-22:2,ay:2021-22,MATH 221,MATH 112,one_of
 guide-catalog:ay:2021-22:2,ay:2021-22,MATH 221,MATH 113,one_of
-guide-catalog:ay:2021-22:2,ay:2021-22,MATH 221,MATH 211,one_of
 guide-catalog:ay:2021-22:2,ay:2021-22,MATH 222,MATH 217,one_of
 guide-catalog:ay:2021-22:2,ay:2021-22,MATH 222,MATH 221,one_of
 guide-catalog:ay:2021-22:2,ay:2021-22,MATH 222,MATH 275,one_of
-guide-catalog:ay:2021-22:2,ay:2021-22,MATH 222,MATH 211,one_of
 guide-catalog:ay:2021-22:2,ay:2021-22,MATH 234,MATH 222,one_of
 guide-catalog:ay:2021-22:2,ay:2021-22,MATH 234,MATH 276,one_of
 guide-catalog:ay:2021-22:2,ay:2021-22,MATH 276,MATH 275,required
@@ -5276,6 +5278,7 @@ guide-catalog:ay:2021-22:2,ay:2021-22,NUTR SCI 332,BIOLOGY/ZOOLOGY 101,one_of
 guide-catalog:ay:2021-22:2,ay:2021-22,NUTR SCI 332,BIOCORE 381,one_of
 guide-catalog:ay:2021-22:2,ay:2021-22,NUTR SCI 377,NUTR SCI 132,one_of
 guide-catalog:ay:2021-22:2,ay:2021-22,NUTR SCI 377,NUTR SCI 332,one_of
+guide-catalog:ay:2021-22:2,ay:2021-22,NUTR SCI 431,ANAT&PHY 335,required
 guide-catalog:ay:2021-22:2,ay:2021-22,NUTR SCI 499,NUTR SCI 431,required
 guide-catalog:ay:2021-22:2,ay:2021-22,NUTR SCI 499,BIOCHEM/NUTR SCI 510,required
 guide-catalog:ay:2021-22:2,ay:2021-22,NUTR SCI 500,NUTR SCI 431,required
@@ -5889,6 +5892,11 @@ guide-catalog:ay:2021-22:2,ay:2021-22,PSYCH 205,PSYCH 202,required
 guide-catalog:ay:2021-22:2,ay:2021-22,PSYCH 210,PSYCH 201,one_of
 guide-catalog:ay:2021-22:2,ay:2021-22,PSYCH 210,PSYCH 202,one_of
 guide-catalog:ay:2021-22:2,ay:2021-22,PSYCH 210,PSYCH 281,one_of
+guide-catalog:ay:2021-22:2,ay:2021-22,PSYCH 225,PSYCH 202,required
+guide-catalog:ay:2021-22:2,ay:2021-22,PSYCH 225,PSYCH 210,one_of
+guide-catalog:ay:2021-22:2,ay:2021-22,PSYCH 225,STAT 302,one_of
+guide-catalog:ay:2021-22:2,ay:2021-22,PSYCH 225,STAT 324,one_of
+guide-catalog:ay:2021-22:2,ay:2021-22,PSYCH 225,STAT 371,one_of
 guide-catalog:ay:2021-22:2,ay:2021-22,PSYCH 311,PSYCH 202,required
 guide-catalog:ay:2021-22:2,ay:2021-22,PSYCH 380,PSYCH 225,required
 guide-catalog:ay:2021-22:2,ay:2021-22,PSYCH 401,PSYCH 202,required

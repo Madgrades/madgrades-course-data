@@ -2815,9 +2815,12 @@ guide-catalog:ay:2017-18:3,ay:2017-18,MATH 112,MATH 101,one_of
 guide-catalog:ay:2017-18:3,ay:2017-18,MATH 113,MATH 112,one_of
 guide-catalog:ay:2017-18:3,ay:2017-18,MATH 114,MATH 101,one_of
 guide-catalog:ay:2017-18:3,ay:2017-18,MATH 130,MATH 101,one_of
+guide-catalog:ay:2017-18:3,ay:2017-18,MATH 131,MATH 130,required
+guide-catalog:ay:2017-18:3,ay:2017-18,MATH 135,MATH 130,required
 guide-catalog:ay:2017-18:3,ay:2017-18,MATH 135,MATH 112,one_of
 guide-catalog:ay:2017-18:3,ay:2017-18,MATH 135,MATH 114,one_of
 guide-catalog:ay:2017-18:3,ay:2017-18,MATH 135,MATH 171,one_of
+guide-catalog:ay:2017-18:3,ay:2017-18,MATH 138,MATH 136,required
 guide-catalog:ay:2017-18:3,ay:2017-18,MATH 141,MATH 95,one_of
 guide-catalog:ay:2017-18:3,ay:2017-18,MATH 171,MATH 101,one_of
 guide-catalog:ay:2017-18:3,ay:2017-18,MATH 210,MATH 112,one_of
@@ -3555,6 +3558,20 @@ guide-catalog:ay:2017-18:3,ay:2017-18,PORTUG 642,PORTUG 311,one_of
 guide-catalog:ay:2017-18:3,ay:2017-18,PSYCH 210,PSYCH 201,one_of
 guide-catalog:ay:2017-18:3,ay:2017-18,PSYCH 210,PSYCH 202,one_of
 guide-catalog:ay:2017-18:3,ay:2017-18,PSYCH 210,PSYCH 281,one_of
+guide-catalog:ay:2017-18:3,ay:2017-18,PSYCH 225,PSYCH 201,one_of
+guide-catalog:ay:2017-18:3,ay:2017-18,PSYCH 225,PSYCH 202,one_of
+guide-catalog:ay:2017-18:3,ay:2017-18,PSYCH 225,PSYCH 281,one_of
+guide-catalog:ay:2017-18:3,ay:2017-18,PSYCH 225,PSYCH 210,one_of
+guide-catalog:ay:2017-18:3,ay:2017-18,PSYCH 225,C&E SOC/SOC 360,one_of
+guide-catalog:ay:2017-18:3,ay:2017-18,PSYCH 225,STAT 371,one_of
+guide-catalog:ay:2017-18:3,ay:2017-18,PSYCH 225,GEN BUS 303,one_of
+guide-catalog:ay:2017-18:3,ay:2017-18,PSYCH 285,PSYCH 201,one_of
+guide-catalog:ay:2017-18:3,ay:2017-18,PSYCH 285,PSYCH 202,one_of
+guide-catalog:ay:2017-18:3,ay:2017-18,PSYCH 285,PSYCH 281,one_of
+guide-catalog:ay:2017-18:3,ay:2017-18,PSYCH 285,PSYCH 210,one_of
+guide-catalog:ay:2017-18:3,ay:2017-18,PSYCH 285,C&E SOC/SOC 360,one_of
+guide-catalog:ay:2017-18:3,ay:2017-18,PSYCH 285,STAT 371,one_of
+guide-catalog:ay:2017-18:3,ay:2017-18,PSYCH 285,GEN BUS 303,one_of
 guide-catalog:ay:2017-18:3,ay:2017-18,PSYCH 311,PSYCH 201,one_of
 guide-catalog:ay:2017-18:3,ay:2017-18,PSYCH 311,PSYCH 202,one_of
 guide-catalog:ay:2017-18:3,ay:2017-18,PSYCH 311,PSYCH 281,one_of
