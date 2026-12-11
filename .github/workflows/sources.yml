@@ -1,0 +1,111 @@
+name: Catalog and DAPIR
+
+# Checks the Guide catalog and DAPIR top-100 layers end to end: their raw/ against the pinned PDF
+# archive commit (pdf-archive.rev) and the pinned extractor, and their clean/ and tables/ against
+# that fresh raw/. Deriving clean/ and tables/ goes through scripts/derive-layers.sh, so those
+# steps see only the layer before them, with no network, as in tables.yml. The check is skipped
+# when the exact same inputs already passed: its cache key is the content hash of the sources'
+# folders, the PDF archive tree, the extractor image digest, the scripts and this workflow.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  sources:
+    name: clean/ catalog and DAPIR tables match the PDF archive and the extractor
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Fingerprint the inputs
+        id: inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rev=$(tr -d '[:space:]' < pdf-archive.rev)
+          archive=$(gh api "repos/Madgrades/madgrades-pdf-archive/commits/$rev" --jq .commit.tree.sha)
+          image=$(grep -o 'sha256:[0-9a-f]*' compose.yaml)
+          data=$(git rev-parse HEAD:raw HEAD:clean/guide-catalog HEAD:clean/dapir-top-100 \
+            HEAD:tables/catalog_course HEAD:tables/catalog_listing HEAD:tables/catalog_designation \
+            HEAD:tables/catalog_requisite HEAD:tables/catalog_requisite_edge HEAD:tables/dapir_rank \
+            | sha256sum | cut -c1-40)
+          code=$(git hash-object .github/workflows/sources.yml scripts/regen-sources.sh \
+            scripts/derive-layers.sh | sha256sum | cut -c1-40)
+          echo "rev=$rev" >> "$GITHUB_OUTPUT"
+          echo "archive=$archive" >> "$GITHUB_OUTPUT"
+          echo "key=sources-$data-$archive-${image#sha256:}-$code" >> "$GITHUB_OUTPUT"
+      - name: Look for a passing run with the same inputs
+        id: verified
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .verified
+          key: ${{ steps.inputs.outputs.key }}
+          lookup-only: true
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.verified.outputs.cache-hit != 'true'
+        with:
+          repository: Madgrades/madgrades-pdf-archive
+          ref: ${{ steps.inputs.outputs.rev }}
+          path: .pdf-archive
+          persist-credentials: false
+      - name: Regenerate raw/
+        if: steps.verified.outputs.cache-hit != 'true'
+        run: |
+          test "$(git -C .pdf-archive rev-parse 'HEAD^{tree}')" = "${{ steps.inputs.outputs.archive }}"
+          scripts/regen-sources.sh .pdf-archive "$RUNNER_TEMP/regen"
+      - name: Derive clean/ and tables/ from it
+        if: steps.verified.outputs.cache-hit != 'true'
+        run: |
+          # The grade raw files come from the checkout (raw.yml checks them), so clean and
+          # normalize see a whole raw/ as in tables.yml; only these sources' files are compared.
+          for f in raw/*.csv; do ln -s "$PWD/$f" "$RUNNER_TEMP/regen/raw/"; done
+          cp -rL "$RUNNER_TEMP/regen/raw" "$RUNNER_TEMP/rawall"
+          scripts/derive-layers.sh "$RUNNER_TEMP/rawall" "$RUNNER_TEMP/derived"
+      - name: Compare
+        if: steps.verified.outputs.cache-hit != 'true'
+        run: |
+          r=$RUNNER_TEMP/regen/raw d=$RUNNER_TEMP/derived
+          diff -r --brief raw/guide-catalog "$r/guide-catalog"
+          diff -r --brief raw/dapir-top-100 "$r/dapir-top-100"
+          diff -r --brief clean/guide-catalog "$d/clean/guide-catalog"
+          diff -r --brief clean/dapir-top-100 "$d/clean/dapir-top-100"
+          for t in catalog_course catalog_listing catalog_designation catalog_requisite \
+            catalog_requisite_edge dapir_rank; do
+            diff -r --brief "tables/$t" "$d/tables/$t"
+          done
+          mkdir .verified && echo "${{ steps.inputs.outputs.key }}" > .verified/key
+      - name: Record the passing inputs
+        if: steps.verified.outputs.cache-hit != 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .verified
+          key: ${{ steps.inputs.outputs.key }}
+
+  # Pull requests the sync workflow opens with the Actions token start no pull_request runs, so it
+  # dispatches this workflow on their branch; the result goes on the commit as a status named like
+  # the job, which is the name the branch rules require (see raw.yml).
+  status:
+    name: Report to the pull request
+    needs: sources
+    if: always() && github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      statuses: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          STATE: ${{ needs.sources.result == 'success' && 'success' || 'failure' }}
+        run: |
+          gh api -X POST "repos/$GITHUB_REPOSITORY/statuses/$GITHUB_SHA" -f state="$STATE" \
+            -f context="clean/ catalog and DAPIR tables match the PDF archive and the extractor" \
+            -f target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            -f description="Regenerated the catalog and DAPIR layers from the PDF archive"

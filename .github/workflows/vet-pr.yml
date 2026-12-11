@@ -176,7 +176,8 @@ jobs:
             exit 1
           fi
           for check in "raw/ matches the PDF archive and the extractor" \
-            "clean/ and tables/ match raw/ and the extractor" "Vet course data changes"; do
+            "clean/ and tables/ match raw/ and the extractor" \
+            "clean/ catalog and DAPIR tables match the PDF archive and the extractor" "Vet course data changes"; do
             if ! jq -e --arg check "$check" 'any(.[]; .type == "required_status_checks" and
                 any(.parameters.required_status_checks[]; .context == $check))' <<<"$rules" >/dev/null; then
               echo "::error::Refusing auto-merge: main's rules don't require the check \"$check\"."
