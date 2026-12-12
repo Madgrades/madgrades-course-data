@@ -34,6 +34,20 @@ Commit all three directories. CI regenerates them and fails if anything differs.
 
 When the extractor is updated, Dependabot opens a pull request that bumps `compose.yaml`. Regenerate on that branch so the pull request shows how the data changes.
 
+## Vet and verified exceptions
+
+[`scripts/vet_pr.py`](scripts/vet_pr.py) checks every term a pull request touches: row counts, percentages, GPAs, joins, leaked report text, title bleed and blank instructor names. Some findings are values the Registrar's PDF really prints, such as the course title `Spec Topics:Philos-Freshmen`, which matches the check for a leaked "Freshmen" footnote. Each one, once checked against its PDF page, is listed in [`scripts/vet_verified.json`](scripts/vet_verified.json) rather than loosening the check.
+
+An exception names exactly one row and the exact value a gate flags in it: the gate (`leaked_text`, `title_bleed` or `blank_instructor`), the term, the report (`PDGR` or `DIR`), the PDF page, the subject code, course number, section (and component and instructor id for a DIR row), the flagged field and its value. A title-bleed exception also names the next course, whose title the row shares. Its `evidence` gives the PDF's path in [madgrades-pdf-archive](https://github.com/Madgrades/madgrades-pdf-archive), the archive commit it was checked at and a quote of what the page prints. Line numbers aren't part of the match, so a change in how `source` counts lines doesn't stale an exception.
+
+- A finding is excused only when every field matches. Another row with the same title, or the same row with a different value or on another page, still fails.
+- Every exception must match exactly one row of the data on every run, whatever the pull request changes, and a `leaked_text` or `blank_instructor` exception in a term vet checks must excuse its finding. One that doesn't is stale and fails vet: fix the data or remove it.
+- The scorecard counts the findings each gate excused.
+
+The file also lists PDGR reports whose layout differs from the usual one, grades by lecture section. 1032's report, made in 2003, lists grades by discussion section with Section Total lines, while the reports either side of it, made in 2013, list lecture sections. Vet compares each term's PDGR row count with the nearest earlier term of the same season and layout, so 1042 compares with 1022, not 1032.
+
+Changing the file is a non-data change, so it never auto-merges.
+
 ## Kaggle
 
 When `tables/` changes on `main`, CI publishes it as a new version of the [Kaggle dataset](https://www.kaggle.com/datasets/Madgrades/uw-madison-courses), along with the getting-started notebook in `kaggle/notebook/`. The extractor's `export` command builds the files, and [`kaggle/metadata.jq`](kaggle/metadata.jq) adds Kaggle's metadata. To preview a release:
