@@ -253,6 +253,12 @@ VERIFIED_GATES: dict[str, str] = {
     "title_bleed": GATE_BLEED,
     "blank_instructor": GATE_BLANK_INSTRUCTOR,
 }
+# The checks each gate's exceptions may name.
+GATE_CHECKS: dict[str, frozenset[str]] = {
+    "leaked_text": frozenset({CHECK_SUSPICIOUS, CHECK_CORRUPTED, CHECK_BLANK}),
+    "title_bleed": frozenset({CHECK_BLEED}),
+    "blank_instructor": frozenset({CHECK_BLANK_INSTRUCTOR}),
+}
 # Title bleed compares a term's titles with those of every term not vetted in the same run, so
 # whether a row is flagged depends on which terms a pull request changes. Its exceptions must
 # still name a row in the data, but may excuse nothing in a run. The other gates read only the
@@ -413,6 +419,9 @@ def parse_verified_exception(where: str, entry: object, problems: list[str]):
     if gate is None:
         problems.append(f"{where}: gate {entry['gate']!r} is not one of {sorted(VERIFIED_GATES)}")
         return None
+    if entry["check"] not in GATE_CHECKS[entry["gate"]]:
+        problems.append(f"{where}: check {entry['check']!r} is not one of {entry['gate']}'s")
+        return None
     if entry["report"] not in ("PDGR", "DIR"):
         problems.append(f"{where}: report {entry['report']!r} is not PDGR or DIR")
         return None
@@ -455,9 +464,10 @@ def parse_report_layout(where: str, entry: object, problems: list[str]) -> Repor
     if entry["report"] != "PDGR":
         problems.append(f"{where}: only PDGR reports have layouts")
         return None
-    if not isinstance(entry["term"], int) or not isinstance(entry["page"], int):
-        problems.append(f"{where}: term and page must be integers")
-        return None
+    for name in ("term", "page"):
+        if not isinstance(entry[name], int) or isinstance(entry[name], bool) or entry[name] < 1:
+            problems.append(f"{where}: {name} {entry[name]!r} is not a positive integer")
+            return None
     if not isinstance(entry["layout"], str) or not entry["layout"].strip():
         problems.append(f"{where}: layout must be non-empty text")
         return None
@@ -478,8 +488,12 @@ def load_verified(path: Path) -> VerifiedData:
         data = json.loads(path.read_text(encoding="utf-8"))
     except ValueError as e:
         return VerifiedData((), {}, (f"{path.name}: {e}",))
-    if not isinstance(data, dict) or set(data) - {"exceptions", "report_layouts"}:
-        return VerifiedData((), {}, (f"{path.name}: expected exceptions and report_layouts",))
+    if (
+        not isinstance(data, dict)
+        or set(data) - {"exceptions", "report_layouts"}
+        or not all(isinstance(data.get(k, []), list) for k in ("exceptions", "report_layouts"))
+    ):
+        return VerifiedData((), {}, (f"{path.name}: expected lists exceptions and report_layouts",))
     exceptions: list[VerifiedException] = []
     seen: set[FindingKey] = set()
     for i, entry in enumerate(data.get("exceptions", [])):
@@ -501,6 +515,19 @@ def load_verified(path: Path) -> VerifiedData:
             continue
         layouts[(layout.term, layout.report)] = layout.layout
     return VerifiedData(tuple(exceptions), layouts, tuple(problems))
+
+
+def value_trips_check(key: FindingKey) -> bool:
+    """Whether the exception's value is one its check flags, so it can only excuse that."""
+    if key.check == CHECK_SUSPICIOUS:
+        return bool(SUSPICIOUS_TEXT_RE.search(key.value))
+    if key.check == CHECK_CORRUPTED:
+        return any(c in key.value for c in ("\ufffd", "¿", "\n", "\r"))
+    if key.check == CHECK_BLANK:
+        return key.field == "course_name" and not key.value.strip()
+    if key.check == CHECK_BLANK_INSTRUCTOR:
+        return key.field == "instructor_name" and not key.value.strip() and bool(key.instructor_id)
+    return key.check == CHECK_BLEED and key.field == "course_name" and bool(key.value.strip())
 
 
 def rows_matching_exception(repo: Path, key: FindingKey, cache: dict[Path, list]) -> int:
@@ -577,6 +604,9 @@ def check_verified(
     """
     problems = list(verified.problems)
     cache: dict[Path, list] = {}
+    for term, report in sorted(verified.layouts):
+        if not (repo / "clean" / "grades" / f"{term}.csv").is_file():
+            problems.append(f"report layout for {term} {report}: no clean/grades/{term}.csv")
     for exc in verified.exceptions:
         k = exc.key
         where = (
@@ -584,7 +614,9 @@ def check_verified(
             f"s={k.section} {k.field}={k.value!r}"
         )
         rows = rows_matching_exception(repo, k, cache)
-        if rows != 1:
+        if not value_trips_check(k):
+            problems.append(f"{where}: its check {k.check!r} doesn't flag this value")
+        elif rows != 1:
             problems.append(f"{where}: stale, matches {rows} rows of the data, not 1")
         elif used.get(k, 0) > 1:
             problems.append(f"{where}: matches {used[k]} findings, not 1")
