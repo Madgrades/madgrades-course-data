@@ -10,6 +10,12 @@ A sections file that only gains columns is checked for what changed: every old
 column must match the base row for row, and the new columns must be valid. When
 that is the term's only change, its unchanged grades and DIR files' findings are
 reported as pre-existing rather than gated.
+
+A finding proven to be a correct reading of its source PDF is excused by a verified exception in
+scripts/vet_verified.json, which names exactly one row and the exact value flagged in it, with the
+PDF page and a quote. An exception that matches no row of the data fails vet, and the scorecard
+counts every finding excused. The same file lists PDGR reports with a different layout, so row
+counts compare like with like. See CONTRIBUTING.md.
 """
 
 from __future__ import annotations
@@ -22,7 +28,7 @@ import re
 import subprocess
 import sys
 from collections import defaultdict
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, replace
 from pathlib import Path
 from typing import Iterable
 
@@ -73,6 +79,9 @@ MAX_NONLAW_GPA_DELTA_RATE: float = 0.01  # 1.0%
 GPA_DELTA_TOLERANCE: float = 0.05
 MIN_JOIN_RATE: float = 0.96  # 96.0%
 MAX_ROW_DROP_FRACTION: float = 0.15  # 15.0%
+# Row counts compare like with like: a PDGR report has this layout (grades by lecture section)
+# unless scripts/vet_verified.json lists another for its term.
+DEFAULT_REPORT_LAYOUT = "lecture sections"
 
 SUSPICIOUS_TEXT_RE = re.compile(
     r"(Course\s*Total|Dept\.?\s*Total|College\s*Total|University\s*Total|Grand\s*Total|"
@@ -171,6 +180,11 @@ class TermStats:
     unique_courses: int
     join_rate: float | None
     nonlaw_gpa_delta_rate: float | None
+    # The terms each report's rows are compared with. The PDGR one skips terms whose report has
+    # a different layout (see find_previous_same_season_term).
+    prev_pdgr_term: int | None = None
+    prev_dir_term: int | None = None
+    pdgr_layout: str = DEFAULT_REPORT_LAYOUT
 
 
 @dataclass(frozen=True)
@@ -215,6 +229,383 @@ class VetReport:
     columns_only_terms: tuple[int, ...] = ()
     # Findings in those terms' unchanged grades and DIR files: reported, not gated.
     preexisting_findings: tuple[GateResult, ...] = ()
+    # Findings each gate would have failed on, excused by a verified exception, by gate name.
+    excused_counts: tuple[tuple[str, int], ...] = ()
+    verified_exceptions: int = 0
+    # PDGR reports whose layout isn't DEFAULT_REPORT_LAYOUT, by term.
+    report_layouts: tuple[tuple[int, str], ...] = ()
+
+
+# Verified exceptions: findings proven to be correct readings of the source PDFs. Each one names
+# exactly one row and the exact value a gate flags in it, with the PDF evidence; see
+# CONTRIBUTING.md. Missing, the file means no exceptions.
+VERIFIED_PATH = "scripts/vet_verified.json"
+
+CHECK_SUSPICIOUS = "suspicious text"
+CHECK_CORRUPTED = "corrupted/newline"
+CHECK_BLANK = "blank value"
+CHECK_BLEED = "title bleed"
+CHECK_BLANK_INSTRUCTOR = "blank instructor name"
+
+# The gates a verified exception may excuse a finding of, by the name the file uses.
+VERIFIED_GATES: dict[str, str] = {
+    "leaked_text": GATE_LEAKED,
+    "title_bleed": GATE_BLEED,
+    "blank_instructor": GATE_BLANK_INSTRUCTOR,
+}
+# Title bleed compares a term's titles with those of every term not vetted in the same run, so
+# whether a row is flagged depends on which terms a pull request changes. Its exceptions must
+# still name a row in the data, but may excuse nothing in a run. The other gates read only the
+# row, so an exception for them that excuses no finding in a vetted term is stale.
+CONTEXT_DEPENDENT_GATES: frozenset[str] = frozenset({GATE_BLEED})
+
+VERIFIED_EXCEPTION_FIELDS: frozenset[str] = frozenset(
+    {
+        "gate",
+        "check",
+        "term",
+        "report",
+        "page",
+        "subject_code",
+        "course_number",
+        "component",
+        "section",
+        "field",
+        "value",
+        "instructor_id",
+        "next_course_number",
+        "evidence",
+    }
+)
+VERIFIED_OPTIONAL_FIELDS: frozenset[str] = frozenset(
+    {"component", "instructor_id", "next_course_number"}
+)
+EVIDENCE_FIELDS: frozenset[str] = frozenset({"pdf", "archive_rev", "quote"})
+REPORT_LAYOUT_FIELDS: frozenset[str] = frozenset(
+    {"term", "report", "layout", "page", "evidence"}
+)
+ARCHIVE_REV_RE = re.compile(r"^[0-9a-f]{7,40}$")
+
+GATE_VERIFIED = "Verified exceptions match the data"
+
+
+@dataclass(frozen=True)
+class FindingKey:
+    """Everything that identifies one flagged value in one row of a clean file."""
+
+    gate: str
+    check: str
+    term: int
+    report: str  # "PDGR" (clean/grades) or "DIR" (clean/dir)
+    page: int | None
+    subject_code: str
+    course_number: str
+    component: str  # DIR only
+    section: str
+    field: str
+    value: str
+    instructor_id: str  # DIR only
+    next_course_number: str  # title bleed only
+
+
+@dataclass(frozen=True)
+class Finding:
+    message: str
+    # Set for the findings a verified exception may excuse.
+    key: FindingKey | None = None
+
+
+@dataclass(frozen=True)
+class VerifiedException:
+    key: FindingKey
+    pdf: str
+    archive_rev: str
+    quote: str
+
+
+@dataclass(frozen=True)
+class ReportLayout:
+    term: int
+    report: str
+    layout: str
+
+
+@dataclass(frozen=True)
+class VerifiedData:
+    exceptions: tuple[VerifiedException, ...]
+    layouts: dict[tuple[int, str], str]
+    # Entries that don't parse: each fails the verified-exceptions gate.
+    problems: tuple[str, ...]
+
+
+def source_page(source: str) -> int | None:
+    m = SOURCE_PDF_PAGE_RE.search(source)
+    return int(m.group(1)) if m else None
+
+
+def grades_key(
+    gate: str,
+    term: int,
+    row: dict[str, str],
+    check: str,
+    field: str,
+    next_course_number: str = "",
+) -> FindingKey:
+    return FindingKey(
+        gate=gate,
+        check=check,
+        term=term,
+        report="PDGR",
+        page=source_page(row.get("source", "")),
+        subject_code=row.get("subject_code", ""),
+        course_number=row.get("course_number", ""),
+        component="",
+        section=row.get("section", ""),
+        field=field,
+        value=row.get(field, ""),
+        instructor_id="",
+        next_course_number=next_course_number,
+    )
+
+
+def dir_key(gate: str, term: int, row: dict[str, str], check: str, field: str) -> FindingKey:
+    return FindingKey(
+        gate=gate,
+        check=check,
+        term=term,
+        report="DIR",
+        page=source_page(row.get("source", "")),
+        subject_code=row.get("subject_code", ""),
+        course_number=row.get("course_number", ""),
+        component=row.get("component", ""),
+        section=row.get("section", ""),
+        field=field,
+        value=row.get(field, ""),
+        instructor_id=row.get("instructor_id", "").strip(),
+        next_course_number="",
+    )
+
+
+def parse_evidence(where: str, entry: dict, problems: list[str]) -> dict[str, str] | None:
+    evidence = entry.get("evidence")
+    if not isinstance(evidence, dict) or set(evidence) != EVIDENCE_FIELDS:
+        problems.append(f"{where}: evidence must have exactly {sorted(EVIDENCE_FIELDS)}")
+        return None
+    if not all(isinstance(evidence[k], str) and evidence[k].strip() for k in EVIDENCE_FIELDS):
+        problems.append(f"{where}: every evidence field must be non-empty text")
+        return None
+    if not ARCHIVE_REV_RE.match(evidence["archive_rev"]):
+        problems.append(f"{where}: archive_rev {evidence['archive_rev']!r} is not a commit")
+        return None
+    return evidence
+
+
+def parse_verified_exception(where: str, entry: object, problems: list[str]):
+    if not isinstance(entry, dict):
+        problems.append(f"{where}: not an object")
+        return None
+    unknown = set(entry) - VERIFIED_EXCEPTION_FIELDS
+    missing = VERIFIED_EXCEPTION_FIELDS - VERIFIED_OPTIONAL_FIELDS - set(entry)
+    if unknown or missing:
+        problems.append(f"{where}: unknown fields {sorted(unknown)}, missing {sorted(missing)}")
+        return None
+    gate = VERIFIED_GATES.get(entry["gate"])
+    if gate is None:
+        problems.append(f"{where}: gate {entry['gate']!r} is not one of {sorted(VERIFIED_GATES)}")
+        return None
+    if entry["report"] not in ("PDGR", "DIR"):
+        problems.append(f"{where}: report {entry['report']!r} is not PDGR or DIR")
+        return None
+    for name in ("term", "page"):
+        if not isinstance(entry[name], int) or isinstance(entry[name], bool) or entry[name] < 1:
+            problems.append(f"{where}: {name} {entry[name]!r} is not a positive integer")
+            return None
+    text_fields = VERIFIED_EXCEPTION_FIELDS - {"gate", "term", "page", "evidence"}
+    if not all(isinstance(entry.get(k, ""), str) for k in text_fields):
+        problems.append(f"{where}: every field but term, page and evidence must be text")
+        return None
+    if (gate == GATE_BLEED) != bool(entry.get("next_course_number")):
+        problems.append(f"{where}: next_course_number is for title_bleed, which needs it")
+        return None
+    evidence = parse_evidence(where, entry, problems)
+    if evidence is None:
+        return None
+    key = FindingKey(
+        gate=gate,
+        check=entry["check"],
+        term=entry["term"],
+        report=entry["report"],
+        page=entry["page"],
+        subject_code=entry["subject_code"],
+        course_number=entry["course_number"],
+        component=entry.get("component", ""),
+        section=entry["section"],
+        field=entry["field"],
+        value=entry["value"],
+        instructor_id=entry.get("instructor_id", ""),
+        next_course_number=entry.get("next_course_number", ""),
+    )
+    return VerifiedException(key, evidence["pdf"], evidence["archive_rev"], evidence["quote"])
+
+
+def parse_report_layout(where: str, entry: object, problems: list[str]) -> ReportLayout | None:
+    if not isinstance(entry, dict) or set(entry) != REPORT_LAYOUT_FIELDS:
+        problems.append(f"{where}: must have exactly {sorted(REPORT_LAYOUT_FIELDS)}")
+        return None
+    if entry["report"] != "PDGR":
+        problems.append(f"{where}: only PDGR reports have layouts")
+        return None
+    if not isinstance(entry["term"], int) or not isinstance(entry["page"], int):
+        problems.append(f"{where}: term and page must be integers")
+        return None
+    if not isinstance(entry["layout"], str) or not entry["layout"].strip():
+        problems.append(f"{where}: layout must be non-empty text")
+        return None
+    if entry["layout"] == DEFAULT_REPORT_LAYOUT:
+        problems.append(f"{where}: {DEFAULT_REPORT_LAYOUT!r} is the default; don't list it")
+        return None
+    if parse_evidence(where, entry, problems) is None:
+        return None
+    return ReportLayout(entry["term"], entry["report"], entry["layout"])
+
+
+def load_verified(path: Path) -> VerifiedData:
+    """Reads the verified exceptions and report layouts. A missing file has neither."""
+    if not path.is_file():
+        return VerifiedData((), {}, ())
+    problems: list[str] = []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except ValueError as e:
+        return VerifiedData((), {}, (f"{path.name}: {e}",))
+    if not isinstance(data, dict) or set(data) - {"exceptions", "report_layouts"}:
+        return VerifiedData((), {}, (f"{path.name}: expected exceptions and report_layouts",))
+    exceptions: list[VerifiedException] = []
+    seen: set[FindingKey] = set()
+    for i, entry in enumerate(data.get("exceptions", [])):
+        exc = parse_verified_exception(f"{path.name} exceptions[{i}]", entry, problems)
+        if exc is None:
+            continue
+        if exc.key in seen:
+            problems.append(f"{path.name} exceptions[{i}]: duplicates an earlier exception")
+            continue
+        seen.add(exc.key)
+        exceptions.append(exc)
+    layouts: dict[tuple[int, str], str] = {}
+    for i, entry in enumerate(data.get("report_layouts", [])):
+        layout = parse_report_layout(f"{path.name} report_layouts[{i}]", entry, problems)
+        if layout is None:
+            continue
+        if (layout.term, layout.report) in layouts:
+            problems.append(f"{path.name} report_layouts[{i}]: term listed twice")
+            continue
+        layouts[(layout.term, layout.report)] = layout.layout
+    return VerifiedData(tuple(exceptions), layouts, tuple(problems))
+
+
+def rows_matching_exception(repo: Path, key: FindingKey, cache: dict[Path, list]) -> int:
+    """How many rows of the clean file have the exception's row and its exact value."""
+    path = repo / "clean" / ("grades" if key.report == "PDGR" else "dir") / f"{key.term}.csv"
+    if path not in cache:
+        if not path.is_file():
+            cache[path] = []
+        else:
+            with path.open(newline="", encoding="utf-8", errors="replace") as f:
+                cache[path] = list(csv.DictReader(f))
+    rows = cache[path]
+    matches = 0
+    for i, row in enumerate(rows):
+        candidate = (
+            grades_key(key.gate, key.term, row, key.check, key.field)
+            if key.report == "PDGR"
+            else dir_key(key.gate, key.term, row, key.check, key.field)
+        )
+        if key.field not in row or candidate != replace(key, next_course_number=""):
+            continue
+        if key.next_course_number:
+            nxt = rows[i + 1] if i + 1 < len(rows) else {}
+            if (
+                nxt.get("subject_code") != key.subject_code
+                or nxt.get("course_number") != key.next_course_number
+                or nxt.get("course_name") != key.value
+            ):
+                continue
+        matches += 1
+    return matches
+
+
+def excuse_verified(
+    findings: dict[str, list[Finding]],
+    exceptions: Iterable[VerifiedException],
+    used: dict[FindingKey, int],
+) -> tuple[dict[str, list[str]], dict[str, int]]:
+    """Drops each finding a verified exception names; returns the rest and counts per gate.
+
+    A finding is excused only when its key equals an exception's exactly, and only when no
+    other finding has the same key, so one exception never excuses two rows.
+    """
+    by_key = {e.key: e for e in exceptions}
+    key_counts: dict[FindingKey, int] = defaultdict(int)
+    for gate_findings in findings.values():
+        for f in gate_findings:
+            if f.key is not None:
+                key_counts[f.key] += 1
+    kept: dict[str, list[str]] = defaultdict(list)
+    excused: dict[str, int] = defaultdict(int)
+    for gate, gate_findings in findings.items():
+        for f in gate_findings:
+            if f.key is not None and f.key in by_key:
+                used[f.key] = key_counts[f.key]
+                if key_counts[f.key] == 1:
+                    excused[gate] += 1
+                    continue
+            kept[gate].append(f.message)
+    return kept, dict(excused)
+
+
+def check_verified(
+    repo: Path,
+    verified: VerifiedData,
+    used: dict[FindingKey, int],
+    vetted_terms: set[int],
+) -> GateResult:
+    """Fails on a malformed entry or a stale exception.
+
+    Every exception must name exactly one row of the data with its exact value, in every run,
+    whatever the pull request changes. In a vetted term, an exception for a gate that reads only
+    the row must also excuse exactly one finding.
+    """
+    problems = list(verified.problems)
+    cache: dict[Path, list] = {}
+    for exc in verified.exceptions:
+        k = exc.key
+        where = (
+            f"exception {k.term} {k.report} page {k.page} {k.subject_code}-{k.course_number} "
+            f"s={k.section} {k.field}={k.value!r}"
+        )
+        rows = rows_matching_exception(repo, k, cache)
+        if rows != 1:
+            problems.append(f"{where}: stale, matches {rows} rows of the data, not 1")
+        elif used.get(k, 0) > 1:
+            problems.append(f"{where}: matches {used[k]} findings, not 1")
+        elif (
+            k.term in vetted_terms
+            and k.gate not in CONTEXT_DEPENDENT_GATES
+            and used.get(k, 0) != 1
+        ):
+            problems.append(f"{where}: stale, excuses no finding")
+    excused = sum(1 for k, n in used.items() if n == 1)
+    summary = (
+        f"{len(verified.exceptions)} exceptions in {VERIFIED_PATH}, {excused} findings excused, "
+        f"{len(verified.layouts)} report layouts; "
+    )
+    summary += f"{len(problems)} problems" if problems else "all current"
+    return GateResult(
+        name=GATE_VERIFIED,
+        passed=not problems,
+        summary=summary,
+        details=tuple(problems[:MAX_PROBLEM_EXAMPLES]),
+    )
 
 
 def term_season(term: int) -> str:
@@ -338,12 +729,24 @@ def load_all_term_row_counts(repo: Path) -> tuple[dict[int, int], dict[int, int]
 
 
 def find_previous_same_season_term(
-    term: int, term_counts: dict[int, int]
+    term: int,
+    term_counts: dict[int, int],
+    layouts: dict[int, str] | None = None,
 ) -> tuple[int | None, int | None]:
+    """The nearest earlier term of the same season with rows, and its row count.
+
+    With `layouts` (a report layout per term, DEFAULT_REPORT_LAYOUT when not listed), it is the
+    nearest such term whose report has the same layout, so row counts compare like with like.
+    When no earlier term has the same layout, it is the nearest earlier term of the season.
+    """
     season = term_season(term)
     candidates = [
         t for t in term_counts if t < term and term_season(t) == season and term_counts[t] > 0
     ]
+    if layouts is not None:
+        layout = layouts.get(term, DEFAULT_REPORT_LAYOUT)
+        same = [t for t in candidates if layouts.get(t, DEFAULT_REPORT_LAYOUT) == layout]
+        candidates = same or candidates
     if not candidates:
         return None, None
     prev = max(candidates)
@@ -748,15 +1151,20 @@ def columns_only_change_terms(
     return {t for t in terms if git_paths_unchanged(repo, base, term_data_paths(t))}
 
 
-def term_gates(findings: dict[str, list[str]]) -> list[GateResult]:
-    """The per-term gates, from each gate's findings."""
+def term_gates(
+    findings: dict[str, list[str]], excused: dict[str, int] | None = None
+) -> list[GateResult]:
+    """The per-term gates, from each gate's findings and how many verified exceptions excused."""
 
     def gate(name: str, ok: str, bad: str) -> GateResult:
         found = findings.get(name, [])
+        summary = ok if not found else bad.format(n=len(found), joined="; ".join(found))
+        if excused and excused.get(name):
+            summary += f" ({excused[name]:,} excused by verified exceptions)"
         return GateResult(
             name=name,
             passed=not found,
-            summary=ok if not found else bad.format(n=len(found), joined="; ".join(found)),
+            summary=summary,
             details=tuple(found[:MAX_PROBLEM_EXAMPLES]),
         )
 
@@ -822,8 +1230,13 @@ def vet_repository(
     all_terms: bool = False,
     dir_pdfs: Path | None = None,
     head_ref: str = "HEAD",
+    verified_path: Path | None = None,
 ) -> VetReport:
     narrow_scope_ok, non_data_files = check_narrow_scope(changed_files)
+    verified = load_verified(verified_path or repo / VERIFIED_PATH)
+    pdgr_layouts = {
+        t: layout for (t, report), layout in verified.layouts.items() if report == "PDGR"
+    }
     all_pdgr_counts, all_dir_counts = load_all_term_row_counts(repo)
 
     if all_terms:
@@ -844,8 +1257,8 @@ def vet_repository(
     # Per-term findings by gate. A term whose only change is new sections columns, with every old
     # column identical, keeps its grades and DIR files as they are on the base, so its findings go
     # to `preexisting`: reported as pre-existing and unchanged, not gated.
-    gating: dict[str, list[str]] = defaultdict(list)
-    preexisting: dict[str, list[str]] = defaultdict(list)
+    gating: dict[str, list[Finding]] = defaultdict(list)
+    preexisting: dict[str, list[Finding]] = defaultdict(list)
     pin_violations: list[str] = []
 
     # Check pdf-archive.rev validity if modified
@@ -878,24 +1291,24 @@ def vet_repository(
 
         # 1. Column mismatches and raw/clean row count equality
         raw_pdgr_rows, mm = count_csv_rows_and_mismatches(raw_pdgr_path)
-        sink[GATE_COLUMNS].extend(mm)
+        sink[GATE_COLUMNS].extend(Finding(m) for m in mm)
         raw_dir_rows, mm = count_csv_rows_and_mismatches(raw_dir_path)
-        sink[GATE_COLUMNS].extend(mm)
+        sink[GATE_COLUMNS].extend(Finding(m) for m in mm)
         clean_pdgr_rows, mm = count_csv_rows_and_mismatches(clean_grades_path)
-        sink[GATE_COLUMNS].extend(mm)
+        sink[GATE_COLUMNS].extend(Finding(m) for m in mm)
         clean_dir_rows, mm = count_csv_rows_and_mismatches(clean_dir_path)
-        sink[GATE_COLUMNS].extend(mm)
+        sink[GATE_COLUMNS].extend(Finding(m) for m in mm)
 
         if raw_pdgr_path.is_file() or clean_grades_path.is_file():
             if raw_pdgr_rows != clean_pdgr_rows:
-                sink[GATE_PARITY].append(
+                sink[GATE_PARITY].append(Finding(
                     f"term {term} PDGR: raw={raw_pdgr_rows} vs clean={clean_pdgr_rows}"
-                )
+                ))
         if raw_dir_path.is_file() or clean_dir_path.is_file():
             if raw_dir_rows != clean_dir_rows:
-                sink[GATE_PARITY].append(
+                sink[GATE_PARITY].append(Finding(
                     f"term {term} DIR: raw={raw_dir_rows} vs clean={clean_dir_rows}"
-                )
+                ))
 
         # 2. Clean grades checks
         term_total_grades = 0
@@ -931,16 +1344,25 @@ def vet_repository(
                     val = row.get(field, "")
                     if "\ufffd" in val or "¿" in val or "\n" in val or "\r" in val:
                         sink[GATE_LEAKED].append(
-                            f"term {term} grades {src} {field}: corrupted/newline {val[:60]!r}"
+                            Finding(
+                                f"term {term} grades {src} {field}: corrupted/newline {val[:60]!r}",
+                                grades_key(GATE_LEAKED, term, row, CHECK_CORRUPTED, field),
+                            )
                         )
                     if SUSPICIOUS_TEXT_RE.search(val):
                         sink[GATE_LEAKED].append(
-                            f"term {term} grades {src} {field}: suspicious text {val[:60]!r}"
+                            Finding(
+                                f"term {term} grades {src} {field}: suspicious text {val[:60]!r}",
+                                grades_key(GATE_LEAKED, term, row, CHECK_SUSPICIOUS, field),
+                            )
                         )
 
                 if not cname.strip():
                     sink[GATE_LEAKED].append(
-                        f"term {term} grades {src} {subj}-{cnum} s={sect}: blank course_name"
+                        Finding(
+                            f"term {term} grades {src} {subj}-{cnum} s={sect}: blank course_name",
+                            grades_key(GATE_LEAKED, term, row, CHECK_BLANK, "course_name"),
+                        )
                     )
 
                 # cascadeUp title-bleed check:
@@ -959,18 +1381,28 @@ def vet_repository(
                         hist = historical_titles.get((subj, cnum), set())
                         if hist and cname not in hist:
                             sink[GATE_BLEED].append(
-                                f"term {term} {subj}-{cnum} got {cname!r} "
-                                f"(matches next course {subj}-{nxt.get('course_number', '')}, "
-                                f"historical={sorted(hist)[:2]})"
+                                Finding(
+                                    f"term {term} {src} {subj}-{cnum} s={sect} got {cname!r} "
+                                    f"(matches next course {subj}-{nxt.get('course_number', '')}, "
+                                    f"historical={sorted(hist)[:2]})",
+                                    grades_key(
+                                        GATE_BLEED,
+                                        term,
+                                        row,
+                                        CHECK_BLEED,
+                                        "course_name",
+                                        next_course_number=nxt.get("course_number", ""),
+                                    ),
+                                )
                             )
 
                 # Numeric & percentage checks
                 try:
                     num_grades = int(row.get("num_grades", "0"))
                 except ValueError:
-                    sink[GATE_LEAKED].append(
+                    sink[GATE_LEAKED].append(Finding(
                         f"term {term} grades {src}: non-integer num_grades={row.get('num_grades')!r}"
-                    )
+                    ))
                     continue
                 term_total_grades += num_grades
 
@@ -983,15 +1415,15 @@ def vet_repository(
                 if redacted:
                     nonzero = {k: v for k, v in pcts.items() if v != 0.0}
                     if nonzero:
-                        sink[GATE_REDACTED].append(
+                        sink[GATE_REDACTED].append(Finding(
                             f"term {term} {src} {subj}-{cnum} s={sect}: redacted with {nonzero}"
-                        )
+                        ))
                 else:
                     pct_sum = sum(pcts.values())
                     if pct_sum > MAX_PCT_SUM:
-                        sink[GATE_PCT_SUM].append(
+                        sink[GATE_PCT_SUM].append(Finding(
                             f"term {term} {src} {subj}-{cnum} s={sect}: pct_sum={pct_sum:.2f}%"
-                        )
+                        ))
 
                     # Recompute non-LAW GPA
                     ave_gpa_str = row.get("ave_gpa", "")
@@ -1012,10 +1444,10 @@ def vet_repository(
                     term not in KNOWN_HISTORICAL_GPA_BUG_TERMS
                     and nonlaw_gpa_rate > MAX_NONLAW_GPA_DELTA_RATE
                 ):
-                    sink[GATE_GPA].append(
+                    sink[GATE_GPA].append(Finding(
                         f"term {term}: {nonlaw_gpa_deltas}/{nonlaw_gpa_checked} "
                         f"({nonlaw_gpa_rate * 100:.2f}% > {MAX_NONLAW_GPA_DELTA_RATE * 100:.1f}%)"
-                    )
+                    ))
 
         total_grades_in_changed_terms += term_total_grades
 
@@ -1028,7 +1460,16 @@ def vet_repository(
                     iname = row.get("instructor_name", "").strip()
                     if iid and not iname:
                         sink[GATE_BLANK_INSTRUCTOR].append(
-                            f"term {term} dir {src}: instructor_id={iid} has blank name"
+                            Finding(
+                                f"term {term} dir {src}: instructor_id={iid} has blank name",
+                                dir_key(
+                                    GATE_BLANK_INSTRUCTOR,
+                                    term,
+                                    row,
+                                    CHECK_BLANK_INSTRUCTOR,
+                                    "instructor_name",
+                                ),
+                            )
                         )
                     for field in (
                         "subject_name",
@@ -1039,11 +1480,18 @@ def vet_repository(
                         val = row.get(field, "")
                         if "\ufffd" in val or "¿" in val or "\n" in val or "\r" in val:
                             sink[GATE_LEAKED].append(
-                                f"term {term} dir {src} {field}: corrupted/newline {val[:60]!r}"
+                                Finding(
+                                    f"term {term} dir {src} {field}: corrupted/newline "
+                                    f"{val[:60]!r}",
+                                    dir_key(GATE_LEAKED, term, row, CHECK_CORRUPTED, field),
+                                )
                             )
                         if SUSPICIOUS_TEXT_RE.search(val):
                             sink[GATE_LEAKED].append(
-                                f"term {term} dir {src} {field}: suspicious text {val[:60]!r}"
+                                Finding(
+                                    f"term {term} dir {src} {field}: suspicious text {val[:60]!r}",
+                                    dir_key(GATE_LEAKED, term, row, CHECK_SUSPICIOUS, field),
+                                )
                             )
 
         # 4. Grades-to-sections join rate
@@ -1065,12 +1513,14 @@ def vet_repository(
             if g_tot > 0:
                 join_rate = g_hit / g_tot
                 if join_rate < MIN_JOIN_RATE:
-                    sink[GATE_JOIN].append(
+                    sink[GATE_JOIN].append(Finding(
                         f"term {term}: {g_hit}/{g_tot} ({join_rate * 100:.2f}% < {MIN_JOIN_RATE * 100:.1f}%)"
-                    )
+                    ))
 
         # 5. Row drop vs previous same-season term
-        prev_pdgr_term, prev_pdgr_rows = find_previous_same_season_term(term, all_pdgr_counts)
+        prev_pdgr_term, prev_pdgr_rows = find_previous_same_season_term(
+            term, all_pdgr_counts, pdgr_layouts
+        )
         prev_dir_term, prev_dir_rows = find_previous_same_season_term(term, all_dir_counts)
         # A row drop is only pre-existing when the term it compares with is unchanged too.
         changed_terms = set(target_terms) - columns_only_terms
@@ -1084,20 +1534,20 @@ def vet_repository(
             frac = (clean_pdgr_rows - prev_pdgr_rows) / prev_pdgr_rows
             pdgr_delta_pct = frac * 100.0
             if frac < -MAX_ROW_DROP_FRACTION:
-                drop_sink[GATE_ROW_DROP].append(
+                drop_sink[GATE_ROW_DROP].append(Finding(
                     f"term {term} PDGR: {clean_pdgr_rows:,} vs {prev_pdgr_rows:,} "
                     f"in {prev_pdgr_term} ({pdgr_delta_pct:+.1f}%)"
-                )
+                ))
 
         dir_delta_pct: float | None = None
         if clean_dir_rows > 0 and prev_dir_rows and prev_dir_rows > 0:
             frac = (clean_dir_rows - prev_dir_rows) / prev_dir_rows
             dir_delta_pct = frac * 100.0
             if frac < -MAX_ROW_DROP_FRACTION:
-                drop_sink[GATE_ROW_DROP].append(
+                drop_sink[GATE_ROW_DROP].append(Finding(
                     f"term {term} DIR: {clean_dir_rows:,} vs {prev_dir_rows:,} "
                     f"in {prev_dir_term} ({dir_delta_pct:+.1f}%)"
-                )
+                ))
 
         term_stats_list.append(
             TermStats(
@@ -1108,6 +1558,9 @@ def vet_repository(
                 prev_same_season_term=prev_term,
                 prev_pdgr_rows=prev_pdgr_rows,
                 prev_dir_rows=prev_dir_rows,
+                prev_pdgr_term=prev_pdgr_term,
+                prev_dir_term=prev_dir_term,
+                pdgr_layout=pdgr_layouts.get(term, DEFAULT_REPORT_LAYOUT),
                 pdgr_delta_pct=round(pdgr_delta_pct, 2) if pdgr_delta_pct is not None else None,
                 dir_delta_pct=round(dir_delta_pct, 2) if dir_delta_pct is not None else None,
                 total_grades=term_total_grades,
@@ -1134,11 +1587,20 @@ def vet_repository(
         else:
             new_blanks = sorted(head_blanks)
         for iid in new_blanks:
-            gating[GATE_BLANK_INSTRUCTOR].append(
+            gating[GATE_BLANK_INSTRUCTOR].append(Finding(
                 f"tables/instructors.csv: blank instructor name for id={iid}"
-            )
+            ))
 
-    gates = term_gates(gating)
+    used: dict[FindingKey, int] = {}
+    gating_kept, excused = excuse_verified(gating, verified.exceptions, used)
+    preexisting_kept, preexisting_excused = excuse_verified(
+        preexisting, verified.exceptions, used
+    )
+    for gate, n in preexisting_excused.items():
+        excused[gate] = excused.get(gate, 0) + n
+
+    gates = term_gates(gating_kept, excused)
+    gates.append(check_verified(repo, verified, used, set(target_terms)))
     gates.extend(sections_column_gates(sections_changes))
 
     if pin_violations:
@@ -1170,7 +1632,10 @@ def vet_repository(
         gates=tuple(gates),
         sections_column_changes=tuple(sections_changes),
         columns_only_terms=tuple(sorted(columns_only_terms & set(target_terms))),
-        preexisting_findings=tuple(g for g in term_gates(preexisting) if not g.passed),
+        preexisting_findings=tuple(g for g in term_gates(preexisting_kept) if not g.passed),
+        excused_counts=tuple((g.name, excused[g.name]) for g in gates if excused.get(g.name)),
+        verified_exceptions=len(verified.exceptions),
+        report_layouts=tuple(sorted(pdgr_layouts.items())),
     )
 
 
@@ -1229,9 +1694,9 @@ def render_markdown(report: VetReport) -> str:
             )
             lines.append(
                 f"| `{ts.term}` | {ts.season} | {ts.pdgr_rows:,} | "
-                f"{format_delta(ts.pdgr_delta_pct, ts.prev_same_season_term)} | "
+                f"{format_delta(ts.pdgr_delta_pct, ts.prev_pdgr_term)} | "
                 f"{ts.dir_rows:,} | "
-                f"{format_delta(ts.dir_delta_pct, ts.prev_same_season_term)} | "
+                f"{format_delta(ts.dir_delta_pct, ts.prev_dir_term)} | "
                 f"{ts.total_grades:,} | {join_str} | {gpa_str} |"
             )
         lines.append("")
@@ -1247,6 +1712,31 @@ def render_markdown(report: VetReport) -> str:
     for g in report.gates:
         status = "PASS" if g.passed else "FAIL"
         lines.append(f"| {g.name} | {status} | {g.summary} |")
+
+    excused_total = sum(n for _, n in report.excused_counts)
+    lines.extend(
+        [
+            "",
+            f"**Excused by verified exceptions:** {excused_total:,} findings"
+            + (
+                " (" + ", ".join(f"{name}: {n:,}" for name, n in report.excused_counts) + ")"
+                if report.excused_counts
+                else ""
+            )
+            + f" by the {report.verified_exceptions:,} exceptions in `{VERIFIED_PATH}`, each a "
+            "value the source PDF really prints.",
+        ]
+    )
+    if report.report_layouts:
+        listed = ", ".join(f"`{t}` ({layout})" for t, layout in report.report_layouts)
+        lines.extend(
+            [
+                "",
+                f"**Report layouts:** PDGR row counts compare like with like. Reports with a "
+                f"layout other than {DEFAULT_REPORT_LAYOUT}, {listed}, compare with the nearest "
+                "earlier same-season report of their layout, and other terms skip them.",
+            ]
+        )
 
     if report.sections_column_changes:
         lines.extend(

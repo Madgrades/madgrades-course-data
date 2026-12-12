@@ -860,5 +860,308 @@ class TestSectionsColumnAdditions(unittest.TestCase):
             self.assertEqual(data["preexisting_findings"][0]["name"], vet_pr.GATE_LEAKED)
 
 
+PHILOS = "Spec Topics:Philos-Freshmen"
+EVIDENCE = {
+    "pdf": "grades/1214-grades.pdf",
+    "archive_rev": "3390783",
+    "quote": f"{PHILOS} 104 001 19 3.500",
+}
+
+
+def leaked_exception(**overrides: object) -> dict[str, object]:
+    exc: dict[str, object] = {
+        "gate": "leaked_text",
+        "check": vet_pr.CHECK_SUSPICIOUS,
+        "term": 1214,
+        "report": "PDGR",
+        "page": 272,
+        "subject_code": "240",
+        "course_number": "104",
+        "section": "001",
+        "field": "course_name",
+        "value": PHILOS,
+        "evidence": dict(EVIDENCE),
+    }
+    exc.update(overrides)
+    return exc
+
+
+def write_verified(
+    root: Path,
+    exceptions: list[dict[str, object]],
+    layouts: list[dict[str, object]] | None = None,
+) -> None:
+    path = root / vet_pr.VERIFIED_PATH
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(
+        json.dumps({"exceptions": exceptions, "report_layouts": layouts or []}), encoding="utf-8"
+    )
+
+
+def grade_on_page(page: int, **kwargs: object) -> dict[str, str]:
+    row = make_grade_row(**kwargs)  # type: ignore[arg-type]
+    row["source"] = f"1214-PDGR.csv:{page * 10} (page {page})"
+    return row
+
+
+def write_term_grades(root: Path, rows: list[dict[str, str]], term: int = 1214) -> None:
+    write_csv(root / "raw" / f"{term}-PDGR.csv", GRADES_HEADER, rows)
+    write_csv(root / "clean" / "grades" / f"{term}.csv", GRADES_HEADER, rows)
+
+
+def philos_rows(*, cname: str = PHILOS, page: int = 272) -> list[dict[str, str]]:
+    return [
+        grade_on_page(10, cnum="101", cname="Intro Engineering"),
+        grade_on_page(page, cnum="104", cname=cname, sect="001"),
+        grade_on_page(20, cnum="202", cname="Statics"),
+    ]
+
+
+def gates_by_name(report: vet_pr.VetReport) -> dict[str, vet_pr.GateResult]:
+    return {g.name: g for g in report.gates}
+
+
+class TestVerifiedExceptions(unittest.TestCase):
+    def test_excepted_row_passes_and_is_counted(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            changed = populate_valid_repo(root)
+            write_term_grades(root, philos_rows())
+            write_verified(root, [leaked_exception()])
+            report = vet_pr.vet_repository(root, changed)
+            gates = gates_by_name(report)
+            self.assertTrue(report.all_gates_passed, gates)
+            self.assertIn("1 excused by verified exceptions", gates[vet_pr.GATE_LEAKED].summary)
+            self.assertEqual(report.excused_counts, ((vet_pr.GATE_LEAKED, 1),))
+            self.assertIn(
+                "**Excused by verified exceptions:** 1 findings", vet_pr.render_markdown(report)
+            )
+
+    def test_without_the_exception_the_row_fails(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            changed = populate_valid_repo(root)
+            write_term_grades(root, philos_rows())
+            report = vet_pr.vet_repository(root, changed)
+            self.assertFalse(gates_by_name(report)[vet_pr.GATE_LEAKED].passed)
+
+    def test_changed_value_fails_and_the_exception_is_stale(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            changed = populate_valid_repo(root)
+            write_term_grades(root, philos_rows(cname=f"{PHILOS} Seminar"))
+            write_verified(root, [leaked_exception()])
+            report = vet_pr.vet_repository(root, changed)
+            gates = gates_by_name(report)
+            self.assertFalse(gates[vet_pr.GATE_LEAKED].passed)
+            self.assertFalse(gates[vet_pr.GATE_VERIFIED].passed)
+            self.assertIn("stale", " ".join(gates[vet_pr.GATE_VERIFIED].details))
+            self.assertEqual(report.excused_counts, ())
+
+    def test_row_on_another_page_fails(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            changed = populate_valid_repo(root)
+            write_term_grades(root, philos_rows(page=273))
+            write_verified(root, [leaked_exception()])
+            report = vet_pr.vet_repository(root, changed)
+            gates = gates_by_name(report)
+            self.assertFalse(gates[vet_pr.GATE_LEAKED].passed)
+            self.assertFalse(gates[vet_pr.GATE_VERIFIED].passed)
+
+    def test_stale_exception_fails(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            changed = populate_valid_repo(root)
+            write_term_grades(root, philos_rows())
+            write_verified(root, [leaked_exception(), leaked_exception(section="009")])
+            report = vet_pr.vet_repository(root, changed)
+            gates = gates_by_name(report)
+            self.assertTrue(gates[vet_pr.GATE_LEAKED].passed)
+            self.assertFalse(gates[vet_pr.GATE_VERIFIED].passed)
+            self.assertIn("s=009", gates[vet_pr.GATE_VERIFIED].details[0])
+
+    def test_stale_exception_fails_even_when_its_term_is_not_vetted(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            populate_valid_repo(root)
+            write_term_grades(root, philos_rows())
+            write_verified(root, [leaked_exception(term=1204)])
+            report = vet_pr.vet_repository(root, [vet_pr.VERIFIED_PATH])
+            self.assertFalse(gates_by_name(report)[vet_pr.GATE_VERIFIED].passed)
+
+    def test_new_unlisted_instance_fails(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            changed = populate_valid_repo(root)
+            rows = philos_rows()
+            rows.insert(2, grade_on_page(272, cnum="104", cname=PHILOS, sect="002"))
+            write_term_grades(root, rows)
+            write_verified(root, [leaked_exception()])
+            report = vet_pr.vet_repository(root, changed)
+            gate = gates_by_name(report)[vet_pr.GATE_LEAKED]
+            self.assertFalse(gate.passed)
+            self.assertEqual(gate.summary, "1 rows (1 excused by verified exceptions)")
+            self.assertIn("1214-PDGR.csv:2720 (page 272)", gate.details[0])
+            self.assertTrue(gates_by_name(report)[vet_pr.GATE_VERIFIED].passed)
+
+    def test_identical_rows_are_not_excused_by_one_exception(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            changed = populate_valid_repo(root)
+            rows = philos_rows()
+            rows.insert(2, dict(rows[1]))
+            write_term_grades(root, rows)
+            write_verified(root, [leaked_exception()])
+            report = vet_pr.vet_repository(root, changed)
+            gates = gates_by_name(report)
+            self.assertFalse(gates[vet_pr.GATE_LEAKED].passed)
+            self.assertFalse(gates[vet_pr.GATE_VERIFIED].passed)
+
+    def test_exception_without_evidence_fails(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            changed = populate_valid_repo(root)
+            write_term_grades(root, philos_rows())
+            no_quote = leaked_exception()
+            no_quote["evidence"] = {"pdf": "grades/1214-grades.pdf", "archive_rev": "3390783"}
+            write_verified(root, [no_quote])
+            report = vet_pr.vet_repository(root, changed)
+            gates = gates_by_name(report)
+            self.assertFalse(gates[vet_pr.GATE_LEAKED].passed)
+            self.assertFalse(gates[vet_pr.GATE_VERIFIED].passed)
+
+    def test_excepted_title_bleed_passes_and_a_changed_next_course_fails(self) -> None:
+        for next_cname, passes in (("Statics", True), ("Dynamics", False)):
+            with self.subTest(next_cname=next_cname), tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                changed = populate_valid_repo(root)
+                rows = [
+                    grade_on_page(5, cnum="101", cname="Statics"),
+                    grade_on_page(5, cnum="202", cname=next_cname),
+                    grade_on_page(5, cnum="299", cname="Independent Study"),
+                ]
+                write_term_grades(root, rows)
+                bleed = leaked_exception(
+                    gate="title_bleed",
+                    check=vet_pr.CHECK_BLEED,
+                    page=5,
+                    course_number="101",
+                    value="Statics",
+                    next_course_number="202",
+                )
+                write_verified(root, [bleed])
+                gates = gates_by_name(vet_pr.vet_repository(root, changed))
+                self.assertTrue(gates[vet_pr.GATE_BLEED].passed)
+                self.assertEqual(gates[vet_pr.GATE_VERIFIED].passed, passes)
+
+    def test_excepted_blank_instructor_passes_and_another_fails(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            changed = populate_valid_repo(root)
+            dirs = [
+                make_dir_row(cnum="101", iid="0002634796", iname=""),
+                make_dir_row(cnum="202"),
+                make_dir_row(cnum="299"),
+            ]
+            for row in dirs:
+                row["source"] = "1214-DIR.csv:3218 (page 123)"
+            write_csv(root / "raw" / "1214-DIR.csv", DIR_HEADER, dirs)
+            write_csv(root / "clean" / "dir" / "1214.csv", DIR_HEADER, dirs)
+            blank = leaked_exception(
+                gate="blank_instructor",
+                check=vet_pr.CHECK_BLANK_INSTRUCTOR,
+                report="DIR",
+                page=123,
+                course_number="101",
+                component="LEC",
+                field="instructor_name",
+                value="",
+                instructor_id="0002634796",
+            )
+            write_verified(root, [blank])
+            gates = gates_by_name(vet_pr.vet_repository(root, changed))
+            self.assertTrue(gates[vet_pr.GATE_BLANK_INSTRUCTOR].passed)
+            self.assertTrue(gates[vet_pr.GATE_VERIFIED].passed)
+
+            dirs[1]["instructor_name"] = ""
+            write_csv(root / "clean" / "dir" / "1214.csv", DIR_HEADER, dirs)
+            gates = gates_by_name(vet_pr.vet_repository(root, changed))
+            self.assertFalse(gates[vet_pr.GATE_BLANK_INSTRUCTOR].passed)
+            self.assertIn("1 excused", gates[vet_pr.GATE_BLANK_INSTRUCTOR].summary)
+
+
+DISCUSSION_LAYOUT = {
+    "term": 1032,
+    "report": "PDGR",
+    "layout": "discussion sections",
+    "page": 1,
+    "evidence": {
+        "pdf": "grades/1032-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "306 001 305 1 2.000 ... 306 001 308 2 1.250",
+    },
+}
+
+
+def write_fall_terms(root: Path, rows_by_term: dict[int, int]) -> None:
+    for term, n in rows_by_term.items():
+        rows = [make_grade_row(cnum=str(100 + i), cname=f"Course {i}") for i in range(n)]
+        write_csv(root / "raw" / f"{term}-PDGR.csv", GRADES_HEADER, rows)
+        write_csv(root / "clean" / "grades" / f"{term}.csv", GRADES_HEADER, rows)
+
+
+class TestReportLayouts(unittest.TestCase):
+    """1032's PDGR lists grades by discussion section, so it has more rows than its neighbors."""
+
+    def vet_1042(self, rows_by_term: dict[int, int], layouts: list) -> vet_pr.GateResult:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            write_fall_terms(root, rows_by_term)
+            write_verified(root, [], layouts)
+            report = vet_pr.vet_repository(root, ["raw/1042-PDGR.csv", "clean/grades/1042.csv"])
+            self.assertTrue(gates_by_name(report)[vet_pr.GATE_VERIFIED].passed)
+            return gates_by_name(report)[vet_pr.GATE_ROW_DROP]
+
+    def test_drop_after_a_different_layout_compares_with_the_same_layout(self) -> None:
+        rows = {1022: 90, 1032: 120, 1042: 91}
+        self.assertFalse(self.vet_1042(rows, []).passed)
+        self.assertTrue(self.vet_1042(rows, [DISCUSSION_LAYOUT]).passed)
+
+    def test_real_drop_between_same_layout_terms_still_fails(self) -> None:
+        gate = self.vet_1042({1022: 100, 1032: 120, 1042: 84}, [DISCUSSION_LAYOUT])
+        self.assertFalse(gate.passed)
+        self.assertIn("vs 100 in 1022 (-16.0%)", gate.summary)
+
+    def test_term_with_no_earlier_same_layout_term_compares_with_the_nearest(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            write_fall_terms(root, {1022: 100, 1032: 80})
+            write_verified(root, [], [DISCUSSION_LAYOUT])
+            report = vet_pr.vet_repository(root, ["clean/grades/1032.csv"])
+            self.assertFalse(gates_by_name(report)[vet_pr.GATE_ROW_DROP].passed)
+
+    def test_listing_the_default_layout_fails(self) -> None:
+        default = dict(DISCUSSION_LAYOUT, layout=vet_pr.DEFAULT_REPORT_LAYOUT)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            write_fall_terms(root, {1022: 100, 1032: 100})
+            write_verified(root, [], [default])
+            report = vet_pr.vet_repository(root, ["clean/grades/1032.csv"])
+            self.assertFalse(gates_by_name(report)[vet_pr.GATE_VERIFIED].passed)
+
+
+class TestCheckedInVerifiedFile(unittest.TestCase):
+    def test_every_entry_parses_and_cites_its_evidence(self) -> None:
+        path = Path(__file__).resolve().parent / "vet_verified.json"
+        verified = vet_pr.load_verified(path)
+        self.assertEqual(verified.problems, ())
+        self.assertGreater(len(verified.exceptions), 0)
+        for exc in verified.exceptions:
+            kind = "grades" if exc.key.report == "PDGR" else "dir"
+            self.assertEqual(exc.pdf, f"{kind}/{exc.key.term}-{kind}.pdf")
+            self.assertTrue(exc.quote.strip())
+
+
 if __name__ == "__main__":
     unittest.main()
