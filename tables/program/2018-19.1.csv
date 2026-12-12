@@ -1,371 +1,371 @@
-edition_id,period_id,program,name,kind,degree,qualifier,parent,option,page,found
-guide-catalog:ay:2018-19:1,ay:2018-19,1,"Agricultural and Applied Economics, B.S.",major,BS,,,,42,true
-guide-catalog:ay:2018-19:1,ay:2018-19,2,"Agricultural Business Management, B.S.",major,BS,,,,46,true
-guide-catalog:ay:2018-19:1,ay:2018-19,3,"Business Management for Agricultural and Life Sciences, Certiﬁcate",certificate,Certificate,,,,50,true
-guide-catalog:ay:2018-19:1,ay:2018-19,4,"Development Economics, Certiﬁcate",certificate,Certificate,,,,51,true
-guide-catalog:ay:2018-19:1,ay:2018-19,5,"Individual Major, B.S.",major,BS,,,,53,true
-guide-catalog:ay:2018-19:1,ay:2018-19,6,"Landscape Architecture, B.S.",major,BS,,,,56,true
-guide-catalog:ay:2018-19:1,ay:2018-19,7,"Landscape Architecture, BSLA",major,BSLA,,,,60,true
-guide-catalog:ay:2018-19:1,ay:2018-19,8,"Agronomy, B.S.",major,BS,,,,66,true
-guide-catalog:ay:2018-19:1,ay:2018-19,9,"Animal Sciences, B.S.",major,BS,,,,72,false
-guide-catalog:ay:2018-19:1,ay:2018-19,10,"Poultry Science, B.S.",major,BS,,,,77,true
-guide-catalog:ay:2018-19:1,ay:2018-19,11,"Biology, B.S. (CALS)",major,BS,(CALS),,,82,true
-guide-catalog:ay:2018-19:1,ay:2018-19,12,Biology: Evolutionary Biology,option,BS,(CALS),Biology,Evolutionary Biology,91,true
-guide-catalog:ay:2018-19:1,ay:2018-19,13,Biology: Neurobiology,option,BS,(CALS),Biology,Neurobiology,96,true
-guide-catalog:ay:2018-19:1,ay:2018-19,14,Biology: Plant Biology,option,BS,(CALS),Biology,Plant Biology,101,true
-guide-catalog:ay:2018-19:1,ay:2018-19,15,"Microbiology, B.S. (CALS)",major,BS,(CALS),,,104,true
-guide-catalog:ay:2018-19:1,ay:2018-19,16,"Biochemistry, B.S. (CALS)",major,BS,(CALS),,,109,true
-guide-catalog:ay:2018-19:1,ay:2018-19,17,"Biological Systems Engineering, B.S.",major,BS,,,,118,true
-guide-catalog:ay:2018-19:1,ay:2018-19,18,Biological Systems Engineering: Food and Bioprocess Engineering,option,BS,,Biological Systems Engineering,Food and Bioprocess Engineering,126,true
-guide-catalog:ay:2018-19:1,ay:2018-19,19,Biological Systems Engineering: Machinery Systems Engineering,option,BS,,Biological Systems Engineering,Machinery Systems Engineering,129,true
-guide-catalog:ay:2018-19:1,ay:2018-19,20,Biological Systems Engineering: Natural Resources and Environmental Engineering,option,BS,,Biological Systems Engineering,Natural Resources and Environmental Engineering,131,true
-guide-catalog:ay:2018-19:1,ay:2018-19,21,"Community and Environmental Sociology, B.S.",major,BS,,,,133,true
-guide-catalog:ay:2018-19:1,ay:2018-19,22,"Food Systems, Certiﬁcate",certificate,Certificate,,,,137,true
-guide-catalog:ay:2018-19:1,ay:2018-19,23,"Dairy Science, B.S.",major,BS,,,,139,true
-guide-catalog:ay:2018-19:1,ay:2018-19,24,"Entomology, B.S.",major,BS,,,,144,true
-guide-catalog:ay:2018-19:1,ay:2018-19,25,"Food Science, B.S.",major,BS,,,,149,true
-guide-catalog:ay:2018-19:1,ay:2018-19,26,"Science of Fermented Food and Beverages, Certiﬁcate",certificate,Certificate,,,,153,true
-guide-catalog:ay:2018-19:1,ay:2018-19,27,"Forest Science, B.S.",major,BS,,,,154,true
-guide-catalog:ay:2018-19:1,ay:2018-19,28,"Wildlife Ecology, B.S.",major,BS,,,,162,true
-guide-catalog:ay:2018-19:1,ay:2018-19,29,"Genetics and Genomics, B.S.",major,BS,,,,168,true
-guide-catalog:ay:2018-19:1,ay:2018-19,30,"Horticulture, B.S.",major,BS,,,,174,true
-guide-catalog:ay:2018-19:1,ay:2018-19,31,"Life Sciences Communication, B.S.",major,BS,,,,181,true
-guide-catalog:ay:2018-19:1,ay:2018-19,32,"Global Health, Certiﬁcate",certificate,Certificate,,,,185,true
-guide-catalog:ay:2018-19:1,ay:2018-19,33,"Nutritional Sciences, B.S.",major,BS,,,,190,true
-guide-catalog:ay:2018-19:1,ay:2018-19,34,"Nutritional Sciences, B.S. Dietetics",major,BS,Dietetics,,,195,true
-guide-catalog:ay:2018-19:1,ay:2018-19,35,"Plant Pathology, B.S.",major,BS,,,,200,true
-guide-catalog:ay:2018-19:1,ay:2018-19,36,"Environmental Sciences, B.S. (CALS)",major,BS,(CALS),,,206,true
-guide-catalog:ay:2018-19:1,ay:2018-19,37,"Soil Science, B.S.",major,BS,,,,214,true
-guide-catalog:ay:2018-19:1,ay:2018-19,38,"Biology in Engineering for Engineering Majors, Certiﬁcate",certificate,Certificate,,,,233,true
-guide-catalog:ay:2018-19:1,ay:2018-19,39,"Biomedical Engineering, B.S.",major,BS,,,,235,true
-guide-catalog:ay:2018-19:1,ay:2018-19,40,"Chemical Engineering, B.S.",major,BS,,,,242,true
-guide-catalog:ay:2018-19:1,ay:2018-19,41,"Civil Engineering, B.S.",major,BS,,,,249,true
-guide-catalog:ay:2018-19:1,ay:2018-19,42,Civil Engineering: Construction Engineering and Management,option,BS,,Civil Engineering,Construction Engineering and Management,254,true
-guide-catalog:ay:2018-19:1,ay:2018-19,43,Civil Engineering: Environmental Engineering,option,BS,,Civil Engineering,Environmental Engineering,254,true
-guide-catalog:ay:2018-19:1,ay:2018-19,44,"Geological Engineering, B.S.",major,BS,,,,256,true
-guide-catalog:ay:2018-19:1,ay:2018-19,45,"Computer Engineering, B.S.",major,BS,,,,263,true
-guide-catalog:ay:2018-19:1,ay:2018-19,46,"Electrical Engineering, B.S.",major,BS,,,,267,true
-guide-catalog:ay:2018-19:1,ay:2018-19,47,"Engineering for Energy Sustainability, Certiﬁcate",certificate,Certificate,,,,273,true
-guide-catalog:ay:2018-19:1,ay:2018-19,48,"Engineering Mechanics, B.S.",major,BS,,,,276,true
-guide-catalog:ay:2018-19:1,ay:2018-19,49,Engineering Mechanics: Astronautics,option,BS,,Engineering Mechanics,Astronautics,281,true
-guide-catalog:ay:2018-19:1,ay:2018-19,50,"Engineering Physics, B.S.",major,BS,,,,283,true
-guide-catalog:ay:2018-19:1,ay:2018-19,51,"Nuclear Engineering Materials, Certiﬁcate",certificate,Certificate,,,,288,true
-guide-catalog:ay:2018-19:1,ay:2018-19,52,"Nuclear Engineering, B.S.",major,BS,,,,288,true
-guide-catalog:ay:2018-19:1,ay:2018-19,53,"Technical Communication, Certiﬁcate",certificate,Certificate,,,,296,true
-guide-catalog:ay:2018-19:1,ay:2018-19,54,"Technical Japanese Studies for Undergraduates, Certiﬁcate",certificate,Certificate,,,,299,true
-guide-catalog:ay:2018-19:1,ay:2018-19,55,"International Engineering, Certiﬁcate",certificate,Certificate,,,,299,true
-guide-catalog:ay:2018-19:1,ay:2018-19,56,"Naval Science, BNS",major,BNS,,,,300,true
-guide-catalog:ay:2018-19:1,ay:2018-19,57,"Industrial Engineering, B.S.",major,BS,,,,301,true
-guide-catalog:ay:2018-19:1,ay:2018-19,58,"Materials Science and Engineering, B.S.",major,BS,,,,306,true
-guide-catalog:ay:2018-19:1,ay:2018-19,59,"Engineering Thermal Energy Systems, Certiﬁcate",certificate,Certificate,,,,311,true
-guide-catalog:ay:2018-19:1,ay:2018-19,60,"Manufacturing Engineering, Certiﬁcate",certificate,Certificate,,,,312,true
-guide-catalog:ay:2018-19:1,ay:2018-19,61,"Mechanical Engineering, B.S.",major,BS,,,,314,true
-guide-catalog:ay:2018-19:1,ay:2018-19,62,"African Cultural Studies, B.A.",major,BA,,,,362,true
-guide-catalog:ay:2018-19:1,ay:2018-19,63,"African Cultural Studies, B.S.",major,BS,,,,367,true
-guide-catalog:ay:2018-19:1,ay:2018-19,64,"Afro-American Studies, B.A.",major,BA,,,,372,true
-guide-catalog:ay:2018-19:1,ay:2018-19,65,"Afro-American Studies, B.S.",major,BS,,,,376,true
-guide-catalog:ay:2018-19:1,ay:2018-19,66,"Afro-American Studies, Certiﬁcate",certificate,Certificate,,,,380,true
-guide-catalog:ay:2018-19:1,ay:2018-19,67,"American Indian Studies, Certiﬁcate",certificate,Certificate,,,,382,true
-guide-catalog:ay:2018-19:1,ay:2018-19,68,"Anthropology, B.A.",major,BA,,,,385,true
-guide-catalog:ay:2018-19:1,ay:2018-19,69,"Anthropology, B.S.",major,BS,,,,390,true
-guide-catalog:ay:2018-19:1,ay:2018-19,70,"Archaeology, Certiﬁcate",certificate,Certificate,,,,395,true
-guide-catalog:ay:2018-19:1,ay:2018-19,71,"Art History, B.A.",major,BA,,,,399,true
-guide-catalog:ay:2018-19:1,ay:2018-19,72,"Art History, B.S.",major,BS,,,,408,true
-guide-catalog:ay:2018-19:1,ay:2018-19,73,"Art History, Certiﬁcate",certificate,Certificate,,,,416,true
-guide-catalog:ay:2018-19:1,ay:2018-19,74,"Material Culture Studies, Certiﬁcate",certificate,Certificate,,,,419,true
-guide-catalog:ay:2018-19:1,ay:2018-19,75,"Asian American Studies, Certiﬁcate",certificate,Certificate,,,,422,true
-guide-catalog:ay:2018-19:1,ay:2018-19,76,"Asian Languages and Cultures, B.A.",major,BA,,,,426,true
-guide-catalog:ay:2018-19:1,ay:2018-19,77,Asian Languages and Cultures: East Asian Studies,option,BA,,Asian Languages and Cultures,East Asian Studies,427,true
-guide-catalog:ay:2018-19:1,ay:2018-19,78,Asian Languages and Cultures: South Asian Studies,option,BA,,Asian Languages and Cultures,South Asian Studies,427,true
-guide-catalog:ay:2018-19:1,ay:2018-19,79,Asian Languages and Cultures: Southeast Asian Studies,option,BA,,Asian Languages and Cultures,Southeast Asian Studies,427,true
-guide-catalog:ay:2018-19:1,ay:2018-19,80,"Asian Languages and Cultures, B.S.",major,BS,,,,427,true
-guide-catalog:ay:2018-19:1,ay:2018-19,81,Asian Languages and Cultures: East Asian Studies,option,BS,,Asian Languages and Cultures,East Asian Studies,428,true
-guide-catalog:ay:2018-19:1,ay:2018-19,82,Asian Languages and Cultures: South Asian Studies,option,BS,,Asian Languages and Cultures,South Asian Studies,428,true
-guide-catalog:ay:2018-19:1,ay:2018-19,83,Asian Languages and Cultures: Southeast Asian Studies,option,BS,,Asian Languages and Cultures,Southeast Asian Studies,428,true
-guide-catalog:ay:2018-19:1,ay:2018-19,84,"Chinese Professional Communications, Certiﬁcate",certificate,Certificate,,,,429,true
-guide-catalog:ay:2018-19:1,ay:2018-19,85,"Chinese, B.A.",major,BA,,,,432,true
-guide-catalog:ay:2018-19:1,ay:2018-19,86,"Chinese, B.S.",major,BS,,,,438,true
-guide-catalog:ay:2018-19:1,ay:2018-19,87,"Japanese Professional Communication, Certiﬁcate",certificate,Certificate,,,,444,true
-guide-catalog:ay:2018-19:1,ay:2018-19,88,"Japanese, B.A.",major,BA,,,,448,true
-guide-catalog:ay:2018-19:1,ay:2018-19,89,"Japanese, B.S.",major,BS,,,,454,true
-guide-catalog:ay:2018-19:1,ay:2018-19,90,"Languages and Cultures of Asia, B.A.",major,BA,,,,459,true
-guide-catalog:ay:2018-19:1,ay:2018-19,91,"Languages and Cultures of Asia, B.S.",major,BS,,,,459,true
-guide-catalog:ay:2018-19:1,ay:2018-19,92,"Astronomy–Physics, B.A.",major,BA,,,,460,true
-guide-catalog:ay:2018-19:1,ay:2018-19,93,"Astronomy–Physics, B.S.",major,BS,,,,463,true
-guide-catalog:ay:2018-19:1,ay:2018-19,94,"Atmospheric and Oceanic Sciences, B.A.",major,BA,,,,466,true
-guide-catalog:ay:2018-19:1,ay:2018-19,95,"Atmospheric and Oceanic Sciences, B.S.",major,BS,,,,470,true
-guide-catalog:ay:2018-19:1,ay:2018-19,96,"Environmental Sciences, B.A. (L&S)",major,BA,(L&S),,,473,true
-guide-catalog:ay:2018-19:1,ay:2018-19,97,"Environmental Sciences, B.S. (L&S)",major,BS,(L&S),,,481,true
-guide-catalog:ay:2018-19:1,ay:2018-19,98,"Biology Core Curriculum Honors, Certiﬁcate",certificate,Certificate,,,,488,true
-guide-catalog:ay:2018-19:1,ay:2018-19,99,"Botany, B.A.",major,BA,,,,491,true
-guide-catalog:ay:2018-19:1,ay:2018-19,100,"Botany, B.S.",major,BS,,,,495,true
-guide-catalog:ay:2018-19:1,ay:2018-19,101,"Conservation Biology, B.A.",major,BA,,,,498,true
-guide-catalog:ay:2018-19:1,ay:2018-19,102,"Conservation Biology, B.S.",major,BS,,,,504,true
-guide-catalog:ay:2018-19:1,ay:2018-19,103,"Criminal Justice, Certiﬁcate",certificate,Certificate,,,,511,true
-guide-catalog:ay:2018-19:1,ay:2018-19,104,"Legal Studies, B.A.",major,BA,,,,514,true
-guide-catalog:ay:2018-19:1,ay:2018-19,105,"Legal Studies, B.S.",major,BS,,,,519,true
-guide-catalog:ay:2018-19:1,ay:2018-19,106,"Chemistry, B.A.",major,BA,,,,526,true
-guide-catalog:ay:2018-19:1,ay:2018-19,107,"Chemistry, B.S.",major,BS,,,,532,true
-guide-catalog:ay:2018-19:1,ay:2018-19,108,"Chicana/o and Latina/o Studies, Certiﬁcate",certificate,Certificate,,,,539,true
-guide-catalog:ay:2018-19:1,ay:2018-19,109,"Classical Humanities, B.A.",major,BA,,,,542,true
-guide-catalog:ay:2018-19:1,ay:2018-19,110,"Classical Humanities, B.S.",major,BS,,,,547,true
-guide-catalog:ay:2018-19:1,ay:2018-19,111,"Classical Studies, Certiﬁcate",certificate,Certificate,,,,552,true
-guide-catalog:ay:2018-19:1,ay:2018-19,112,"Classics, B.A.",major,BA,,,,554,true
-guide-catalog:ay:2018-19:1,ay:2018-19,113,"Classics, B.S.",major,BS,,,,558,true
-guide-catalog:ay:2018-19:1,ay:2018-19,114,"Latin, B.A.",major,BA,,,,561,true
-guide-catalog:ay:2018-19:1,ay:2018-19,115,"Latin, B.S.",major,BS,,,,565,true
-guide-catalog:ay:2018-19:1,ay:2018-19,116,"Communication Arts, B.A.",major,BA,,,,569,true
-guide-catalog:ay:2018-19:1,ay:2018-19,117,Communication Arts: Communication Science and Rhetorical Studies,option,BA,,Communication Arts,Communication Science and Rhetorical Studies,573,true
-guide-catalog:ay:2018-19:1,ay:2018-19,118,Communication Arts: Radio-Television-Film,option,BA,,Communication Arts,Radio-Television-Film,575,true
-guide-catalog:ay:2018-19:1,ay:2018-19,119,Communication Arts: Radio-TV-Film/Communication Science and Rhetorical Studies,option,BA,,Communication Arts,Radio-TV-Film/Communication Science and Rhetorical Studies,576,true
-guide-catalog:ay:2018-19:1,ay:2018-19,120,"Communication Arts, B.S.",major,BS,,,,576,true
-guide-catalog:ay:2018-19:1,ay:2018-19,121,Communication Arts: Communication Science and Rhetorical Studies,option,BS,,Communication Arts,Communication Science and Rhetorical Studies,580,true
-guide-catalog:ay:2018-19:1,ay:2018-19,122,Communication Arts: Radio-Television-Film,option,BS,,Communication Arts,Radio-Television-Film,581,true
-guide-catalog:ay:2018-19:1,ay:2018-19,123,Communication Arts: Radio-TV-Film/Communication Science and Rhetorical Studies,option,BS,,Communication Arts,Radio-TV-Film/Communication Science and Rhetorical Studies,583,true
-guide-catalog:ay:2018-19:1,ay:2018-19,124,"Digital Studies, Certiﬁcate",certificate,Certificate,,,,583,true
-guide-catalog:ay:2018-19:1,ay:2018-19,125,"Communication Sciences and Disorders, B.A.",major,BA,,,,587,true
-guide-catalog:ay:2018-19:1,ay:2018-19,126,"Communication Sciences and Disorders, B.S.",major,BS,,,,591,true
-guide-catalog:ay:2018-19:1,ay:2018-19,127,"Comparative Literature and Folklore Studies, B.A.",major,BA,,,,595,true
-guide-catalog:ay:2018-19:1,ay:2018-19,128,"Comparative Literature and Folklore Studies, B.S.",major,BS,,,,600,true
-guide-catalog:ay:2018-19:1,ay:2018-19,129,"Folklore, Certiﬁcate",certificate,Certificate,,,,605,true
-guide-catalog:ay:2018-19:1,ay:2018-19,130,"Computer Sciences, B.A.",major,BA,,,,607,true
-guide-catalog:ay:2018-19:1,ay:2018-19,131,"Computer Sciences, B.S.",major,BS,,,,612,true
-guide-catalog:ay:2018-19:1,ay:2018-19,132,"Computer Sciences, Certiﬁcate",certificate,Certificate,,,,617,true
-guide-catalog:ay:2018-19:1,ay:2018-19,133,"Economics, B.A.",major,BA,,,,619,true
-guide-catalog:ay:2018-19:1,ay:2018-19,134,Economics: Mathematical Emphasis,option,BA,,Economics,Mathematical Emphasis,623,true
-guide-catalog:ay:2018-19:1,ay:2018-19,135,"Economics, B.S.",major,BS,,,,625,true
-guide-catalog:ay:2018-19:1,ay:2018-19,136,Economics: Mathematical Emphasis,option,BS,,Economics,Mathematical Emphasis,629,true
-guide-catalog:ay:2018-19:1,ay:2018-19,137,"English, B.A.",major,BA,,,,631,true
-guide-catalog:ay:2018-19:1,ay:2018-19,138,English: Emphasis on Creative Writing,option,BA,,English,Emphasis on Creative Writing,636,true
-guide-catalog:ay:2018-19:1,ay:2018-19,139,"English, B.S.",major,BS,,,,637,true
-guide-catalog:ay:2018-19:1,ay:2018-19,140,English: Emphasis on Creative Writing,option,BS,,English,Emphasis on Creative Writing,642,true
-guide-catalog:ay:2018-19:1,ay:2018-19,141,"Health and the Humanities, Certiﬁcate",certificate,Certificate,,,,643,true
-guide-catalog:ay:2018-19:1,ay:2018-19,142,"Teaching English to Speakers of Other Languages, Certiﬁcate",certificate,Certificate,,,,645,true
-guide-catalog:ay:2018-19:1,ay:2018-19,143,"French, B.A.",major,BA,,,,653,true
-guide-catalog:ay:2018-19:1,ay:2018-19,144,"French, B.S.",major,BS,,,,659,true
-guide-catalog:ay:2018-19:1,ay:2018-19,145,"French, Certiﬁcate",certificate,Certificate,,,,664,true
-guide-catalog:ay:2018-19:1,ay:2018-19,146,"Italian, B.A.",major,BA,,,,666,true
-guide-catalog:ay:2018-19:1,ay:2018-19,147,"Italian, B.S.",major,BS,,,,670,true
-guide-catalog:ay:2018-19:1,ay:2018-19,148,"Italian, Certiﬁcate",certificate,Certificate,,,,674,true
-guide-catalog:ay:2018-19:1,ay:2018-19,149,"Gender and Women's Studies, B.A.",major,BA,,,,675,true
-guide-catalog:ay:2018-19:1,ay:2018-19,150,"Gender and Women's Studies, B.S.",major,BS,,,,682,true
-guide-catalog:ay:2018-19:1,ay:2018-19,151,"Gender and Women's Studies, Certiﬁcate",certificate,Certificate,,,,689,true
-guide-catalog:ay:2018-19:1,ay:2018-19,152,"LGBTQ+ Studies, Certiﬁcate",certificate,Certificate,,,,692,true
-guide-catalog:ay:2018-19:1,ay:2018-19,153,"Cartography and Geographic Information Systems, B.A.",major,BA,,,,695,true
-guide-catalog:ay:2018-19:1,ay:2018-19,154,"Cartography and Geographic Information Systems, B.S.",major,BS,,,,699,true
-guide-catalog:ay:2018-19:1,ay:2018-19,155,"Geography, B.A.",major,BA,,,,703,true
-guide-catalog:ay:2018-19:1,ay:2018-19,156,Geography: Human Geography,option,BA,,Geography,Human Geography,706,true
-guide-catalog:ay:2018-19:1,ay:2018-19,157,Geography: People-Environment Geography,option,BA,,Geography,People-Environment Geography,707,true
-guide-catalog:ay:2018-19:1,ay:2018-19,158,Geography: Physical Geography: Earth Systems and Environmental Processes,option,BA,,Geography,Physical Geography: Earth Systems and Environmental Processes,708,true
-guide-catalog:ay:2018-19:1,ay:2018-19,159,"Geography, B.S.",major,BS,,,,708,true
-guide-catalog:ay:2018-19:1,ay:2018-19,160,Geography: Human Geography,option,BS,,Geography,Human Geography,712,true
-guide-catalog:ay:2018-19:1,ay:2018-19,161,Geography: People-Environment Geography,option,BS,,Geography,People-Environment Geography,712,true
-guide-catalog:ay:2018-19:1,ay:2018-19,162,Geography: Physical Geography: Earth Systems and Environmental Processes,option,BS,,Geography,Physical Geography: Earth Systems and Environmental Processes,713,true
-guide-catalog:ay:2018-19:1,ay:2018-19,163,"Geology and Geophysics, B.A.",major,BA,,,,715,true
-guide-catalog:ay:2018-19:1,ay:2018-19,164,"Geology and Geophysics, B.S.",major,BS,,,,719,true
-guide-catalog:ay:2018-19:1,ay:2018-19,165,"East Central European Languages, Literatures, and Cultures, Certiﬁcate",certificate,Certificate,,,,725,true
-guide-catalog:ay:2018-19:1,ay:2018-19,166,"German, B.A.",major,BA,,,,726,true
-guide-catalog:ay:2018-19:1,ay:2018-19,167,"German, B.S.",major,BS,,,,730,true
-guide-catalog:ay:2018-19:1,ay:2018-19,168,"German, Certiﬁcate",certificate,Certificate,,,,733,true
-guide-catalog:ay:2018-19:1,ay:2018-19,169,"Polish, B.A.",major,BA,,,,734,true
-guide-catalog:ay:2018-19:1,ay:2018-19,170,"Polish, B.S.",major,BS,,,,737,true
-guide-catalog:ay:2018-19:1,ay:2018-19,171,"Russian, B.A.",major,BA,,,,740,true
-guide-catalog:ay:2018-19:1,ay:2018-19,172,"Russian, B.S.",major,BS,,,,743,true
-guide-catalog:ay:2018-19:1,ay:2018-19,173,"Scandinavian Studies, B.A.",major,BA,,,,747,true
-guide-catalog:ay:2018-19:1,ay:2018-19,174,"Scandinavian Studies, B.S.",major,BS,,,,750,true
-guide-catalog:ay:2018-19:1,ay:2018-19,175,"Scandinavian Studies, Certiﬁcate",certificate,Certificate,,,,753,true
-guide-catalog:ay:2018-19:1,ay:2018-19,176,"History and History of Science, Medicine, and Technology, B.A.",major,BA,,,,756,true
-guide-catalog:ay:2018-19:1,ay:2018-19,177,"History and History of Science, Medicine, and Technology, B.S.",major,BS,,,,761,true
-guide-catalog:ay:2018-19:1,ay:2018-19,178,"History of Science, Medicine, and Technology, B.A.",major,BA,,,,767,true
-guide-catalog:ay:2018-19:1,ay:2018-19,179,"History of Science, Medicine, and Technology, B.S.",major,BS,,,,769,true
-guide-catalog:ay:2018-19:1,ay:2018-19,180,"History, B.A.",major,BA,,,,772,true
-guide-catalog:ay:2018-19:1,ay:2018-19,181,"History, B.S.",major,BS,,,,781,true
-guide-catalog:ay:2018-19:1,ay:2018-19,182,"Medieval Studies, Certiﬁcate",certificate,Certificate,,,,790,true
-guide-catalog:ay:2018-19:1,ay:2018-19,183,"African Studies, Certiﬁcate",certificate,Certificate,,,,793,true
-guide-catalog:ay:2018-19:1,ay:2018-19,184,"Asian Studies, B.A.",major,BA,,,,797,true
-guide-catalog:ay:2018-19:1,ay:2018-19,185,"Asian Studies, B.S.",major,BS,,,,802,true
-guide-catalog:ay:2018-19:1,ay:2018-19,186,"East Asian Studies, Certiﬁcate",certificate,Certificate,,,,807,true
-guide-catalog:ay:2018-19:1,ay:2018-19,187,"European Studies, Certiﬁcate",certificate,Certificate,,,,810,true
-guide-catalog:ay:2018-19:1,ay:2018-19,188,"International Studies, B.A.",major,BA,,,,822,true
-guide-catalog:ay:2018-19:1,ay:2018-19,189,International Studies: Culture in an Age of Globalization,option,BA,,International Studies,Culture in an Age of Globalization,830,false
-guide-catalog:ay:2018-19:1,ay:2018-19,190,International Studies: Global Security,option,BA,,International Studies,Global Security,848,true
-guide-catalog:ay:2018-19:1,ay:2018-19,191,International Studies: Politics and Policy in the Global Economy,option,BA,,International Studies,Politics and Policy in the Global Economy,863,false
-guide-catalog:ay:2018-19:1,ay:2018-19,192,"International Studies, B.S.",major,BS,,,,879,true
-guide-catalog:ay:2018-19:1,ay:2018-19,193,International Studies: Culture in an Age of Globalization,option,BS,,International Studies,Culture in an Age of Globalization,887,false
-guide-catalog:ay:2018-19:1,ay:2018-19,194,International Studies: Global Security,option,BS,,International Studies,Global Security,905,true
-guide-catalog:ay:2018-19:1,ay:2018-19,195,International Studies: Politics and Policy in the Global Economy,option,BS,,International Studies,Politics and Policy in the Global Economy,920,false
-guide-catalog:ay:2018-19:1,ay:2018-19,196,"Latin American, Caribbean, and Iberian Studies, B.A.",major,BA,,,,936,true
-guide-catalog:ay:2018-19:1,ay:2018-19,197,"Latin American, Caribbean, and Iberian Studies, B.S.",major,BS,,,,943,true
-guide-catalog:ay:2018-19:1,ay:2018-19,198,"Middle East Studies, Certiﬁcate",certificate,Certificate,,,,950,true
-guide-catalog:ay:2018-19:1,ay:2018-19,199,"Russian, East European, and Central Asian Studies, Certiﬁcate",certificate,Certificate,,,,954,true
-guide-catalog:ay:2018-19:1,ay:2018-19,200,"South Asian Studies, Certiﬁcate",certificate,Certificate,,,,958,true
-guide-catalog:ay:2018-19:1,ay:2018-19,201,"Southeast Asian Studies, Certiﬁcate",certificate,Certificate,,,,962,true
-guide-catalog:ay:2018-19:1,ay:2018-19,202,"Integrated Liberal Studies, Certiﬁcate",certificate,Certificate,,,,964,true
-guide-catalog:ay:2018-19:1,ay:2018-19,203,"Biology, B.A. (L&S)",major,BA,(L&S),,,967,true
-guide-catalog:ay:2018-19:1,ay:2018-19,204,Biology: Evolutionary Biology,option,BA,(L&S),Biology,Evolutionary Biology,974,true
-guide-catalog:ay:2018-19:1,ay:2018-19,205,Biology: Neurobiology,option,BA,(L&S),Biology,Neurobiology,979,true
-guide-catalog:ay:2018-19:1,ay:2018-19,206,Biology: Plant Biology,option,BA,(L&S),Biology,Plant Biology,983,true
-guide-catalog:ay:2018-19:1,ay:2018-19,207,"Biology, B.S. (L&S)",major,BS,(L&S),,,986,true
-guide-catalog:ay:2018-19:1,ay:2018-19,208,Biology: Evolutionary Biology,option,BS,(L&S),Biology,Evolutionary Biology,993,true
-guide-catalog:ay:2018-19:1,ay:2018-19,209,Biology: Neurobiology,option,BS,(L&S),Biology,Neurobiology,997,true
-guide-catalog:ay:2018-19:1,ay:2018-19,210,Biology: Plant Biology,option,BS,(L&S),Biology,Plant Biology,1002,true
-guide-catalog:ay:2018-19:1,ay:2018-19,211,"Molecular Biology, B.A.",major,BA,,,,1004,true
-guide-catalog:ay:2018-19:1,ay:2018-19,212,"Molecular Biology, B.S.",major,BS,,,,1009,true
-guide-catalog:ay:2018-19:1,ay:2018-19,213,"Neurobiology, B.A.",major,BA,,,,1014,true
-guide-catalog:ay:2018-19:1,ay:2018-19,214,"Neurobiology, B.S.",major,BS,,,,1020,true
-guide-catalog:ay:2018-19:1,ay:2018-19,215,"Zoology, B.A.",major,BA,,,,1026,true
-guide-catalog:ay:2018-19:1,ay:2018-19,216,"Zoology, B.S.",major,BS,,,,1032,true
-guide-catalog:ay:2018-19:1,ay:2018-19,217,"Linguistics, B.A.",major,BA,,,,1037,true
-guide-catalog:ay:2018-19:1,ay:2018-19,218,"Linguistics, B.S.",major,BS,,,,1041,true
-guide-catalog:ay:2018-19:1,ay:2018-19,219,"Biochemistry, B.A. (L&S)",major,BA,(L&S),,,1046,true
-guide-catalog:ay:2018-19:1,ay:2018-19,220,"Biochemistry, B.S. (L&S)",major,BS,(L&S),,,1054,true
-guide-catalog:ay:2018-19:1,ay:2018-19,221,"Individual Major, B.A.",major,BA,,,,1063,true
-guide-catalog:ay:2018-19:1,ay:2018-19,222,"Individual Major, B.S.",major,BS,,,,1066,true
-guide-catalog:ay:2018-19:1,ay:2018-19,223,"Microbiology, B.A. (L&S)",major,BA,(L&S),,,1068,true
-guide-catalog:ay:2018-19:1,ay:2018-19,224,"Microbiology, B.S. (L&S)",major,BS,(L&S),,,1072,true
-guide-catalog:ay:2018-19:1,ay:2018-19,225,"Applied Mathematics, Engineering, and Physics, B.S. AMEP",major,BS,AMEP,,,1077,true
-guide-catalog:ay:2018-19:1,ay:2018-19,226,"Mathematics, B.A.",major,BA,,,,1080,true
-guide-catalog:ay:2018-19:1,ay:2018-19,227,"Mathematics, B.S.",major,BS,,,,1089,true
-guide-catalog:ay:2018-19:1,ay:2018-19,228,"Mathematics, Certiﬁcate",certificate,Certificate,,,,1099,true
-guide-catalog:ay:2018-19:1,ay:2018-19,229,"Music, B.A.",major,BA,,,,1102,true
-guide-catalog:ay:2018-19:1,ay:2018-19,230,Music: History,option,BA,,Music,History,1107,true
-guide-catalog:ay:2018-19:1,ay:2018-19,231,Music: Performance,option,BA,,Music,Performance,1109,true
-guide-catalog:ay:2018-19:1,ay:2018-19,232,Music: Theory,option,BA,,Music,Theory,1110,true
-guide-catalog:ay:2018-19:1,ay:2018-19,233,"Music, B.S.",major,BS,,,,1112,true
-guide-catalog:ay:2018-19:1,ay:2018-19,234,Music: History,option,BS,,Music,History,1117,true
-guide-catalog:ay:2018-19:1,ay:2018-19,235,Music: Performance,option,BS,,Music,Performance,1119,true
-guide-catalog:ay:2018-19:1,ay:2018-19,236,Music: Theory,option,BS,,Music,Theory,1120,true
-guide-catalog:ay:2018-19:1,ay:2018-19,237,"Music: Education, B.M.",option,BM,,Music,Education,1122,true
-guide-catalog:ay:2018-19:1,ay:2018-19,238,"Music: Performance, B.M.",option,BM,,Music,Performance,1133,true
-guide-catalog:ay:2018-19:1,ay:2018-19,239,"Jewish Studies, B.A.",major,BA,,,,1150,true
-guide-catalog:ay:2018-19:1,ay:2018-19,240,Jewish Studies: Jewish Studies and Education,option,BA,,Jewish Studies,Jewish Studies and Education,1155,true
-guide-catalog:ay:2018-19:1,ay:2018-19,241,"Jewish Studies, B.S.",major,BS,,,,1156,true
-guide-catalog:ay:2018-19:1,ay:2018-19,242,Jewish Studies: Jewish Studies and Education,option,BS,,Jewish Studies,Jewish Studies and Education,1160,true
-guide-catalog:ay:2018-19:1,ay:2018-19,243,"Jewish Studies, Certiﬁcate",certificate,Certificate,,,,1161,true
-guide-catalog:ay:2018-19:1,ay:2018-19,244,"Philosophy, B.A.",major,BA,,,,1165,true
-guide-catalog:ay:2018-19:1,ay:2018-19,245,"Philosophy, B.S.",major,BS,,,,1168,true
-guide-catalog:ay:2018-19:1,ay:2018-19,246,"Physics, B.A.",major,BA,,,,1173,true
-guide-catalog:ay:2018-19:1,ay:2018-19,247,"Physics, B.S.",major,BS,,,,1180,true
-guide-catalog:ay:2018-19:1,ay:2018-19,248,"Physics, Certiﬁcate",certificate,Certificate,,,,1186,true
-guide-catalog:ay:2018-19:1,ay:2018-19,249,"Landscape Architecture, BLA",major,BLA,,,,1188,true
-guide-catalog:ay:2018-19:1,ay:2018-19,250,"Political Economy, Philosophy, and Politics, Certiﬁcate",certificate,Certificate,,,,1191,true
-guide-catalog:ay:2018-19:1,ay:2018-19,251,"Political Science, B.A.",major,BA,,,,1192,true
-guide-catalog:ay:2018-19:1,ay:2018-19,252,"Political Science, B.S.",major,BS,,,,1198,true
-guide-catalog:ay:2018-19:1,ay:2018-19,253,"Psychology, B.A.",major,BA,,,,1204,true
-guide-catalog:ay:2018-19:1,ay:2018-19,254,"Psychology, B.S.",major,BS,,,,1208,true
-guide-catalog:ay:2018-19:1,ay:2018-19,255,"Religious Studies, B.A.",major,BA,,,,1212,true
-guide-catalog:ay:2018-19:1,ay:2018-19,256,"Religious Studies, B.S.",major,BS,,,,1217,true
-guide-catalog:ay:2018-19:1,ay:2018-19,257,"Religious Studies, Certiﬁcate",certificate,Certificate,,,,1221,true
-guide-catalog:ay:2018-19:1,ay:2018-19,258,"Journalism, JBA",major,JBA,,,,1223,true
-guide-catalog:ay:2018-19:1,ay:2018-19,259,"Journalism, JBS",major,JBS,,,,1227,true
-guide-catalog:ay:2018-19:1,ay:2018-19,260,"Social Welfare, B.A.",major,BA,,,,1231,true
-guide-catalog:ay:2018-19:1,ay:2018-19,261,"Social Welfare, B.S.",major,BS,,,,1237,true
-guide-catalog:ay:2018-19:1,ay:2018-19,262,"Social Work, BSW",major,BSW,,,,1243,true
-guide-catalog:ay:2018-19:1,ay:2018-19,263,"Integrated Studies in Science, Engineering, and Society, Certiﬁcate",certificate,Certificate,,,,1252,true
-guide-catalog:ay:2018-19:1,ay:2018-19,264,"Sociology, B.A.",major,BA,,,,1255,true
-guide-catalog:ay:2018-19:1,ay:2018-19,265,Sociology: Concentration in Analysis and Research,option,BA,,Sociology,Concentration in Analysis and Research,1260,true
-guide-catalog:ay:2018-19:1,ay:2018-19,266,"Sociology, B.S.",major,BS,,,,1262,true
-guide-catalog:ay:2018-19:1,ay:2018-19,267,Sociology: Concentration in Analysis and Research,option,BS,,Sociology,Concentration in Analysis and Research,1267,true
-guide-catalog:ay:2018-19:1,ay:2018-19,268,"Portuguese, B.A.",major,BA,,,,1269,true
-guide-catalog:ay:2018-19:1,ay:2018-19,269,"Portuguese, B.S.",major,BS,,,,1271,true
-guide-catalog:ay:2018-19:1,ay:2018-19,270,"Spanish Studies for Business Students, Certiﬁcate",certificate,Certificate,,,,1274,true
-guide-catalog:ay:2018-19:1,ay:2018-19,271,"Spanish, B.A.",major,BA,,,,1276,true
-guide-catalog:ay:2018-19:1,ay:2018-19,272,"Spanish, B.S.",major,BS,,,,1279,true
-guide-catalog:ay:2018-19:1,ay:2018-19,273,"Statistics, B.A.",major,BA,,,,1283,true
-guide-catalog:ay:2018-19:1,ay:2018-19,274,"Statistics, B.S.",major,BS,,,,1287,true
-guide-catalog:ay:2018-19:1,ay:2018-19,275,"Environmental Studies, Certiﬁcate",certificate,Certificate,,,,1291,true
-guide-catalog:ay:2018-19:1,ay:2018-19,276,"Sustainability, Certiﬁcate",certificate,Certificate,,,,1296,true
-guide-catalog:ay:2018-19:1,ay:2018-19,277,"Business: Accounting, BBA",major,BBA,,Business,Accounting,1308,true
-guide-catalog:ay:2018-19:1,ay:2018-19,278,"Business, Certiﬁcate",certificate,Certificate,,,,1313,true
-guide-catalog:ay:2018-19:1,ay:2018-19,279,"Supply Chain Management, Certiﬁcate",certificate,Certificate,,,,1316,true
-guide-catalog:ay:2018-19:1,ay:2018-19,280,"Business: Finance, Investment, and Banking, BBA",major,BBA,,Business,"Finance, Investment, and Banking",1321,true
-guide-catalog:ay:2018-19:1,ay:2018-19,281,"Business: International Business, BBA",major,BBA,,Business,International Business,1325,true
-guide-catalog:ay:2018-19:1,ay:2018-19,282,"Business: Management and Human Resources, BBA",major,BBA,,Business,Management and Human Resources,1344,true
-guide-catalog:ay:2018-19:1,ay:2018-19,283,Business: Management and Human Resources: Entrepreneurship,option,BBA,,Business: Management and Human Resources,Entrepreneurship,1350,true
-guide-catalog:ay:2018-19:1,ay:2018-19,284,Business: Management and Human Resources: Entrepreneurship/Human Resources,option,BBA,,Business: Management and Human Resources,Entrepreneurship/Human Resources,1351,true
-guide-catalog:ay:2018-19:1,ay:2018-19,285,Business: Management and Human Resources: Entrepreneurship/Management,option,BBA,,Business: Management and Human Resources,Entrepreneurship/Management,1352,true
-guide-catalog:ay:2018-19:1,ay:2018-19,286,Business: Management and Human Resources: Human Resources,option,BBA,,Business: Management and Human Resources,Human Resources,1352,true
-guide-catalog:ay:2018-19:1,ay:2018-19,287,Business: Management and Human Resources: Management,option,BBA,,Business: Management and Human Resources,Management,1353,false
-guide-catalog:ay:2018-19:1,ay:2018-19,288,Business: Management and Human Resources: Management/Human Resources,option,BBA,,Business: Management and Human Resources,Management/Human Resources,1354,false
-guide-catalog:ay:2018-19:1,ay:2018-19,289,"Entrepreneurship, Certiﬁcate",certificate,Certificate,,,,1355,true
-guide-catalog:ay:2018-19:1,ay:2018-19,290,"Business: Marketing, BBA",major,BBA,,Business,Marketing,1357,true
-guide-catalog:ay:2018-19:1,ay:2018-19,291,"Business: Information Systems, BBA",major,BBA,,Business,Information Systems,1362,true
-guide-catalog:ay:2018-19:1,ay:2018-19,292,"Business: Operations and Technology Management, BBA",major,BBA,,Business,Operations and Technology Management,1365,true
-guide-catalog:ay:2018-19:1,ay:2018-19,293,Business: Operations and Technology Management: Operations Research,option,BBA,,Business: Operations and Technology Management,Operations Research,1369,true
-guide-catalog:ay:2018-19:1,ay:2018-19,294,"Business: Real Estate and Urban Land Economics, BBA",major,BBA,,Business,Real Estate and Urban Land Economics,1369,true
-guide-catalog:ay:2018-19:1,ay:2018-19,295,"Business: Actuarial Science, BBA",major,BBA,,Business,Actuarial Science,1373,true
-guide-catalog:ay:2018-19:1,ay:2018-19,296,"Business: Risk Management and Insurance, BBA",major,BBA,,Business,Risk Management and Insurance,1377,true
-guide-catalog:ay:2018-19:1,ay:2018-19,297,"Art Education, B.S.",major,BS,,,,1407,true
-guide-catalog:ay:2018-19:1,ay:2018-19,298,"Art, B.S.",major,BS,,,,1416,true
-guide-catalog:ay:2018-19:1,ay:2018-19,299,"Art, BFA",major,BFA,,,,1423,true
-guide-catalog:ay:2018-19:1,ay:2018-19,300,"Studio Art, Certiﬁcate",certificate,Certificate,,,,1432,true
-guide-catalog:ay:2018-19:1,ay:2018-19,301,"Biology, Minor",minor,Minor,,,,1436,true
-guide-catalog:ay:2018-19:1,ay:2018-19,302,"Chemistry, Minor",minor,Minor,,,,1438,true
-guide-catalog:ay:2018-19:1,ay:2018-19,303,"Chinese, BSE",major,BSE,,,,1438,true
-guide-catalog:ay:2018-19:1,ay:2018-19,304,"Communication Sciences and Disorders, BSE",major,BSE,,,,1450,true
-guide-catalog:ay:2018-19:1,ay:2018-19,305,"Earth Science, Minor",minor,Minor,,,,1456,true
-guide-catalog:ay:2018-19:1,ay:2018-19,306,"Economics, Minor",minor,Minor,,,,1456,true
-guide-catalog:ay:2018-19:1,ay:2018-19,307,"Elementary Education, BSE",major,BSE,,,,1457,true
-guide-catalog:ay:2018-19:1,ay:2018-19,308,Elementary Education: Early Childhood/English as a Second Language,option,BSE,,Elementary Education,Early Childhood/English as a Second Language,1466,true
-guide-catalog:ay:2018-19:1,ay:2018-19,309,Elementary Education: Middle Childhood through Early Adolescence/Content-focused Minor,option,BSE,,Elementary Education,Middle Childhood through Early Adolescence/Content-focused Minor,1467,true
-guide-catalog:ay:2018-19:1,ay:2018-19,310,Elementary Education: Middle Childhood through Early Adolescence/English as a Second Language,option,BSE,,Elementary Education,Middle Childhood through Early Adolescence/English as a Second Language,1469,true
-guide-catalog:ay:2018-19:1,ay:2018-19,311,Elementary Education: Middle Childhood through Early Adolescence/Special Education Dual Cert,option,BSE,,Elementary Education,Middle Childhood through Early Adolescence/Special Education Dual Cert,1470,true
-guide-catalog:ay:2018-19:1,ay:2018-19,312,"English Language Arts, Minor",minor,Minor,,,,1471,true
-guide-catalog:ay:2018-19:1,ay:2018-19,313,"English, Minor",minor,Minor,,,,1474,true
-guide-catalog:ay:2018-19:1,ay:2018-19,314,"French, BSE",major,BSE,,,,1475,true
-guide-catalog:ay:2018-19:1,ay:2018-19,315,"French, SED Minor",major,SED,Minor,,,1486,true
-guide-catalog:ay:2018-19:1,ay:2018-19,316,"Geography, Minor",minor,Minor,,,,1487,true
-guide-catalog:ay:2018-19:1,ay:2018-19,317,"German, BSE",major,BSE,,,,1489,true
-guide-catalog:ay:2018-19:1,ay:2018-19,318,"German, SED Minor",major,SED,Minor,,,1500,true
-guide-catalog:ay:2018-19:1,ay:2018-19,319,"History, Minor",minor,Minor,,,,1500,true
-guide-catalog:ay:2018-19:1,ay:2018-19,320,"Italian, BSE",major,BSE,,,,1505,true
-guide-catalog:ay:2018-19:1,ay:2018-19,321,"Italian, SED Minor",major,SED,Minor,,,1517,true
-guide-catalog:ay:2018-19:1,ay:2018-19,322,"Japanese, BSE",major,BSE,,,,1517,true
-guide-catalog:ay:2018-19:1,ay:2018-19,323,"Latin, BSE",major,BSE,,,,1528,true
-guide-catalog:ay:2018-19:1,ay:2018-19,324,"Latin, SED Minor",major,SED,Minor,,,1539,true
-guide-catalog:ay:2018-19:1,ay:2018-19,325,"Mathematics and Science Dual, Minor",minor,Minor,,,,1539,true
-guide-catalog:ay:2018-19:1,ay:2018-19,326,"Mathematics Specialized, Minor",minor,Minor,,,,1541,false
-guide-catalog:ay:2018-19:1,ay:2018-19,327,"Mathematics, Minor",minor,Minor,,,,1542,true
-guide-catalog:ay:2018-19:1,ay:2018-19,328,"Physics, Minor",minor,Minor,,,,1542,true
-guide-catalog:ay:2018-19:1,ay:2018-19,329,"Political Science, Minor",minor,Minor,,,,1543,true
-guide-catalog:ay:2018-19:1,ay:2018-19,330,"Portuguese, BSE",major,BSE,,,,1545,true
-guide-catalog:ay:2018-19:1,ay:2018-19,331,"Portuguese, SED Minor",major,SED,Minor,,,1557,true
-guide-catalog:ay:2018-19:1,ay:2018-19,332,"Psychology, Minor",minor,Minor,,,,1557,true
-guide-catalog:ay:2018-19:1,ay:2018-19,333,"Science Specialized, Minor",minor,Minor,,,,1558,true
-guide-catalog:ay:2018-19:1,ay:2018-19,334,"Social Studies, Minor",minor,Minor,,,,1558,true
-guide-catalog:ay:2018-19:1,ay:2018-19,335,"Sociology, Minor",minor,Minor,,,,1567,true
-guide-catalog:ay:2018-19:1,ay:2018-19,336,"Spanish, BSE",major,BSE,,,,1569,true
-guide-catalog:ay:2018-19:1,ay:2018-19,337,"Spanish, SED Minor",major,SED,Minor,,,1580,true
-guide-catalog:ay:2018-19:1,ay:2018-19,338,"Dance, B.S.",major,BS,,,,1581,true
-guide-catalog:ay:2018-19:1,ay:2018-19,339,"Dance, BFA",major,BFA,,,,1587,true
-guide-catalog:ay:2018-19:1,ay:2018-19,340,"Dance, Certiﬁcate",certificate,Certificate,,,,1592,true
-guide-catalog:ay:2018-19:1,ay:2018-19,341,"Introductory Studies in Dance/Movement Therapy, Certiﬁcate",certificate,Certificate,,,,1594,true
-guide-catalog:ay:2018-19:1,ay:2018-19,342,"Pilates, Certiﬁcate",certificate,Certificate,,,,1594,true
-guide-catalog:ay:2018-19:1,ay:2018-19,343,"Individual Major, BSE",major,BSE,,,,1595,true
-guide-catalog:ay:2018-19:1,ay:2018-19,344,"Education Studies, B.S.",major,BS,,,,1599,true
-guide-catalog:ay:2018-19:1,ay:2018-19,345,"Educational Policy Studies, Certiﬁcate",certificate,Certificate,,,,1605,true
-guide-catalog:ay:2018-19:1,ay:2018-19,346,"Education and Educational Services, Certiﬁcate",certificate,Certificate,,,,1606,true
-guide-catalog:ay:2018-19:1,ay:2018-19,347,"Athletic Training, B.S.",major,BS,,,,1608,true
-guide-catalog:ay:2018-19:1,ay:2018-19,348,"Health Education, Minor",minor,Minor,,,,1616,true
-guide-catalog:ay:2018-19:1,ay:2018-19,349,"Kinesiology, B.S.",major,BS,,,,1617,true
-guide-catalog:ay:2018-19:1,ay:2018-19,350,Kinesiology: Exercise & Movement Science,option,BS,,Kinesiology,Exercise & Movement Science,1623,true
-guide-catalog:ay:2018-19:1,ay:2018-19,351,"Physical Education, B.S.",major,BS,,,,1624,true
-guide-catalog:ay:2018-19:1,ay:2018-19,352,"Rehabilitation Psychology, B.S.",major,BS,,,,1634,true
-guide-catalog:ay:2018-19:1,ay:2018-19,353,"Special Education, BSE",major,BSE,,,,1640,true
-guide-catalog:ay:2018-19:1,ay:2018-19,354,Special Education: Middle Childhood through Early Adolescence/Elementary Education Dual Cert,option,BSE,,Special Education,Middle Childhood through Early Adolescence/Elementary Education Dual Cert,1651,true
-guide-catalog:ay:2018-19:1,ay:2018-19,355,"Theatre and Drama, B.S.",major,BS,,,,1653,true
-guide-catalog:ay:2018-19:1,ay:2018-19,356,Theatre and Drama: Undergraduate Specialist in Acting,option,BS,,Theatre and Drama,Undergraduate Specialist in Acting,1658,true
-guide-catalog:ay:2018-19:1,ay:2018-19,357,"Community and Nonproﬁt Leadership, B.S.",major,BS,,,,1665,true
-guide-catalog:ay:2018-19:1,ay:2018-19,358,"Personal Finance, B.S.",major,BS,,,,1668,true
-guide-catalog:ay:2018-19:1,ay:2018-19,359,"Personal Finance: Financial Planning, B.S.",option,BS,,Personal Finance,Financial Planning,1671,true
-guide-catalog:ay:2018-19:1,ay:2018-19,360,"Retailing and Consumer Behavior, B.S.",major,BS,,,,1672,true
-guide-catalog:ay:2018-19:1,ay:2018-19,361,"Interior Architecture, B.S.",major,BS,,,,1676,true
-guide-catalog:ay:2018-19:1,ay:2018-19,362,"Textiles and Fashion Design, B.S.",major,BS,,,,1679,true
-guide-catalog:ay:2018-19:1,ay:2018-19,363,Textiles and Fashion Design: FIT (Fashion Institute of Technology),option,BS,,Textiles and Fashion Design,FIT (Fashion Institute of Technology),1683,true
-guide-catalog:ay:2018-19:1,ay:2018-19,364,"Human Development and Family Studies, B.S.",major,BS,,,,1684,true
-guide-catalog:ay:2018-19:1,ay:2018-19,365,"Individual Major, B.S.",major,BS,,,,1687,true
-guide-catalog:ay:2018-19:1,ay:2018-19,366,"Nursing, BSN",major,BSN,,,,1696,true
-guide-catalog:ay:2018-19:1,ay:2018-19,367,"Nursing, BSN (Accelerated Program)",major,BSN,(Accelerated Program),,,1700,true
-guide-catalog:ay:2018-19:1,ay:2018-19,368,"Nursing, BSN (Collaborative Program)",major,BSN,(Collaborative Program),,,1703,true
-guide-catalog:ay:2018-19:1,ay:2018-19,369,"Pharmaceutical Sciences, B.S.",major,BS,,,,1710,true
-guide-catalog:ay:2018-19:1,ay:2018-19,370,"Pharmacology and Toxicology, B.S.",major,BS,,,,1710,true
+edition_id,period_id,program,name,kind,degree,qualifier,parent,option,school,page,found
+guide-catalog:ay:2018-19:1,ay:2018-19,1,"Agricultural and Applied Economics, B.S.",major,BS,,,,College of Agricultural and Life Sciences,42,true
+guide-catalog:ay:2018-19:1,ay:2018-19,2,"Agricultural Business Management, B.S.",major,BS,,,,College of Agricultural and Life Sciences,46,true
+guide-catalog:ay:2018-19:1,ay:2018-19,3,"Business Management for Agricultural and Life Sciences, Certiﬁcate",certificate,Certificate,,,,College of Agricultural and Life Sciences,50,true
+guide-catalog:ay:2018-19:1,ay:2018-19,4,"Development Economics, Certiﬁcate",certificate,Certificate,,,,College of Agricultural and Life Sciences,51,true
+guide-catalog:ay:2018-19:1,ay:2018-19,5,"Individual Major, B.S.",major,BS,,,,College of Agricultural and Life Sciences,53,true
+guide-catalog:ay:2018-19:1,ay:2018-19,6,"Landscape Architecture, B.S.",major,BS,,,,College of Agricultural and Life Sciences,56,true
+guide-catalog:ay:2018-19:1,ay:2018-19,7,"Landscape Architecture, BSLA",major,BSLA,,,,College of Agricultural and Life Sciences,60,true
+guide-catalog:ay:2018-19:1,ay:2018-19,8,"Agronomy, B.S.",major,BS,,,,College of Agricultural and Life Sciences,66,true
+guide-catalog:ay:2018-19:1,ay:2018-19,9,"Animal Sciences, B.S.",major,BS,,,,College of Agricultural and Life Sciences,72,false
+guide-catalog:ay:2018-19:1,ay:2018-19,10,"Poultry Science, B.S.",major,BS,,,,College of Agricultural and Life Sciences,77,true
+guide-catalog:ay:2018-19:1,ay:2018-19,11,"Biology, B.S. (CALS)",major,BS,(CALS),,,College of Agricultural and Life Sciences,82,true
+guide-catalog:ay:2018-19:1,ay:2018-19,12,Biology: Evolutionary Biology,option,BS,(CALS),Biology,Evolutionary Biology,College of Agricultural and Life Sciences,91,true
+guide-catalog:ay:2018-19:1,ay:2018-19,13,Biology: Neurobiology,option,BS,(CALS),Biology,Neurobiology,College of Agricultural and Life Sciences,96,true
+guide-catalog:ay:2018-19:1,ay:2018-19,14,Biology: Plant Biology,option,BS,(CALS),Biology,Plant Biology,College of Agricultural and Life Sciences,101,true
+guide-catalog:ay:2018-19:1,ay:2018-19,15,"Microbiology, B.S. (CALS)",major,BS,(CALS),,,College of Agricultural and Life Sciences,104,true
+guide-catalog:ay:2018-19:1,ay:2018-19,16,"Biochemistry, B.S. (CALS)",major,BS,(CALS),,,College of Agricultural and Life Sciences,109,true
+guide-catalog:ay:2018-19:1,ay:2018-19,17,"Biological Systems Engineering, B.S.",major,BS,,,,College of Agricultural and Life Sciences,118,true
+guide-catalog:ay:2018-19:1,ay:2018-19,18,Biological Systems Engineering: Food and Bioprocess Engineering,option,BS,,Biological Systems Engineering,Food and Bioprocess Engineering,College of Agricultural and Life Sciences,126,true
+guide-catalog:ay:2018-19:1,ay:2018-19,19,Biological Systems Engineering: Machinery Systems Engineering,option,BS,,Biological Systems Engineering,Machinery Systems Engineering,College of Agricultural and Life Sciences,129,true
+guide-catalog:ay:2018-19:1,ay:2018-19,20,Biological Systems Engineering: Natural Resources and Environmental Engineering,option,BS,,Biological Systems Engineering,Natural Resources and Environmental Engineering,College of Agricultural and Life Sciences,131,true
+guide-catalog:ay:2018-19:1,ay:2018-19,21,"Community and Environmental Sociology, B.S.",major,BS,,,,College of Agricultural and Life Sciences,133,true
+guide-catalog:ay:2018-19:1,ay:2018-19,22,"Food Systems, Certiﬁcate",certificate,Certificate,,,,College of Agricultural and Life Sciences,137,true
+guide-catalog:ay:2018-19:1,ay:2018-19,23,"Dairy Science, B.S.",major,BS,,,,College of Agricultural and Life Sciences,139,true
+guide-catalog:ay:2018-19:1,ay:2018-19,24,"Entomology, B.S.",major,BS,,,,College of Agricultural and Life Sciences,144,true
+guide-catalog:ay:2018-19:1,ay:2018-19,25,"Food Science, B.S.",major,BS,,,,College of Agricultural and Life Sciences,149,true
+guide-catalog:ay:2018-19:1,ay:2018-19,26,"Science of Fermented Food and Beverages, Certiﬁcate",certificate,Certificate,,,,College of Agricultural and Life Sciences,153,true
+guide-catalog:ay:2018-19:1,ay:2018-19,27,"Forest Science, B.S.",major,BS,,,,College of Agricultural and Life Sciences,154,true
+guide-catalog:ay:2018-19:1,ay:2018-19,28,"Wildlife Ecology, B.S.",major,BS,,,,College of Agricultural and Life Sciences,162,true
+guide-catalog:ay:2018-19:1,ay:2018-19,29,"Genetics and Genomics, B.S.",major,BS,,,,College of Agricultural and Life Sciences,168,true
+guide-catalog:ay:2018-19:1,ay:2018-19,30,"Horticulture, B.S.",major,BS,,,,College of Agricultural and Life Sciences,174,true
+guide-catalog:ay:2018-19:1,ay:2018-19,31,"Life Sciences Communication, B.S.",major,BS,,,,College of Agricultural and Life Sciences,181,true
+guide-catalog:ay:2018-19:1,ay:2018-19,32,"Global Health, Certiﬁcate",certificate,Certificate,,,,College of Agricultural and Life Sciences,185,true
+guide-catalog:ay:2018-19:1,ay:2018-19,33,"Nutritional Sciences, B.S.",major,BS,,,,College of Agricultural and Life Sciences,190,true
+guide-catalog:ay:2018-19:1,ay:2018-19,34,"Nutritional Sciences, B.S. Dietetics",major,BS,Dietetics,,,College of Agricultural and Life Sciences,195,true
+guide-catalog:ay:2018-19:1,ay:2018-19,35,"Plant Pathology, B.S.",major,BS,,,,College of Agricultural and Life Sciences,200,true
+guide-catalog:ay:2018-19:1,ay:2018-19,36,"Environmental Sciences, B.S. (CALS)",major,BS,(CALS),,,College of Agricultural and Life Sciences,206,true
+guide-catalog:ay:2018-19:1,ay:2018-19,37,"Soil Science, B.S.",major,BS,,,,College of Agricultural and Life Sciences,214,true
+guide-catalog:ay:2018-19:1,ay:2018-19,38,"Biology in Engineering for Engineering Majors, Certiﬁcate",certificate,Certificate,,,,College of Engineering,233,true
+guide-catalog:ay:2018-19:1,ay:2018-19,39,"Biomedical Engineering, B.S.",major,BS,,,,College of Engineering,235,true
+guide-catalog:ay:2018-19:1,ay:2018-19,40,"Chemical Engineering, B.S.",major,BS,,,,College of Engineering,242,true
+guide-catalog:ay:2018-19:1,ay:2018-19,41,"Civil Engineering, B.S.",major,BS,,,,College of Engineering,249,true
+guide-catalog:ay:2018-19:1,ay:2018-19,42,Civil Engineering: Construction Engineering and Management,option,BS,,Civil Engineering,Construction Engineering and Management,College of Engineering,254,true
+guide-catalog:ay:2018-19:1,ay:2018-19,43,Civil Engineering: Environmental Engineering,option,BS,,Civil Engineering,Environmental Engineering,College of Engineering,254,true
+guide-catalog:ay:2018-19:1,ay:2018-19,44,"Geological Engineering, B.S.",major,BS,,,,College of Engineering,256,true
+guide-catalog:ay:2018-19:1,ay:2018-19,45,"Computer Engineering, B.S.",major,BS,,,,College of Engineering,263,true
+guide-catalog:ay:2018-19:1,ay:2018-19,46,"Electrical Engineering, B.S.",major,BS,,,,College of Engineering,267,true
+guide-catalog:ay:2018-19:1,ay:2018-19,47,"Engineering for Energy Sustainability, Certiﬁcate",certificate,Certificate,,,,College of Engineering,273,true
+guide-catalog:ay:2018-19:1,ay:2018-19,48,"Engineering Mechanics, B.S.",major,BS,,,,College of Engineering,276,true
+guide-catalog:ay:2018-19:1,ay:2018-19,49,Engineering Mechanics: Astronautics,option,BS,,Engineering Mechanics,Astronautics,College of Engineering,281,true
+guide-catalog:ay:2018-19:1,ay:2018-19,50,"Engineering Physics, B.S.",major,BS,,,,College of Engineering,283,true
+guide-catalog:ay:2018-19:1,ay:2018-19,51,"Nuclear Engineering Materials, Certiﬁcate",certificate,Certificate,,,,College of Engineering,288,true
+guide-catalog:ay:2018-19:1,ay:2018-19,52,"Nuclear Engineering, B.S.",major,BS,,,,College of Engineering,288,true
+guide-catalog:ay:2018-19:1,ay:2018-19,53,"Technical Communication, Certiﬁcate",certificate,Certificate,,,,College of Engineering,296,true
+guide-catalog:ay:2018-19:1,ay:2018-19,54,"Technical Japanese Studies for Undergraduates, Certiﬁcate",certificate,Certificate,,,,College of Engineering,299,true
+guide-catalog:ay:2018-19:1,ay:2018-19,55,"International Engineering, Certiﬁcate",certificate,Certificate,,,,College of Engineering,299,true
+guide-catalog:ay:2018-19:1,ay:2018-19,56,"Naval Science, BNS",major,BNS,,,,College of Engineering,300,true
+guide-catalog:ay:2018-19:1,ay:2018-19,57,"Industrial Engineering, B.S.",major,BS,,,,College of Engineering,301,true
+guide-catalog:ay:2018-19:1,ay:2018-19,58,"Materials Science and Engineering, B.S.",major,BS,,,,College of Engineering,306,true
+guide-catalog:ay:2018-19:1,ay:2018-19,59,"Engineering Thermal Energy Systems, Certiﬁcate",certificate,Certificate,,,,College of Engineering,311,true
+guide-catalog:ay:2018-19:1,ay:2018-19,60,"Manufacturing Engineering, Certiﬁcate",certificate,Certificate,,,,College of Engineering,312,true
+guide-catalog:ay:2018-19:1,ay:2018-19,61,"Mechanical Engineering, B.S.",major,BS,,,,College of Engineering,314,true
+guide-catalog:ay:2018-19:1,ay:2018-19,62,"African Cultural Studies, B.A.",major,BA,,,,College of Letters & Science,362,true
+guide-catalog:ay:2018-19:1,ay:2018-19,63,"African Cultural Studies, B.S.",major,BS,,,,College of Letters & Science,367,true
+guide-catalog:ay:2018-19:1,ay:2018-19,64,"Afro-American Studies, B.A.",major,BA,,,,College of Letters & Science,372,true
+guide-catalog:ay:2018-19:1,ay:2018-19,65,"Afro-American Studies, B.S.",major,BS,,,,College of Letters & Science,376,true
+guide-catalog:ay:2018-19:1,ay:2018-19,66,"Afro-American Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,380,true
+guide-catalog:ay:2018-19:1,ay:2018-19,67,"American Indian Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,382,true
+guide-catalog:ay:2018-19:1,ay:2018-19,68,"Anthropology, B.A.",major,BA,,,,College of Letters & Science,385,true
+guide-catalog:ay:2018-19:1,ay:2018-19,69,"Anthropology, B.S.",major,BS,,,,College of Letters & Science,390,true
+guide-catalog:ay:2018-19:1,ay:2018-19,70,"Archaeology, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,395,true
+guide-catalog:ay:2018-19:1,ay:2018-19,71,"Art History, B.A.",major,BA,,,,College of Letters & Science,399,true
+guide-catalog:ay:2018-19:1,ay:2018-19,72,"Art History, B.S.",major,BS,,,,College of Letters & Science,408,true
+guide-catalog:ay:2018-19:1,ay:2018-19,73,"Art History, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,416,true
+guide-catalog:ay:2018-19:1,ay:2018-19,74,"Material Culture Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,419,true
+guide-catalog:ay:2018-19:1,ay:2018-19,75,"Asian American Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,422,true
+guide-catalog:ay:2018-19:1,ay:2018-19,76,"Asian Languages and Cultures, B.A.",major,BA,,,,College of Letters & Science,426,true
+guide-catalog:ay:2018-19:1,ay:2018-19,77,Asian Languages and Cultures: East Asian Studies,option,BA,,Asian Languages and Cultures,East Asian Studies,College of Letters & Science,427,true
+guide-catalog:ay:2018-19:1,ay:2018-19,78,Asian Languages and Cultures: South Asian Studies,option,BA,,Asian Languages and Cultures,South Asian Studies,College of Letters & Science,427,true
+guide-catalog:ay:2018-19:1,ay:2018-19,79,Asian Languages and Cultures: Southeast Asian Studies,option,BA,,Asian Languages and Cultures,Southeast Asian Studies,College of Letters & Science,427,true
+guide-catalog:ay:2018-19:1,ay:2018-19,80,"Asian Languages and Cultures, B.S.",major,BS,,,,College of Letters & Science,427,true
+guide-catalog:ay:2018-19:1,ay:2018-19,81,Asian Languages and Cultures: East Asian Studies,option,BS,,Asian Languages and Cultures,East Asian Studies,College of Letters & Science,428,true
+guide-catalog:ay:2018-19:1,ay:2018-19,82,Asian Languages and Cultures: South Asian Studies,option,BS,,Asian Languages and Cultures,South Asian Studies,College of Letters & Science,428,true
+guide-catalog:ay:2018-19:1,ay:2018-19,83,Asian Languages and Cultures: Southeast Asian Studies,option,BS,,Asian Languages and Cultures,Southeast Asian Studies,College of Letters & Science,428,true
+guide-catalog:ay:2018-19:1,ay:2018-19,84,"Chinese Professional Communications, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,429,true
+guide-catalog:ay:2018-19:1,ay:2018-19,85,"Chinese, B.A.",major,BA,,,,College of Letters & Science,432,true
+guide-catalog:ay:2018-19:1,ay:2018-19,86,"Chinese, B.S.",major,BS,,,,College of Letters & Science,438,true
+guide-catalog:ay:2018-19:1,ay:2018-19,87,"Japanese Professional Communication, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,444,true
+guide-catalog:ay:2018-19:1,ay:2018-19,88,"Japanese, B.A.",major,BA,,,,College of Letters & Science,448,true
+guide-catalog:ay:2018-19:1,ay:2018-19,89,"Japanese, B.S.",major,BS,,,,College of Letters & Science,454,true
+guide-catalog:ay:2018-19:1,ay:2018-19,90,"Languages and Cultures of Asia, B.A.",major,BA,,,,College of Letters & Science,459,true
+guide-catalog:ay:2018-19:1,ay:2018-19,91,"Languages and Cultures of Asia, B.S.",major,BS,,,,College of Letters & Science,459,true
+guide-catalog:ay:2018-19:1,ay:2018-19,92,"Astronomy–Physics, B.A.",major,BA,,,,College of Letters & Science,460,true
+guide-catalog:ay:2018-19:1,ay:2018-19,93,"Astronomy–Physics, B.S.",major,BS,,,,College of Letters & Science,463,true
+guide-catalog:ay:2018-19:1,ay:2018-19,94,"Atmospheric and Oceanic Sciences, B.A.",major,BA,,,,College of Letters & Science,466,true
+guide-catalog:ay:2018-19:1,ay:2018-19,95,"Atmospheric and Oceanic Sciences, B.S.",major,BS,,,,College of Letters & Science,470,true
+guide-catalog:ay:2018-19:1,ay:2018-19,96,"Environmental Sciences, B.A. (L&S)",major,BA,(L&S),,,College of Letters & Science,473,true
+guide-catalog:ay:2018-19:1,ay:2018-19,97,"Environmental Sciences, B.S. (L&S)",major,BS,(L&S),,,College of Letters & Science,481,true
+guide-catalog:ay:2018-19:1,ay:2018-19,98,"Biology Core Curriculum Honors, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,488,true
+guide-catalog:ay:2018-19:1,ay:2018-19,99,"Botany, B.A.",major,BA,,,,College of Letters & Science,491,true
+guide-catalog:ay:2018-19:1,ay:2018-19,100,"Botany, B.S.",major,BS,,,,College of Letters & Science,495,true
+guide-catalog:ay:2018-19:1,ay:2018-19,101,"Conservation Biology, B.A.",major,BA,,,,College of Letters & Science,498,true
+guide-catalog:ay:2018-19:1,ay:2018-19,102,"Conservation Biology, B.S.",major,BS,,,,College of Letters & Science,504,true
+guide-catalog:ay:2018-19:1,ay:2018-19,103,"Criminal Justice, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,511,true
+guide-catalog:ay:2018-19:1,ay:2018-19,104,"Legal Studies, B.A.",major,BA,,,,College of Letters & Science,514,true
+guide-catalog:ay:2018-19:1,ay:2018-19,105,"Legal Studies, B.S.",major,BS,,,,College of Letters & Science,519,true
+guide-catalog:ay:2018-19:1,ay:2018-19,106,"Chemistry, B.A.",major,BA,,,,College of Letters & Science,526,true
+guide-catalog:ay:2018-19:1,ay:2018-19,107,"Chemistry, B.S.",major,BS,,,,College of Letters & Science,532,true
+guide-catalog:ay:2018-19:1,ay:2018-19,108,"Chicana/o and Latina/o Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,539,true
+guide-catalog:ay:2018-19:1,ay:2018-19,109,"Classical Humanities, B.A.",major,BA,,,,College of Letters & Science,542,true
+guide-catalog:ay:2018-19:1,ay:2018-19,110,"Classical Humanities, B.S.",major,BS,,,,College of Letters & Science,547,true
+guide-catalog:ay:2018-19:1,ay:2018-19,111,"Classical Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,552,true
+guide-catalog:ay:2018-19:1,ay:2018-19,112,"Classics, B.A.",major,BA,,,,College of Letters & Science,554,true
+guide-catalog:ay:2018-19:1,ay:2018-19,113,"Classics, B.S.",major,BS,,,,College of Letters & Science,558,true
+guide-catalog:ay:2018-19:1,ay:2018-19,114,"Latin, B.A.",major,BA,,,,College of Letters & Science,561,true
+guide-catalog:ay:2018-19:1,ay:2018-19,115,"Latin, B.S.",major,BS,,,,College of Letters & Science,565,true
+guide-catalog:ay:2018-19:1,ay:2018-19,116,"Communication Arts, B.A.",major,BA,,,,College of Letters & Science,569,true
+guide-catalog:ay:2018-19:1,ay:2018-19,117,Communication Arts: Communication Science and Rhetorical Studies,option,BA,,Communication Arts,Communication Science and Rhetorical Studies,College of Letters & Science,573,true
+guide-catalog:ay:2018-19:1,ay:2018-19,118,Communication Arts: Radio-Television-Film,option,BA,,Communication Arts,Radio-Television-Film,College of Letters & Science,575,true
+guide-catalog:ay:2018-19:1,ay:2018-19,119,Communication Arts: Radio-TV-Film/Communication Science and Rhetorical Studies,option,BA,,Communication Arts,Radio-TV-Film/Communication Science and Rhetorical Studies,College of Letters & Science,576,true
+guide-catalog:ay:2018-19:1,ay:2018-19,120,"Communication Arts, B.S.",major,BS,,,,College of Letters & Science,576,true
+guide-catalog:ay:2018-19:1,ay:2018-19,121,Communication Arts: Communication Science and Rhetorical Studies,option,BS,,Communication Arts,Communication Science and Rhetorical Studies,College of Letters & Science,580,true
+guide-catalog:ay:2018-19:1,ay:2018-19,122,Communication Arts: Radio-Television-Film,option,BS,,Communication Arts,Radio-Television-Film,College of Letters & Science,581,true
+guide-catalog:ay:2018-19:1,ay:2018-19,123,Communication Arts: Radio-TV-Film/Communication Science and Rhetorical Studies,option,BS,,Communication Arts,Radio-TV-Film/Communication Science and Rhetorical Studies,College of Letters & Science,583,true
+guide-catalog:ay:2018-19:1,ay:2018-19,124,"Digital Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,583,true
+guide-catalog:ay:2018-19:1,ay:2018-19,125,"Communication Sciences and Disorders, B.A.",major,BA,,,,College of Letters & Science,587,true
+guide-catalog:ay:2018-19:1,ay:2018-19,126,"Communication Sciences and Disorders, B.S.",major,BS,,,,College of Letters & Science,591,true
+guide-catalog:ay:2018-19:1,ay:2018-19,127,"Comparative Literature and Folklore Studies, B.A.",major,BA,,,,College of Letters & Science,595,true
+guide-catalog:ay:2018-19:1,ay:2018-19,128,"Comparative Literature and Folklore Studies, B.S.",major,BS,,,,College of Letters & Science,600,true
+guide-catalog:ay:2018-19:1,ay:2018-19,129,"Folklore, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,605,true
+guide-catalog:ay:2018-19:1,ay:2018-19,130,"Computer Sciences, B.A.",major,BA,,,,College of Letters & Science,607,true
+guide-catalog:ay:2018-19:1,ay:2018-19,131,"Computer Sciences, B.S.",major,BS,,,,College of Letters & Science,612,true
+guide-catalog:ay:2018-19:1,ay:2018-19,132,"Computer Sciences, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,617,true
+guide-catalog:ay:2018-19:1,ay:2018-19,133,"Economics, B.A.",major,BA,,,,College of Letters & Science,619,true
+guide-catalog:ay:2018-19:1,ay:2018-19,134,Economics: Mathematical Emphasis,option,BA,,Economics,Mathematical Emphasis,College of Letters & Science,623,true
+guide-catalog:ay:2018-19:1,ay:2018-19,135,"Economics, B.S.",major,BS,,,,College of Letters & Science,625,true
+guide-catalog:ay:2018-19:1,ay:2018-19,136,Economics: Mathematical Emphasis,option,BS,,Economics,Mathematical Emphasis,College of Letters & Science,629,true
+guide-catalog:ay:2018-19:1,ay:2018-19,137,"English, B.A.",major,BA,,,,College of Letters & Science,631,true
+guide-catalog:ay:2018-19:1,ay:2018-19,138,English: Emphasis on Creative Writing,option,BA,,English,Emphasis on Creative Writing,College of Letters & Science,636,true
+guide-catalog:ay:2018-19:1,ay:2018-19,139,"English, B.S.",major,BS,,,,College of Letters & Science,637,true
+guide-catalog:ay:2018-19:1,ay:2018-19,140,English: Emphasis on Creative Writing,option,BS,,English,Emphasis on Creative Writing,College of Letters & Science,642,true
+guide-catalog:ay:2018-19:1,ay:2018-19,141,"Health and the Humanities, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,643,true
+guide-catalog:ay:2018-19:1,ay:2018-19,142,"Teaching English to Speakers of Other Languages, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,645,true
+guide-catalog:ay:2018-19:1,ay:2018-19,143,"French, B.A.",major,BA,,,,College of Letters & Science,653,true
+guide-catalog:ay:2018-19:1,ay:2018-19,144,"French, B.S.",major,BS,,,,College of Letters & Science,659,true
+guide-catalog:ay:2018-19:1,ay:2018-19,145,"French, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,664,true
+guide-catalog:ay:2018-19:1,ay:2018-19,146,"Italian, B.A.",major,BA,,,,College of Letters & Science,666,true
+guide-catalog:ay:2018-19:1,ay:2018-19,147,"Italian, B.S.",major,BS,,,,College of Letters & Science,670,true
+guide-catalog:ay:2018-19:1,ay:2018-19,148,"Italian, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,674,true
+guide-catalog:ay:2018-19:1,ay:2018-19,149,"Gender and Women's Studies, B.A.",major,BA,,,,College of Letters & Science,675,true
+guide-catalog:ay:2018-19:1,ay:2018-19,150,"Gender and Women's Studies, B.S.",major,BS,,,,College of Letters & Science,682,true
+guide-catalog:ay:2018-19:1,ay:2018-19,151,"Gender and Women's Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,689,true
+guide-catalog:ay:2018-19:1,ay:2018-19,152,"LGBTQ+ Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,692,true
+guide-catalog:ay:2018-19:1,ay:2018-19,153,"Cartography and Geographic Information Systems, B.A.",major,BA,,,,College of Letters & Science,695,true
+guide-catalog:ay:2018-19:1,ay:2018-19,154,"Cartography and Geographic Information Systems, B.S.",major,BS,,,,College of Letters & Science,699,true
+guide-catalog:ay:2018-19:1,ay:2018-19,155,"Geography, B.A.",major,BA,,,,College of Letters & Science,703,true
+guide-catalog:ay:2018-19:1,ay:2018-19,156,Geography: Human Geography,option,BA,,Geography,Human Geography,College of Letters & Science,706,true
+guide-catalog:ay:2018-19:1,ay:2018-19,157,Geography: People-Environment Geography,option,BA,,Geography,People-Environment Geography,College of Letters & Science,707,true
+guide-catalog:ay:2018-19:1,ay:2018-19,158,Geography: Physical Geography: Earth Systems and Environmental Processes,option,BA,,Geography,Physical Geography: Earth Systems and Environmental Processes,College of Letters & Science,708,true
+guide-catalog:ay:2018-19:1,ay:2018-19,159,"Geography, B.S.",major,BS,,,,College of Letters & Science,708,true
+guide-catalog:ay:2018-19:1,ay:2018-19,160,Geography: Human Geography,option,BS,,Geography,Human Geography,College of Letters & Science,712,true
+guide-catalog:ay:2018-19:1,ay:2018-19,161,Geography: People-Environment Geography,option,BS,,Geography,People-Environment Geography,College of Letters & Science,712,true
+guide-catalog:ay:2018-19:1,ay:2018-19,162,Geography: Physical Geography: Earth Systems and Environmental Processes,option,BS,,Geography,Physical Geography: Earth Systems and Environmental Processes,College of Letters & Science,713,true
+guide-catalog:ay:2018-19:1,ay:2018-19,163,"Geology and Geophysics, B.A.",major,BA,,,,College of Letters & Science,715,true
+guide-catalog:ay:2018-19:1,ay:2018-19,164,"Geology and Geophysics, B.S.",major,BS,,,,College of Letters & Science,719,true
+guide-catalog:ay:2018-19:1,ay:2018-19,165,"East Central European Languages, Literatures, and Cultures, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,725,true
+guide-catalog:ay:2018-19:1,ay:2018-19,166,"German, B.A.",major,BA,,,,College of Letters & Science,726,true
+guide-catalog:ay:2018-19:1,ay:2018-19,167,"German, B.S.",major,BS,,,,College of Letters & Science,730,true
+guide-catalog:ay:2018-19:1,ay:2018-19,168,"German, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,733,true
+guide-catalog:ay:2018-19:1,ay:2018-19,169,"Polish, B.A.",major,BA,,,,College of Letters & Science,734,true
+guide-catalog:ay:2018-19:1,ay:2018-19,170,"Polish, B.S.",major,BS,,,,College of Letters & Science,737,true
+guide-catalog:ay:2018-19:1,ay:2018-19,171,"Russian, B.A.",major,BA,,,,College of Letters & Science,740,true
+guide-catalog:ay:2018-19:1,ay:2018-19,172,"Russian, B.S.",major,BS,,,,College of Letters & Science,743,true
+guide-catalog:ay:2018-19:1,ay:2018-19,173,"Scandinavian Studies, B.A.",major,BA,,,,College of Letters & Science,747,true
+guide-catalog:ay:2018-19:1,ay:2018-19,174,"Scandinavian Studies, B.S.",major,BS,,,,College of Letters & Science,750,true
+guide-catalog:ay:2018-19:1,ay:2018-19,175,"Scandinavian Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,753,true
+guide-catalog:ay:2018-19:1,ay:2018-19,176,"History and History of Science, Medicine, and Technology, B.A.",major,BA,,,,College of Letters & Science,756,true
+guide-catalog:ay:2018-19:1,ay:2018-19,177,"History and History of Science, Medicine, and Technology, B.S.",major,BS,,,,College of Letters & Science,761,true
+guide-catalog:ay:2018-19:1,ay:2018-19,178,"History of Science, Medicine, and Technology, B.A.",major,BA,,,,College of Letters & Science,767,true
+guide-catalog:ay:2018-19:1,ay:2018-19,179,"History of Science, Medicine, and Technology, B.S.",major,BS,,,,College of Letters & Science,769,true
+guide-catalog:ay:2018-19:1,ay:2018-19,180,"History, B.A.",major,BA,,,,College of Letters & Science,772,true
+guide-catalog:ay:2018-19:1,ay:2018-19,181,"History, B.S.",major,BS,,,,College of Letters & Science,781,true
+guide-catalog:ay:2018-19:1,ay:2018-19,182,"Medieval Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,790,true
+guide-catalog:ay:2018-19:1,ay:2018-19,183,"African Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,793,true
+guide-catalog:ay:2018-19:1,ay:2018-19,184,"Asian Studies, B.A.",major,BA,,,,College of Letters & Science,797,true
+guide-catalog:ay:2018-19:1,ay:2018-19,185,"Asian Studies, B.S.",major,BS,,,,College of Letters & Science,802,true
+guide-catalog:ay:2018-19:1,ay:2018-19,186,"East Asian Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,807,true
+guide-catalog:ay:2018-19:1,ay:2018-19,187,"European Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,810,true
+guide-catalog:ay:2018-19:1,ay:2018-19,188,"International Studies, B.A.",major,BA,,,,College of Letters & Science,822,true
+guide-catalog:ay:2018-19:1,ay:2018-19,189,International Studies: Culture in an Age of Globalization,option,BA,,International Studies,Culture in an Age of Globalization,College of Letters & Science,830,false
+guide-catalog:ay:2018-19:1,ay:2018-19,190,International Studies: Global Security,option,BA,,International Studies,Global Security,College of Letters & Science,848,true
+guide-catalog:ay:2018-19:1,ay:2018-19,191,International Studies: Politics and Policy in the Global Economy,option,BA,,International Studies,Politics and Policy in the Global Economy,College of Letters & Science,863,false
+guide-catalog:ay:2018-19:1,ay:2018-19,192,"International Studies, B.S.",major,BS,,,,College of Letters & Science,879,true
+guide-catalog:ay:2018-19:1,ay:2018-19,193,International Studies: Culture in an Age of Globalization,option,BS,,International Studies,Culture in an Age of Globalization,College of Letters & Science,887,false
+guide-catalog:ay:2018-19:1,ay:2018-19,194,International Studies: Global Security,option,BS,,International Studies,Global Security,College of Letters & Science,905,true
+guide-catalog:ay:2018-19:1,ay:2018-19,195,International Studies: Politics and Policy in the Global Economy,option,BS,,International Studies,Politics and Policy in the Global Economy,College of Letters & Science,920,false
+guide-catalog:ay:2018-19:1,ay:2018-19,196,"Latin American, Caribbean, and Iberian Studies, B.A.",major,BA,,,,College of Letters & Science,936,true
+guide-catalog:ay:2018-19:1,ay:2018-19,197,"Latin American, Caribbean, and Iberian Studies, B.S.",major,BS,,,,College of Letters & Science,943,true
+guide-catalog:ay:2018-19:1,ay:2018-19,198,"Middle East Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,950,true
+guide-catalog:ay:2018-19:1,ay:2018-19,199,"Russian, East European, and Central Asian Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,954,true
+guide-catalog:ay:2018-19:1,ay:2018-19,200,"South Asian Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,958,true
+guide-catalog:ay:2018-19:1,ay:2018-19,201,"Southeast Asian Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,962,true
+guide-catalog:ay:2018-19:1,ay:2018-19,202,"Integrated Liberal Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,964,true
+guide-catalog:ay:2018-19:1,ay:2018-19,203,"Biology, B.A. (L&S)",major,BA,(L&S),,,College of Letters & Science,967,true
+guide-catalog:ay:2018-19:1,ay:2018-19,204,Biology: Evolutionary Biology,option,BA,(L&S),Biology,Evolutionary Biology,College of Letters & Science,974,true
+guide-catalog:ay:2018-19:1,ay:2018-19,205,Biology: Neurobiology,option,BA,(L&S),Biology,Neurobiology,College of Letters & Science,979,true
+guide-catalog:ay:2018-19:1,ay:2018-19,206,Biology: Plant Biology,option,BA,(L&S),Biology,Plant Biology,College of Letters & Science,983,true
+guide-catalog:ay:2018-19:1,ay:2018-19,207,"Biology, B.S. (L&S)",major,BS,(L&S),,,College of Letters & Science,986,true
+guide-catalog:ay:2018-19:1,ay:2018-19,208,Biology: Evolutionary Biology,option,BS,(L&S),Biology,Evolutionary Biology,College of Letters & Science,993,true
+guide-catalog:ay:2018-19:1,ay:2018-19,209,Biology: Neurobiology,option,BS,(L&S),Biology,Neurobiology,College of Letters & Science,997,true
+guide-catalog:ay:2018-19:1,ay:2018-19,210,Biology: Plant Biology,option,BS,(L&S),Biology,Plant Biology,College of Letters & Science,1002,true
+guide-catalog:ay:2018-19:1,ay:2018-19,211,"Molecular Biology, B.A.",major,BA,,,,College of Letters & Science,1004,true
+guide-catalog:ay:2018-19:1,ay:2018-19,212,"Molecular Biology, B.S.",major,BS,,,,College of Letters & Science,1009,true
+guide-catalog:ay:2018-19:1,ay:2018-19,213,"Neurobiology, B.A.",major,BA,,,,College of Letters & Science,1014,true
+guide-catalog:ay:2018-19:1,ay:2018-19,214,"Neurobiology, B.S.",major,BS,,,,College of Letters & Science,1020,true
+guide-catalog:ay:2018-19:1,ay:2018-19,215,"Zoology, B.A.",major,BA,,,,College of Letters & Science,1026,true
+guide-catalog:ay:2018-19:1,ay:2018-19,216,"Zoology, B.S.",major,BS,,,,College of Letters & Science,1032,true
+guide-catalog:ay:2018-19:1,ay:2018-19,217,"Linguistics, B.A.",major,BA,,,,College of Letters & Science,1037,true
+guide-catalog:ay:2018-19:1,ay:2018-19,218,"Linguistics, B.S.",major,BS,,,,College of Letters & Science,1041,true
+guide-catalog:ay:2018-19:1,ay:2018-19,219,"Biochemistry, B.A. (L&S)",major,BA,(L&S),,,College of Letters & Science,1046,true
+guide-catalog:ay:2018-19:1,ay:2018-19,220,"Biochemistry, B.S. (L&S)",major,BS,(L&S),,,College of Letters & Science,1054,true
+guide-catalog:ay:2018-19:1,ay:2018-19,221,"Individual Major, B.A.",major,BA,,,,College of Letters & Science,1063,true
+guide-catalog:ay:2018-19:1,ay:2018-19,222,"Individual Major, B.S.",major,BS,,,,College of Letters & Science,1066,true
+guide-catalog:ay:2018-19:1,ay:2018-19,223,"Microbiology, B.A. (L&S)",major,BA,(L&S),,,College of Letters & Science,1068,true
+guide-catalog:ay:2018-19:1,ay:2018-19,224,"Microbiology, B.S. (L&S)",major,BS,(L&S),,,College of Letters & Science,1072,true
+guide-catalog:ay:2018-19:1,ay:2018-19,225,"Applied Mathematics, Engineering, and Physics, B.S. AMEP",major,BS,AMEP,,,College of Letters & Science,1077,true
+guide-catalog:ay:2018-19:1,ay:2018-19,226,"Mathematics, B.A.",major,BA,,,,College of Letters & Science,1080,true
+guide-catalog:ay:2018-19:1,ay:2018-19,227,"Mathematics, B.S.",major,BS,,,,College of Letters & Science,1089,true
+guide-catalog:ay:2018-19:1,ay:2018-19,228,"Mathematics, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,1099,true
+guide-catalog:ay:2018-19:1,ay:2018-19,229,"Music, B.A.",major,BA,,,,College of Letters & Science,1102,true
+guide-catalog:ay:2018-19:1,ay:2018-19,230,Music: History,option,BA,,Music,History,College of Letters & Science,1107,true
+guide-catalog:ay:2018-19:1,ay:2018-19,231,Music: Performance,option,BA,,Music,Performance,College of Letters & Science,1109,true
+guide-catalog:ay:2018-19:1,ay:2018-19,232,Music: Theory,option,BA,,Music,Theory,College of Letters & Science,1110,true
+guide-catalog:ay:2018-19:1,ay:2018-19,233,"Music, B.S.",major,BS,,,,College of Letters & Science,1112,true
+guide-catalog:ay:2018-19:1,ay:2018-19,234,Music: History,option,BS,,Music,History,College of Letters & Science,1117,true
+guide-catalog:ay:2018-19:1,ay:2018-19,235,Music: Performance,option,BS,,Music,Performance,College of Letters & Science,1119,true
+guide-catalog:ay:2018-19:1,ay:2018-19,236,Music: Theory,option,BS,,Music,Theory,College of Letters & Science,1120,true
+guide-catalog:ay:2018-19:1,ay:2018-19,237,"Music: Education, B.M.",option,BM,,Music,Education,College of Letters & Science,1122,true
+guide-catalog:ay:2018-19:1,ay:2018-19,238,"Music: Performance, B.M.",option,BM,,Music,Performance,College of Letters & Science,1133,true
+guide-catalog:ay:2018-19:1,ay:2018-19,239,"Jewish Studies, B.A.",major,BA,,,,College of Letters & Science,1150,true
+guide-catalog:ay:2018-19:1,ay:2018-19,240,Jewish Studies: Jewish Studies and Education,option,BA,,Jewish Studies,Jewish Studies and Education,College of Letters & Science,1155,true
+guide-catalog:ay:2018-19:1,ay:2018-19,241,"Jewish Studies, B.S.",major,BS,,,,College of Letters & Science,1156,true
+guide-catalog:ay:2018-19:1,ay:2018-19,242,Jewish Studies: Jewish Studies and Education,option,BS,,Jewish Studies,Jewish Studies and Education,College of Letters & Science,1160,true
+guide-catalog:ay:2018-19:1,ay:2018-19,243,"Jewish Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,1161,true
+guide-catalog:ay:2018-19:1,ay:2018-19,244,"Philosophy, B.A.",major,BA,,,,College of Letters & Science,1165,true
+guide-catalog:ay:2018-19:1,ay:2018-19,245,"Philosophy, B.S.",major,BS,,,,College of Letters & Science,1168,true
+guide-catalog:ay:2018-19:1,ay:2018-19,246,"Physics, B.A.",major,BA,,,,College of Letters & Science,1173,true
+guide-catalog:ay:2018-19:1,ay:2018-19,247,"Physics, B.S.",major,BS,,,,College of Letters & Science,1180,true
+guide-catalog:ay:2018-19:1,ay:2018-19,248,"Physics, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,1186,true
+guide-catalog:ay:2018-19:1,ay:2018-19,249,"Landscape Architecture, BLA",major,BLA,,,,College of Letters & Science,1188,true
+guide-catalog:ay:2018-19:1,ay:2018-19,250,"Political Economy, Philosophy, and Politics, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,1191,true
+guide-catalog:ay:2018-19:1,ay:2018-19,251,"Political Science, B.A.",major,BA,,,,College of Letters & Science,1192,true
+guide-catalog:ay:2018-19:1,ay:2018-19,252,"Political Science, B.S.",major,BS,,,,College of Letters & Science,1198,true
+guide-catalog:ay:2018-19:1,ay:2018-19,253,"Psychology, B.A.",major,BA,,,,College of Letters & Science,1204,true
+guide-catalog:ay:2018-19:1,ay:2018-19,254,"Psychology, B.S.",major,BS,,,,College of Letters & Science,1208,true
+guide-catalog:ay:2018-19:1,ay:2018-19,255,"Religious Studies, B.A.",major,BA,,,,College of Letters & Science,1212,true
+guide-catalog:ay:2018-19:1,ay:2018-19,256,"Religious Studies, B.S.",major,BS,,,,College of Letters & Science,1217,true
+guide-catalog:ay:2018-19:1,ay:2018-19,257,"Religious Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,1221,true
+guide-catalog:ay:2018-19:1,ay:2018-19,258,"Journalism, JBA",major,JBA,,,,College of Letters & Science,1223,true
+guide-catalog:ay:2018-19:1,ay:2018-19,259,"Journalism, JBS",major,JBS,,,,College of Letters & Science,1227,true
+guide-catalog:ay:2018-19:1,ay:2018-19,260,"Social Welfare, B.A.",major,BA,,,,College of Letters & Science,1231,true
+guide-catalog:ay:2018-19:1,ay:2018-19,261,"Social Welfare, B.S.",major,BS,,,,College of Letters & Science,1237,true
+guide-catalog:ay:2018-19:1,ay:2018-19,262,"Social Work, BSW",major,BSW,,,,College of Letters & Science,1243,true
+guide-catalog:ay:2018-19:1,ay:2018-19,263,"Integrated Studies in Science, Engineering, and Society, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,1252,true
+guide-catalog:ay:2018-19:1,ay:2018-19,264,"Sociology, B.A.",major,BA,,,,College of Letters & Science,1255,true
+guide-catalog:ay:2018-19:1,ay:2018-19,265,Sociology: Concentration in Analysis and Research,option,BA,,Sociology,Concentration in Analysis and Research,College of Letters & Science,1260,true
+guide-catalog:ay:2018-19:1,ay:2018-19,266,"Sociology, B.S.",major,BS,,,,College of Letters & Science,1262,true
+guide-catalog:ay:2018-19:1,ay:2018-19,267,Sociology: Concentration in Analysis and Research,option,BS,,Sociology,Concentration in Analysis and Research,College of Letters & Science,1267,true
+guide-catalog:ay:2018-19:1,ay:2018-19,268,"Portuguese, B.A.",major,BA,,,,College of Letters & Science,1269,true
+guide-catalog:ay:2018-19:1,ay:2018-19,269,"Portuguese, B.S.",major,BS,,,,College of Letters & Science,1271,true
+guide-catalog:ay:2018-19:1,ay:2018-19,270,"Spanish Studies for Business Students, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,1274,true
+guide-catalog:ay:2018-19:1,ay:2018-19,271,"Spanish, B.A.",major,BA,,,,College of Letters & Science,1276,true
+guide-catalog:ay:2018-19:1,ay:2018-19,272,"Spanish, B.S.",major,BS,,,,College of Letters & Science,1279,true
+guide-catalog:ay:2018-19:1,ay:2018-19,273,"Statistics, B.A.",major,BA,,,,College of Letters & Science,1283,true
+guide-catalog:ay:2018-19:1,ay:2018-19,274,"Statistics, B.S.",major,BS,,,,College of Letters & Science,1287,true
+guide-catalog:ay:2018-19:1,ay:2018-19,275,"Environmental Studies, Certiﬁcate",certificate,Certificate,,,,Gaylord Nelson Institute for Environmental Studies,1291,true
+guide-catalog:ay:2018-19:1,ay:2018-19,276,"Sustainability, Certiﬁcate",certificate,Certificate,,,,Gaylord Nelson Institute for Environmental Studies,1296,true
+guide-catalog:ay:2018-19:1,ay:2018-19,277,"Business: Accounting, BBA",major,BBA,,Business,Accounting,School of Business,1308,true
+guide-catalog:ay:2018-19:1,ay:2018-19,278,"Business, Certiﬁcate",certificate,Certificate,,,,School of Business,1313,true
+guide-catalog:ay:2018-19:1,ay:2018-19,279,"Supply Chain Management, Certiﬁcate",certificate,Certificate,,,,School of Business,1316,true
+guide-catalog:ay:2018-19:1,ay:2018-19,280,"Business: Finance, Investment, and Banking, BBA",major,BBA,,Business,"Finance, Investment, and Banking",School of Business,1321,true
+guide-catalog:ay:2018-19:1,ay:2018-19,281,"Business: International Business, BBA",major,BBA,,Business,International Business,School of Business,1325,true
+guide-catalog:ay:2018-19:1,ay:2018-19,282,"Business: Management and Human Resources, BBA",major,BBA,,Business,Management and Human Resources,School of Business,1344,true
+guide-catalog:ay:2018-19:1,ay:2018-19,283,Business: Management and Human Resources: Entrepreneurship,option,BBA,,Business: Management and Human Resources,Entrepreneurship,School of Business,1350,true
+guide-catalog:ay:2018-19:1,ay:2018-19,284,Business: Management and Human Resources: Entrepreneurship/Human Resources,option,BBA,,Business: Management and Human Resources,Entrepreneurship/Human Resources,School of Business,1351,true
+guide-catalog:ay:2018-19:1,ay:2018-19,285,Business: Management and Human Resources: Entrepreneurship/Management,option,BBA,,Business: Management and Human Resources,Entrepreneurship/Management,School of Business,1352,true
+guide-catalog:ay:2018-19:1,ay:2018-19,286,Business: Management and Human Resources: Human Resources,option,BBA,,Business: Management and Human Resources,Human Resources,School of Business,1352,true
+guide-catalog:ay:2018-19:1,ay:2018-19,287,Business: Management and Human Resources: Management,option,BBA,,Business: Management and Human Resources,Management,School of Business,1353,false
+guide-catalog:ay:2018-19:1,ay:2018-19,288,Business: Management and Human Resources: Management/Human Resources,option,BBA,,Business: Management and Human Resources,Management/Human Resources,School of Business,1354,false
+guide-catalog:ay:2018-19:1,ay:2018-19,289,"Entrepreneurship, Certiﬁcate",certificate,Certificate,,,,School of Business,1355,true
+guide-catalog:ay:2018-19:1,ay:2018-19,290,"Business: Marketing, BBA",major,BBA,,Business,Marketing,School of Business,1357,true
+guide-catalog:ay:2018-19:1,ay:2018-19,291,"Business: Information Systems, BBA",major,BBA,,Business,Information Systems,School of Business,1362,true
+guide-catalog:ay:2018-19:1,ay:2018-19,292,"Business: Operations and Technology Management, BBA",major,BBA,,Business,Operations and Technology Management,School of Business,1365,true
+guide-catalog:ay:2018-19:1,ay:2018-19,293,Business: Operations and Technology Management: Operations Research,option,BBA,,Business: Operations and Technology Management,Operations Research,School of Business,1369,true
+guide-catalog:ay:2018-19:1,ay:2018-19,294,"Business: Real Estate and Urban Land Economics, BBA",major,BBA,,Business,Real Estate and Urban Land Economics,School of Business,1369,true
+guide-catalog:ay:2018-19:1,ay:2018-19,295,"Business: Actuarial Science, BBA",major,BBA,,Business,Actuarial Science,School of Business,1373,true
+guide-catalog:ay:2018-19:1,ay:2018-19,296,"Business: Risk Management and Insurance, BBA",major,BBA,,Business,Risk Management and Insurance,School of Business,1377,true
+guide-catalog:ay:2018-19:1,ay:2018-19,297,"Art Education, B.S.",major,BS,,,,School of Education,1407,true
+guide-catalog:ay:2018-19:1,ay:2018-19,298,"Art, B.S.",major,BS,,,,School of Education,1416,true
+guide-catalog:ay:2018-19:1,ay:2018-19,299,"Art, BFA",major,BFA,,,,School of Education,1423,true
+guide-catalog:ay:2018-19:1,ay:2018-19,300,"Studio Art, Certiﬁcate",certificate,Certificate,,,,School of Education,1432,true
+guide-catalog:ay:2018-19:1,ay:2018-19,301,"Biology, Minor",minor,Minor,,,,School of Education,1436,true
+guide-catalog:ay:2018-19:1,ay:2018-19,302,"Chemistry, Minor",minor,Minor,,,,School of Education,1438,true
+guide-catalog:ay:2018-19:1,ay:2018-19,303,"Chinese, BSE",major,BSE,,,,School of Education,1438,true
+guide-catalog:ay:2018-19:1,ay:2018-19,304,"Communication Sciences and Disorders, BSE",major,BSE,,,,School of Education,1450,true
+guide-catalog:ay:2018-19:1,ay:2018-19,305,"Earth Science, Minor",minor,Minor,,,,School of Education,1456,true
+guide-catalog:ay:2018-19:1,ay:2018-19,306,"Economics, Minor",minor,Minor,,,,School of Education,1456,true
+guide-catalog:ay:2018-19:1,ay:2018-19,307,"Elementary Education, BSE",major,BSE,,,,School of Education,1457,true
+guide-catalog:ay:2018-19:1,ay:2018-19,308,Elementary Education: Early Childhood/English as a Second Language,option,BSE,,Elementary Education,Early Childhood/English as a Second Language,School of Education,1466,true
+guide-catalog:ay:2018-19:1,ay:2018-19,309,Elementary Education: Middle Childhood through Early Adolescence/Content-focused Minor,option,BSE,,Elementary Education,Middle Childhood through Early Adolescence/Content-focused Minor,School of Education,1467,true
+guide-catalog:ay:2018-19:1,ay:2018-19,310,Elementary Education: Middle Childhood through Early Adolescence/English as a Second Language,option,BSE,,Elementary Education,Middle Childhood through Early Adolescence/English as a Second Language,School of Education,1469,true
+guide-catalog:ay:2018-19:1,ay:2018-19,311,Elementary Education: Middle Childhood through Early Adolescence/Special Education Dual Cert,option,BSE,,Elementary Education,Middle Childhood through Early Adolescence/Special Education Dual Cert,School of Education,1470,true
+guide-catalog:ay:2018-19:1,ay:2018-19,312,"English Language Arts, Minor",minor,Minor,,,,School of Education,1471,true
+guide-catalog:ay:2018-19:1,ay:2018-19,313,"English, Minor",minor,Minor,,,,School of Education,1474,true
+guide-catalog:ay:2018-19:1,ay:2018-19,314,"French, BSE",major,BSE,,,,School of Education,1475,true
+guide-catalog:ay:2018-19:1,ay:2018-19,315,"French, SED Minor",major,SED,Minor,,,School of Education,1486,true
+guide-catalog:ay:2018-19:1,ay:2018-19,316,"Geography, Minor",minor,Minor,,,,School of Education,1487,true
+guide-catalog:ay:2018-19:1,ay:2018-19,317,"German, BSE",major,BSE,,,,School of Education,1489,true
+guide-catalog:ay:2018-19:1,ay:2018-19,318,"German, SED Minor",major,SED,Minor,,,School of Education,1500,true
+guide-catalog:ay:2018-19:1,ay:2018-19,319,"History, Minor",minor,Minor,,,,School of Education,1500,true
+guide-catalog:ay:2018-19:1,ay:2018-19,320,"Italian, BSE",major,BSE,,,,School of Education,1505,true
+guide-catalog:ay:2018-19:1,ay:2018-19,321,"Italian, SED Minor",major,SED,Minor,,,School of Education,1517,true
+guide-catalog:ay:2018-19:1,ay:2018-19,322,"Japanese, BSE",major,BSE,,,,School of Education,1517,true
+guide-catalog:ay:2018-19:1,ay:2018-19,323,"Latin, BSE",major,BSE,,,,School of Education,1528,true
+guide-catalog:ay:2018-19:1,ay:2018-19,324,"Latin, SED Minor",major,SED,Minor,,,School of Education,1539,true
+guide-catalog:ay:2018-19:1,ay:2018-19,325,"Mathematics and Science Dual, Minor",minor,Minor,,,,School of Education,1539,true
+guide-catalog:ay:2018-19:1,ay:2018-19,326,"Mathematics Specialized, Minor",minor,Minor,,,,School of Education,1541,false
+guide-catalog:ay:2018-19:1,ay:2018-19,327,"Mathematics, Minor",minor,Minor,,,,School of Education,1542,true
+guide-catalog:ay:2018-19:1,ay:2018-19,328,"Physics, Minor",minor,Minor,,,,School of Education,1542,true
+guide-catalog:ay:2018-19:1,ay:2018-19,329,"Political Science, Minor",minor,Minor,,,,School of Education,1543,true
+guide-catalog:ay:2018-19:1,ay:2018-19,330,"Portuguese, BSE",major,BSE,,,,School of Education,1545,true
+guide-catalog:ay:2018-19:1,ay:2018-19,331,"Portuguese, SED Minor",major,SED,Minor,,,School of Education,1557,true
+guide-catalog:ay:2018-19:1,ay:2018-19,332,"Psychology, Minor",minor,Minor,,,,School of Education,1557,true
+guide-catalog:ay:2018-19:1,ay:2018-19,333,"Science Specialized, Minor",minor,Minor,,,,School of Education,1558,true
+guide-catalog:ay:2018-19:1,ay:2018-19,334,"Social Studies, Minor",minor,Minor,,,,School of Education,1558,true
+guide-catalog:ay:2018-19:1,ay:2018-19,335,"Sociology, Minor",minor,Minor,,,,School of Education,1567,true
+guide-catalog:ay:2018-19:1,ay:2018-19,336,"Spanish, BSE",major,BSE,,,,School of Education,1569,true
+guide-catalog:ay:2018-19:1,ay:2018-19,337,"Spanish, SED Minor",major,SED,Minor,,,School of Education,1580,true
+guide-catalog:ay:2018-19:1,ay:2018-19,338,"Dance, B.S.",major,BS,,,,School of Education,1581,true
+guide-catalog:ay:2018-19:1,ay:2018-19,339,"Dance, BFA",major,BFA,,,,School of Education,1587,true
+guide-catalog:ay:2018-19:1,ay:2018-19,340,"Dance, Certiﬁcate",certificate,Certificate,,,,School of Education,1592,true
+guide-catalog:ay:2018-19:1,ay:2018-19,341,"Introductory Studies in Dance/Movement Therapy, Certiﬁcate",certificate,Certificate,,,,School of Education,1594,true
+guide-catalog:ay:2018-19:1,ay:2018-19,342,"Pilates, Certiﬁcate",certificate,Certificate,,,,School of Education,1594,true
+guide-catalog:ay:2018-19:1,ay:2018-19,343,"Individual Major, BSE",major,BSE,,,,School of Education,1595,true
+guide-catalog:ay:2018-19:1,ay:2018-19,344,"Education Studies, B.S.",major,BS,,,,School of Education,1599,true
+guide-catalog:ay:2018-19:1,ay:2018-19,345,"Educational Policy Studies, Certiﬁcate",certificate,Certificate,,,,School of Education,1605,true
+guide-catalog:ay:2018-19:1,ay:2018-19,346,"Education and Educational Services, Certiﬁcate",certificate,Certificate,,,,School of Education,1606,true
+guide-catalog:ay:2018-19:1,ay:2018-19,347,"Athletic Training, B.S.",major,BS,,,,School of Education,1608,true
+guide-catalog:ay:2018-19:1,ay:2018-19,348,"Health Education, Minor",minor,Minor,,,,School of Education,1616,true
+guide-catalog:ay:2018-19:1,ay:2018-19,349,"Kinesiology, B.S.",major,BS,,,,School of Education,1617,true
+guide-catalog:ay:2018-19:1,ay:2018-19,350,Kinesiology: Exercise & Movement Science,option,BS,,Kinesiology,Exercise & Movement Science,School of Education,1623,true
+guide-catalog:ay:2018-19:1,ay:2018-19,351,"Physical Education, B.S.",major,BS,,,,School of Education,1624,true
+guide-catalog:ay:2018-19:1,ay:2018-19,352,"Rehabilitation Psychology, B.S.",major,BS,,,,School of Education,1634,true
+guide-catalog:ay:2018-19:1,ay:2018-19,353,"Special Education, BSE",major,BSE,,,,School of Education,1640,true
+guide-catalog:ay:2018-19:1,ay:2018-19,354,Special Education: Middle Childhood through Early Adolescence/Elementary Education Dual Cert,option,BSE,,Special Education,Middle Childhood through Early Adolescence/Elementary Education Dual Cert,School of Education,1651,true
+guide-catalog:ay:2018-19:1,ay:2018-19,355,"Theatre and Drama, B.S.",major,BS,,,,School of Education,1653,true
+guide-catalog:ay:2018-19:1,ay:2018-19,356,Theatre and Drama: Undergraduate Specialist in Acting,option,BS,,Theatre and Drama,Undergraduate Specialist in Acting,School of Education,1658,true
+guide-catalog:ay:2018-19:1,ay:2018-19,357,"Community and Nonproﬁt Leadership, B.S.",major,BS,,,,School of Human Ecology,1665,true
+guide-catalog:ay:2018-19:1,ay:2018-19,358,"Personal Finance, B.S.",major,BS,,,,School of Human Ecology,1668,true
+guide-catalog:ay:2018-19:1,ay:2018-19,359,"Personal Finance: Financial Planning, B.S.",option,BS,,Personal Finance,Financial Planning,School of Human Ecology,1671,true
+guide-catalog:ay:2018-19:1,ay:2018-19,360,"Retailing and Consumer Behavior, B.S.",major,BS,,,,School of Human Ecology,1672,true
+guide-catalog:ay:2018-19:1,ay:2018-19,361,"Interior Architecture, B.S.",major,BS,,,,School of Human Ecology,1676,true
+guide-catalog:ay:2018-19:1,ay:2018-19,362,"Textiles and Fashion Design, B.S.",major,BS,,,,School of Human Ecology,1679,true
+guide-catalog:ay:2018-19:1,ay:2018-19,363,Textiles and Fashion Design: FIT (Fashion Institute of Technology),option,BS,,Textiles and Fashion Design,FIT (Fashion Institute of Technology),School of Human Ecology,1683,true
+guide-catalog:ay:2018-19:1,ay:2018-19,364,"Human Development and Family Studies, B.S.",major,BS,,,,School of Human Ecology,1684,true
+guide-catalog:ay:2018-19:1,ay:2018-19,365,"Individual Major, B.S.",major,BS,,,,School of Human Ecology,1687,true
+guide-catalog:ay:2018-19:1,ay:2018-19,366,"Nursing, BSN",major,BSN,,,,School of Nursing,1696,true
+guide-catalog:ay:2018-19:1,ay:2018-19,367,"Nursing, BSN (Accelerated Program)",major,BSN,(Accelerated Program),,,School of Nursing,1700,true
+guide-catalog:ay:2018-19:1,ay:2018-19,368,"Nursing, BSN (Collaborative Program)",major,BSN,(Collaborative Program),,,School of Nursing,1703,true
+guide-catalog:ay:2018-19:1,ay:2018-19,369,"Pharmaceutical Sciences, B.S.",major,BS,,,,School of Pharmacy,1710,true
+guide-catalog:ay:2018-19:1,ay:2018-19,370,"Pharmacology and Toxicology, B.S.",major,BS,,,,School of Pharmacy,1710,true
