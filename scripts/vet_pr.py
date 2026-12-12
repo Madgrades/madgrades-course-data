@@ -5,12 +5,18 @@ Zero external dependencies (Python 3 stdlib only). Inspects changed files vs a
 base ref, enforces narrow data-only scope for auto-merge eligibility, runs
 deterministic data-quality gates on changed/new terms, and emits a Markdown
 scorecard and JSON summary.
+
+A sections file that only gains columns is checked for what changed: every old
+column must match the base row for row, and the new columns must be valid. When
+that is the term's only change, its unchanged grades and DIR files' findings are
+reported as pre-existing rather than gated.
 """
 
 from __future__ import annotations
 
 import argparse
 import csv
+import io
 import json
 import re
 import subprocess
@@ -89,6 +95,53 @@ TERM_PATH_PATTERNS: tuple[re.Pattern[str], ...] = (
     re.compile(r"^tables/(?:grades|sections|offerings|meetings|teachings)/(\d+)\.csv$"),
 )
 
+SECTIONS_PATH_RE = re.compile(r"^tables/sections/(\d+)\.csv$")
+
+# A section's key in tables/sections and clean/dir (the extractor's Tables.SECTIONS key).
+SECTION_KEY: tuple[str, ...] = (
+    "term_code",
+    "subject_code",
+    "course_number",
+    "offer",
+    "session",
+    "component",
+    "section",
+)
+# The raw DIR's columns for the same key, in the same order, by normalized header name (upper
+# case, words joined by "_"): their headers vary by term. SUBJECT holds the code in parentheses,
+# as in "AIR FORCE AEROSPACE STUDIES (102)". Reports with no OFFER column have a blank offer.
+RAW_DIR_SECTION_KEY: tuple[tuple[str, ...], ...] = (
+    ("TERM",),
+    ("SUBJECT",),
+    ("CAT", "CATEGORY"),
+    ("OFFER",),
+    ("SESS", "SESSION"),
+    ("COMP", "COMPONENT"),
+    ("SECT", "SECTION"),
+)
+RAW_DIR_OPTIONAL_KEY: frozenset[str] = frozenset({"OFFER"})
+RAW_DIR_PAGE = "PDF_PAGE_NUMBER"
+RAW_SUBJECT_CODE_RE = re.compile(r"\(\s*(\d+)\s*\)\s*$")
+
+# Where a section's first DIR line is: its page in the DIR PDF, its line in raw/<term>-DIR.csv
+# and its line in clean/dir/<term>.csv. Lines are 1-based with the header on line 1.
+SECTION_SOURCE_COLUMNS: tuple[str, ...] = ("pdf_page", "raw_csv_line", "clean_csv_line")
+SOURCE_RAW_LINE_RE = re.compile(r"^[^:]+:(\d+)(?:\s|$)")
+SOURCE_PDF_PAGE_RE = re.compile(r"\(page\s+(\d+)\)")
+
+GATE_COLUMNS = "Column count consistency"
+GATE_PARITY = "Raw-to-clean row parity"
+GATE_PCT_SUM = "Unredacted pct_sum <= 100.5%"
+GATE_REDACTED = "Redacted rows have zero pcts"
+GATE_LEAKED = "No leaked footnotes, headers, or bad glyphs"
+GATE_GPA = "Non-LAW GPA delta rate <= 1.0%"
+GATE_JOIN = "Grades-to-sections join rate >= 96.0%"
+GATE_BLEED = "No cascadeUp title bleed"
+GATE_BLANK_INSTRUCTOR = "No blank instructor names"
+GATE_ROW_DROP = "No >15% row drop vs prior same-season term"
+GATE_SECTIONS_OLD_COLUMNS = "Sections keep every old column row for row"
+GATE_SECTIONS_NEW_COLUMNS = "New sections columns are valid"
+
 SHA40_RE = re.compile(r"^[0-9a-f]{40}$")
 SCORECARD_MARKER = "<!-- madgrades-vet-pr-scorecard -->"
 
@@ -119,6 +172,29 @@ class TermStats:
 
 
 @dataclass(frozen=True)
+class SectionsColumnChange:
+    """A tables/sections file that gained columns, compared with the base."""
+
+    term: int
+    added_columns: tuple[str, ...]
+    rows: int
+    # Count and first examples of old-column values that differ from the base, or a row count
+    # change. Zero when every old column is identical row for row.
+    old_column_problem_count: int
+    old_column_problems: tuple[str, ...]
+    # Count and first examples of new-column values that fail validation.
+    new_column_problem_count: int
+    new_column_problems: tuple[str, ...]
+    # Blank values per new column, each allowed only where the cited clean line has no source.
+    blanks: tuple[tuple[str, int], ...]
+    dir_pdf_pages: int | None
+
+    @property
+    def old_columns_identical(self) -> bool:
+        return self.old_column_problem_count == 0
+
+
+@dataclass(frozen=True)
 class VetReport:
     changed_files: tuple[str, ...]
     non_data_files: tuple[str, ...]
@@ -132,6 +208,11 @@ class VetReport:
     courses_count: int
     instructors_count: int
     gates: tuple[GateResult, ...]
+    sections_column_changes: tuple[SectionsColumnChange, ...] = ()
+    # Terms whose only change is new sections columns, with every old column identical.
+    columns_only_terms: tuple[int, ...] = ()
+    # Findings in those terms' unchanged grades and DIR files: reported, not gated.
+    preexisting_findings: tuple[GateResult, ...] = ()
 
 
 def term_season(term: int) -> str:
@@ -226,7 +307,9 @@ def find_previous_same_season_term(
     term: int, term_counts: dict[int, int]
 ) -> tuple[int | None, int | None]:
     season = term_season(term)
-    candidates = [t for t in term_counts if t < term and term_season(t) == season and term_counts[t] > 0]
+    candidates = [
+        t for t in term_counts if t < term and term_season(t) == season and term_counts[t] > 0
+    ]
     if not candidates:
         return None, None
     prev = max(candidates)
@@ -291,11 +374,401 @@ def load_blank_instructor_ids(text: str) -> set[str]:
     return blanks
 
 
+MAX_PROBLEM_EXAMPLES = 10
+
+
+class ProblemLog:
+    """Counts problems and keeps the first few as examples."""
+
+    def __init__(self) -> None:
+        self.count = 0
+        self.examples: list[str] = []
+
+    def add(self, problem: str) -> None:
+        self.count += 1
+        if len(self.examples) < MAX_PROBLEM_EXAMPLES:
+            self.examples.append(problem)
+
+
+def read_csv_text(text: str) -> tuple[list[str], list[list[str]]]:
+    """Header and records. Record i (0-based) is on line i + 2, the header on line 1."""
+    reader = csv.reader(io.StringIO(text, newline=""))
+    header = next(reader, [])
+    return header, list(reader)
+
+
+def read_csv_file(path: Path) -> tuple[list[str], list[list[str]]] | None:
+    if not path.is_file():
+        return None
+    return read_csv_text(path.read_text(encoding="utf-8", errors="replace"))
+
+
+def parse_positive_int(value: str) -> int | None:
+    if not value.isascii() or not value.isdigit():
+        return None
+    number = int(value)
+    return number if number > 0 else None
+
+
+def dir_pdf_page_count(dir_pdfs: Path | None, term: int) -> int | None:
+    """The term's DIR PDF page count, when its PDF is given and pdfinfo can read it."""
+    if dir_pdfs is None:
+        return None
+    pdf = dir_pdfs / f"{term}-dir.pdf"
+    if not pdf.is_file():
+        return None
+    try:
+        proc = subprocess.run(["pdfinfo", str(pdf)], capture_output=True, text=True, check=True)
+    except (OSError, subprocess.CalledProcessError):
+        return None
+    m = re.search(r"^Pages:\s+(\d+)\s*$", proc.stdout, re.MULTILINE)
+    return int(m.group(1)) if m else None
+
+
+def compare_old_columns(
+    term: int,
+    base: tuple[list[str], list[list[str]]],
+    head: tuple[list[str], list[list[str]]],
+) -> ProblemLog:
+    """Every base column must keep the same value in the same row of head."""
+    problems = ProblemLog()
+    base_header, base_rows = base
+    head_header, head_rows = head
+    if len(base_rows) != len(head_rows):
+        problems.add(f"term {term}: {len(base_rows):,} rows on the base, {len(head_rows):,} now")
+    head_index = {name: i for i, name in enumerate(head_header)}
+    for i, (base_row, head_row) in enumerate(zip(base_rows, head_rows, strict=False)):
+        for base_col, name in enumerate(base_header):
+            old = base_row[base_col] if base_col < len(base_row) else None
+            head_col = head_index[name]
+            new = head_row[head_col] if head_col < len(head_row) else None
+            if old != new:
+                problems.add(f"term {term} line {i + 2} {name}: {old!r} became {new!r}")
+    return problems
+
+
+def normalize_header(name: str) -> str:
+    return "_".join(re.findall(r"[A-Z0-9]+", name.upper()))
+
+
+def raw_dir_columns(header: list[str]) -> tuple[list[int | None], int | None]:
+    """Where the raw DIR keeps each section key column and the PDF page, by header name."""
+    index = {normalize_header(name): i for i, name in enumerate(header)}
+    key_cols = [
+        next((index[a] for a in aliases if a in index), None) for aliases in RAW_DIR_SECTION_KEY
+    ]
+    return key_cols, index.get(RAW_DIR_PAGE)
+
+
+def raw_dir_section_key(key_cols: list[int | None], record: list[str]) -> tuple[str, ...] | None:
+    values: list[str] = []
+    for aliases, col in zip(RAW_DIR_SECTION_KEY, key_cols, strict=True):
+        if col is None:
+            if aliases[0] not in RAW_DIR_OPTIONAL_KEY:
+                return None
+            values.append("")
+        elif col >= len(record):
+            return None
+        else:
+            values.append(record[col].strip())
+    m = RAW_SUBJECT_CODE_RE.search(values[1])
+    values[1] = m.group(1) if m else values[1]
+    return tuple(values)
+
+
+def validate_section_sources(
+    term: int,
+    head: tuple[list[str], list[list[str]]],
+    added_columns: tuple[str, ...],
+    raw_dir: tuple[list[str], list[list[str]]] | None,
+    clean_dir: tuple[list[str], list[list[str]]] | None,
+    page_count: int | None,
+) -> tuple[ProblemLog, dict[str, int]]:
+    """Checks pdf_page, raw_csv_line and clean_csv_line cite the section's first DIR line.
+
+    clean_csv_line must name the section's first line in clean/dir/<term>.csv. raw_csv_line and
+    pdf_page must match that line's `source` and the raw line it names, which must be the same
+    section; either may be blank only where that source has none. pdf_page must also be within
+    the DIR PDF's pages when the page count is known.
+    """
+    problems = ProblemLog()
+    blanks = {name: 0 for name in added_columns if name in SECTION_SOURCE_COLUMNS}
+    for name in added_columns:
+        if name not in SECTION_SOURCE_COLUMNS:
+            problems.add(f"term {term}: no check for the new column {name!r}")
+
+    header, rows = head
+    index = {name: i for i, name in enumerate(header)}
+    if any(name not in index for name in SECTION_KEY):
+        problems.add(f"term {term}: sections has no {', '.join(SECTION_KEY)} columns")
+        return problems, blanks
+
+    clean_header, clean_rows = clean_dir if clean_dir is not None else ([], [])
+    clean_index = {name: i for i, name in enumerate(clean_header)}
+    clean_keys: list[tuple[str, ...] | None] = []
+    first_clean_line: dict[tuple[str, ...], int] = {}
+    for i, record in enumerate(clean_rows):
+        if all(name in clean_index and clean_index[name] < len(record) for name in SECTION_KEY):
+            key = tuple(record[clean_index[name]] for name in SECTION_KEY)
+            first_clean_line.setdefault(key, i + 2)
+            clean_keys.append(key)
+        else:
+            clean_keys.append(None)
+    raw_header, raw_rows = raw_dir if raw_dir is not None else ([], [])
+    raw_key_cols, raw_page_col = raw_dir_columns(raw_header)
+    if raw_dir is not None and raw_page_col is None:
+        problems.add(f"term {term}: raw/{term}-DIR.csv has no {RAW_DIR_PAGE} column")
+
+    def cell(row: list[str], name: str) -> str | None:
+        if name not in index:
+            return None
+        return row[index[name]].strip() if index[name] < len(row) else ""
+
+    for i, row in enumerate(rows):
+        where = f"term {term} sections line {i + 2}"
+        key = tuple(row[index[name]] if index[name] < len(row) else "" for name in SECTION_KEY)
+
+        # The clean line, and the raw line and page its source names.
+        source_raw_line: int | None = None
+        source_page: int | None = None
+        clean_value = cell(row, "clean_csv_line")
+        if clean_value is not None:
+            clean_line = parse_positive_int(clean_value)
+            if clean_value == "":
+                if "clean_csv_line" in blanks:
+                    blanks["clean_csv_line"] += 1
+                problems.add(f"{where}: blank clean_csv_line, but every section has a clean line")
+            elif clean_line is None:
+                problems.add(f"{where}: clean_csv_line {clean_value!r} is not a positive integer")
+            elif clean_dir is None:
+                problems.add(
+                    f"{where}: clean_csv_line {clean_line}, but clean/dir/{term}.csv is missing"
+                )
+            elif clean_line - 2 >= len(clean_rows) or clean_line < 2:
+                problems.add(
+                    f"{where}: clean_csv_line {clean_line} is past clean/dir/{term}.csv's "
+                    f"{len(clean_rows) + 1} lines"
+                )
+            elif clean_keys[clean_line - 2] != key:
+                problems.add(
+                    f"{where}: clean_csv_line {clean_line} is section "
+                    f"{clean_keys[clean_line - 2]}, not {key}"
+                )
+            else:
+                if first_clean_line[key] != clean_line:
+                    problems.add(
+                        f"{where}: clean_csv_line {clean_line} is not the section's first line "
+                        f"({first_clean_line[key]})"
+                    )
+                record = clean_rows[clean_line - 2]
+                source_col = clean_index.get("source")
+                source = (
+                    record[source_col]
+                    if source_col is not None and source_col < len(record)
+                    else ""
+                )
+                m = SOURCE_RAW_LINE_RE.search(source)
+                source_raw_line = int(m.group(1)) if m else None
+                m = SOURCE_PDF_PAGE_RE.search(source)
+                source_page = int(m.group(1)) if m else None
+
+        raw_page: str | None = None
+        raw_value = cell(row, "raw_csv_line") if "raw_csv_line" in blanks else None
+        if raw_value is not None:
+            raw_line = parse_positive_int(raw_value)
+            if raw_value == "":
+                blanks["raw_csv_line"] += 1
+                if source_raw_line is not None:
+                    problems.add(
+                        f"{where}: blank raw_csv_line, but its clean line cites raw line "
+                        f"{source_raw_line}"
+                    )
+            elif raw_line is None:
+                problems.add(f"{where}: raw_csv_line {raw_value!r} is not a positive integer")
+            elif raw_dir is None:
+                problems.add(f"{where}: raw_csv_line {raw_line}, but raw/{term}-DIR.csv is missing")
+            elif raw_line < 2 or raw_line - 2 >= len(raw_rows):
+                problems.add(
+                    f"{where}: raw_csv_line {raw_line} is past raw/{term}-DIR.csv's "
+                    f"{len(raw_rows) + 1} lines"
+                )
+            else:
+                record = raw_rows[raw_line - 2]
+                raw_key = raw_dir_section_key(raw_key_cols, record)
+                if raw_key != key:
+                    problems.add(
+                        f"{where}: raw_csv_line {raw_line} is section {raw_key}, not {key}"
+                    )
+                if source_raw_line is not None and source_raw_line != raw_line:
+                    problems.add(
+                        f"{where}: raw_csv_line {raw_line}, but its clean line cites raw line "
+                        f"{source_raw_line}"
+                    )
+                if raw_page_col is not None and raw_page_col < len(record):
+                    raw_page = record[raw_page_col].strip()
+
+        page_value = cell(row, "pdf_page") if "pdf_page" in blanks else None
+        if page_value is not None:
+            page = parse_positive_int(page_value)
+            if page_value == "":
+                blanks["pdf_page"] += 1
+                if source_page is not None:
+                    problems.add(
+                        f"{where}: blank pdf_page, but its clean line cites page {source_page}"
+                    )
+            elif page is None:
+                problems.add(f"{where}: pdf_page {page_value!r} is not a positive integer")
+            else:
+                if page_count is not None and page > page_count:
+                    problems.add(
+                        f"{where}: pdf_page {page} is past the DIR PDF's {page_count} pages"
+                    )
+                if source_page is not None and source_page != page:
+                    problems.add(
+                        f"{where}: pdf_page {page}, but its clean line cites page {source_page}"
+                    )
+                if raw_page is not None and raw_page != str(page):
+                    problems.add(
+                        f"{where}: pdf_page {page}, but its raw line is on page {raw_page!r}"
+                    )
+
+    return problems, blanks
+
+
+def check_sections_column_changes(
+    repo: Path,
+    changed_files: Iterable[str],
+    base_ref: str,
+    dir_pdfs: Path | None = None,
+) -> list[SectionsColumnChange]:
+    """Compares each changed sections file that gained columns with the base."""
+    changes: list[SectionsColumnChange] = []
+    for rel_path in sorted(changed_files):
+        m = SECTIONS_PATH_RE.match(rel_path.lstrip("./"))
+        if not m:
+            continue
+        term = int(m.group(1))
+        base_text = git_show_file(repo, base_ref, rel_path)
+        head = read_csv_file(repo / rel_path)
+        if base_text is None or head is None:
+            continue
+        base = read_csv_text(base_text)
+        if not set(base[0]) < set(head[0]):
+            continue  # No new columns: the term's full checks cover it.
+        added = tuple(name for name in head[0] if name not in base[0])
+        old = compare_old_columns(term, base, head)
+        page_count = dir_pdf_page_count(dir_pdfs, term)
+        new, blanks = validate_section_sources(
+            term,
+            head,
+            added,
+            read_csv_file(repo / "raw" / f"{term}-DIR.csv"),
+            read_csv_file(repo / "clean" / "dir" / f"{term}.csv"),
+            page_count,
+        )
+        changes.append(
+            SectionsColumnChange(
+                term=term,
+                added_columns=added,
+                rows=len(head[1]),
+                old_column_problem_count=old.count,
+                old_column_problems=tuple(old.examples),
+                new_column_problem_count=new.count,
+                new_column_problems=tuple(new.examples),
+                blanks=tuple(blanks.items()),
+                dir_pdf_pages=page_count,
+            )
+        )
+    return changes
+
+
+def columns_only_change_terms(
+    changed_files: Iterable[str], changes: Iterable[SectionsColumnChange]
+) -> set[int]:
+    """Terms whose only changed file is a sections file that only gained columns."""
+    files = list(changed_files)
+    terms = {c.term for c in changes if c.old_columns_identical}
+    for rel_path in files:
+        normalized = rel_path.lstrip("./")
+        if SECTIONS_PATH_RE.match(normalized):
+            continue
+        terms -= set(extract_changed_terms([normalized]))
+    return terms
+
+
+def term_gates(findings: dict[str, list[str]]) -> list[GateResult]:
+    """The per-term gates, from each gate's findings."""
+
+    def gate(name: str, ok: str, bad: str) -> GateResult:
+        found = findings.get(name, [])
+        return GateResult(
+            name=name,
+            passed=not found,
+            summary=ok if not found else bad.format(n=len(found), joined="; ".join(found)),
+            details=tuple(found[:MAX_PROBLEM_EXAMPLES]),
+        )
+
+    return [
+        gate(GATE_COLUMNS, "0 mismatches", "{n} mismatches"),
+        gate(GATE_PARITY, "0 drops", "{n} mismatches"),
+        gate(GATE_PCT_SUM, "0 violations", "{n} rows"),
+        gate(GATE_REDACTED, "0 violations", "{n} rows"),
+        gate(GATE_LEAKED, "0 violations", "{n} rows"),
+        gate(GATE_GPA, "within threshold", "{joined}"),
+        gate(GATE_JOIN, "within threshold", "{joined}"),
+        gate(GATE_BLEED, "0 suspects", "{n} suspects"),
+        gate(GATE_BLANK_INSTRUCTOR, "0 blank names", "{n} blank names"),
+        gate(GATE_ROW_DROP, "within threshold", "{joined}"),
+    ]
+
+
+def sections_column_gates(changes: list[SectionsColumnChange]) -> list[GateResult]:
+    """Gates for sections files that gained columns: none when no file did."""
+    if not changes:
+        return []
+    changed_old = [c for c in changes if not c.old_columns_identical]
+    old_details = [d for c in changed_old for d in c.old_column_problems]
+    bad_new = [c for c in changes if c.new_column_problem_count]
+    new_count = sum(c.new_column_problem_count for c in changes)
+    new_details = [d for c in bad_new for d in c.new_column_problems]
+    rows = sum(c.rows for c in changes)
+    blanks: dict[str, int] = defaultdict(int)
+    for c in changes:
+        for name, n in c.blanks:
+            blanks[name] += n
+    blank_text = ", ".join(f"{name} {n:,}" for name, n in blanks.items()) or "none"
+    paged = sum(1 for c in changes if c.dir_pdf_pages is not None)
+    return [
+        GateResult(
+            name=GATE_SECTIONS_OLD_COLUMNS,
+            passed=not changed_old,
+            summary=(
+                f"{len(changes)} files gained columns; every old column identical"
+                if not changed_old
+                else f"{len(changed_old)} of {len(changes)} files changed old columns "
+                f"({sum(c.old_column_problem_count for c in changed_old):,} values)"
+            ),
+            details=tuple(old_details[:MAX_PROBLEM_EXAMPLES]),
+        ),
+        GateResult(
+            name=GATE_SECTIONS_NEW_COLUMNS,
+            passed=new_count == 0,
+            summary=(
+                f"{rows:,} rows checked, {new_count:,} problems in {len(bad_new)} files; "
+                f"blanks where the source has none: {blank_text}; "
+                f"DIR PDF page count known for {paged} of {len(changes)} terms"
+            ),
+            details=tuple(new_details[:MAX_PROBLEM_EXAMPLES]),
+        ),
+    ]
+
+
 def vet_repository(
     repo: Path,
     changed_files: list[str],
     base_ref: str | None = None,
     all_terms: bool = False,
+    dir_pdfs: Path | None = None,
 ) -> VetReport:
     narrow_scope_ok, non_data_files = check_narrow_scope(changed_files)
     all_pdgr_counts, all_dir_counts = load_all_term_row_counts(repo)
@@ -305,17 +778,18 @@ def vet_repository(
     else:
         target_terms = extract_changed_terms(changed_files)
 
-    # Gate accumulators
-    col_mismatches: list[str] = []
-    raw_clean_drops: list[str] = []
-    pct_sum_violations: list[str] = []
-    redacted_nonzero_violations: list[str] = []
-    leaked_text_violations: list[str] = []
-    gpa_rate_failures: list[str] = []
-    join_rate_failures: list[str] = []
-    cascade_bleed_violations: list[str] = []
-    blank_instructor_violations: list[str] = []
-    row_drop_violations: list[str] = []
+    sections_changes = (
+        check_sections_column_changes(repo, changed_files, base_ref, dir_pdfs)
+        if base_ref and not all_terms
+        else []
+    )
+    columns_only_terms = columns_only_change_terms(changed_files, sections_changes)
+
+    # Per-term findings by gate. A term whose only change is new sections columns, with every old
+    # column identical, keeps its grades and DIR files as they are on the base, so its findings go
+    # to `preexisting`: reported as pre-existing and unchanged, not gated.
+    gating: dict[str, list[str]] = defaultdict(list)
+    preexisting: dict[str, list[str]] = defaultdict(list)
     pin_violations: list[str] = []
 
     # Check pdf-archive.rev validity if modified
@@ -340,6 +814,7 @@ def vet_repository(
     total_grades_in_changed_terms = 0
 
     for term in target_terms:
+        sink = preexisting if term in columns_only_terms else gating
         raw_pdgr_path = repo / "raw" / f"{term}-PDGR.csv"
         raw_dir_path = repo / "raw" / f"{term}-DIR.csv"
         clean_grades_path = repo / "clean" / "grades" / f"{term}.csv"
@@ -347,22 +822,22 @@ def vet_repository(
 
         # 1. Column mismatches and raw/clean row count equality
         raw_pdgr_rows, mm = count_csv_rows_and_mismatches(raw_pdgr_path)
-        col_mismatches.extend(mm)
+        sink[GATE_COLUMNS].extend(mm)
         raw_dir_rows, mm = count_csv_rows_and_mismatches(raw_dir_path)
-        col_mismatches.extend(mm)
+        sink[GATE_COLUMNS].extend(mm)
         clean_pdgr_rows, mm = count_csv_rows_and_mismatches(clean_grades_path)
-        col_mismatches.extend(mm)
+        sink[GATE_COLUMNS].extend(mm)
         clean_dir_rows, mm = count_csv_rows_and_mismatches(clean_dir_path)
-        col_mismatches.extend(mm)
+        sink[GATE_COLUMNS].extend(mm)
 
         if raw_pdgr_path.is_file() or clean_grades_path.is_file():
             if raw_pdgr_rows != clean_pdgr_rows:
-                raw_clean_drops.append(
+                sink[GATE_PARITY].append(
                     f"term {term} PDGR: raw={raw_pdgr_rows} vs clean={clean_pdgr_rows}"
                 )
         if raw_dir_path.is_file() or clean_dir_path.is_file():
             if raw_dir_rows != clean_dir_rows:
-                raw_clean_drops.append(
+                sink[GATE_PARITY].append(
                     f"term {term} DIR: raw={raw_dir_rows} vs clean={clean_dir_rows}"
                 )
 
@@ -399,16 +874,16 @@ def vet_repository(
                 ):
                     val = row.get(field, "")
                     if "\ufffd" in val or "¿" in val or "\n" in val or "\r" in val:
-                        leaked_text_violations.append(
+                        sink[GATE_LEAKED].append(
                             f"term {term} grades {src} {field}: corrupted/newline {val[:60]!r}"
                         )
                     if SUSPICIOUS_TEXT_RE.search(val):
-                        leaked_text_violations.append(
+                        sink[GATE_LEAKED].append(
                             f"term {term} grades {src} {field}: suspicious text {val[:60]!r}"
                         )
 
                 if not cname.strip():
-                    leaked_text_violations.append(
+                    sink[GATE_LEAKED].append(
                         f"term {term} grades {src} {subj}-{cnum} s={sect}: blank course_name"
                     )
 
@@ -427,7 +902,7 @@ def vet_repository(
                     ):
                         hist = historical_titles.get((subj, cnum), set())
                         if hist and cname not in hist:
-                            cascade_bleed_violations.append(
+                            sink[GATE_BLEED].append(
                                 f"term {term} {subj}-{cnum} got {cname!r} "
                                 f"(matches next course {subj}-{nxt.get('course_number', '')}, "
                                 f"historical={sorted(hist)[:2]})"
@@ -437,7 +912,7 @@ def vet_repository(
                 try:
                     num_grades = int(row.get("num_grades", "0"))
                 except ValueError:
-                    leaked_text_violations.append(
+                    sink[GATE_LEAKED].append(
                         f"term {term} grades {src}: non-integer num_grades={row.get('num_grades')!r}"
                     )
                     continue
@@ -452,13 +927,13 @@ def vet_repository(
                 if redacted:
                     nonzero = {k: v for k, v in pcts.items() if v != 0.0}
                     if nonzero:
-                        redacted_nonzero_violations.append(
+                        sink[GATE_REDACTED].append(
                             f"term {term} {src} {subj}-{cnum} s={sect}: redacted with {nonzero}"
                         )
                 else:
                     pct_sum = sum(pcts.values())
                     if pct_sum > MAX_PCT_SUM:
-                        pct_sum_violations.append(
+                        sink[GATE_PCT_SUM].append(
                             f"term {term} {src} {subj}-{cnum} s={sect}: pct_sum={pct_sum:.2f}%"
                         )
 
@@ -481,7 +956,7 @@ def vet_repository(
                     term not in KNOWN_HISTORICAL_GPA_BUG_TERMS
                     and nonlaw_gpa_rate > MAX_NONLAW_GPA_DELTA_RATE
                 ):
-                    gpa_rate_failures.append(
+                    sink[GATE_GPA].append(
                         f"term {term}: {nonlaw_gpa_deltas}/{nonlaw_gpa_checked} "
                         f"({nonlaw_gpa_rate * 100:.2f}% > {MAX_NONLAW_GPA_DELTA_RATE * 100:.1f}%)"
                     )
@@ -496,17 +971,22 @@ def vet_repository(
                     iid = row.get("instructor_id", "").strip()
                     iname = row.get("instructor_name", "").strip()
                     if iid and not iname:
-                        blank_instructor_violations.append(
+                        sink[GATE_BLANK_INSTRUCTOR].append(
                             f"term {term} dir {src}: instructor_id={iid} has blank name"
                         )
-                    for field in ("subject_name", "facility", "academic_group_code", "instructor_name"):
+                    for field in (
+                        "subject_name",
+                        "facility",
+                        "academic_group_code",
+                        "instructor_name",
+                    ):
                         val = row.get(field, "")
                         if "\ufffd" in val or "¿" in val or "\n" in val or "\r" in val:
-                            leaked_text_violations.append(
+                            sink[GATE_LEAKED].append(
                                 f"term {term} dir {src} {field}: corrupted/newline {val[:60]!r}"
                             )
                         if SUSPICIOUS_TEXT_RE.search(val):
-                            leaked_text_violations.append(
+                            sink[GATE_LEAKED].append(
                                 f"term {term} dir {src} {field}: suspicious text {val[:60]!r}"
                             )
 
@@ -529,7 +1009,7 @@ def vet_repository(
             if g_tot > 0:
                 join_rate = g_hit / g_tot
                 if join_rate < MIN_JOIN_RATE:
-                    join_rate_failures.append(
+                    sink[GATE_JOIN].append(
                         f"term {term}: {g_hit}/{g_tot} ({join_rate * 100:.2f}% < {MIN_JOIN_RATE * 100:.1f}%)"
                     )
 
@@ -543,7 +1023,7 @@ def vet_repository(
             frac = (clean_pdgr_rows - prev_pdgr_rows) / prev_pdgr_rows
             pdgr_delta_pct = frac * 100.0
             if frac < -MAX_ROW_DROP_FRACTION:
-                row_drop_violations.append(
+                sink[GATE_ROW_DROP].append(
                     f"term {term} PDGR: {clean_pdgr_rows:,} vs {prev_pdgr_rows:,} "
                     f"in {prev_pdgr_term} ({pdgr_delta_pct:+.1f}%)"
                 )
@@ -553,7 +1033,7 @@ def vet_repository(
             frac = (clean_dir_rows - prev_dir_rows) / prev_dir_rows
             dir_delta_pct = frac * 100.0
             if frac < -MAX_ROW_DROP_FRACTION:
-                row_drop_violations.append(
+                sink[GATE_ROW_DROP].append(
                     f"term {term} DIR: {clean_dir_rows:,} vs {prev_dir_rows:,} "
                     f"in {prev_dir_term} ({dir_delta_pct:+.1f}%)"
                 )
@@ -583,7 +1063,9 @@ def vet_repository(
     if inst_path.is_file() and (
         "tables/instructors.csv" in changed_files or all_terms or not changed_files
     ):
-        head_blanks = load_blank_instructor_ids(inst_path.read_text(encoding="utf-8", errors="replace"))
+        head_blanks = load_blank_instructor_ids(
+            inst_path.read_text(encoding="utf-8", errors="replace")
+        )
         if base_ref:
             base_text = git_show_file(repo, base_ref, "tables/instructors.csv")
             base_blanks = load_blank_instructor_ids(base_text) if base_text is not None else set()
@@ -591,88 +1073,12 @@ def vet_repository(
         else:
             new_blanks = sorted(head_blanks)
         for iid in new_blanks:
-            blank_instructor_violations.append(
+            gating[GATE_BLANK_INSTRUCTOR].append(
                 f"tables/instructors.csv: blank instructor name for id={iid}"
             )
 
-    gates: list[GateResult] = [
-        GateResult(
-            name="Column count consistency",
-            passed=len(col_mismatches) == 0,
-            summary="0 mismatches" if not col_mismatches else f"{len(col_mismatches)} mismatches",
-            details=tuple(col_mismatches[:10]),
-        ),
-        GateResult(
-            name="Raw-to-clean row parity",
-            passed=len(raw_clean_drops) == 0,
-            summary="0 drops" if not raw_clean_drops else f"{len(raw_clean_drops)} mismatches",
-            details=tuple(raw_clean_drops[:10]),
-        ),
-        GateResult(
-            name="Unredacted pct_sum <= 100.5%",
-            passed=len(pct_sum_violations) == 0,
-            summary="0 violations" if not pct_sum_violations else f"{len(pct_sum_violations)} rows",
-            details=tuple(pct_sum_violations[:10]),
-        ),
-        GateResult(
-            name="Redacted rows have zero pcts",
-            passed=len(redacted_nonzero_violations) == 0,
-            summary=(
-                "0 violations"
-                if not redacted_nonzero_violations
-                else f"{len(redacted_nonzero_violations)} rows"
-            ),
-            details=tuple(redacted_nonzero_violations[:10]),
-        ),
-        GateResult(
-            name="No leaked footnotes, headers, or bad glyphs",
-            passed=len(leaked_text_violations) == 0,
-            summary=(
-                "0 violations"
-                if not leaked_text_violations
-                else f"{len(leaked_text_violations)} rows"
-            ),
-            details=tuple(leaked_text_violations[:10]),
-        ),
-        GateResult(
-            name="Non-LAW GPA delta rate <= 1.0%",
-            passed=len(gpa_rate_failures) == 0,
-            summary="within threshold" if not gpa_rate_failures else "; ".join(gpa_rate_failures),
-            details=tuple(gpa_rate_failures[:10]),
-        ),
-        GateResult(
-            name="Grades-to-sections join rate >= 96.0%",
-            passed=len(join_rate_failures) == 0,
-            summary="within threshold" if not join_rate_failures else "; ".join(join_rate_failures),
-            details=tuple(join_rate_failures[:10]),
-        ),
-        GateResult(
-            name="No cascadeUp title bleed",
-            passed=len(cascade_bleed_violations) == 0,
-            summary=(
-                "0 suspects"
-                if not cascade_bleed_violations
-                else f"{len(cascade_bleed_violations)} suspects"
-            ),
-            details=tuple(cascade_bleed_violations[:10]),
-        ),
-        GateResult(
-            name="No blank instructor names",
-            passed=len(blank_instructor_violations) == 0,
-            summary=(
-                "0 blank names"
-                if not blank_instructor_violations
-                else f"{len(blank_instructor_violations)} blank names"
-            ),
-            details=tuple(blank_instructor_violations[:10]),
-        ),
-        GateResult(
-            name="No >15% row drop vs prior same-season term",
-            passed=len(row_drop_violations) == 0,
-            summary="within threshold" if not row_drop_violations else "; ".join(row_drop_violations),
-            details=tuple(row_drop_violations[:10]),
-        ),
-    ]
+    gates = term_gates(gating)
+    gates.extend(sections_column_gates(sections_changes))
 
     if pin_violations:
         gates.append(
@@ -701,6 +1107,9 @@ def vet_repository(
         courses_count=courses_count,
         instructors_count=instructors_count,
         gates=tuple(gates),
+        sections_column_changes=tuple(sections_changes),
+        columns_only_terms=tuple(sorted(columns_only_terms & set(target_terms))),
+        preexisting_findings=tuple(g for g in term_gates(preexisting) if not g.passed),
     )
 
 
@@ -778,6 +1187,58 @@ def render_markdown(report: VetReport) -> str:
         status = "PASS" if g.passed else "FAIL"
         lines.append(f"| {g.name} | {status} | {g.summary} |")
 
+    if report.sections_column_changes:
+        lines.extend(
+            [
+                "",
+                "### Sections column additions",
+                "",
+                "Each file below gained columns. Its old columns must match the base row for "
+                "row, and its new columns must cite the section's first DIR line.",
+                "",
+                "<details><summary>Per term</summary>",
+                "",
+                "| Term | Added | Rows | Old columns | New-column problems | Blanks | PDF pages |",
+                "| --- | --- | ---: | --- | ---: | --- | ---: |",
+            ]
+        )
+        for c in report.sections_column_changes:
+            old = (
+                "identical"
+                if c.old_columns_identical
+                else f"{c.old_column_problem_count:,} changed"
+            )
+            blanks = ", ".join(f"{name} {n:,}" for name, n in c.blanks if n) or "none"
+            pages = f"{c.dir_pdf_pages:,}" if c.dir_pdf_pages is not None else "unknown"
+            lines.append(
+                f"| `{c.term}` | {', '.join(c.added_columns)} | {c.rows:,} | {old} | "
+                f"{c.new_column_problem_count:,} | {blanks} | {pages} |"
+            )
+        lines.extend(["", "</details>"])
+
+    if report.preexisting_findings:
+        terms = ", ".join(str(t) for t in report.columns_only_terms)
+        lines.extend(
+            [
+                "",
+                "### Pre-existing, unchanged findings",
+                "",
+                "These terms' only change is new sections columns, with every old column "
+                "identical, so their grades and DIR files are as they are on the base. Their "
+                f"findings are reported here and don't fail this pull request: {terms}.",
+                "",
+                "| Check | Findings |",
+                "| --- | --- |",
+            ]
+        )
+        for g in report.preexisting_findings:
+            lines.append(f"| {g.name} | {g.summary} |")
+        for g in report.preexisting_findings:
+            lines.append("")
+            lines.append(f"**{g.name}** (pre-existing, unchanged)")
+            for detail in g.details:
+                lines.append(f"- `{detail}`")
+
     failed_details = [g for g in report.gates if not g.passed and g.details]
     if failed_details:
         lines.append("")
@@ -810,6 +1271,12 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
         action="store_true",
         help="Audit all terms in the repository regardless of git diff",
     )
+    parser.add_argument(
+        "--dir-pdfs",
+        type=Path,
+        default=None,
+        help="Directory of <term>-dir.pdf files, to check sections' pdf_page against page counts",
+    )
     parser.add_argument("--markdown-out", type=Path, default=None, help="Write Markdown scorecard")
     parser.add_argument("--json-out", type=Path, default=None, help="Write JSON summary")
     parser.add_argument(
@@ -836,6 +1303,7 @@ def main(argv: list[str] | None = None) -> int:
         changed_files=changed,
         base_ref=args.base_ref,
         all_terms=args.all_terms,
+        dir_pdfs=args.dir_pdfs,
     )
     markdown = render_markdown(report)
 
