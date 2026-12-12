@@ -698,6 +698,167 @@ class TestSectionsColumnAdditions(unittest.TestCase):
             self.assertNotIn(vet_pr.GATE_SECTIONS_OLD_COLUMNS, gates)
             self.assertFalse(gates[vet_pr.GATE_LEAKED].passed)
 
+    def test_unknown_new_column_fails(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            commit_base_with_preexisting_finding(root)
+            rows = [r | {"note": "x"} for r in sections_rows(1214, with_sources=True)]
+            write_sections(root, 1214, rows)
+
+            gate = {g.name: g for g in self.vet(root).gates}[vet_pr.GATE_SECTIONS_NEW_COLUMNS]
+
+            self.assertFalse(gate.passed)
+            self.assertIn("no check for the new column 'note'", gate.details[0])
+
+    def test_later_line_of_the_same_section_fails(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            commit_base_with_preexisting_finding(root)
+            rows = sections_rows(1214, with_sources=True)
+            rows[0] |= {"raw_csv_line": "3", "clean_csv_line": "3"}  # 240-101's second line.
+            write_sections(root, 1214, rows)
+
+            gate = {g.name: g for g in self.vet(root).gates}[vet_pr.GATE_SECTIONS_NEW_COLUMNS]
+
+            self.assertFalse(gate.passed)
+            self.assertIn("is not the section's first line (2)", "\n".join(gate.details))
+
+    def test_page_other_than_the_raw_lines_fails(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            commit_base_with_preexisting_finding(root)
+            rows = sections_rows(1214, with_sources=True)
+            rows[1]["pdf_page"] = "3"
+            write_sections(root, 1214, rows)
+
+            gate = {g.name: g for g in self.vet(root).gates}[vet_pr.GATE_SECTIONS_NEW_COLUMNS]
+
+            self.assertFalse(gate.passed)
+            details = "\n".join(gate.details)
+            self.assertIn("pdf_page 3, but its clean line cites page 2", details)
+            self.assertIn("pdf_page 3, but its raw line is on page '2'", details)
+
+    def test_raw_headers_of_older_reports_are_read_by_name(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            commit_base_with_preexisting_finding(root)
+            # Like raw/1124-DIR.csv: other header names, spaced subject code, no OFFER column.
+            raw_path = root / "raw" / "1214-DIR.csv"
+            with raw_path.open(newline="", encoding="utf-8") as f:
+                raw_rows = list(csv.DictReader(f))
+            renamed = {
+                "SESS": "Session",
+                "CAT": "Category",
+                "COMP": "Component",
+                "SECT": "Section",
+                "PDF_PAGE_NUMBER": "PDF Page Number",
+            }
+            raw_rows = [
+                {renamed.get(k, k): v for k, v in r.items() if k != "OFFER"}
+                | {"SUBJECT": "ENGINEERING ( 240 )"}
+                for r in raw_rows
+            ]
+            write_csv(raw_path, list(raw_rows[0]), raw_rows)
+            for path in (root / "clean" / "dir" / "1214.csv",):
+                with path.open(newline="", encoding="utf-8") as f:
+                    clean_rows = [r | {"offer": ""} for r in csv.DictReader(f)]
+                write_csv(path, CLEAN_DIR_HEADER, clean_rows)
+            base_rows = [r | {"offer": ""} for r in sections_rows(1214, with_sources=False)]
+            write_sections(root, 1214, base_rows)
+            git(root, "commit", "-q", "-am", "older raw headers")
+            write_sections(
+                root, 1214, [r | {"offer": ""} for r in sections_rows(1214, with_sources=True)]
+            )
+
+            report = self.vet(root)
+
+            gate = {g.name: g for g in report.gates}[vet_pr.GATE_SECTIONS_NEW_COLUMNS]
+            self.assertTrue(gate.passed, gate.details)
+
+    def test_reordered_old_columns_run_full_checks(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            commit_base_with_preexisting_finding(root)
+            rows = sections_rows(1214, with_sources=True)
+            reordered = [{"total_enrollment": r["total_enrollment"]} | r for r in rows]
+            write_sections(root, 1214, reordered)
+
+            report = self.vet(root)
+
+            self.assertEqual(report.sections_column_changes, ())
+            self.assertFalse({g.name: g for g in report.gates}[vet_pr.GATE_LEAKED].passed)
+
+    def test_unlisted_change_to_the_terms_files_runs_full_checks(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            commit_base_with_preexisting_finding(root)
+            write_sections(root, 1214, sections_rows(1214, with_sources=True))
+            # As a rename would: the grades file moves, and only the new path is listed.
+            (root / "clean" / "grades" / "1214.csv").rename(root / "clean" / "grades.csv")
+
+            report = self.vet(root, self.CHANGED + ["clean/grades.csv"])
+
+            self.assertEqual(report.columns_only_terms, ())
+            self.assertFalse(report.all_gates_passed)
+
+    def test_findings_stay_with_their_term(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            commit_base_with_preexisting_finding(root)
+            for t in (1204, 1214):
+                write_sections(root, t, sections_rows(t, with_sources=True))
+            rows = [
+                make_grade_row(cnum="101", cname="Intro Engineering"),
+                make_grade_row(cnum="202", cname="Course Total"),
+                make_grade_row(cnum="299", cname="Independent Study", num_grades=3, redacted=True),
+            ]
+            write_csv(root / "clean" / "grades" / "1204.csv", GRADES_HEADER, rows)
+            write_csv(root / "raw" / "1204-PDGR.csv", GRADES_HEADER, rows)
+            changed = [
+                "tables/sections/1204.csv",
+                "tables/sections/1214.csv",
+                "clean/grades/1204.csv",
+                "raw/1204-PDGR.csv",
+            ]
+
+            report = self.vet(root, changed)
+
+            self.assertEqual(report.columns_only_terms, (1214,))
+            gate = {g.name: g for g in report.gates}[vet_pr.GATE_LEAKED]
+            self.assertFalse(gate.passed)
+            self.assertTrue(all("term 1204" in d for d in gate.details), gate.details)
+            (pre,) = report.preexisting_findings
+            self.assertTrue(all("term 1214" in d for d in pre.details), pre.details)
+
+    def test_cli_json_includes_sections_changes(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            commit_base_with_preexisting_finding(root)
+            write_sections(root, 1214, sections_rows(1214, with_sources=True))
+            json_out = root / "out" / "summary.json"
+            md_out = root / "out" / "scorecard.md"
+
+            rc = vet_pr.main(
+                [
+                    "--repo",
+                    str(root),
+                    "--base-ref",
+                    "HEAD",
+                    "--changed-files",
+                    ",".join(self.CHANGED),
+                    "--json-out",
+                    str(json_out),
+                    "--markdown-out",
+                    str(md_out),
+                ]
+            )
+
+            self.assertEqual(rc, 0)
+            data = json.loads(json_out.read_text(encoding="utf-8"))
+            self.assertEqual(data["columns_only_terms"], [1214])
+            self.assertEqual(data["sections_column_changes"][0]["new_column_problem_count"], 0)
+            self.assertEqual(data["preexisting_findings"][0]["name"], vet_pr.GATE_LEAKED)
+
 
 if __name__ == "__main__":
     unittest.main()

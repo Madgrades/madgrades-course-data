@@ -124,7 +124,9 @@ RAW_DIR_PAGE = "PDF_PAGE_NUMBER"
 RAW_SUBJECT_CODE_RE = re.compile(r"\(\s*(\d+)\s*\)\s*$")
 
 # Where a section's first DIR line is: its page in the DIR PDF, its line in raw/<term>-DIR.csv
-# and its line in clean/dir/<term>.csv. Lines are 1-based with the header on line 1.
+# and its line in clean/dir/<term>.csv. A "line" is a CSV record number, 1-based with the header
+# on line 1, as the extractor's `source` counts them; a record with a quoted newline spans two
+# physical lines, so in some raw DIRs it differs from an editor's line number.
 SECTION_SOURCE_COLUMNS: tuple[str, ...] = ("pdf_page", "raw_csv_line", "clean_csv_line")
 SOURCE_RAW_LINE_RE = re.compile(r"^[^:]+:(\d+)(?:\s|$)")
 SOURCE_PDF_PAGE_RE = re.compile(r"\(page\s+(\d+)\)")
@@ -247,12 +249,44 @@ def extract_changed_terms(changed_files: Iterable[str]) -> list[int]:
 
 def git_changed_files(repo: Path, base_ref: str, head_ref: str) -> list[str]:
     proc = subprocess.run(
-        ["git", "-C", str(repo), "diff", "--name-only", f"{base_ref}...{head_ref}"],
+        ["git", "-C", str(repo), "diff", "--name-only", "--no-renames", f"{base_ref}...{head_ref}"],
         capture_output=True,
         text=True,
         check=True,
     )
     return [line.strip() for line in proc.stdout.splitlines() if line.strip()]
+
+
+def git_merge_base(repo: Path, base_ref: str, head_ref: str) -> str:
+    """The commit the changed files are diffed from (`base...head`)."""
+    proc = subprocess.run(
+        ["git", "-C", str(repo), "merge-base", base_ref, head_ref],
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    return proc.stdout.strip()
+
+
+def git_paths_unchanged(repo: Path, base: str, paths: list[str]) -> bool:
+    """Whether the working tree has these paths exactly as `base` has them."""
+    proc = subprocess.run(
+        ["git", "-C", str(repo), "diff", "--quiet", "--no-renames", base, "--", *paths],
+        capture_output=True,
+        check=False,
+    )
+    return proc.returncode == 0
+
+
+def term_data_paths(term: int) -> list[str]:
+    """Every per-term file the term's checks read, except its sections file."""
+    return [
+        f"raw/{term}-PDGR.csv",
+        f"raw/{term}-DIR.csv",
+        f"clean/grades/{term}.csv",
+        f"clean/dir/{term}.csv",
+        *(f"tables/{t}/{term}.csv" for t in ("grades", "offerings", "meetings", "teachings")),
+    ]
 
 
 def git_show_file(repo: Path, ref: str, rel_path: str) -> str | None:
@@ -612,13 +646,16 @@ def validate_section_sources(
             page = parse_positive_int(page_value)
             if page_value == "":
                 blanks["pdf_page"] += 1
-                if source_page is not None:
+                if source_page is not None or raw_page:
                     problems.add(
-                        f"{where}: blank pdf_page, but its clean line cites page {source_page}"
+                        f"{where}: blank pdf_page, but its clean line cites page "
+                        f"{source_page} and its raw line is on page {raw_page!r}"
                     )
             elif page is None:
                 problems.add(f"{where}: pdf_page {page_value!r} is not a positive integer")
             else:
+                if source_page is None and raw_page is None:
+                    problems.add(f"{where}: pdf_page {page}, but no clean or raw line gives a page")
                 if page_count is not None and page > page_count:
                     problems.add(
                         f"{where}: pdf_page {page} is past the DIR PDF's {page_count} pages"
@@ -638,24 +675,30 @@ def validate_section_sources(
 def check_sections_column_changes(
     repo: Path,
     changed_files: Iterable[str],
-    base_ref: str,
+    base_commit: str,
     dir_pdfs: Path | None = None,
 ) -> list[SectionsColumnChange]:
-    """Compares each changed sections file that gained columns with the base."""
+    """Compares each changed sections file that gained columns with the merge base."""
     changes: list[SectionsColumnChange] = []
     for rel_path in sorted(changed_files):
         m = SECTIONS_PATH_RE.match(rel_path.lstrip("./"))
         if not m:
             continue
         term = int(m.group(1))
-        base_text = git_show_file(repo, base_ref, rel_path)
+        base_text = git_show_file(repo, base_commit, rel_path)
         head = read_csv_file(repo / rel_path)
         if base_text is None or head is None:
             continue
         base = read_csv_text(base_text)
-        if not set(base[0]) < set(head[0]):
-            continue  # No new columns: the term's full checks cover it.
-        added = tuple(name for name in head[0] if name not in base[0])
+        # Gaining columns means the old header, unchanged, then new names. Anything else (a
+        # reorder, a dropped or repeated column) is not an addition: the full checks cover it.
+        if (
+            len(head[0]) <= len(base[0])
+            or head[0][: len(base[0])] != base[0]
+            or len(set(head[0])) != len(head[0])
+        ):
+            continue
+        added = tuple(head[0][len(base[0]) :])
         old = compare_old_columns(term, base, head)
         page_count = dir_pdf_page_count(dir_pdfs, term)
         new, blanks = validate_section_sources(
@@ -683,9 +726,16 @@ def check_sections_column_changes(
 
 
 def columns_only_change_terms(
-    changed_files: Iterable[str], changes: Iterable[SectionsColumnChange]
+    repo: Path,
+    changed_files: Iterable[str],
+    changes: Iterable[SectionsColumnChange],
+    base: str | None,
 ) -> set[int]:
-    """Terms whose only changed file is a sections file that only gained columns."""
+    """Terms whose only change is a sections file that only gained columns.
+
+    Each term's other files must be in no changed path and also match `base` exactly, so a
+    rename or a change the file list misses still runs the term's full checks.
+    """
     files = list(changed_files)
     terms = {c.term for c in changes if c.old_columns_identical}
     for rel_path in files:
@@ -693,7 +743,9 @@ def columns_only_change_terms(
         if SECTIONS_PATH_RE.match(normalized):
             continue
         terms -= set(extract_changed_terms([normalized]))
-    return terms
+    if base is None:
+        return set()
+    return {t for t in terms if git_paths_unchanged(repo, base, term_data_paths(t))}
 
 
 def term_gates(findings: dict[str, list[str]]) -> list[GateResult]:
@@ -769,6 +821,7 @@ def vet_repository(
     base_ref: str | None = None,
     all_terms: bool = False,
     dir_pdfs: Path | None = None,
+    head_ref: str = "HEAD",
 ) -> VetReport:
     narrow_scope_ok, non_data_files = check_narrow_scope(changed_files)
     all_pdgr_counts, all_dir_counts = load_all_term_row_counts(repo)
@@ -778,12 +831,15 @@ def vet_repository(
     else:
         target_terms = extract_changed_terms(changed_files)
 
+    merge_base = git_merge_base(repo, base_ref, head_ref) if base_ref and not all_terms else None
     sections_changes = (
-        check_sections_column_changes(repo, changed_files, base_ref, dir_pdfs)
-        if base_ref and not all_terms
+        check_sections_column_changes(repo, changed_files, merge_base, dir_pdfs)
+        if merge_base
         else []
     )
-    columns_only_terms = columns_only_change_terms(changed_files, sections_changes)
+    columns_only_terms = columns_only_change_terms(
+        repo, changed_files, sections_changes, merge_base
+    )
 
     # Per-term findings by gate. A term whose only change is new sections columns, with every old
     # column identical, keeps its grades and DIR files as they are on the base, so its findings go
@@ -1016,6 +1072,11 @@ def vet_repository(
         # 5. Row drop vs previous same-season term
         prev_pdgr_term, prev_pdgr_rows = find_previous_same_season_term(term, all_pdgr_counts)
         prev_dir_term, prev_dir_rows = find_previous_same_season_term(term, all_dir_counts)
+        # A row drop is only pre-existing when the term it compares with is unchanged too.
+        changed_terms = set(target_terms) - columns_only_terms
+        drop_sink = (
+            gating if prev_pdgr_term in changed_terms or prev_dir_term in changed_terms else sink
+        )
         prev_term = prev_pdgr_term if prev_pdgr_term is not None else prev_dir_term
 
         pdgr_delta_pct: float | None = None
@@ -1023,7 +1084,7 @@ def vet_repository(
             frac = (clean_pdgr_rows - prev_pdgr_rows) / prev_pdgr_rows
             pdgr_delta_pct = frac * 100.0
             if frac < -MAX_ROW_DROP_FRACTION:
-                sink[GATE_ROW_DROP].append(
+                drop_sink[GATE_ROW_DROP].append(
                     f"term {term} PDGR: {clean_pdgr_rows:,} vs {prev_pdgr_rows:,} "
                     f"in {prev_pdgr_term} ({pdgr_delta_pct:+.1f}%)"
                 )
@@ -1033,7 +1094,7 @@ def vet_repository(
             frac = (clean_dir_rows - prev_dir_rows) / prev_dir_rows
             dir_delta_pct = frac * 100.0
             if frac < -MAX_ROW_DROP_FRACTION:
-                sink[GATE_ROW_DROP].append(
+                drop_sink[GATE_ROW_DROP].append(
                     f"term {term} DIR: {clean_dir_rows:,} vs {prev_dir_rows:,} "
                     f"in {prev_dir_term} ({dir_delta_pct:+.1f}%)"
                 )
@@ -1302,6 +1363,7 @@ def main(argv: list[str] | None = None) -> int:
         repo=repo,
         changed_files=changed,
         base_ref=args.base_ref,
+        head_ref=args.head_ref,
         all_terms=args.all_terms,
         dir_pdfs=args.dir_pdfs,
     )
