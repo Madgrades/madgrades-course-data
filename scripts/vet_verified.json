@@ -1,0 +1,1312 @@
+{
+  "exceptions": [
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1032,
+      "report": "PDGR",
+      "page": 124,
+      "subject_code": "348",
+      "course_number": "299",
+      "section": "017",
+      "field": "course_name",
+      "value": "Sophomore Independent Study",
+      "evidence": {
+        "pdf": "grades/1032-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Sophomore Independent Study 299 017 1 4.000"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1032,
+      "report": "PDGR",
+      "page": 300,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1032-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 001 16 3.188 ... Spec Topics:Philos-Freshmen Course Total 29 3.393"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1032,
+      "report": "PDGR",
+      "page": 300,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "002",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1032-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 002 13 3.667 ... Spec Topics:Philos-Freshmen Course Total 29 3.393"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1042,
+      "report": "PDGR",
+      "page": 266,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1042-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Spec Topics:Philos-Freshmen 104 001 16 3.433"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1052,
+      "report": "PDGR",
+      "page": 273,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1052-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Spec Topics:Philos-Freshmen 104 001 20 3.500"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1062,
+      "report": "PDGR",
+      "page": 269,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1062-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Spec Topics:Philos-Freshmen 104 001 19 3.553"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1064,
+      "report": "PDGR",
+      "page": 123,
+      "subject_code": "348",
+      "course_number": "299",
+      "section": "016",
+      "field": "course_name",
+      "value": "Sophomore Independent Study",
+      "evidence": {
+        "pdf": "grades/1064-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Sophomore Independent Study 299 016 1 ***"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1072,
+      "report": "PDGR",
+      "page": 120,
+      "subject_code": "348",
+      "course_number": "299",
+      "section": "001",
+      "field": "course_name",
+      "value": "Sophomore Independent Study",
+      "evidence": {
+        "pdf": "grades/1072-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Sophomore Independent Study 299 001 1 ***"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1072,
+      "report": "PDGR",
+      "page": 272,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1072-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Spec Topics:Philos-Freshmen 104 001 19 3.500"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1082,
+      "report": "PDGR",
+      "page": 275,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1082-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 001 20 3.575 ... Spec Topics:Philos-Freshmen Course Total 60 3.517"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1082,
+      "report": "PDGR",
+      "page": 275,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "002",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1082-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 002 20 3.700 ... Spec Topics:Philos-Freshmen Course Total 60 3.517"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1082,
+      "report": "PDGR",
+      "page": 275,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "003",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1082-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 003 20 3.275 ... Spec Topics:Philos-Freshmen Course Total 60 3.517"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1092,
+      "report": "PDGR",
+      "page": 273,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1092-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Spec Topics:Philos-Freshmen 104 001 17 3.438"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1102,
+      "report": "PDGR",
+      "page": 274,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1102-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 001 18 3.389 ... Spec Topics:Philos-Freshmen Course Total 38 3.197"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1102,
+      "report": "PDGR",
+      "page": 274,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "002",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1102-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 002 20 3.025 ... Spec Topics:Philos-Freshmen Course Total 38 3.197"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1104,
+      "report": "PDGR",
+      "page": 122,
+      "subject_code": "348",
+      "course_number": "299",
+      "section": "001",
+      "field": "course_name",
+      "value": "Sophomore Independent Study",
+      "evidence": {
+        "pdf": "grades/1104-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Sophomore Independent Study 299 001 1 ***"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1112,
+      "report": "PDGR",
+      "page": 273,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1112-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Spec Topics:Philos-Freshmen 104 001 21 3.833"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1122,
+      "report": "PDGR",
+      "page": 276,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1122-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 001 21 3.976 ... Spec Topics:Philos-Freshmen Course Total 41 3.841"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1122,
+      "report": "PDGR",
+      "page": 276,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "002",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1122-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 002 20 3.700 ... Spec Topics:Philos-Freshmen Course Total 41 3.841"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1132,
+      "report": "PDGR",
+      "page": 272,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1132-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Spec Topics:Philos-Freshmen 104 001 21 3.500"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1142,
+      "report": "PDGR",
+      "page": 273,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1142-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Spec Topics:Philos-Freshmen 104 001 19 4.000"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1144,
+      "report": "PDGR",
+      "page": 278,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1144-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Spec Topics:Philos-Freshmen 104 001 17 3.500"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1152,
+      "report": "PDGR",
+      "page": 274,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1152-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 001 19 3.789 ... Spec Topics:Philos-Freshmen Course Total 80 3.500"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1152,
+      "report": "PDGR",
+      "page": 274,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "003",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1152-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 003 20 3.450 ... Spec Topics:Philos-Freshmen Course Total 80 3.500"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1152,
+      "report": "PDGR",
+      "page": 274,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "004",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1152-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 004 21 3.395 ... Spec Topics:Philos-Freshmen Course Total 80 3.500"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1152,
+      "report": "PDGR",
+      "page": 274,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "005",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1152-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 005 20 3.375 ... Spec Topics:Philos-Freshmen Course Total 80 3.500"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1182,
+      "report": "PDGR",
+      "page": 290,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1182-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 001 19 3.816 ... Spec Topics:Philos-Freshmen Course Total 59 3.568"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1182,
+      "report": "PDGR",
+      "page": 290,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "002",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1182-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 002 20 3.500 ... Spec Topics:Philos-Freshmen Course Total 59 3.568"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1182,
+      "report": "PDGR",
+      "page": 290,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "003",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1182-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 003 20 3.400 ... Spec Topics:Philos-Freshmen Course Total 59 3.568"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1204,
+      "report": "PDGR",
+      "page": 301,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1204-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Spec Topics:Philos-Freshmen 104 001 20 3.579"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1212,
+      "report": "PDGR",
+      "page": 301,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1212-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Spec Topics:Philos-Freshmen 104 001 19 3.526"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1222,
+      "report": "PDGR",
+      "page": 315,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1222-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 001 18 3.389 ... Spec Topics:Philos-Freshmen Course Total 38 3.689"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1222,
+      "report": "PDGR",
+      "page": 315,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "002",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1222-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 002 20 3.974 ... Spec Topics:Philos-Freshmen Course Total 38 3.689"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1232,
+      "report": "PDGR",
+      "page": 315,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1232-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 001 19 4.000 ... Spec Topics:Philos-Freshmen Course Total 38 3.861"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1232,
+      "report": "PDGR",
+      "page": 315,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "002",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1232-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 002 19 3.737 ... Spec Topics:Philos-Freshmen Course Total 38 3.861"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1242,
+      "report": "PDGR",
+      "page": 313,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1242-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 001 10 3.800 ... Spec Topics:Philos-Freshmen Course Total 28 3.732"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1242,
+      "report": "PDGR",
+      "page": 313,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "002",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1242-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 002 18 3.694 ... Spec Topics:Philos-Freshmen Course Total 28 3.732"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1252,
+      "report": "PDGR",
+      "page": 322,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1252-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Spec Topics:Philos-Freshmen 104 001 18 3.361"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1262,
+      "report": "PDGR",
+      "page": 322,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1262-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 001 19 3.842 ... Spec Topics:Philos-Freshmen Course Total 38 3.921"
+      }
+    },
+    {
+      "gate": "leaked_text",
+      "check": "suspicious text",
+      "term": 1262,
+      "report": "PDGR",
+      "page": 322,
+      "subject_code": "736",
+      "course_number": "104",
+      "section": "002",
+      "field": "course_name",
+      "value": "Spec Topics:Philos-Freshmen",
+      "evidence": {
+        "pdf": "grades/1262-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "104 002 19 4.000 ... Spec Topics:Philos-Freshmen Course Total 38 3.921"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1204,
+      "report": "PDGR",
+      "page": 367,
+      "subject_code": "370",
+      "course_number": "926",
+      "section": "006",
+      "field": "course_name",
+      "value": "Family Medicine elective",
+      "next_course_number": "927",
+      "evidence": {
+        "pdf": "grades/1204-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Family Medicine elective 926 006 1 ***"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1212,
+      "report": "PDGR",
+      "page": 369,
+      "subject_code": "370",
+      "course_number": "931",
+      "section": "022",
+      "field": "course_name",
+      "value": "Family Medicine elective",
+      "next_course_number": "935",
+      "evidence": {
+        "pdf": "grades/1212-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "931 022 1 *** ... Family Medicine elective Course Total 11"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1222,
+      "report": "PDGR",
+      "page": 379,
+      "subject_code": "370",
+      "course_number": "910",
+      "section": "083",
+      "field": "course_name",
+      "value": "Family Medicine Elective",
+      "next_course_number": "919",
+      "evidence": {
+        "pdf": "grades/1222-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "910 083 1 *** ... Family Medicine Elective Course Total 3 ***"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1222,
+      "report": "PDGR",
+      "page": 379,
+      "subject_code": "370",
+      "course_number": "931",
+      "section": "012",
+      "field": "course_name",
+      "value": "Family Medicine elective",
+      "next_course_number": "935",
+      "evidence": {
+        "pdf": "grades/1222-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "931 012 1 *** ... Family Medicine elective Course Total 8"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1224,
+      "report": "PDGR",
+      "page": 368,
+      "subject_code": "370",
+      "course_number": "910",
+      "section": "062",
+      "field": "course_name",
+      "value": "Family Medicine Elective",
+      "next_course_number": "919",
+      "evidence": {
+        "pdf": "grades/1224-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "910 062 1 ... Family Medicine Elective Course Total 8"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1224,
+      "report": "PDGR",
+      "page": 368,
+      "subject_code": "370",
+      "course_number": "926",
+      "section": "041",
+      "field": "course_name",
+      "value": "Family Medicine elective",
+      "next_course_number": "927",
+      "evidence": {
+        "pdf": "grades/1224-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Family Medicine elective 926 041 1"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1224,
+      "report": "PDGR",
+      "page": 368,
+      "subject_code": "370",
+      "course_number": "931",
+      "section": "011",
+      "field": "course_name",
+      "value": "Family Medicine elective",
+      "next_course_number": "935",
+      "evidence": {
+        "pdf": "grades/1224-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "931 011 1 ... Family Medicine elective Course Total 9"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1232,
+      "report": "PDGR",
+      "page": 382,
+      "subject_code": "370",
+      "course_number": "926",
+      "section": "008",
+      "field": "course_name",
+      "value": "Family Medicine elective",
+      "next_course_number": "927",
+      "evidence": {
+        "pdf": "grades/1232-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Family Medicine elective 926 008 1 ***"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1232,
+      "report": "PDGR",
+      "page": 382,
+      "subject_code": "370",
+      "course_number": "927",
+      "section": "009",
+      "field": "course_name",
+      "value": "Family Medicine elective",
+      "next_course_number": "931",
+      "evidence": {
+        "pdf": "grades/1232-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "927 009 1 *** ... Family Medicine elective Course Total 3 ***"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1232,
+      "report": "PDGR",
+      "page": 382,
+      "subject_code": "370",
+      "course_number": "931",
+      "section": "022",
+      "field": "course_name",
+      "value": "Family Medicine elective",
+      "next_course_number": "935",
+      "evidence": {
+        "pdf": "grades/1232-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "931 022 1 *** ... Family Medicine elective Course Total 11"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1234,
+      "report": "PDGR",
+      "page": 386,
+      "subject_code": "370",
+      "course_number": "927",
+      "section": "045",
+      "field": "course_name",
+      "value": "Family Medicine elective",
+      "next_course_number": "931",
+      "evidence": {
+        "pdf": "grades/1234-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "927 045 1 *** ... Family Medicine elective Course Total 4 ***"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1234,
+      "report": "PDGR",
+      "page": 386,
+      "subject_code": "370",
+      "course_number": "931",
+      "section": "012",
+      "field": "course_name",
+      "value": "Family Medicine elective",
+      "next_course_number": "935",
+      "evidence": {
+        "pdf": "grades/1234-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "931 012 1 *** ... Family Medicine elective Course Total 9"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1242,
+      "report": "PDGR",
+      "page": 382,
+      "subject_code": "370",
+      "course_number": "910",
+      "section": "046",
+      "field": "course_name",
+      "value": "Family Medicine Elective",
+      "next_course_number": "919",
+      "evidence": {
+        "pdf": "grades/1242-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "910 046 1 *** ... Family Medicine Elective Course Total 3 ***"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1242,
+      "report": "PDGR",
+      "page": 382,
+      "subject_code": "370",
+      "course_number": "926",
+      "section": "005",
+      "field": "course_name",
+      "value": "Family Medicine elective",
+      "next_course_number": "927",
+      "evidence": {
+        "pdf": "grades/1242-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Family Medicine elective 926 005 1 ***"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1242,
+      "report": "PDGR",
+      "page": 383,
+      "subject_code": "370",
+      "course_number": "931",
+      "section": "022",
+      "field": "course_name",
+      "value": "Family Medicine elective",
+      "next_course_number": "935",
+      "evidence": {
+        "pdf": "grades/1242-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "931 022 1 *** ... Family Medicine elective Course Total 8"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1242,
+      "report": "PDGR",
+      "page": 270,
+      "subject_code": "508",
+      "course_number": "632",
+      "section": "002",
+      "field": "course_name",
+      "value": "Features in Italian Literature",
+      "next_course_number": "732",
+      "evidence": {
+        "pdf": "grades/1242-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Features in�Italian�Literature 632 002 6 3.900 (the PDF draws a replacement glyph in place of each of these spaces)"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1244,
+      "report": "PDGR",
+      "page": 389,
+      "subject_code": "370",
+      "course_number": "910",
+      "section": "091",
+      "field": "course_name",
+      "value": "Family Medicine Elective",
+      "next_course_number": "919",
+      "evidence": {
+        "pdf": "grades/1244-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "910 091 1 *** ... Family Medicine Elective Course Total 8"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1244,
+      "report": "PDGR",
+      "page": 390,
+      "subject_code": "370",
+      "course_number": "931",
+      "section": "012",
+      "field": "course_name",
+      "value": "Family Medicine elective",
+      "next_course_number": "935",
+      "evidence": {
+        "pdf": "grades/1244-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "931 012 1 *** ... Family Medicine elective Course Total 7"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1252,
+      "report": "PDGR",
+      "page": 393,
+      "subject_code": "370",
+      "course_number": "910",
+      "section": "046",
+      "field": "course_name",
+      "value": "Family Medicine Elective",
+      "next_course_number": "919",
+      "evidence": {
+        "pdf": "grades/1252-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "910 046 1 *** ... Family Medicine Elective Course Total 7"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1252,
+      "report": "PDGR",
+      "page": 393,
+      "subject_code": "370",
+      "course_number": "926",
+      "section": "041",
+      "field": "course_name",
+      "value": "Family Medicine elective",
+      "next_course_number": "927",
+      "evidence": {
+        "pdf": "grades/1252-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "926 041 1 *** ... Family Medicine elective Course Total 2 ***"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1252,
+      "report": "PDGR",
+      "page": 394,
+      "subject_code": "370",
+      "course_number": "927",
+      "section": "043",
+      "field": "course_name",
+      "value": "Family Medicine elective",
+      "next_course_number": "931",
+      "evidence": {
+        "pdf": "grades/1252-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "927 043 1 *** ... Family Medicine elective Course Total 5 ***"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1252,
+      "report": "PDGR",
+      "page": 394,
+      "subject_code": "370",
+      "course_number": "931",
+      "section": "008",
+      "field": "course_name",
+      "value": "Family Medicine elective",
+      "next_course_number": "935",
+      "evidence": {
+        "pdf": "grades/1252-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "931 008 1 *** ... Family Medicine elective Course Total 5 ***"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1252,
+      "report": "PDGR",
+      "page": 277,
+      "subject_code": "508",
+      "course_number": "631",
+      "section": "001",
+      "field": "course_name",
+      "value": "Features in Italian Literature",
+      "next_course_number": "731",
+      "evidence": {
+        "pdf": "grades/1252-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Features in�Italian�Literature 631 001 11 3.727 (the PDF draws a replacement glyph in place of each of these spaces)"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1254,
+      "report": "PDGR",
+      "page": 396,
+      "subject_code": "370",
+      "course_number": "927",
+      "section": "012",
+      "field": "course_name",
+      "value": "Family Medicine elective",
+      "next_course_number": "931",
+      "evidence": {
+        "pdf": "grades/1254-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "927 012 1 *** ... Family Medicine elective Course Total 2 ***"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1254,
+      "report": "PDGR",
+      "page": 396,
+      "subject_code": "370",
+      "course_number": "931",
+      "section": "010",
+      "field": "course_name",
+      "value": "Family Medicine elective",
+      "next_course_number": "935",
+      "evidence": {
+        "pdf": "grades/1254-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "931 010 1 *** ... Family Medicine elective Course Total 5 ***"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1262,
+      "report": "PDGR",
+      "page": 394,
+      "subject_code": "370",
+      "course_number": "910",
+      "section": "012",
+      "field": "course_name",
+      "value": "Family Medicine Elective",
+      "next_course_number": "919",
+      "evidence": {
+        "pdf": "grades/1262-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "910 012 1 *** ... Family Medicine Elective Course Total 8"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1262,
+      "report": "PDGR",
+      "page": 394,
+      "subject_code": "370",
+      "course_number": "931",
+      "section": "022",
+      "field": "course_name",
+      "value": "Family Medicine elective",
+      "next_course_number": "935",
+      "evidence": {
+        "pdf": "grades/1262-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "931 022 1 *** ... Family Medicine elective Course Total 7"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1262,
+      "report": "PDGR",
+      "page": 264,
+      "subject_code": "428",
+      "course_number": "103",
+      "section": "001",
+      "field": "course_name",
+      "value": "First Semester Ancient Greek",
+      "next_course_number": "303",
+      "evidence": {
+        "pdf": "grades/1262-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "First Semester Ancient Greek 103 001 6 3.400"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1264,
+      "report": "PDGR",
+      "page": 399,
+      "subject_code": "370",
+      "course_number": "926",
+      "section": "007",
+      "field": "course_name",
+      "value": "Family Medicine elective",
+      "next_course_number": "927",
+      "evidence": {
+        "pdf": "grades/1264-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Family Medicine elective 926 007 1 ***"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1264,
+      "report": "PDGR",
+      "page": 400,
+      "subject_code": "370",
+      "course_number": "931",
+      "section": "010",
+      "field": "course_name",
+      "value": "Family Medicine elective",
+      "next_course_number": "935",
+      "evidence": {
+        "pdf": "grades/1264-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "931 010 1 *** ... Family Medicine elective Course Total 6"
+      }
+    },
+    {
+      "gate": "title_bleed",
+      "check": "title bleed",
+      "term": 1264,
+      "report": "PDGR",
+      "page": 265,
+      "subject_code": "428",
+      "course_number": "104",
+      "section": "001",
+      "field": "course_name",
+      "value": "Second Semester Ancient Greek",
+      "next_course_number": "304",
+      "evidence": {
+        "pdf": "grades/1264-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "Second Semester Ancient Greek 104 001 4 ***"
+      }
+    },
+    {
+      "gate": "blank_instructor",
+      "check": "blank instructor name",
+      "term": 1072,
+      "report": "DIR",
+      "page": 123,
+      "subject_code": "220",
+      "course_number": "725",
+      "component": "LEC",
+      "section": "001",
+      "field": "instructor_name",
+      "value": "",
+      "instructor_id": "0002634796",
+      "evidence": {
+        "pdf": "dir/1072-dir.pdf",
+        "archive_rev": "3390783",
+        "quote": "A1 725 LEC 001 1 10:00 - 12:00 T R 0408 3239 11 11 0002634796"
+      }
+    },
+    {
+      "gate": "blank_instructor",
+      "check": "blank instructor name",
+      "term": 1072,
+      "report": "DIR",
+      "page": 235,
+      "subject_code": "224",
+      "course_number": "725",
+      "component": "LEC",
+      "section": "001",
+      "field": "instructor_name",
+      "value": "",
+      "instructor_id": "0002634796",
+      "evidence": {
+        "pdf": "dir/1072-dir.pdf",
+        "archive_rev": "3390783",
+        "quote": "A1 725 LEC 001 1 10:00 - 12:00 T R 0408 3239 11 0 0002634796"
+      }
+    },
+    {
+      "gate": "blank_instructor",
+      "check": "blank instructor name",
+      "term": 1072,
+      "report": "DIR",
+      "page": 141,
+      "subject_code": "346",
+      "course_number": "725",
+      "component": "LEC",
+      "section": "001",
+      "field": "instructor_name",
+      "value": "",
+      "instructor_id": "0002634796",
+      "evidence": {
+        "pdf": "dir/1072-dir.pdf",
+        "archive_rev": "3390783",
+        "quote": "A1 725 LEC 001 1 10:00 - 12:00 T R 0408 3239 11 0 0002634796"
+      }
+    }
+  ],
+  "report_layouts": [
+    {
+      "term": 1032,
+      "report": "PDGR",
+      "layout": "discussion sections",
+      "page": 1,
+      "evidence": {
+        "pdf": "grades/1032-grades.pdf",
+        "archive_rev": "3390783",
+        "quote": "306 001 305 1 2.000 ... 306 001 308 2 1.250 ... The Real Estate Process Course Total 3 1.500"
+      }
+    }
+  ]
+}
