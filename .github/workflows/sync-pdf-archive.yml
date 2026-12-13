@@ -216,6 +216,9 @@ jobs:
       - name: Start main's workflows
         if: steps.merge.outputs.merged == 'true'
         run: |
+          # course-db first: a failed dispatch stops the rest, and new data reaching students
+          # matters most.
+          gh workflow run notify-course-db.yml --ref main
           gh workflow run raw.yml --ref main
           gh workflow run tables.yml --ref main
           gh workflow run kaggle.yml --ref main

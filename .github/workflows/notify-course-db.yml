@@ -1,0 +1,42 @@
+name: Notify course-db
+
+# Starts Madgrades/madgrades-course-db's sync workflow when main moves, so new data reaches a
+# course-db release within about half an hour. That workflow's own schedule fires rarely (about
+# once in 15 hours).
+#
+# A merge the Actions token makes, such as sync-pdf-archive's, starts no push run; its follow job
+# dispatches this workflow instead. The madgrades-automator app's token can only use course-db's
+# Actions, and this workflow runs no other code.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+# Pushes in a burst queue behind one run, and the newest replaces the rest; course-db's sync
+# reads course-data's main when it runs.
+concurrency:
+  group: notify-course-db
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    name: Start course-db's sync
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Get a token for Madgrades/madgrades-course-db
+        id: token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          app-id: ${{ secrets.MADGRADES_AUTOMATOR_APP_ID }}
+          private-key: ${{ secrets.MADGRADES_AUTOMATOR_PRIVATE_KEY }}
+          owner: Madgrades
+          repositories: madgrades-course-db
+          permission-actions: write
+      - name: Start the sync
+        env:
+          GH_TOKEN: ${{ steps.token.outputs.token }}
+        run: gh workflow run sync-course-data.yml --repo Madgrades/madgrades-course-db --ref main
