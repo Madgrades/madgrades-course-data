@@ -1,11 +1,12 @@
 name: Notify course-db
 
-# Starts Madgrades/madgrades-course-db's sync workflow when main moves, so new data reaches its
-# release in minutes. That workflow's own schedule fires rarely (about once in 15 hours).
+# Starts Madgrades/madgrades-course-db's sync workflow when main moves, so new data reaches a
+# course-db release within about half an hour. That workflow's own schedule fires rarely (about
+# once in 15 hours).
 #
 # A merge the Actions token makes, such as sync-pdf-archive's, starts no push run; its follow job
-# dispatches this workflow instead. The madgrades-automator app's token is scoped to course-db and
-# can only start its workflows, and this workflow runs no other code.
+# dispatches this workflow instead. The madgrades-automator app's token can only use course-db's
+# Actions, and this workflow runs no other code.
 on:
   push:
     branches: [main]
