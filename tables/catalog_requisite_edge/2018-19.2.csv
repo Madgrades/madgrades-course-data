@@ -312,13 +312,13 @@ guide-catalog:ay:2018-19:2,ay:2018-19,AN SCI/F&W ECOL/ZOOLOGY 520,BIOLOGY/ZOOLOG
 guide-catalog:ay:2018-19:2,ay:2018-19,AN SCI/F&W ECOL/ZOOLOGY 520,BIOLOGY/BOTANY/ZOOLOGY 151,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,AN SCI/F&W ECOL/ZOOLOGY 520,BIOLOGY/BOTANY/ZOOLOGY 152,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,AN SCI/F&W ECOL/ZOOLOGY 520,BIOCORE 381,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,AN SCI/F&W ECOL/ZOOLOGY 520,BIOCORE 382,required
+guide-catalog:ay:2018-19:2,ay:2018-19,AN SCI/F&W ECOL/ZOOLOGY 520,BIOCORE 382,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,AN SCI/F&W ECOL/ZOOLOGY 521,BIOLOGY/ZOOLOGY 101,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,AN SCI/F&W ECOL/ZOOLOGY 521,BIOLOGY/ZOOLOGY 102,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,AN SCI/F&W ECOL/ZOOLOGY 521,BIOLOGY/BOTANY/ZOOLOGY 151,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,AN SCI/F&W ECOL/ZOOLOGY 521,BIOLOGY/BOTANY/ZOOLOGY 152,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,AN SCI/F&W ECOL/ZOOLOGY 521,BIOCORE 381,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,AN SCI/F&W ECOL/ZOOLOGY 521,BIOCORE 382,required
+guide-catalog:ay:2018-19:2,ay:2018-19,AN SCI/F&W ECOL/ZOOLOGY 521,BIOCORE 382,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,AN SCI/NUTR SCI 626,STATS 301,required
 guide-catalog:ay:2018-19:2,ay:2018-19,AN SCI/NUTR SCI 626,BIOCHEM/NUTR SCI 510,required
 guide-catalog:ay:2018-19:2,ay:2018-19,ANTHRO 322,ANTHRO 112,one_of
@@ -625,6 +625,9 @@ guide-catalog:ay:2018-19:2,ay:2018-19,ART HIST 409,ART HIST 227,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ART HIST 409,ART HIST 365,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ASIAN 354,E ASIAN 104,required
 guide-catalog:ay:2018-19:2,ay:2018-19,ASIAN 355,ASIALANG 104,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,ASIAN 355,ASIALANG 356,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,ASIAN 355,E ASIAN 104,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,ASIAN 355,E ASIAN 320,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ASIAN/POLI SCI 663,POLI SCI 120,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ASIAN/POLI SCI 663,POLI SCI 182,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ASIAN/POLI SCI 663,POLI SCI 106,one_of
@@ -795,8 +798,6 @@ guide-catalog:ay:2018-19:2,ay:2018-19,BMOLCHEM 504,BIOCHEM 501,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,BMOLCHEM 504,BIOCHEM 507,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,BMOLCHEM 504,BIOCHEM 508,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,BMOLCHEM 504,BMOLCHEM 503,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,B M I/STAT 511,B M I/POP HLTH 551,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,B M I/POP HLTH 551,B M I/STAT 541,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,B M I/COMP SCI 567,MATH 320,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,B M I/COMP SCI 567,MATH 340,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,B M I/COMP SCI 567,B M I/STAT 511,one_of
@@ -825,14 +826,13 @@ guide-catalog:ay:2018-19:2,ay:2018-19,CRB 860,MED SC-M 811,required
 guide-catalog:ay:2018-19:2,ay:2018-19,CRB 860,MED SC-M 812,required
 guide-catalog:ay:2018-19:2,ay:2018-19,CRB 860,MED SC-M 813,required
 guide-catalog:ay:2018-19:2,ay:2018-19,CBE/CHEM 505,CHEM 345,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 103,MATH 112,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 103,MATH 114,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 103,MATH 171,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 103,CHEM 115,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 104,CHEM 103,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 104,CHEM 103,required
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 104,MATH 112,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 104,MATH 114,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 104,MATH 171,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 104,CHEM 115,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 105,MATH 112,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 105,MATH 114,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 105,MATH 171,one_of
@@ -842,12 +842,9 @@ guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 106,CHEM 105,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 106,MATH 112,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 106,MATH 114,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 106,MATH 171,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 108,CHEM 109,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 108,CHEM 115,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 109,MATH 113,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 109,MATH 114,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 109,MATH 171,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 109,CHEM 115,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 311,CHEM 104,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 311,CHEM 109,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 311,CHEM 116,one_of
@@ -858,7 +855,6 @@ guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 329,CHEM 109,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 341,CHEM 104,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 341,CHEM 109,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 341,CHEM 116,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 341,CHEM 345,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 342,CHEM 341,required
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 343,CHEM 104,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CHEM 343,CHEM 109,one_of
@@ -975,7 +971,6 @@ guide-catalog:ay:2018-19:2,ay:2018-19,CNP 519,CNP 447,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CNP 519,CNP 453,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CNP 519,CNP 454,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,CNP 519,CNP 490,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,COM ARTS 272,COM ARTS 276,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,COM ARTS 350,COM ARTS 250,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,COM ARTS 351,COM ARTS 250,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,COM ARTS 352,COM ARTS 350,one_of
@@ -1066,8 +1061,6 @@ guide-catalog:ay:2018-19:2,ay:2018-19,CS&D 752,CS&D 706,required
 guide-catalog:ay:2018-19:2,ay:2018-19,CS&D 752,CS&D 707,required
 guide-catalog:ay:2018-19:2,ay:2018-19,CS&D 752,CS&D 708,required
 guide-catalog:ay:2018-19:2,ay:2018-19,CS&D 752,CS&D 709,required
-guide-catalog:ay:2018-19:2,ay:2018-19,C&E SOC/SOC 210,C&E SOC/SOC 211,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,C&E SOC/SOC 211,C&E SOC/SOC 210,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,C&E SOC/SOC 361,C&E SOC/SOC 360,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,C&E SOC/SOC 361,C&E SOC 359,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,C&E SOC/SOC 361,STAT 301,one_of
@@ -1682,13 +1675,6 @@ guide-catalog:ay:2018-19:2,ay:2018-19,E M A 642,E M A 542,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,E P 272,MATH 222,required
 guide-catalog:ay:2018-19:2,ay:2018-19,E P D 625,E P D 642,required
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 307,ENGL 207,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 307,ENGL 408,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 307,ENGL 409,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 307,ENGL 410,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 307,ENGL 469,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 307,ENGL 508,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 307,ENGL 509,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 307,ENGL 695,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL/GEN&WS 350,GEN&WS 101,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL/GEN&WS 350,GEN&WS 102,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL/GEN&WS 350,GEN&WS 103,one_of
@@ -1700,10 +1686,6 @@ guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 407,ENGL 408,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 407,ENGL 409,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 407,ENGL 410,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 407,ENGL 411,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 407,ENGL 469,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 407,ENGL 508,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 407,ENGL 509,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 407,ENGL 695,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 408,ENGL 207,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 408,ENGL 307,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 408,ENGL 407,one_of
@@ -1711,10 +1693,6 @@ guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 408,ENGL 408,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 408,ENGL 409,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 408,ENGL 410,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 408,ENGL 411,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 408,ENGL 469,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 408,ENGL 508,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 408,ENGL 509,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 408,ENGL 695,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 409,ENGL 207,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 409,ENGL 307,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 409,ENGL 407,one_of
@@ -1722,10 +1700,6 @@ guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 409,ENGL 408,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 409,ENGL 409,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 409,ENGL 410,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 409,ENGL 411,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 409,ENGL 469,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 409,ENGL 508,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 409,ENGL 509,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 409,ENGL 695,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 410,ENGL 207,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 410,ENGL 307,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 410,ENGL 407,one_of
@@ -1733,10 +1707,6 @@ guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 410,ENGL 408,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 410,ENGL 409,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 410,ENGL 410,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 410,ENGL 411,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 410,ENGL 469,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 410,ENGL 508,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 410,ENGL 509,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 410,ENGL 695,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 411,ENGL 207,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 411,ENGL 307,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 411,ENGL 407,one_of
@@ -1745,21 +1715,7 @@ guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 411,ENGL 409,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 411,ENGL 410,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 411,ENGL 411,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 508,ENGL 408,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 508,ENGL 407,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 508,ENGL 409,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 508,ENGL 410,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 508,ENGL 411,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 508,ENGL 469,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 508,ENGL 509,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 508,ENGL 695,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 509,ENGL 409,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 509,ENGL 407,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 509,ENGL 408,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 509,ENGL 410,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 509,ENGL 411,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 509,ENGL 469,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 509,ENGL 508,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 509,ENGL 695,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 514,ENGL 314,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 515,ENGL 415,required
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 516,ENGL 314,one_of
@@ -1770,14 +1726,6 @@ guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 615,ENGL 415,required
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 616,ENGL 415,required
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 617,ENGL 415,required
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 618,ENGL 415,required
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 695,ENGL 407,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 695,ENGL 408,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 695,ENGL 409,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 695,ENGL 410,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 695,ENGL 411,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 695,ENGL 469,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 695,ENGL 508,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 695,ENGL 509,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 708,ENGL 514,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 708,LINGUIS 330,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,ENGL 709,LINGUIS 330,required
@@ -1960,16 +1908,15 @@ guide-catalog:ay:2018-19:2,ay:2018-19,GENETICS 466,BIOLOGY/BOTANY/ZOOLOGY 151,on
 guide-catalog:ay:2018-19:2,ay:2018-19,GENETICS 466,BIOCORE 381,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,GENETICS 466,BIOLOGY/BOTANY 130,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,GENETICS 466,BIOLOGY/ZOOLOGY 101,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,GENETICS 466,BIOLOGY/ZOOLOGY 102,required
+guide-catalog:ay:2018-19:2,ay:2018-19,GENETICS 466,BIOLOGY/ZOOLOGY 102,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,GENETICS 466,CHEM 104,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,GENETICS 466,CHEM 109,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,GENETICS 466,CHEM 115,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,GENETICS 466,GENETICS 468,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,GENETICS 467,BIOLOGY/BOTANY/ZOOLOGY 151,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,GENETICS 467,BIOCORE 381,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,GENETICS 467,BIOLOGY/BOTANY 130,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,GENETICS 467,BIOLOGY/ZOOLOGY 101,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,GENETICS 467,BIOLOGY/ZOOLOGY 102,required
+guide-catalog:ay:2018-19:2,ay:2018-19,GENETICS 467,BIOLOGY/ZOOLOGY 102,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,GENETICS 467,CHEM 104,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,GENETICS 467,CHEM 109,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,GENETICS 467,CHEM 115,one_of
@@ -2708,6 +2655,7 @@ guide-catalog:ay:2018-19:2,ay:2018-19,M E 548,E M A 303,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,M M & I 301,CHEM 341,required
 guide-catalog:ay:2018-19:2,ay:2018-19,M M & I 301,MICROBIO 101,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,M M & I 301,MICROBIO 303,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,M M & I 554,BIOLOGY/BOTANY/ZOOLOGY 152,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,M M & I 554,BIOLOGY/ZOOLOGY 101,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,M M & I 554,BIOCORE 383,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,M M & I 554,M M & I 301,one_of
@@ -3164,6 +3112,9 @@ guide-catalog:ay:2018-19:2,ay:2018-19,OPHTHALM 911,MED SC-M 811,required
 guide-catalog:ay:2018-19:2,ay:2018-19,OPHTHALM 911,MED SC-M 812,required
 guide-catalog:ay:2018-19:2,ay:2018-19,OPHTHALM 911,MED SC-M 813,required
 guide-catalog:ay:2018-19:2,ay:2018-19,PATH 404,ANAT&PHY 335,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PATH 404,ANAT&PHY 435,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PATH 404,PHYSIOL 335,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PATH 404,PHYSIOL 435,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PATH 920,MED SC-M 810,required
 guide-catalog:ay:2018-19:2,ay:2018-19,PATH 920,MED SC-M 811,required
 guide-catalog:ay:2018-19:2,ay:2018-19,PATH 920,MED SC-M 812,required
@@ -3279,7 +3230,6 @@ guide-catalog:ay:2018-19:2,ay:2018-19,PL PATH/SOIL SCI 323,BIOCORE 384,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PL PATH/SOIL SCI 323,CHEM 104,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PL PATH/SOIL SCI 323,CHEM 109,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PL PATH/SOIL SCI 323,CHEM 116,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 104,POLI SCI 404,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 207,POLI SCI 104,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 207,POLI SCI 184,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 207,LEGAL ST/POLI SCI 217,one_of
@@ -3313,6 +3263,9 @@ guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 322,POLI SCI 106,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 322,POLI SCI 186,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 329,POLI SCI 120,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 329,POLI SCI 182,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 329,AFRICAN/AFROAMER/ANTHRO/GEOG/HISTORY/POLI SCI/SOC 277,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 329,POLI SCI 106,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 329,POLI SCI 186,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 332,POLI SCI 120,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 332,POLI SCI 182,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 332,POLI SCI 106,one_of
@@ -3327,6 +3280,10 @@ guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 333,POLI SCI 186,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 340,POLI SCI 120,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 340,POLI SCI 140,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 340,POLI SCI 182,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 340,INTL ST 101,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 340,POLI SCI 103,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 340,POLI SCI 106,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 340,POLI SCI 186,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 343,POLI SCI 140,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 343,INTL ST 101,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 343,POLI SCI 103,one_of
@@ -3500,6 +3457,7 @@ guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 659,POLI SCI 120,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 659,POLI SCI 182,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 659,POLI SCI 106,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 659,POLI SCI 186,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 684,POLI SCI 683,required
 guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 701,POLI SCI 700,required
 guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 702,POLI SCI 700,required
 guide-catalog:ay:2018-19:2,ay:2018-19,POLI SCI 703,POLI SCI 700,required
@@ -3517,7 +3475,6 @@ guide-catalog:ay:2018-19:2,ay:2018-19,POP HLTH 805,POP HLTH 798,required
 guide-catalog:ay:2018-19:2,ay:2018-19,POP HLTH 806,POP HLTH/SOC 797,required
 guide-catalog:ay:2018-19:2,ay:2018-19,POP HLTH 806,POP HLTH 798,required
 guide-catalog:ay:2018-19:2,ay:2018-19,POP HLTH 847,POP HLTH/SOC 797,required
-guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 202,PSYCH 281,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 210,PSYCH 201,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 210,PSYCH 202,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 210,PSYCH 281,one_of
@@ -3528,7 +3485,19 @@ guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 225,PSYCH 210,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 225,C&E SOC/SOC 360,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 225,STAT 371,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 225,GEN BUS 303,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 311,PSYCH 202,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 311,PSYCH 201,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 311,PSYCH 281,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 380,PSYCH 225,required
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 401,PSYCH 202,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 401,PSYCH 201,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 401,PSYCH 281,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 403,PSYCH 202,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 403,PSYCH 201,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 403,PSYCH 281,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 405,PSYCH 202,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 405,PSYCH 201,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 405,PSYCH 281,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 406,PSYCH 202,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 406,PSYCH 281,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 406,BIOLOGY/ZOOLOGY 101,one_of
@@ -3548,6 +3517,9 @@ guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 414,BIOLOGY/ZOOLOGY 102,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 414,BIOLOGY/BOTANY/ZOOLOGY 151,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 414,BIOCORE 381,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 414,BIOCORE 382,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 428,PSYCH 202,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 428,PSYCH 201,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 428,PSYCH 281,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 430,PSYCH 225,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 430,PSYCH 285,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 449,PSYCH 202,one_of
@@ -3580,6 +3552,15 @@ guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH/SOC 456,PSYCH 201,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH/SOC 456,PSYCH 202,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH/SOC 456,PSYCH 281,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH/SOC 456,ANTHRO 100,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 460,PSYCH 202,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 460,PSYCH 201,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 460,PSYCH 281,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 464,PSYCH 202,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 464,PSYCH 201,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 464,PSYCH 281,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 501,PSYCH 202,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 501,PSYCH 201,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 501,PSYCH 281,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 502,PSYCH 201,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 502,PSYCH 202,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 502,PSYCH 281,one_of
@@ -3615,6 +3596,9 @@ guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 508,PSYCH 560,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 508,PSYCH/SOC 453,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 508,SOC 350,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 510,PSYCH 405,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 510,PSYCH 460,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 510,PSYCH 509,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 510,PSYCH 560,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 512,PSYCH 202,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 512,PSYCH 281,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 512,PSYCH 511,one_of
@@ -3664,6 +3648,9 @@ guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 526,PSYCH 405,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 526,PSYCH 509,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 526,PSYCH/SOC 456,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 526,SOC 530,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 532,PSYCH 202,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 532,PSYCH 201,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 532,PSYCH 281,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH/ZOOLOGY 550,PSYCH 225,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH/ZOOLOGY 550,PSYCH 285,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,PSYCH 601,PSYCH 225,one_of
@@ -3802,7 +3789,7 @@ guide-catalog:ay:2018-19:2,ay:2018-19,SPANISH 325,SPANISH 226,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,SPANISH 325,SPANISH 311,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,SPANISH 326,SPANISH 223,required
 guide-catalog:ay:2018-19:2,ay:2018-19,SPANISH 326,SPANISH 224,required
-guide-catalog:ay:2018-19:2,ay:2018-19,SPANISH 327,SPANISH 320,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,SPANISH 327,SPANISH 320,required
 guide-catalog:ay:2018-19:2,ay:2018-19,SPANISH 361,SPANISH 223,required
 guide-catalog:ay:2018-19:2,ay:2018-19,SPANISH 361,SPANISH 224,required
 guide-catalog:ay:2018-19:2,ay:2018-19,SPANISH 363,SPANISH 223,required
@@ -3848,8 +3835,7 @@ guide-catalog:ay:2018-19:2,ay:2018-19,STAT 303,PSYCH 210,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,STAT 303,C&E SOC/SOC 360,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,STAT 304,STAT 303,required
 guide-catalog:ay:2018-19:2,ay:2018-19,STAT 305,STAT 304,required
-guide-catalog:ay:2018-19:2,ay:2018-19,STAT 311,MATH 234,one_of
-guide-catalog:ay:2018-19:2,ay:2018-19,STAT 311,MATH/STAT 431,one_of
+guide-catalog:ay:2018-19:2,ay:2018-19,STAT 311,MATH 234,required
 guide-catalog:ay:2018-19:2,ay:2018-19,STAT 312,MATH/STAT 309,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,STAT 312,STAT 311,one_of
 guide-catalog:ay:2018-19:2,ay:2018-19,STAT 312,MATH/STAT 431,one_of
