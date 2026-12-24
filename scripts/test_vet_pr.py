@@ -427,6 +427,33 @@ class TestVettingGates(unittest.TestCase):
             gate = {g.name: g for g in report.gates}["No >15% row drop vs prior same-season term"]
             self.assertFalse(gate.passed)
 
+    def test_deleted_term_fails(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            changed = populate_valid_repo(root)
+            for rel_path in changed:
+                if "1214" in rel_path:
+                    (root / rel_path).unlink()
+            report = vet_pr.vet_repository(root, changed)
+            self.assertFalse(report.auto_merge_eligible)
+            gate = {g.name: g for g in report.gates}["No >15% row drop vs prior same-season term"]
+            self.assertFalse(gate.passed)
+            self.assertIn("term 1214: raw/1214-PDGR.csv was deleted", gate.details)
+
+    def test_emptied_term_fails(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            changed = populate_valid_repo(root)
+            for rel_path, header in (
+                ("raw/1214-PDGR.csv", GRADES_HEADER),
+                ("clean/grades/1214.csv", GRADES_HEADER),
+            ):
+                write_csv(root / rel_path, header, [])
+            report = vet_pr.vet_repository(root, changed)
+            self.assertFalse(report.auto_merge_eligible)
+            gate = {g.name: g for g in report.gates}["No >15% row drop vs prior same-season term"]
+            self.assertFalse(gate.passed)
+
     def test_cli_json_and_markdown_output(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

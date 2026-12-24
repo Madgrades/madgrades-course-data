@@ -1549,7 +1549,13 @@ def vet_repository(
                         f"term {term}: {g_hit}/{g_tot} ({join_rate * 100:.2f}% < {MIN_JOIN_RATE * 100:.1f}%)"
                     ))
 
-        # 5. Row drop vs previous same-season term
+        # 5. Term files the pull request deletes. The checks above read only files that exist,
+        # so without this a term that disappears passes them all and merges by itself.
+        for rel_path in changed_files:
+            if extract_changed_terms([rel_path]) == [term] and not (repo / rel_path).is_file():
+                sink[GATE_ROW_DROP].append(Finding(f"term {term}: {rel_path} was deleted"))
+
+        # 6. Row drop vs previous same-season term. A report with no rows left is a full drop.
         prev_pdgr_term, prev_pdgr_rows = find_previous_same_season_term(
             term, all_pdgr_counts, pdgr_layouts
         )
@@ -1562,7 +1568,7 @@ def vet_repository(
         prev_term = prev_pdgr_term if prev_pdgr_term is not None else prev_dir_term
 
         pdgr_delta_pct: float | None = None
-        if clean_pdgr_rows > 0 and prev_pdgr_rows and prev_pdgr_rows > 0:
+        if clean_grades_path.is_file() and prev_pdgr_rows:
             frac = (clean_pdgr_rows - prev_pdgr_rows) / prev_pdgr_rows
             pdgr_delta_pct = frac * 100.0
             if frac < -MAX_ROW_DROP_FRACTION:
@@ -1572,7 +1578,7 @@ def vet_repository(
                 ))
 
         dir_delta_pct: float | None = None
-        if clean_dir_rows > 0 and prev_dir_rows and prev_dir_rows > 0:
+        if clean_dir_path.is_file() and prev_dir_rows:
             frac = (clean_dir_rows - prev_dir_rows) / prev_dir_rows
             dir_delta_pct = frac * 100.0
             if frac < -MAX_ROW_DROP_FRACTION:
