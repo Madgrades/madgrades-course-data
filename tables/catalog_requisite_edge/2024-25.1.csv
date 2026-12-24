@@ -8,8 +8,8 @@ guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 329,ACCT I S 300,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 329,LAW 811,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 340,ACCT I S 211,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 340,ACCT I S 301,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 406,ACCT I S 302,required
-guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 406,ACCT I S 702,required
+guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 406,ACCT I S 302,one_of
+guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 406,ACCT I S 702,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 603,ACCT I S 302,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 603,ACCT I S 702,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 620,ACCT I S 301,one_of
@@ -25,7 +25,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 701,ACCT I S 700,required
 guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 702,ACCT I S 701,required
 guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 706,ACCT I S 701,required
 guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 710,ACCT I S 700,required
-guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 722,ACCT I S 620,required
+guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 722,ACCT I S 620,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 724,ACCT I S 620,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 724,LAW 742,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 725,ACCT I S 620,one_of
@@ -38,7 +38,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 770,ACCT I S 302,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 770,ACCT I S 702,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 771,ACCT I S 310,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 771,ACCT I S 710,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 772,ACCT I S 620,required
+guide-catalog:ay:2024-25:1,ay:2024-25,ACCT I S 772,ACCT I S 620,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ACT SCI 300,MATH/STAT 309,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ACT SCI 300,MATH 331,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ACT SCI 300,STAT 333,one_of
@@ -52,7 +52,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,ACT SCI 640,MATH/STAT 310,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ACT SCI 640,STAT 312,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ACT SCI 640,STAT 333,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ACT SCI 640,STAT 340,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ACT SCI 650,ACT SCI 303,required
+guide-catalog:ay:2024-25:1,ay:2024-25,ACT SCI 650,ACT SCI 303,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ACT SCI 650,MATH 331,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ACT SCI 650,MATH/STAT 309,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ACT SCI 650,MATH/STAT 431,one_of
@@ -81,9 +81,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,AFRICAN/AFROAMER 413,AFRICAN 203,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AFRICAN/AFROAMER 413,AFRICAN 211,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AFRICAN/AFROAMER 413,AFRICAN 231,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AFRICAN/AFROAMER 413,AFRICAN/FOLKLORE 210,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,AFROAMER/POLI SCI 519,POLI SCI 160,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,AFROAMER/POLI SCI 519,AFROAMER 151,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,AFROAMER/POLI SCI 519,POLI SCI 209,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AFRICAN 322,AFRICAN 321,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AFRICAN 322,AFRICAN 339,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AFRICAN 323,AFRICAN 322,one_of
@@ -313,8 +310,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,A A E/ECON/ENVIR ST/URB R PL 671,A A E 101
 guide-catalog:ay:2024-25:1,ay:2024-25,A A E/ECON/ENVIR ST/URB R PL 671,A A E 215,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,A A E 705,A A E 635,required
 guide-catalog:ay:2024-25:1,ay:2024-25,A A E 706,A A E 635,required
-guide-catalog:ay:2024-25:1,ay:2024-25,A A E 721,A A E 636,concurrent
-guide-catalog:ay:2024-25:1,ay:2024-25,A A E 721,A A E 771,required
 guide-catalog:ay:2024-25:1,ay:2024-25,A A E 722,A A E 636,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,A A E 722,ECON 704,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,A A E 723,A A E 721,required
@@ -336,10 +331,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,A A E 762,ECON 711,required
 guide-catalog:ay:2024-25:1,ay:2024-25,A A E 772,A A E 636,required
 guide-catalog:ay:2024-25:1,ay:2024-25,A A E 774,A A E 636,required
 guide-catalog:ay:2024-25:1,ay:2024-25,A A E 776,A A E 772,required
-guide-catalog:ay:2024-25:1,ay:2024-25,A A E/ENVIR ST/POP HLTH/PUB AFFR 881,PUB AFFR 818,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,A A E/ENVIR ST/POP HLTH/PUB AFFR 881,PUB AFFR 880,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,A A E/ENVIR ST/POP HLTH/PUB AFFR 881,I SY E/POP HLTH 875,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,A A E/ENVIR ST/POP HLTH/PUB AFFR 881,A A E 635,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AGROECOL 303,AGROECOL/AGRONOMY/C&E SOC/ENTOM/ENVIR ST 103,required
 guide-catalog:ay:2024-25:1,ay:2024-25,AGROECOL 503,AGROECOL/AGRONOMY/C&E SOC/ENTOM/ENVIR ST 103,required
 guide-catalog:ay:2024-25:1,ay:2024-25,AGROECOL 503,AGROECOL 303,required
@@ -349,11 +340,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,AGRONOMY 302,BIOLOGY/ZOOLOGY 101,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AGRONOMY 302,BIOLOGY/BOTANY/ZOOLOGY 151,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AGRONOMY 302,AGRONOMY 100,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AGRONOMY 302,BIOCORE 381,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,AGRONOMY/HORT/SOIL SCI 326,CHEM 103,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,AGRONOMY/HORT/SOIL SCI 326,CHEM 109,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,AGRONOMY/HORT/SOIL SCI 326,CHEM 115,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,AGRONOMY/HORT/SOIL SCI 326,ENVIR ST/GEOG/SOIL SCI 230,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,AGRONOMY/HORT/SOIL SCI 326,SOIL SCI 301,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AGRONOMY/HORT 338,BIOLOGY/BOTANY 130,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AGRONOMY/HORT 338,GENETICS 466,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AGRONOMY/HORT 338,GENETICS 467,one_of
@@ -449,9 +435,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,ANAT&PHY 335,CHEM 103,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ANAT&PHY 335,CHEM 108,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ANAT&PHY 335,CHEM 109,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ANAT&PHY 335,CHEM 115,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ANAT&PHY 338,ANAT&PHY 337,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ANAT&PHY 338,KINES 337,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ANAT&PHY 338,KINES 328,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ANAT&PHY 435,BIOLOGY/ZOOLOGY 101,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ANAT&PHY 435,BIOLOGY/BOTANY 130,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ANAT&PHY 435,BIOLOGY/BOTANY/ZOOLOGY 151,one_of
@@ -504,11 +487,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/DY SCI 361,BIOCORE 383,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/DY SCI 361,BIOCORE 384,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/DY SCI 362,AN SCI/DY SCI 361,required
 guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/DY SCI 363,AN SCI/DY SCI 361,required
-guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI 366,BIOLOGY/BOTANY/ZOOLOGY 152,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI 366,BIOLOGY/ZOOLOGY 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI 366,BIOLOGY/ZOOLOGY 102,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI 366,BIOLOGY/BOTANY 130,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI 366,BIOCORE 381,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/DY SCI 370,AN SCI/DY SCI 101,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/DY SCI 370,BIOLOGY/BOTANY/ZOOLOGY 151,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/DY SCI 370,BIOLOGY/ZOOLOGY 101,one_of
@@ -522,12 +500,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI 377,BIOLOGY/BOTANY/ZOOLOGY 151,one_
 guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI 377,BIOLOGY/ZOOLOGY 101,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI 377,BIOLOGY/ZOOLOGY 102,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI 377,BIOCORE 383,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/DY SCI 414,AN SCI/DY SCI/NUTR SCI 311,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/DY SCI 414,BIOCHEM 301,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/DY SCI 414,BIOCHEM 501,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI 415,AN SCI/DY SCI/NUTR SCI 311,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI 415,BIOCHEM 301,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI 415,BIOCHEM 501,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI 420,BIOLOGY/ZOOLOGY 101,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI 420,BIOLOGY/ZOOLOGY 102,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI 420,BIOLOGY/BOTANY/ZOOLOGY 151,one_of
@@ -557,12 +529,12 @@ guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI 511,AN SCI/DY SCI 101,required
 guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI 512,AN SCI/DY SCI 101,required
 guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/FOOD SCI 515,AN SCI/FOOD SCI 305,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/FOOD SCI 515,FOOD SCI 410,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/F&W ECOL/ZOOLOGY 520,BIOLOGY/ZOOLOGY 101,required
+guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/F&W ECOL/ZOOLOGY 520,BIOLOGY/ZOOLOGY 101,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/F&W ECOL/ZOOLOGY 520,BIOLOGY/ZOOLOGY 102,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/F&W ECOL/ZOOLOGY 520,BIOLOGY/BOTANY/ZOOLOGY 152,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/F&W ECOL/ZOOLOGY 520,BIOCORE 381,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/F&W ECOL/ZOOLOGY 520,BIOCORE 382,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/F&W ECOL/ZOOLOGY 521,BIOLOGY/ZOOLOGY 101,required
+guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/F&W ECOL/ZOOLOGY 521,BIOLOGY/ZOOLOGY 101,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/F&W ECOL/ZOOLOGY 521,BIOLOGY/ZOOLOGY 102,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/F&W ECOL/ZOOLOGY 521,BIOLOGY/BOTANY/ZOOLOGY 152,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,AN SCI/F&W ECOL/ZOOLOGY 521,BIOCORE 381,one_of
@@ -890,17 +862,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,ART 558,ART 102,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ART 558,ART 107,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ART 558,ART 346,required
 guide-catalog:ay:2024-25:1,ay:2024-25,ART 558,ART 438,required
-guide-catalog:ay:2024-25:1,ay:2024-25,ART 560,ART 102,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ART 560,ART 107,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ART 560,ART 346,required
-guide-catalog:ay:2024-25:1,ay:2024-25,ART 560,ART 438,required
-guide-catalog:ay:2024-25:1,ay:2024-25,ART 560,ART 463,required
-guide-catalog:ay:2024-25:1,ay:2024-25,ART 560,ART 465,required
-guide-catalog:ay:2024-25:1,ay:2024-25,ART 560,ART 467,required
-guide-catalog:ay:2024-25:1,ay:2024-25,ART 560,ART 546,required
-guide-catalog:ay:2024-25:1,ay:2024-25,ART 560,ART 556,required
-guide-catalog:ay:2024-25:1,ay:2024-25,ART 560,ART 565,required
-guide-catalog:ay:2024-25:1,ay:2024-25,ART 560,ART 568,required
 guide-catalog:ay:2024-25:1,ay:2024-25,ART 563,ART 102,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ART 563,ART 107,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ART 563,ART 346,required
@@ -943,17 +904,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,ART 636,ART 336,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ART 636,ART 348,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ART 642,ART 542,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ART 644,ART 544,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ART 656,ART 102,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ART 656,ART 107,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ART 656,ART 346,required
-guide-catalog:ay:2024-25:1,ay:2024-25,ART 656,ART 438,required
-guide-catalog:ay:2024-25:1,ay:2024-25,ART 656,ART 463,required
-guide-catalog:ay:2024-25:1,ay:2024-25,ART 656,ART 465,required
-guide-catalog:ay:2024-25:1,ay:2024-25,ART 656,ART 467,required
-guide-catalog:ay:2024-25:1,ay:2024-25,ART 656,ART 546,required
-guide-catalog:ay:2024-25:1,ay:2024-25,ART 656,ART 556,required
-guide-catalog:ay:2024-25:1,ay:2024-25,ART 656,ART 565,required
-guide-catalog:ay:2024-25:1,ay:2024-25,ART 656,ART 568,required
 guide-catalog:ay:2024-25:1,ay:2024-25,ART 663,ART 102,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ART 663,ART 107,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ART 663,ART 346,required
@@ -1303,7 +1253,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,ATM OCN 201,ATM OCN/ENVIR ST/GEOSCI 102,on
 guide-catalog:ay:2024-25:1,ay:2024-25,ATM OCN 310,PHYSICS 202,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ATM OCN 310,PHYSICS 208,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ATM OCN 310,PHYSICS 248,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ATM OCN 310,MATH 234,one_of
+guide-catalog:ay:2024-25:1,ay:2024-25,ATM OCN 310,MATH 234,required
 guide-catalog:ay:2024-25:1,ay:2024-25,ATM OCN 311,ATM OCN 310,required
 guide-catalog:ay:2024-25:1,ay:2024-25,ATM OCN/GEOG 323,PHYSICS 103,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ATM OCN/GEOG 323,PHYSICS 201,one_of
@@ -1314,7 +1264,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,ATM OCN/GEOG 323,MATH 221,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ATM OCN 330,PHYSICS 202,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ATM OCN 330,PHYSICS 208,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ATM OCN 330,PHYSICS 248,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ATM OCN 330,MATH 234,one_of
+guide-catalog:ay:2024-25:1,ay:2024-25,ATM OCN 330,MATH 234,required
 guide-catalog:ay:2024-25:1,ay:2024-25,ATM OCN 340,ATM OCN 330,required
 guide-catalog:ay:2024-25:1,ay:2024-25,ATM OCN 401,ATM OCN 310,required
 guide-catalog:ay:2024-25:1,ay:2024-25,ATM OCN 401,ATM OCN 330,required
@@ -1471,11 +1421,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,BSE 460,CHEM 104,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,BSE 460,CHEM 109,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,BSE 460,CHEM 341,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,BSE 460,CHEM 343,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,BSE 461,BSE 249,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,BSE 461,CBE 250,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,BSE 461,CIV ENGR 310,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,BSE 461,CBE 320,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,BSE 461,M E 363,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,BSE 464,M E 361,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,BSE 464,CBE 310,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,BSE 464,M E 363,one_of
@@ -1545,9 +1490,9 @@ guide-catalog:ay:2024-25:1,ay:2024-25,B M E 400,B M E/PHM SCI 430,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E 402,B M E 400,required
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/M E 414,M E 306,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/M E 414,E M A 303,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,B M E/M E 415,B M E 315,required
+guide-catalog:ay:2024-25:1,ay:2024-25,B M E/M E 415,B M E 315,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/M E 415,M E 340,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,B M E/PHM SCI 430,BIOLOGY/ZOOLOGY 101,required
+guide-catalog:ay:2024-25:1,ay:2024-25,B M E/PHM SCI 430,BIOLOGY/ZOOLOGY 101,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/PHM SCI 430,BIOLOGY/ZOOLOGY 102,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/PHM SCI 430,BIOLOGY/BOTANY/ZOOLOGY 151,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/PHM SCI 430,ZOOLOGY 153,one_of
@@ -1555,7 +1500,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,B M E/PHM SCI 430,BIOCORE 383,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/PHM SCI 430,CHEM 341,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/PHM SCI 430,CHEM 343,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/E C E 462,E C E 340,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,B M E/E C E 463,E C E 330,required
+guide-catalog:ay:2024-25:1,ay:2024-25,B M E/E C E 463,E C E 330,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/E C E 463,COMP SCI 200,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/E C E 463,COMP SCI 220,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/E C E 463,COMP SCI 300,one_of
@@ -1587,7 +1532,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 535,PHYSICS 208,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 535,PHYSICS 248,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 535,MED PHYS/PHYSICS 265,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E 545,B M E/PHM SCI 430,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,B M E 550,B M E 310,required
+guide-catalog:ay:2024-25:1,ay:2024-25,B M E 550,B M E 310,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E 550,BIOLOGY/ZOOLOGY 101,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E 550,BIOLOGY/ZOOLOGY 102,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E 550,BIOLOGY/BOTANY/ZOOLOGY 151,one_of
@@ -1612,28 +1557,10 @@ guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 566,B M E/H ONCOL/MED PHYS/
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 567,MATH 234,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 567,PHYSICS 241,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 567,PHYSICS 249,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 568,MATH 222,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 568,PHYSICS 202,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 568,PHYSICS 208,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 568,PHYSICS 241,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 568,PHYSICS 244,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 568,PHYSICS 248,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 568,PHYSICS 249,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 573,MATH 234,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 573,MATH 319,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 573,MATH 320,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 573,MATH 376,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 573,PHYSICS 202,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 573,PHYSICS 208,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 574,B M E/H ONCOL/MED PHYS/PHYSICS 501,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 574,B M E/MED PHYS 573,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 574,MATH/STAT 309,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 574,MATH/STAT 431,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 575,MATH 234,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 575,MATH 319,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 575,MATH 320,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 575,PHYSICS 202,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 575,PHYSICS 208,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 578,MATH 234,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 578,MATH 319,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,B M E/MED PHYS 578,MATH 320,one_of
@@ -1770,9 +1697,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,BOTANY 575,BIOLOGY/BOTANY 130,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,BOTANY 575,BIOLOGY/BOTANY/ZOOLOGY 152,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,BOTANY 575,BIOCORE 381,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,BOTANY/HORT/SOIL SCI 626,BOTANY 500,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,BOTANY/ENVIR ST/F&W ECOL/ZOOLOGY 651,BOTANY/ZOOLOGY 450,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,BOTANY/ENVIR ST/F&W ECOL/ZOOLOGY 651,BOTANY/F&W ECOL 455,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,BOTANY/ENVIR ST/F&W ECOL/ZOOLOGY 651,BOTANY/F&W ECOL/ZOOLOGY 460,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CRB 630,BIOCHEM 501,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CRB 630,BIOCHEM 507,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CRB 640,BIOCORE 383,one_of
@@ -1854,7 +1778,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,CBE 512,M E 361,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CBE/M E 525,M E 363,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CBE/M E 525,CBE 320,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CBE 535,CBE 430,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,CBE 538,CBE 250,required
+guide-catalog:ay:2024-25:1,ay:2024-25,CBE 538,CBE 250,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CBE 538,CBE 310,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CBE 540,CHEM 345,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CBE 541,CHEM 344,one_of
@@ -1886,12 +1810,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,CHEM 116,CHEM 115,required
 guide-catalog:ay:2024-25:1,ay:2024-25,CHEM 260,CHEM 103,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CHEM 260,CHEM 109,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CHEM 260,CHEM 115,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,CHEM 261,CHEM 299,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,CHEM 261,CHEM 681,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,CHEM 261,CHEM 691,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,CHEM 261,CHEM 699,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,CHEM 261,BIOCHEM 699,required
-guide-catalog:ay:2024-25:1,ay:2024-25,CHEM 261,CBE 599,required
 guide-catalog:ay:2024-25:1,ay:2024-25,CHEM 311,CHEM 104,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CHEM 311,CHEM 109,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CHEM 311,CHEM 116,one_of
@@ -1932,7 +1850,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,CHEM/M S & E 421,CHEM 341,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CHEM/M S & E 421,CHEM 343,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CHEM 509,CHEM 561,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CHEM 509,CHEM 565,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,CHEM 509,CHEM 563,one_of
+guide-catalog:ay:2024-25:1,ay:2024-25,CHEM 509,CHEM 563,required
 guide-catalog:ay:2024-25:1,ay:2024-25,CHEM 511,CHEM 345,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CHEM 512,CHEM 311,required
 guide-catalog:ay:2024-25:1,ay:2024-25,CHEM 524,CHEM 116,one_of
@@ -2033,11 +1951,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,CHICLA/LEGAL ST/SOC 443,LEGAL ST/SOC 131,o
 guide-catalog:ay:2024-25:1,ay:2024-25,CHICLA/LEGAL ST/SOC 443,LEGAL ST/POLI SCI 217,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CHICLA/SPANISH 467,SPANISH 223,required
 guide-catalog:ay:2024-25:1,ay:2024-25,CHICLA/SPANISH 467,SPANISH 224,required
-guide-catalog:ay:2024-25:1,ay:2024-25,CHICLA/SPANISH 469,SPANISH 223,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,CHICLA/SPANISH 469,SPANISH 224,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,CHICLA/SPANISH 469,SPANISH 361,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,CHICLA/SPANISH 469,SPANISH 363,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,CHICLA/SPANISH 469,SPANISH 468,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CHICLA/SOC 470,SOC 134,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CHICLA/SOC 470,SOC 170,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CHICLA/SOC 470,SOC 181,one_of
@@ -2086,8 +1999,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 360,E M A 201,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 360,PHYSICS 201,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 360,PHYSICS 207,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 360,PHYSICS 247,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 370,STAT 311,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 370,STAT 324,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 392,CIV ENGR 159,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 392,M E 160,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 392,M E 231,one_of
@@ -2095,7 +2006,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR/E M A 395,E M A 303,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR/E M A 395,M E 306,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 410,CIV ENGR 310,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 411,CIV ENGR 310,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 414,CIV ENGR/G L E 291,required
+guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 414,CIV ENGR/G L E 291,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 414,CIV ENGR 311,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 415,MATH 221,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 415,MATH 217,one_of
@@ -2108,8 +2019,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 422,CIV ENGR 320,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 425,MICROBIO 303,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR/G L E 430,CIV ENGR/G L E 330,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR/G L E 432,CIV ENGR/G L E 330,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR/G L E 434,CIV ENGR/G L E 330,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR/G L E 434,CIV ENGR/G L E/GEOSCI/M S & E 474,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 440,CIV ENGR 340,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR/ENVIR ST/G L E/GEOSCI 444,MATH 211,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR/ENVIR ST/G L E/GEOSCI 444,MATH 217,one_of
@@ -2145,7 +2054,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR/G L E 511,E C E 203,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR/G L E 511,CIV ENGR 310,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR/G L E 511,M E 363,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 514,CIV ENGR 311,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 515,CIV ENGR 415,required
+guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 515,CIV ENGR 415,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 515,STAT 224,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 515,STAT 311,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 515,STAT 324,one_of
@@ -2179,13 +2088,13 @@ guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR/G L E 535,E M A 201,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 545,CIV ENGR 445,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 547,CIV ENGR 447,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR/ENVIR ST/LAND ARC 556,ENVIR ST/F&W ECOL/G L E/GEOG/GEOSCI/LAND ARC 371,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 570,CIV ENGR 370,required
+guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 570,CIV ENGR 370,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 570,STAT 324,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 570,E C E 331,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 570,MATH/STAT 431,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 570,STAT 311,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 571,CIV ENGR 370,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 572,CIV ENGR 370,required
+guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 572,CIV ENGR 370,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 572,E C E 331,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 572,MATH/STAT 431,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,CIV ENGR 572,STAT 311,one_of
@@ -2232,13 +2141,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,CSCS 560,CSCS 300,required
 guide-catalog:ay:2024-25:1,ay:2024-25,CSCS 570,CSCS 300,required
 guide-catalog:ay:2024-25:1,ay:2024-25,CSCS 743,CSCS 742,required
 guide-catalog:ay:2024-25:1,ay:2024-25,CLASSICS/HEBR-BIB/JEWISH/LITTRANS/RELIG ST 332,CLASSICS/JEWISH/LITTRANS/RELIG ST 227,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,CNP 519,CNP 306,required
-guide-catalog:ay:2024-25:1,ay:2024-25,CNP 519,CNP 407,required
-guide-catalog:ay:2024-25:1,ay:2024-25,CNP 519,CNP 441,required
-guide-catalog:ay:2024-25:1,ay:2024-25,CNP 519,CNP 446,required
-guide-catalog:ay:2024-25:1,ay:2024-25,CNP 519,CNP 447,required
-guide-catalog:ay:2024-25:1,ay:2024-25,CNP 519,CNP 453,required
-guide-catalog:ay:2024-25:1,ay:2024-25,CNP 519,CNP 454,required
 guide-catalog:ay:2024-25:1,ay:2024-25,COM ARTS 350,COM ARTS 250,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COM ARTS 351,COM ARTS 250,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COM ARTS 352,COM ARTS 350,one_of
@@ -2405,13 +2307,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,C&E SOC/SOC 693,C&E SOC/SOC 361,required
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/L I S 102,MATH 96,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/MATH 240,MATH 217,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/MATH 240,MATH 221,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 300,COMP SCI 200,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 300,COMP SCI 220,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 300,COMP SCI 302,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 300,COMP SCI 310,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 300,COMP SCI 301,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 300,COMP SCI/E C E 252,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 300,E C E 203,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 304,COMP SCI 200,concurrent
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 310,MATH 222,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 320,COMP SCI 220,one_of
@@ -2450,7 +2345,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/E C E/MATH 435,MATH 320,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/E C E/MATH 435,MATH 340,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/E C E/MATH 435,MATH 341,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/E C E/MATH 435,MATH 375,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/STAT 471,MATH/STAT 310,required
+guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/STAT 471,MATH/STAT 310,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/STAT 471,STAT 333,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/STAT 471,STAT 340,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/MATH/STAT 475,MATH 320,one_of
@@ -2478,19 +2373,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/MATH 513,COMP SCI 300,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/MATH 513,COMP SCI 301,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/MATH 513,COMP SCI 302,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/MATH 513,COMP SCI 310,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/MATH 514,MATH 320,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/MATH 514,MATH 340,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/MATH 514,MATH 341,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/MATH 514,MATH 375,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/MATH 514,MATH 322,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/MATH 514,MATH 376,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/MATH 514,MATH 421,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/MATH 514,MATH 521,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/MATH 514,COMP SCI 200,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/MATH 514,COMP SCI 220,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/MATH 514,COMP SCI 300,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/MATH 514,COMP SCI 310,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/MATH 514,COMP SCI 301,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 520,COMP SCI/MATH 240,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 520,COMP SCI/MATH/STAT 475,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 520,COMP SCI 367,one_of
@@ -2530,7 +2412,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/E C E/M E 532,COMP SCI 301,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/E C E/M E 532,COMP SCI 302,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/E C E/M E 532,COMP SCI 310,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/E C E/M E 532,COMP SCI 320,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/E C E 533,E C E 330,required
+guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/E C E 533,E C E 330,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/E C E 533,MATH 320,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/E C E 533,MATH 340,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 534,COMP SCI 300,one_of
@@ -2616,12 +2498,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 566,MATH/STAT 309,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 566,MATH/STAT 431,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 566,MATH 331,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 566,MATH 531,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 570,COMP SCI 200,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 570,COMP SCI 300,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 570,COMP SCI 301,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 570,COMP SCI 302,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 570,COMP SCI/L I S 102,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 570,COMP SCI 202,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 571,COMP SCI 400,required
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 577,COMP SCI/MATH 240,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 577,COMP SCI/MATH/STAT 475,one_of
@@ -2632,16 +2508,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 578,COMP SCI 367,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/L I S 612,COMP SCI/L I S 611,required
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/L I S 613,COMP SCI/L I S 612,required
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/L I S 614,COMP SCI/L I S 613,required
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/I SY E 635,MATH 320,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/I SY E 635,MATH 340,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/I SY E 635,MATH 341,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/I SY E 635,MATH 375,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/I SY E 635,COMP SCI 200,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/I SY E 635,COMP SCI 300,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/I SY E 635,COMP SCI 301,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/I SY E 635,COMP SCI 302,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/I SY E 635,COMP SCI/L I S 102,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI/I SY E 635,COMP SCI 202,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 638,COMP SCI 200,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 638,COMP SCI 300,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,COMP SCI 638,COMP SCI 301,one_of
@@ -2737,8 +2603,8 @@ guide-catalog:ay:2024-25:1,ay:2024-25,CURRIC 454,CURRIC 367,required
 guide-catalog:ay:2024-25:1,ay:2024-25,CURRIC 454,CURRIC 463,concurrent
 guide-catalog:ay:2024-25:1,ay:2024-25,CURRIC 463,CURRIC 367,required
 guide-catalog:ay:2024-25:1,ay:2024-25,CURRIC 463,CURRIC 454,concurrent
-guide-catalog:ay:2024-25:1,ay:2024-25,CURRIC 463,CURRIC 464,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,CURRIC 463,CURRIC 468,one_of
+guide-catalog:ay:2024-25:1,ay:2024-25,CURRIC 463,CURRIC 464,concurrent
+guide-catalog:ay:2024-25:1,ay:2024-25,CURRIC 463,CURRIC 468,concurrent
 guide-catalog:ay:2024-25:1,ay:2024-25,CURRIC 464,CURRIC 367,required
 guide-catalog:ay:2024-25:1,ay:2024-25,CURRIC 464,CURRIC 463,concurrent
 guide-catalog:ay:2024-25:1,ay:2024-25,CURRIC 468,CURRIC 367,required
@@ -2812,11 +2678,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,DANCE 455,DANCE 255,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,DANCE 455,DANCE 355,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,DANCE 476,DANCE 337,required
 guide-catalog:ay:2024-25:1,ay:2024-25,DANCE 476,DANCE 376,required
-guide-catalog:ay:2024-25:1,ay:2024-25,DERM 601,BIOLOGY/BOTANY/ZOOLOGY 151,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,DERM 601,BIOLOGY/ZOOLOGY 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,DERM 601,CHEM 104,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,DERM 601,CHEM 109,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,DERM 601,BIOCHEM 501,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,DERM 904,MED SC-M 810,required
 guide-catalog:ay:2024-25:1,ay:2024-25,DERM 904,MED SC-M 811,required
 guide-catalog:ay:2024-25:1,ay:2024-25,DERM 904,MED SC-M 812,required
@@ -2905,33 +2766,12 @@ guide-catalog:ay:2024-25:1,ay:2024-25,ECON 301,ECON 111,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ECON 301,A A E 215,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ECON 301,MATH 211,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ECON 301,ECON 102,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ECON 302,MATH 211,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ECON 302,MATH 217,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ECON 302,MATH 221,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ECON 302,MATH 275,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ECON 302,ECON 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ECON 302,ECON 102,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ECON 302,A A E 215,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ECON 302,ECON 111,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ECON/HIST SCI 305,ECON 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ECON/HIST SCI 305,ECON 102,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ECON/HIST SCI 305,A A E 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ECON/HIST SCI 305,A A E 215,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ECON/HIST SCI 305,ECON 111,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ECON 310,ECON 101,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ECON 310,ECON 102,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ECON 310,ECON 111,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ECON 310,MATH 211,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ECON 310,MATH 217,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ECON 310,MATH 221,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ECON 311,MATH 222,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ECON 311,ECON 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ECON 311,ECON 102,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ECON 311,ECON 111,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ECON 312,MATH 222,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ECON 312,ECON 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ECON 312,ECON 102,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,ECON 312,ECON 111,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ECON 315,ECON 101,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ECON 315,ECON 111,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ECON 315,ECON 310,required
@@ -3202,9 +3042,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,E C E 335,E C E/PHYSICS 235,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 340,E C E 203,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 340,E C E 230,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 342,E C E 340,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,E C E 353,COMP SCI/E C E 252,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,E C E 353,COMP SCI 300,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,E C E 353,COMP SCI 302,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 355,E C E 230,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 355,E C E 376,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 356,E C E 230,one_of
@@ -3229,22 +3066,19 @@ guide-catalog:ay:2024-25:1,ay:2024-25,E C E 412,E C E 342,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 420,E C E 320,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 427,E C E 330,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 431,E C E 330,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,E C E 432,E C E 330,required
+guide-catalog:ay:2024-25:1,ay:2024-25,E C E 432,E C E 330,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 432,COMP SCI 300,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,E C E 434,E C E/PHYSICS 235,required
-guide-catalog:ay:2024-25:1,ay:2024-25,E C E 434,E C E 320,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,E C E 434,PHYSICS 322,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 436,E C E 203,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 436,E C E 330,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 437,E C E 203,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 437,E C E 330,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,E C E/M E 441,M E 340,required
+guide-catalog:ay:2024-25:1,ay:2024-25,E C E/M E 441,M E 340,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E/M E 441,MATH 320,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E/M E 441,MATH 340,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E/M E 441,MATH 341,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E/M E 441,MATH 375,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 445,E C E 335,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,E C E 447,E C E 340,required
+guide-catalog:ay:2024-25:1,ay:2024-25,E C E 447,E C E 340,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 447,E C E 420,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 453,E C E 315,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 453,COMP SCI 300,one_of
@@ -3262,7 +3096,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,E C E 455,E C E 317,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 466,E C E 305,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 466,E C E 335,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 504,E C E 711,required
-guide-catalog:ay:2024-25:1,ay:2024-25,E C E 511,E C E 411,required
+guide-catalog:ay:2024-25:1,ay:2024-25,E C E 511,E C E 411,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 511,E C E 427,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 512,E C E 412,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E/N E/PHYSICS 525,E C E 320,one_of
@@ -3270,12 +3104,9 @@ guide-catalog:ay:2024-25:1,ay:2024-25,E C E/N E/PHYSICS 525,PHYSICS 322,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E/N E/PHYSICS 527,E C E/N E/PHYSICS 525,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E/N E 528,PHYSICS 322,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E/N E 528,E C E 320,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,E C E 536,E C E 335,required
+guide-catalog:ay:2024-25:1,ay:2024-25,E C E 536,E C E 335,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 536,E C E 420,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 536,E C E 434,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,E C E 537,E C E 203,required
-guide-catalog:ay:2024-25:1,ay:2024-25,E C E 537,COMP SCI 400,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,E C E 537,COMP SCI 367,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 541,E C E 340,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 542,E C E 335,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 542,E C E 340,one_of
@@ -3292,17 +3123,10 @@ guide-catalog:ay:2024-25:1,ay:2024-25,E C E 548,E C E 335,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 549,E C E 335,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 549,E C E 548,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 551,COMP SCI/E C E 352,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,E C E 553,COMP SCI/E C E 352,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,E C E 553,E C E 353,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,E C E 553,COMP SCI 400,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,E C E 553,COMP SCI 367,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 554,E C E 551,required
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 554,COMP SCI/E C E 552,required
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 555,COMP SCI/E C E 352,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E 555,E C E 340,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,E C E 556,COMP SCI/E C E 352,required
-guide-catalog:ay:2024-25:1,ay:2024-25,E C E 556,COMP SCI 300,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,E C E 556,COMP SCI 367,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E/I SY E 570,I SY E 521,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E/I SY E 570,I SY E 562,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E C E/I SY E 570,COMP SCI/E C E/M E 532,one_of
@@ -3387,11 +3211,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,E M A/E P 548,MATH 320,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E M A/E P 548,E M A/E P 547,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E M A/E P 548,MATH 319,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E M A/E P 548,MATH 340,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,E M A 569,E M A 469,required
-guide-catalog:ay:2024-25:1,ay:2024-25,E M A 569,E M A 519,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,E M A 569,E M A 521,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,E M A 569,E M A 542,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,E M A 569,E M A 545,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E M A/M E 570,M E 306,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E M A/M E 570,E M A 303,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,E M A/M E 570,E M A 304,one_of
@@ -3722,8 +3541,8 @@ guide-catalog:ay:2024-25:1,ay:2024-25,FINANCE 650,FINANCE 700,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,FINANCE 650,FINANCE 325,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,FINANCE 650,FINANCE 635,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,FINANCE 650,FINANCE 725,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,FINANCE 720,FINANCE 700,required
-guide-catalog:ay:2024-25:1,ay:2024-25,FINANCE 720,GEN BUS 704,required
+guide-catalog:ay:2024-25:1,ay:2024-25,FINANCE 720,FINANCE 700,one_of
+guide-catalog:ay:2024-25:1,ay:2024-25,FINANCE 720,GEN BUS 704,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,FINANCE 725,FINANCE 700,required
 guide-catalog:ay:2024-25:1,ay:2024-25,FINANCE 740,FINANCE 700,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,FINANCE 740,GEN BUS 704,one_of
@@ -3737,17 +3556,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,FINANCE 757,GEN BUS 704,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,FINANCE 836,FINANCE 835,required
 guide-catalog:ay:2024-25:1,ay:2024-25,FINANCE 851,FINANCE 850,required
 guide-catalog:ay:2024-25:1,ay:2024-25,FOLKLORE/MUSIC 402,MUSIC 212,required
-guide-catalog:ay:2024-25:1,ay:2024-25,FOOD SCI 301,MATH 112,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,FOOD SCI 301,MATH 114,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,FOOD SCI 301,MATH 217,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,FOOD SCI 301,CHEM 103,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,FOOD SCI 301,CHEM 109,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,FOOD SCI 301,CHEM 115,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,FOOD SCI 301,BIOLOGY/ZOOLOGY 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,FOOD SCI 301,BIOLOGY/ZOOLOGY 102,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,FOOD SCI 301,BIOLOGY/BOTANY 130,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,FOOD SCI 301,BIOLOGY/BOTANY/ZOOLOGY 151,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,FOOD SCI 301,BSE 349,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,FOOD SCI/MICROBIO 324,MICROBIO 102,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,FOOD SCI/MICROBIO 324,MICROBIO 304,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,FOOD SCI/MICROBIO 324,FOOD SCI/MICROBIO 325,required
@@ -3967,11 +3775,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,GEN BUS 308,ECON 410,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GEN BUS 317,MATH 331,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GEN BUS 317,MATH/STAT 309,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GEN BUS 317,MATH/STAT 431,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,GEN BUS 400,GEN BUS 360,required
-guide-catalog:ay:2024-25:1,ay:2024-25,GEN BUS 400,M H R 300,required
-guide-catalog:ay:2024-25:1,ay:2024-25,GEN BUS 400,OTM 300,required
-guide-catalog:ay:2024-25:1,ay:2024-25,GEN BUS 400,ECON/FINANCE 300,required
-guide-catalog:ay:2024-25:1,ay:2024-25,GEN BUS 400,MARKETNG 300,required
 guide-catalog:ay:2024-25:1,ay:2024-25,GEN BUS 656,GEN BUS 307,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GEN BUS 656,GEN BUS 705,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GEN BUS 656,ECON 400,one_of
@@ -4170,7 +3973,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,G L E 479,CIV ENGR/G L E 430,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,G L E 479,CIV ENGR/G L E 432,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,G L E 479,CIV ENGR/G L E 434,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,G L E/GEOSCI 537,MATH 222,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,G L E/GEOSCI 594,MATH 222,required
+guide-catalog:ay:2024-25:1,ay:2024-25,G L E/GEOSCI 594,MATH 222,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,G L E/GEOSCI 594,PHYSICS 202,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,G L E/GEOSCI 594,PHYSICS 208,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,G L E/GEOSCI 594,PHYSICS 248,one_of
@@ -4186,7 +3989,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,G L E/GEOSCI 627,ENVIR ST/GEOSCI 106,one_o
 guide-catalog:ay:2024-25:1,ay:2024-25,G L E/GEOSCI 627,ASTRON/GEOSCI 160,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,G L E/GEOSCI 627,MATH 217,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,G L E/GEOSCI 627,MATH 221,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,G L E/GEOSCI 629,G L E/GEOSCI 627,required
+guide-catalog:ay:2024-25:1,ay:2024-25,G L E/GEOSCI 629,G L E/GEOSCI 627,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,G L E/GEOSCI 629,MATH 222,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GEOSCI 202,GEOSCI 100,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GEOSCI 202,ENVIR ST/GEOSCI 106,one_of
@@ -4211,13 +4014,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,GEOSCI 515,G L E/GEOSCI 370,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GEOSCI/ZOOLOGY 541,GEOSCI 304,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GEOSCI/ZOOLOGY 541,BIOLOGY/ZOOLOGY 101,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GEOSCI/ZOOLOGY 541,BIOLOGY/BOTANY/ZOOLOGY 152,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,GEOSCI/ZOOLOGY 542,GEOSCI 110,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,GEOSCI/ZOOLOGY 542,GEOSCI 204,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,GEOSCI/ZOOLOGY 542,BIOLOGY/ZOOLOGY 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,GEOSCI/ZOOLOGY 542,BIOLOGY/ZOOLOGY 102,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,GEOSCI/ZOOLOGY 542,BIOLOGY/BOTANY/ZOOLOGY 152,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,GEOSCI/ZOOLOGY 542,BIOCORE 381,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,GEOSCI/ZOOLOGY 542,BIOCORE 382,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GEOSCI 551,GEOSCI 100,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GEOSCI 551,GEOSCI 110,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GEOSCI 551,ATM OCN/GEOSCI 105,one_of
@@ -4233,15 +4029,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 204,GERMAN 203,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 213,GERMAN 112,required
 guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 214,GERMAN 213,required
 guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 235,GERMAN 214,required
-guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 249,GERMAN 204,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 249,GERMAN 258,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 249,GERMAN 262,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 258,GERMAN 204,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 258,GERMAN 258,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 258,GERMAN 262,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 262,GERMAN 204,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 262,GERMAN 258,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 262,GERMAN 262,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 285,GERMAN 204,required
 guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 305,GERMAN 249,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 305,GERMAN 258,one_of
@@ -4269,10 +4056,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 372,GERMAN 249,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 372,GERMAN 258,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 372,GERMAN 262,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 372,GERMAN 285,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 385,GERMAN 249,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 385,GERMAN 258,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 385,GERMAN 262,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 385,GERMAN 285,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 392,GERMAN 391,required
 guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 402,GERMAN 401,required
 guide-catalog:ay:2024-25:1,ay:2024-25,GERMAN 403,GERMAN 402,required
@@ -4312,8 +4095,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,GNS 439,LCA LANG 340,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GNS 440,GNS 439,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GNS 440,LCA LANG 439,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GNS 460,GNS 429,required
-guide-catalog:ay:2024-25:1,ay:2024-25,GNS 529,GNS 429,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,GNS 529,GNS 440,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GNS 531,GNS 432,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GNS 531,LCA LANG 432,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,GNS 532,GNS 531,one_of
@@ -4541,7 +4322,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 521,STAT 324,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 521,MATH/STAT 309,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 521,MATH/STAT 431,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,I SY E/PSYCH 549,I SY E/PSYCH 349,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 552,I SY E/PSYCH 349,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 555,I SY E/PSYCH 349,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 557,I SY E/PSYCH 349,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 562,I SY E 210,one_of
@@ -4559,9 +4339,9 @@ guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 575,MATH/STAT 310,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 575,STAT 312,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 605,I SY E 315,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 612,I SY E/M E 512,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 615,I SY E 315,required
-guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 615,I SY E 320,required
-guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 615,I SY E 323,required
+guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 615,I SY E 315,one_of
+guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 615,I SY E 320,one_of
+guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 615,I SY E 323,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 615,MATH/STAT 310,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 615,STAT 312,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 615,MATH/STAT 431,one_of
@@ -4609,7 +4389,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,I SY E/M E 643,COMP SCI 302,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,I SY E/M E 643,COMP SCI 400,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 645,I SY E 323,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 645,I SY E 415,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 649,I SY E/PSYCH 349,required
+guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 649,I SY E/PSYCH 349,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 649,I SY E 210,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 649,E C E 331,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,I SY E 649,MATH/STAT 310,one_of
@@ -4647,14 +4427,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,INTL BUS 200,ECON 111,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,INTL BUS/SPANISH 329,SPANISH 311,required
 guide-catalog:ay:2024-25:1,ay:2024-25,INTL BUS/MARKETNG 420,MARKETNG 300,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,INTL BUS/REAL EST 430,A A E/ECON/REAL EST/URB R PL 306,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,INTL ST/POLI SCI 325,POLI SCI 120,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,INTL ST/POLI SCI 325,POLI SCI 140,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,INTL ST/POLI SCI 325,INTL ST 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,INTL ST/POLI SCI 325,POLI SCI 103,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,INTL ST/POLI SCI 325,POLI SCI 106,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,INTL ST/POLI SCI 431,POLI SCI 140,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,INTL ST/POLI SCI 431,INTL ST 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,INTL ST/POLI SCI 431,POLI SCI 103,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ITALIAN 102,ITALIAN 101,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ITALIAN 102,ITALIAN 181,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,ITALIAN 202,ITALIAN 102,one_of
@@ -4747,7 +4519,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,JOURN 651,JOURN 162,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,JOURN 651,JOURN 201,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,KINES 300,KINES 314,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,KINES 300,KINES 427,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,KINES 308,MATH 112,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,KINES 314,PHYSIOL 335,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,KINES 314,ANAT&PHY 335,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,KINES 314,KINES 235,one_of
@@ -4762,10 +4533,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,KINES 318,ANAT&PHY 337,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,KINES 318,ANAT&PHY 338,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,KINES 318,MATH 112,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,KINES 327,KINES 370,required
-guide-catalog:ay:2024-25:1,ay:2024-25,KINES 330,MATH 112,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,KINES 330,STAT 371,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,KINES 330,STAT 301,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,KINES 330,PSYCH 210,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,KINES 357,KINES 317,required
 guide-catalog:ay:2024-25:1,ay:2024-25,KINES 358,KINES 357,required
 guide-catalog:ay:2024-25:1,ay:2024-25,KINES 362,KINES 316,required
@@ -4788,8 +4555,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,KINES 527,KINES 427,required
 guide-catalog:ay:2024-25:1,ay:2024-25,KINES 528,KINES 527,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,KINES 566,KINES 370,required
 guide-catalog:ay:2024-25:1,ay:2024-25,KINES 568,KINES 547,required
-guide-catalog:ay:2024-25:1,ay:2024-25,KINES 614,KINES 314,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,KINES 615,KINES 314,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,KINES 618,KINES 318,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,KINES 618,KINES 328,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,KINES 618,KINES 337,one_of
@@ -4881,14 +4646,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,LSC 625,LSC 250,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,LSC 625,LSC 251,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,LSC 640,LSC 250,required
 guide-catalog:ay:2024-25:1,ay:2024-25,LSC 640,LSC 251,required
-guide-catalog:ay:2024-25:1,ay:2024-25,LSC 660,LSC 250,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,LINGUIS 303,LINGUIS 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,LINGUIS 303,ANTHRO/LINGUIS 301,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,LINGUIS 303,ENGL 417,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,LINGUIS 303,ASIAN 631,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,LINGUIS 303,GERMAN 650,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,LINGUIS 303,FRENCH/ITALIAN/PORTUG/SPANISH 429,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,LINGUIS 303,SCAND ST 415,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,LINGUIS 306,LINGUIS 101,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,LINGUIS 306,ANTHRO/LINGUIS 301,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,LINGUIS 309,LINGUIS 101,one_of
@@ -4923,11 +4680,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,LITTRANS/SLAVIC 361,SLAVIC 111,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M H R 415,M H R 322,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M H R 415,M H R 423,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M H R 415,M H R 434,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,M H R 422,GEN BUS 310,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,M H R 422,ACCT I S 300,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,M H R 422,ACCT I S 100,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,M H R 422,ACCT I S 211,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,M H R 422,ECON/FINANCE 300,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M H R 427,M H R 422,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M H R 427,ACCT I S 211,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M H R 610,M H R 305,one_of
@@ -4989,18 +4741,10 @@ guide-catalog:ay:2024-25:1,ay:2024-25,MARKETNG 705,GEN BUS 311,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MARKETNG 710,MARKETNG 300,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MARKETNG 710,MARKETNG 700,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MARKETNG 710,GEN BUS 311,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MARKETNG/OTM 724,MARKETNG 300,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MARKETNG/OTM 724,OTM 300,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MARKETNG/OTM 724,MARKETNG 700,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MARKETNG/OTM 724,OTM 700,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MARKETNG 725,MARKETNG 300,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MARKETNG 725,MARKETNG 700,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MARKETNG 725,OTM 300,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MARKETNG 725,OTM 700,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MARKETNG/OTM 726,MARKETNG 300,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MARKETNG/OTM 726,OTM 300,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MARKETNG/OTM 726,MARKETNG 700,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MARKETNG/OTM 726,OTM 700,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MARKETNG 730,MARKETNG 300,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MARKETNG 730,MARKETNG 700,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MARKETNG 730,GEN BUS 311,one_of
@@ -5056,8 +4800,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,M S & E 351,CHEM 109,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M S & E 351,CHEM 115,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M S & E 352,M S & E 350,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M S & E 352,M S & E 351,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,M S & E 360,M S & E 350,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,M S & E 360,M S & E 351,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M S & E 361,M S & E 351,required
 guide-catalog:ay:2024-25:1,ay:2024-25,M S & E 361,M S & E 360,required
 guide-catalog:ay:2024-25:1,ay:2024-25,M S & E 362,M S & E 361,required
@@ -5201,12 +4943,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,MATH 519,MATH 322,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MATH 519,MATH 376,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MATH 519,MATH 421,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MATH 519,MATH 521,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MATH 521,MATH 234,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MATH 521,MATH 467,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MATH 521,MATH 322,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MATH 521,MATH 341,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MATH 521,MATH 376,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MATH 521,MATH 421,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MATH 522,MATH 521,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MATH 522,MATH 320,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MATH 522,MATH 340,one_of
@@ -5320,7 +5056,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,MATH/STAT 710,MATH/STAT 709,required
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 240,E M A 201,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 240,MATH 222,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 273,MATH 222,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,M E 306,E M A 201,required
+guide-catalog:ay:2024-25:1,ay:2024-25,M E 306,E M A 201,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 306,MATH 222,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 310,M E 306,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 310,E M A 303,one_of
@@ -5331,11 +5067,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,M E 311,M S & E 352,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 311,M E 231,required
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 311,M E 306,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 311,E M A 303,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,M E 313,M S & E 350,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,M E 313,M S & E 351,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,M E 313,M S & E 352,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,M E 313,M E 306,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,M E 313,E M A 303,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 314,M E 313,required
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 314,M E 340,required
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 331,M E 231,one_of
@@ -5357,12 +5088,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,M E 340,E M A 202,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 340,MATH 319,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 340,MATH 320,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 340,MATH 375,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,M E 342,M E 306,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,M E 342,E M A 303,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,M E 342,M E 331,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,M E 342,B M E 201,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,M E 349,M E 331,required
-guide-catalog:ay:2024-25:1,ay:2024-25,M E 351,M E 331,required
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 352,M E 351,required
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 361,CHEM 103,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 361,CHEM 109,one_of
@@ -5438,7 +5163,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,M E 459,COMP SCI 320,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 460,M E 306,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 460,E M A 303,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 461,M E 364,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,M E 468,M E 459,required
+guide-catalog:ay:2024-25:1,ay:2024-25,M E 468,M E 459,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 468,COMP SCI 200,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 468,COMP SCI 220,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,M E 468,COMP SCI 300,one_of
@@ -5571,7 +5296,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,MED PHYS/N E 506,MED PHYS/N E 569,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MED PHYS 563,MATH 234,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MED PHYS 563,PHYSICS 241,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MED PHYS 563,PHYSICS 249,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MED PHYS/N E 569,MATH 234,required
+guide-catalog:ay:2024-25:1,ay:2024-25,MED PHYS/N E 569,MATH 234,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MED PHYS/N E 569,PHYSICS 241,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MED PHYS/N E 569,PHYSICS 249,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MED PHYS 581,B M E/MED PHYS 580,required
@@ -5836,10 +5561,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,MUSIC 415,MUSIC 212,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MUSIC 416,MUSIC 212,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MUSIC 417,MUSIC 212,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MUSIC 419,MUSIC 212,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MUSIC 463,MUS PERF 144,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MUSIC 463,MUS PERF 205,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MUSIC 463,MUS PERF 505,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MUSIC 463,MUS PERF 705,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MUSIC 465,MUSIC 42,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MUSIC 511,MUSIC 212,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MUSIC 513,MUSIC 212,one_of
@@ -5853,9 +5574,9 @@ guide-catalog:ay:2024-25:1,ay:2024-25,MUSIC 545,MUSIC 543,required
 guide-catalog:ay:2024-25:1,ay:2024-25,MUSIC 554,MUSIC 553,required
 guide-catalog:ay:2024-25:1,ay:2024-25,MUSIC 560,MUSIC 548,required
 guide-catalog:ay:2024-25:1,ay:2024-25,MUSIC 632,MUS PERF 532,concurrent
-guide-catalog:ay:2024-25:1,ay:2024-25,MUSIC 632,MUS PERF 732,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MUSIC 632,MUS PERF 990,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MUSIC 632,MUS PERF 999,one_of
+guide-catalog:ay:2024-25:1,ay:2024-25,MUSIC 632,MUS PERF 732,concurrent
+guide-catalog:ay:2024-25:1,ay:2024-25,MUSIC 632,MUS PERF 990,concurrent
+guide-catalog:ay:2024-25:1,ay:2024-25,MUSIC 632,MUS PERF 999,concurrent
 guide-catalog:ay:2024-25:1,ay:2024-25,MUS PERF 47,MUS PERF 47,required
 guide-catalog:ay:2024-25:1,ay:2024-25,MUS PERF 49,MUS PERF 49,required
 guide-catalog:ay:2024-25:1,ay:2024-25,MUS PERF 51,MUS PERF 51,required
@@ -5870,10 +5591,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,MUS PERF 75,MUS PERF 75,required
 guide-catalog:ay:2024-25:1,ay:2024-25,MUS PERF 76,MUS PERF 76,required
 guide-catalog:ay:2024-25:1,ay:2024-25,MUS PERF 77,MUS PERF 77,required
 guide-catalog:ay:2024-25:1,ay:2024-25,MUS PERF 79,MUS PERF 79,required
-guide-catalog:ay:2024-25:1,ay:2024-25,MUS PERF 102,MUS PERF 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MUS PERF 103,MUS PERF 102,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MUS PERF 104,MUS PERF 103,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,MUS PERF 108,MUS PERF 102,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,MUS PERF 202,MUS PERF 202,required
 guide-catalog:ay:2024-25:1,ay:2024-25,MUS PERF 241,MUSIC 262,concurrent
 guide-catalog:ay:2024-25:1,ay:2024-25,MUS PERF 242,MUS PERF 201,one_of
@@ -5988,11 +5705,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,N E 405,MATH 320,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,N E 405,MATH 321,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,N E 405,MATH 375,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,N E 408,N E 305,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,N E 411,N E 305,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,N E 411,M E 361,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,N E 411,M E 363,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,N E 411,M E 364,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,N E 411,CBE 320,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,N E 412,N E 405,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,N E 412,E P 271,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,N E 412,COMP SCI 300,one_of
@@ -6012,7 +5724,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,N E 541,M S & E 351,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,N E 545,M S & E 350,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,N E 545,M S & E 351,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,N E 545,M S & E 352,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,N E 550,N E 405,required
+guide-catalog:ay:2024-25:1,ay:2024-25,N E 550,N E 405,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,N E 550,N E 411,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,N E 555,N E 405,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,N E 571,N E 405,one_of
@@ -6027,9 +5739,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,NURSING 326,NURSING 317,required
 guide-catalog:ay:2024-25:1,ay:2024-25,NURSING 327,NURSING 326,required
 guide-catalog:ay:2024-25:1,ay:2024-25,NURSING 432,NURSING 323,required
 guide-catalog:ay:2024-25:1,ay:2024-25,NURSING 432,NURSING 326,required
-guide-catalog:ay:2024-25:1,ay:2024-25,NURSING 434,NURSING 323,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,NURSING 434,NURSING 326,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,NURSING 434,NURSING 327,required
 guide-catalog:ay:2024-25:1,ay:2024-25,NURSING 435,NURSING 315,required
 guide-catalog:ay:2024-25:1,ay:2024-25,NURSING 435,NURSING 325,required
 guide-catalog:ay:2024-25:1,ay:2024-25,NURSING 436,NURSING 323,required
@@ -6040,10 +5749,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,NURSING 442,NURSING 434,required
 guide-catalog:ay:2024-25:1,ay:2024-25,NURSING 442,NURSING 435,required
 guide-catalog:ay:2024-25:1,ay:2024-25,NURSING 442,NURSING 436,required
 guide-catalog:ay:2024-25:1,ay:2024-25,NURSING 442,NURSING 437,required
-guide-catalog:ay:2024-25:1,ay:2024-25,NURSING 443,NURSING 434,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,NURSING 443,NURSING 435,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,NURSING 443,NURSING 436,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,NURSING 443,NURSING 437,required
 guide-catalog:ay:2024-25:1,ay:2024-25,NURSING 444,NURSING 434,required
 guide-catalog:ay:2024-25:1,ay:2024-25,NURSING 444,NURSING 435,required
 guide-catalog:ay:2024-25:1,ay:2024-25,NURSING 444,NURSING 436,required
@@ -6494,10 +6199,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 311,POLI SCI 184,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 311,LEGAL ST/POLI SCI 217,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 320,POLI SCI 104,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 320,POLI SCI 140,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 322,POLI SCI 120,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 322,POLI SCI 182,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 322,POLI SCI 106,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 322,POLI SCI 186,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 329,POLI SCI 120,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 329,POLI SCI 182,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 329,AFRICAN/AFROAMER/ANTHRO/GEOG/HISTORY/POLI SCI/SOC 277,one_of
@@ -6505,50 +6206,8 @@ guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 329,POLI SCI 106,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 329,POLI SCI 186,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 339,POLI SCI 120,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 339,POLI SCI 182,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 343,POLI SCI 140,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 343,INTL ST 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 343,POLI SCI 103,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 345,POLI SCI 140,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 345,INTL ST 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 345,POLI SCI 103,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 347,POLI SCI 104,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 347,POLI SCI 120,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 347,POLI SCI 140,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 347,POLI SCI 182,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 347,POLI SCI 184,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 347,INTL ST 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 347,LEGAL ST/POLI SCI 217,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 347,POLI SCI 103,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 347,POLI SCI 106,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 347,POLI SCI 186,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 348,POLI SCI 140,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 348,INTL ST 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 348,POLI SCI 103,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 349,POLI SCI 120,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 349,POLI SCI 140,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 350,POLI SCI 140,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 350,INTL ST 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 350,POLI SCI 103,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 354,POLI SCI 140,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 354,INTL ST 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 354,POLI SCI 103,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 359,POLI SCI 104,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 359,POLI SCI 140,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 359,POLI SCI 184,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 359,INTL ST 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 359,POLI SCI 103,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 360,POLI SCI 160,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 360,ILS 205,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 360,POLI SCI 209,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 361,POLI SCI 160,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 361,ILS 205,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 361,POLI SCI 209,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 364,POLI SCI 160,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 364,ILS 205,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 364,POLI SCI 209,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 377,POLI SCI 140,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 377,INTL ST 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 377,POLI SCI 103,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 408,POLI SCI 104,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 408,POLI SCI 184,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 411,POLI SCI 104,one_of
@@ -6564,66 +6223,12 @@ guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 417,LEGAL ST/POLI SCI 217,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI/PUB AFFR 419,POLI SCI 104,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI/PUB AFFR 419,POLI SCI 184,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI/PUB AFFR 419,LEGAL ST/POLI SCI 217,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 421,POLI SCI 160,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 421,ILS 205,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 421,POLI SCI 209,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 432,POLI SCI 120,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 432,POLI SCI 182,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 432,LEGAL ST/POLI SCI 217,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 432,POLI SCI 106,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 432,POLI SCI 186,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI/RELIG ST 433,POLI SCI 140,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI/RELIG ST 433,POLI SCI 120,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI/RELIG ST 433,RELIG ST 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI/RELIG ST 433,RELIG ST 102,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI/RELIG ST 433,RELIG ST 103,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI/RELIG ST 433,INTL ST 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI/RELIG ST 433,POLI SCI 103,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI/RELIG ST 433,POLI SCI 106,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 437,POLI SCI 120,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 437,POLI SCI 182,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 437,POLI SCI 106,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 437,POLI SCI 186,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 438,POLI SCI 120,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 438,POLI SCI 182,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 438,POLI SCI 106,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 438,POLI SCI 186,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 460,POLI SCI 160,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 460,ILS 205,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 460,POLI SCI 209,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 470,POLI SCI 104,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 470,POLI SCI 184,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 470,LEGAL ST/POLI SCI 217,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 511,POLI SCI 104,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 511,POLI SCI 184,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 511,LEGAL ST/POLI SCI 217,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 529,POLI SCI 120,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 529,POLI SCI 140,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 529,POLI SCI 182,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 529,INTL ST 101,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 529,POLI SCI 103,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 529,POLI SCI 106,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 529,POLI SCI 186,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 534,POLI SCI 120,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 534,POLI SCI 182,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 534,POLI SCI 106,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 534,POLI SCI 186,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 538,POLI SCI 120,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 538,POLI SCI 182,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 538,POLI SCI 106,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 538,POLI SCI 186,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 635,POLI SCI 120,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 635,POLI SCI 182,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 635,POLI SCI 106,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 635,POLI SCI 186,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 652,POLI SCI 120,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 652,POLI SCI 182,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 652,POLI SCI 106,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 652,POLI SCI 186,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 659,POLI SCI 120,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 659,POLI SCI 182,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 659,POLI SCI 106,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 659,POLI SCI 186,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 684,POLI SCI 683,required
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 701,POLI SCI 700,required
 guide-catalog:ay:2024-25:1,ay:2024-25,POLI SCI 702,POLI SCI 700,required
@@ -6844,9 +6449,9 @@ guide-catalog:ay:2024-25:1,ay:2024-25,PSYCH 612,PSYCH 225,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,PSYCH 612,BIOCORE 383,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,PSYCH 612,BIOCORE 384,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,PSYCH 686,PSYCH 681,concurrent
-guide-catalog:ay:2024-25:1,ay:2024-25,PSYCH 686,PSYCH 682,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,PSYCH 686,PSYCH 691,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,PSYCH 686,PSYCH 692,one_of
+guide-catalog:ay:2024-25:1,ay:2024-25,PSYCH 686,PSYCH 682,concurrent
+guide-catalog:ay:2024-25:1,ay:2024-25,PSYCH 686,PSYCH 691,concurrent
+guide-catalog:ay:2024-25:1,ay:2024-25,PSYCH 686,PSYCH 692,concurrent
 guide-catalog:ay:2024-25:1,ay:2024-25,PSYCH 752,PSYCH 610,required
 guide-catalog:ay:2024-25:1,ay:2024-25,PSYCH 755,PSYCH 750,required
 guide-catalog:ay:2024-25:1,ay:2024-25,PSYCH 755,PSYCH 752,required
@@ -6895,7 +6500,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,REAL EST 412,REAL EST 411,required
 guide-catalog:ay:2024-25:1,ay:2024-25,REAL EST 415,REAL EST 410,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,REAL EST 415,REAL EST 411,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,REAL EST 415,REAL EST 412,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,REAL EST 425,REAL EST 410,required
+guide-catalog:ay:2024-25:1,ay:2024-25,REAL EST 425,REAL EST 410,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,REAL EST 425,ECON/REAL EST/URB R PL 420,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,REAL EST 530,REAL EST 415,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,REAL EST 530,REAL EST 425,one_of
@@ -6903,7 +6508,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,REAL EST 540,REAL EST 410,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,REAL EST 540,REAL EST 710,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,REAL EST 540,ECON/FINANCE 300,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,REAL EST 540,FINANCE 700,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,REAL EST 550,REAL EST 415,required
+guide-catalog:ay:2024-25:1,ay:2024-25,REAL EST 550,REAL EST 415,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,REAL EST 611,REAL EST 410,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,REAL EST 611,REAL EST 415,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,REAL EST 640,REAL EST 410,required
@@ -6924,7 +6529,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,REAL EST 841,REAL EST 540,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,REAL EST 842,REAL EST 841,required
 guide-catalog:ay:2024-25:1,ay:2024-25,REAL EST 851,REAL EST 550,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,REAL EST 852,REAL EST 851,required
-guide-catalog:ay:2024-25:1,ay:2024-25,RP & SE 330,RP & SE 300,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,RP & SE 501,RP & SE 630,concurrent
 guide-catalog:ay:2024-25:1,ay:2024-25,RP & SE 505,RP & SE 125,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,RP & SE 505,RP & SE 325,one_of
@@ -7205,10 +6809,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,SPANISH 224,SPANISH 226,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,SPANISH 224,SPANISH 311,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,SPANISH 225,SPANISH 226,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,SPANISH 225,SPANISH 311,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,SPANISH 226,SPANISH 204,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,SPANISH 226,SPANISH 311,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,SPANISH 311,SPANISH 226,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,SPANISH 317,SPANISH 203,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,SPANISH 319,SPANISH 311,required
 guide-catalog:ay:2024-25:1,ay:2024-25,SPANISH 320,SPANISH 225,required
 guide-catalog:ay:2024-25:1,ay:2024-25,SPANISH 321,SPANISH 225,required
@@ -7289,8 +6890,6 @@ guide-catalog:ay:2024-25:1,ay:2024-25,STAT 303,I SY E 210,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,STAT 303,C&E SOC/SOC 360,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,STAT 304,STAT 303,required
 guide-catalog:ay:2024-25:1,ay:2024-25,STAT 305,STAT 304,required
-guide-catalog:ay:2024-25:1,ay:2024-25,STAT 311,MATH 234,one_of
-guide-catalog:ay:2024-25:1,ay:2024-25,STAT 311,MATH 376,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,STAT 312,MATH/STAT 309,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,STAT 312,STAT 311,one_of
 guide-catalog:ay:2024-25:1,ay:2024-25,STAT 312,MATH/STAT 431,one_of
@@ -7440,7 +7039,7 @@ guide-catalog:ay:2024-25:1,ay:2024-25,SURGERY 983,MED SC-M 813,required
 guide-catalog:ay:2024-25:1,ay:2024-25,THEATRE 221,THEATRE 160,required
 guide-catalog:ay:2024-25:1,ay:2024-25,THEATRE 222,THEATRE 160,required
 guide-catalog:ay:2024-25:1,ay:2024-25,THEATRE 230,THEATRE 130,required
-guide-catalog:ay:2024-25:1,ay:2024-25,THEATRE 234,THEATRE 100,one_of
+guide-catalog:ay:2024-25:1,ay:2024-25,THEATRE 234,THEATRE 100,required
 guide-catalog:ay:2024-25:1,ay:2024-25,THEATRE 250,THEATRE 150,required
 guide-catalog:ay:2024-25:1,ay:2024-25,THEATRE 266,THEATRE 160,required
 guide-catalog:ay:2024-25:1,ay:2024-25,THEATRE 270,THEATRE 160,required
