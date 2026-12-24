@@ -241,7 +241,7 @@ program,name,kind,degree,qualifier,parent,option,school,page,found
 240,"Individual Major, BS",major,BS,,,,College of Letters & Science,1095,true
 241,"Microbiology, BA (L&S)",major,BA,(L&S),,,College of Letters & Science,1098,true
 242,"Microbiology, BS (L&S)",major,BS,(L&S),,,College of Letters & Science,1102,true
-243,"Applied Mathematics, Engineering, and Physics, BS AMEP",major,BS,AMEP,,,College of Letters & Science,1107,false
+243,"Applied Mathematics, Engineering, and Physics, BS AMEP",major,BS,AMEP,,,College of Letters & Science,1107,true
 244,"Mathematics, BA",major,BA,,,,College of Letters & Science,1111,true
 245,Mathematics: Mathematics for Data Science,option,BA,,Mathematics,Mathematics for Data Science,College of Letters & Science,1118,true
 246,Mathematics: Mathematics for Economics and Finance,option,BA,,Mathematics,Mathematics for Economics and Finance,College of Letters & Science,1120,true

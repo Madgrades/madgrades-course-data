@@ -14,9 +14,9 @@ program,name,kind,degree,qualifier,parent,option,school,page,found
 13,"Biochemistry, B.S. (CALS)",major,BS,(CALS),,,College of Agricultural and Life Sciences,97,true
 14,"Biological Systems Engineering, B.S.",major,BS,,,,College of Agricultural and Life Sciences,106,true
 15,Biological Systems Engineering: Food and Bioprocess Engineering,option,BS,,Biological Systems Engineering,Food and Bioprocess Engineering,College of Agricultural and Life Sciences,115,true
-16,Biological Systems Engineering: Machinery Systems Engineering,option,BS,,Biological Systems Engineering,Machinery Systems Engineering,College of Agricultural and Life Sciences,116,false
-17,Biological Systems Engineering: Natural Resources and Environmental Engineering,option,BS,,Biological Systems Engineering,Natural Resources and Environmental Engineering,College of Agricultural and Life Sciences,117,false
-18,"Community and Environmental Sociology, B.S.",major,BS,,,,College of Agricultural and Life Sciences,118,false
+16,Biological Systems Engineering: Machinery Systems Engineering,option,BS,,Biological Systems Engineering,Machinery Systems Engineering,College of Agricultural and Life Sciences,116,true
+17,Biological Systems Engineering: Natural Resources and Environmental Engineering,option,BS,,Biological Systems Engineering,Natural Resources and Environmental Engineering,College of Agricultural and Life Sciences,117,true
+18,"Community and Environmental Sociology, B.S.",major,BS,,,,College of Agricultural and Life Sciences,118,true
 19,"Food Systems, Certiﬁcate",certificate,Certificate,,,,College of Agricultural and Life Sciences,122,true
 20,"Dairy Science, B.S.",major,BS,,,,College of Agricultural and Life Sciences,124,true
 21,"Entomology, B.S.",major,BS,,,,College of Agricultural and Life Sciences,128,true
@@ -130,7 +130,7 @@ program,name,kind,degree,qualifier,parent,option,school,page,found
 129,Economics: Mathematical Emphasis,option,BA,,Economics,Mathematical Emphasis,College of Letters & Science,669,true
 130,"Economics, B.S.",major,BS,,,,College of Letters & Science,670,true
 131,Economics: Mathematical Emphasis,option,BS,,Economics,Mathematical Emphasis,College of Letters & Science,675,true
-132,"English, B.A.",major,BA,,,,College of Letters & Science,678,false
+132,"English, B.A.",major,BA,,,,College of Letters & Science,678,true
 133,English: Emphasis on Creative Writing,option,BA,,English,Emphasis on Creative Writing,College of Letters & Science,682,true
 134,"English, B.S.",major,BS,,,,College of Letters & Science,683,true
 135,English: Emphasis on Creative Writing,option,BS,,English,Emphasis on Creative Writing,College of Letters & Science,688,true
@@ -353,7 +353,7 @@ program,name,kind,degree,qualifier,parent,option,school,page,found
 352,"Rehabilitation Psychology, B.S.",major,BS,,,,School of Education,1736,true
 353,"Special Education, BSE",major,BSE,,,,School of Education,1742,true
 354,Special Education: Middle Childhood through Early Adolescence/Elementary Education Dual Cert,option,BSE,,Special Education,Middle Childhood through Early Adolescence/Elementary Education Dual Cert,School of Education,1753,true
-355,"Theatre and Drama, B.S.",major,BS,,,,School of Education,1755,false
+355,"Theatre and Drama, B.S.",major,BS,,,,School of Education,1755,true
 356,Theatre and Drama: Undergraduate Specialist in Acting,option,BS,,Theatre and Drama,Undergraduate Specialist in Acting,School of Education,1760,true
 357,"Community and Nonproﬁt Leadership, B.S.",major,BS,,,,School of Human Ecology,1768,true
 358,"Personal Finance, B.S.",major,BS,,,,School of Human Ecology,1772,true

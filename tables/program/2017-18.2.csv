@@ -1,8 +1,8 @@
 edition_id,period_id,program,name,kind,degree,qualifier,parent,option,school,page,found
-guide-catalog:ay:2017-18:2,ay:2017-18,1,"Agricultural Business Management, B.S.",major,BS,,,,College of Agricultural and Life Sciences,49,false
-guide-catalog:ay:2017-18:2,ay:2017-18,2,"Agricultural and Applied Economics, B.S.",major,BS,,,,College of Agricultural and Life Sciences,52,false
-guide-catalog:ay:2017-18:2,ay:2017-18,3,"Business Management for Agricultural and Life Sciences, Certiﬁcate",certificate,Certificate,,,,College of Agricultural and Life Sciences,55,false
-guide-catalog:ay:2017-18:2,ay:2017-18,4,"Development Economics, Certiﬁcate",certificate,Certificate,,,,College of Agricultural and Life Sciences,57,false
+guide-catalog:ay:2017-18:2,ay:2017-18,1,"Agricultural Business Management, B.S.",major,BS,,,,College of Agricultural and Life Sciences,49,true
+guide-catalog:ay:2017-18:2,ay:2017-18,2,"Agricultural and Applied Economics, B.S.",major,BS,,,,College of Agricultural and Life Sciences,52,true
+guide-catalog:ay:2017-18:2,ay:2017-18,3,"Business Management for Agricultural and Life Sciences, Certiﬁcate",certificate,Certificate,,,,College of Agricultural and Life Sciences,55,true
+guide-catalog:ay:2017-18:2,ay:2017-18,4,"Development Economics, Certiﬁcate",certificate,Certificate,,,,College of Agricultural and Life Sciences,57,true
 guide-catalog:ay:2017-18:2,ay:2017-18,5,"Individual Major, B.S.",major,BS,,,,College of Agricultural and Life Sciences,58,true
 guide-catalog:ay:2017-18:2,ay:2017-18,6,"Landscape Architecture, B.S.",major,BS,,,,College of Agricultural and Life Sciences,60,true
 guide-catalog:ay:2017-18:2,ay:2017-18,7,"Landscape Architecture, BSLA",major,BSLA,,,,College of Agricultural and Life Sciences,64,true
@@ -165,7 +165,7 @@ guide-catalog:ay:2017-18:2,ay:2017-18,163,"Middle East Studies, Certiﬁcate",ce
 guide-catalog:ay:2017-18:2,ay:2017-18,164,"Russian, East European, and Central Asian Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,898,true
 guide-catalog:ay:2017-18:2,ay:2017-18,165,"South Asian Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,902,true
 guide-catalog:ay:2017-18:2,ay:2017-18,166,"Southeast Asian Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,905,true
-guide-catalog:ay:2017-18:2,ay:2017-18,167,"Integrated Liberal Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,907,false
+guide-catalog:ay:2017-18:2,ay:2017-18,167,"Integrated Liberal Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,907,true
 guide-catalog:ay:2017-18:2,ay:2017-18,168,"Biology, B.A. (L&S)",major,BA,(L&S),,,College of Letters & Science,911,true
 guide-catalog:ay:2017-18:2,ay:2017-18,169,"Biology, B.S. (L&S)",major,BS,(L&S),,,College of Letters & Science,921,true
 guide-catalog:ay:2017-18:2,ay:2017-18,170,"Molecular Biology, B.A.",major,BA,,,,College of Letters & Science,931,true

@@ -131,7 +131,7 @@ program,name,kind,degree,qualifier,parent,option,school,page,found
 130,Economics: Mathematical Emphasis,option,BA,,Economics,Mathematical Emphasis,College of Letters & Science,679,true
 131,"Economics, B.S.",major,BS,,,,College of Letters & Science,681,true
 132,Economics: Mathematical Emphasis,option,BS,,Economics,Mathematical Emphasis,College of Letters & Science,687,true
-133,"English, B.A.",major,BA,,,,College of Letters & Science,690,false
+133,"English, B.A.",major,BA,,,,College of Letters & Science,690,true
 134,English: Emphasis on Creative Writing,option,BA,,English,Emphasis on Creative Writing,College of Letters & Science,695,true
 135,English: English Language and Linguistics,option,BA,,English,English Language and Linguistics,College of Letters & Science,696,true
 136,"English, B.S.",major,BS,,,,College of Letters & Science,698,true
@@ -373,16 +373,16 @@ program,name,kind,degree,qualifier,parent,option,school,page,found
 372,"Rehabilitation Psychology, B.S.",major,BS,,,,School of Education,1757,true
 373,"Special Education, BSE",major,BSE,,,,School of Education,1762,true
 374,Special Education: Middle Childhood through Early Adolescence/Elementary Education Dual Cert,option,BSE,,Special Education,Middle Childhood through Early Adolescence/Elementary Education Dual Cert,School of Education,1773,true
-375,"Theatre and Drama, B.S.",major,BS,,,,School of Education,1774,false
+375,"Theatre and Drama, B.S.",major,BS,,,,School of Education,1774,true
 376,Theatre and Drama: Acting,option,BS,,Theatre and Drama,Acting,School of Education,1780,true
 377,"Theatre, Certiﬁcate",certificate,Certificate,,,,School of Education,1781,true
 378,"Community and Nonproﬁt Leadership, B.S.",major,BS,,,,School of Human Ecology,1789,true
 379,"Consumer Behavior and Marketplace Studies, B.S.",major,BS,,,,School of Human Ecology,1793,true
 380,"Retailing and Consumer Behavior: Consumer Behavior and Marketplace Studies Online, B.S.",major,BS,,Retailing and Consumer Behavior,Consumer Behavior and Marketplace Studies Online,School of Human Ecology,1797,true
-381,"Personal Finance, B.S.",major,BS,,,,School of Human Ecology,1798,false
+381,"Personal Finance, B.S.",major,BS,,,,School of Human Ecology,1798,true
 382,"Personal Finance: Financial Planning, B.S.",option,BS,,Personal Finance,Financial Planning,School of Human Ecology,1802,true
 383,"Personal Finance: Personal Finance Online, B.S.",option,BS,,Personal Finance,Personal Finance Online,School of Human Ecology,1803,true
-384,"Interior Architecture, B.S.",major,BS,,,,School of Human Ecology,1805,false
+384,"Interior Architecture, B.S.",major,BS,,,,School of Human Ecology,1805,true
 385,"Textiles and Design, Certiﬁcate",certificate,Certificate,,,,School of Human Ecology,1809,true
 386,"Textiles and Fashion Design, B.S.",major,BS,,,,School of Human Ecology,1810,true
 387,Textiles and Fashion Design: FIT (Fashion Institute of Technology),option,BS,,Textiles and Fashion Design,FIT (Fashion Institute of Technology),School of Human Ecology,1814,true

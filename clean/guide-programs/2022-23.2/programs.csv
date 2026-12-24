@@ -133,7 +133,7 @@ program,name,kind,degree,qualifier,parent,option,school,page,found
 132,Economics: Mathematical Emphasis,option,BA,,Economics,Mathematical Emphasis,College of Letters & Science,688,true
 133,"Economics, B.S.",major,BS,,,,College of Letters & Science,690,true
 134,Economics: Mathematical Emphasis,option,BS,,Economics,Mathematical Emphasis,College of Letters & Science,696,true
-135,"English, B.A.",major,BA,,,,College of Letters & Science,699,false
+135,"English, B.A.",major,BA,,,,College of Letters & Science,699,true
 136,English: Emphasis on Creative Writing,option,BA,,English,Emphasis on Creative Writing,College of Letters & Science,704,true
 137,English: English Language and Linguistics,option,BA,,English,English Language and Linguistics,College of Letters & Science,705,true
 138,"English, B.S.",major,BS,,,,College of Letters & Science,707,true
@@ -144,10 +144,10 @@ program,name,kind,degree,qualifier,parent,option,school,page,found
 143,"French, B.A.",major,BA,,,,College of Letters & Science,728,true
 144,"French, B.S.",major,BS,,,,College of Letters & Science,733,true
 145,"French, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,737,true
-146,"Italian, B.A.",major,BA,,,,College of Letters & Science,739,false
+146,"Italian, B.A.",major,BA,,,,College of Letters & Science,739,true
 147,"Italian, B.S.",major,BS,,,,College of Letters & Science,743,true
 148,"Italian, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,746,true
-149,"Gender and Women's Studies, B.A.",major,BA,,,,College of Letters & Science,748,false
+149,"Gender and Women's Studies, B.A.",major,BA,,,,College of Letters & Science,748,true
 150,"Gender and Women's Studies, B.S.",major,BS,,,,College of Letters & Science,755,true
 151,"Gender and Women's Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,763,true
 152,"LGBTQ+ Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,766,true
@@ -397,7 +397,7 @@ program,name,kind,degree,qualifier,parent,option,school,page,found
 396,"Special Education: Early Childhood Special Education/ Special Education Dual Certiﬁcation Birth-Grade 12, BSE",option,BSE,,Special Education,Early Childhood Special Education/ Special Education Dual Certification Birth-Grade 12,School of Education,1824,true
 397,"Special Education: Kindergarten - 9th Grade/Special Education Kindergarten - 12th Grade Dual Certiﬁcation, BSE",option,BSE,,Special Education,Kindergarten - 9th Grade/Special Education Kindergarten - 12th Grade Dual Certification,School of Education,1825,true
 398,"Special Education: Middle Childhood through Early Adolescence/Elementary Education Dual Cert, BSE",option,BSE,,Special Education,Middle Childhood through Early Adolescence/Elementary Education Dual Cert,School of Education,1827,true
-399,"Special Education: Special Education Cross Categorical K-12, BSE",option,BSE,,Special Education,Special Education Cross Categorical K-12,School of Education,1828,false
+399,"Special Education: Special Education Cross Categorical K-12, BSE",option,BSE,,Special Education,Special Education Cross Categorical K-12,School of Education,1828,true
 400,"Theatre and Drama, B.S.",major,BS,,,,School of Education,1830,true
 401,Theatre and Drama: Acting,option,BS,,Theatre and Drama,Acting,School of Education,1836,true
 402,"Theatre, Certiﬁcate",certificate,Certificate,,,,School of Education,1837,true

@@ -148,10 +148,10 @@ program,name,kind,degree,qualifier,parent,option,school,page,found
 147,"French, B.A.",major,BA,,,,College of Letters & Science,732,true
 148,"French, B.S.",major,BS,,,,College of Letters & Science,737,true
 149,"French, Certificate",certificate,Certificate,,,,College of Letters & Science,742,true
-150,"Italian, B.A.",major,BA,,,,College of Letters & Science,744,false
+150,"Italian, B.A.",major,BA,,,,College of Letters & Science,744,true
 151,"Italian, B.S.",major,BS,,,,College of Letters & Science,747,true
 152,"Italian, Certificate",certificate,Certificate,,,,College of Letters & Science,751,true
-153,"Gender and Women's Studies, B.A.",major,BA,,,,College of Letters & Science,753,false
+153,"Gender and Women's Studies, B.A.",major,BA,,,,College of Letters & Science,753,true
 154,"Gender and Women's Studies, B.S.",major,BS,,,,College of Letters & Science,760,true
 155,"Gender and Women's Studies, Certificate",certificate,Certificate,,,,College of Letters & Science,768,true
 156,"LGBTQ+ Studies, Certificate",certificate,Certificate,,,,College of Letters & Science,771,true
@@ -400,7 +400,7 @@ program,name,kind,degree,qualifier,parent,option,school,page,found
 399,"Special Education: Early Childhood Special Education/ Special Education Dual Certification Birth-Grade 12, BSE",option,BSE,,Special Education,Early Childhood Special Education/ Special Education Dual Certification Birth-Grade 12,School of Education,1771,true
 400,"Special Education: Kindergarten - 9th Grade/Special Education Kindergarten - 12th Grade Dual Certification, BSE",option,BSE,,Special Education,Kindergarten - 9th Grade/Special Education Kindergarten - 12th Grade Dual Certification,School of Education,1772,true
 401,"Special Education: Middle Childhood through Early Adolescence/Elementary Education Dual Cert, BSE",option,BSE,,Special Education,Middle Childhood through Early Adolescence/Elementary Education Dual Cert,School of Education,1774,true
-402,"Special Education: Special Education Cross Categorical K-12, BSE",option,BSE,,Special Education,Special Education Cross Categorical K-12,School of Education,1775,false
+402,"Special Education: Special Education Cross Categorical K-12, BSE",option,BSE,,Special Education,Special Education Cross Categorical K-12,School of Education,1775,true
 403,"Theatre and Drama, B.S.",major,BS,,,,School of Education,1777,true
 404,Theatre and Drama: Acting,option,BS,,Theatre and Drama,Acting,School of Education,1783,true
 405,"Theatre, Certificate",certificate,Certificate,,,,School of Education,1785,true

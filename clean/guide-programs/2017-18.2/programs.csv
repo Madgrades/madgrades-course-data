@@ -1,8 +1,8 @@
 program,name,kind,degree,qualifier,parent,option,school,page,found
-1,"Agricultural Business Management, B.S.",major,BS,,,,College of Agricultural and Life Sciences,49,false
-2,"Agricultural and Applied Economics, B.S.",major,BS,,,,College of Agricultural and Life Sciences,52,false
-3,"Business Management for Agricultural and Life Sciences, Certiﬁcate",certificate,Certificate,,,,College of Agricultural and Life Sciences,55,false
-4,"Development Economics, Certiﬁcate",certificate,Certificate,,,,College of Agricultural and Life Sciences,57,false
+1,"Agricultural Business Management, B.S.",major,BS,,,,College of Agricultural and Life Sciences,49,true
+2,"Agricultural and Applied Economics, B.S.",major,BS,,,,College of Agricultural and Life Sciences,52,true
+3,"Business Management for Agricultural and Life Sciences, Certiﬁcate",certificate,Certificate,,,,College of Agricultural and Life Sciences,55,true
+4,"Development Economics, Certiﬁcate",certificate,Certificate,,,,College of Agricultural and Life Sciences,57,true
 5,"Individual Major, B.S.",major,BS,,,,College of Agricultural and Life Sciences,58,true
 6,"Landscape Architecture, B.S.",major,BS,,,,College of Agricultural and Life Sciences,60,true
 7,"Landscape Architecture, BSLA",major,BSLA,,,,College of Agricultural and Life Sciences,64,true
@@ -165,7 +165,7 @@ program,name,kind,degree,qualifier,parent,option,school,page,found
 164,"Russian, East European, and Central Asian Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,898,true
 165,"South Asian Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,902,true
 166,"Southeast Asian Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,905,true
-167,"Integrated Liberal Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,907,false
+167,"Integrated Liberal Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,907,true
 168,"Biology, B.A. (L&S)",major,BA,(L&S),,,College of Letters & Science,911,true
 169,"Biology, B.S. (L&S)",major,BS,(L&S),,,College of Letters & Science,921,true
 170,"Molecular Biology, B.A.",major,BA,,,,College of Letters & Science,931,true
