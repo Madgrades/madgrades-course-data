@@ -26,7 +26,7 @@ program,name,kind,degree,qualifier,parent,option,school,page,found
 25,"Wildlife Ecology, B.S.",major,BS,,,,College of Agricultural and Life Sciences,145,true
 26,"Genetics and Genomics, B.S.",major,BS,,,,College of Agricultural and Life Sciences,151,true
 27,"Horticulture, B.S.",major,BS,,,,College of Agricultural and Life Sciences,157,true
-28,"Life Sciences Communication, B.S.",major,BS,,,,College of Agricultural and Life Sciences,164,false
+28,"Life Sciences Communication, B.S.",major,BS,,,,College of Agricultural and Life Sciences,164,true
 29,"Global Health, Certiﬁcate",certificate,Certificate,,,,College of Agricultural and Life Sciences,168,true
 30,"Nutritional Sciences, B.S.",major,BS,,,,College of Agricultural and Life Sciences,172,true
 31,"Nutritional Sciences, B.S. Nutrition and Dietetics",major,BS,Nutrition and Dietetics,,,College of Agricultural and Life Sciences,178,true
@@ -131,7 +131,7 @@ program,name,kind,degree,qualifier,parent,option,school,page,found
 130,Economics: Mathematical Emphasis,option,BA,,Economics,Mathematical Emphasis,College of Letters & Science,677,true
 131,"Economics, B.S.",major,BS,,,,College of Letters & Science,679,true
 132,Economics: Mathematical Emphasis,option,BS,,Economics,Mathematical Emphasis,College of Letters & Science,685,true
-133,"English, B.A.",major,BA,,,,College of Letters & Science,688,false
+133,"English, B.A.",major,BA,,,,College of Letters & Science,688,true
 134,English: Emphasis on Creative Writing,option,BA,,English,Emphasis on Creative Writing,College of Letters & Science,693,true
 135,English: English Language and Linguistics,option,BA,,English,English Language and Linguistics,College of Letters & Science,694,true
 136,"English, B.S.",major,BS,,,,College of Letters & Science,696,true
@@ -371,7 +371,7 @@ program,name,kind,degree,qualifier,parent,option,school,page,found
 370,"Rehabilitation Psychology, B.S.",major,BS,,,,School of Education,1752,true
 371,"Special Education, BSE",major,BSE,,,,School of Education,1757,true
 372,Special Education: Middle Childhood through Early Adolescence/Elementary Education Dual Cert,option,BSE,,Special Education,Middle Childhood through Early Adolescence/Elementary Education Dual Cert,School of Education,1768,true
-373,"Theatre and Drama, B.S.",major,BS,,,,School of Education,1769,false
+373,"Theatre and Drama, B.S.",major,BS,,,,School of Education,1769,true
 374,Theatre and Drama: Acting,option,BS,,Theatre and Drama,Acting,School of Education,1774,true
 375,"Theatre, Certiﬁcate",certificate,Certificate,,,,School of Education,1776,true
 376,"Community and Nonproﬁt Leadership, B.S.",major,BS,,,,School of Human Ecology,1784,true
@@ -380,7 +380,7 @@ program,name,kind,degree,qualifier,parent,option,school,page,found
 379,"Personal Finance, B.S.",major,BS,,,,School of Human Ecology,1788,true
 380,"Personal Finance: Financial Planning, B.S.",option,BS,,Personal Finance,Financial Planning,School of Human Ecology,1792,true
 381,"Personal Finance: Personal Finance Online, B.S.",option,BS,,Personal Finance,Personal Finance Online,School of Human Ecology,1793,true
-382,"Interior Architecture, B.S.",major,BS,,,,School of Human Ecology,1795,false
+382,"Interior Architecture, B.S.",major,BS,,,,School of Human Ecology,1795,true
 383,"Textiles and Design, Certiﬁcate",certificate,Certificate,,,,School of Human Ecology,1799,true
 384,"Textiles and Fashion Design, B.S.",major,BS,,,,School of Human Ecology,1800,true
 385,Textiles and Fashion Design: FIT (Fashion Institute of Technology),option,BS,,Textiles and Fashion Design,FIT (Fashion Institute of Technology),School of Human Ecology,1804,true

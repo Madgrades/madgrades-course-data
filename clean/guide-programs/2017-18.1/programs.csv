@@ -1,8 +1,8 @@
 program,name,kind,degree,qualifier,parent,option,school,page,found
-1,"Agricultural Business Management, B.S.",major,BS,,,,College of Agricultural and Life Sciences,42,false
-2,"Agricultural and Applied Economics, B.S.",major,BS,,,,College of Agricultural and Life Sciences,45,false
-3,"Business Management for Agricultural and Life Sciences, Certiﬁcate",certificate,Certificate,,,,College of Agricultural and Life Sciences,48,false
-4,"Development Economics, Certiﬁcate",certificate,Certificate,,,,College of Agricultural and Life Sciences,50,false
+1,"Agricultural Business Management, B.S.",major,BS,,,,College of Agricultural and Life Sciences,42,true
+2,"Agricultural and Applied Economics, B.S.",major,BS,,,,College of Agricultural and Life Sciences,45,true
+3,"Business Management for Agricultural and Life Sciences, Certiﬁcate",certificate,Certificate,,,,College of Agricultural and Life Sciences,48,true
+4,"Development Economics, Certiﬁcate",certificate,Certificate,,,,College of Agricultural and Life Sciences,50,true
 5,"Individual Major, B.S.",major,BS,,,,College of Agricultural and Life Sciences,51,true
 6,"Agronomy, B.S.",major,BS,,,,College of Agricultural and Life Sciences,53,true
 7,"Animal Sciences, B.S.",major,BS,,,,College of Agricultural and Life Sciences,59,true
@@ -161,7 +161,7 @@ program,name,kind,degree,qualifier,parent,option,school,page,found
 160,"Russian, East European, and Central Asian Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,875,true
 161,"South Asian Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,878,true
 162,"Southeast Asian Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,882,true
-163,"Integrated Liberal Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,884,false
+163,"Integrated Liberal Studies, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,884,true
 164,"Criminal Justice, Certiﬁcate",certificate,Certificate,,,,College of Letters & Science,888,true
 165,"Legal Studies, B.A.",major,BA,,,,College of Letters & Science,890,true
 166,"Legal Studies, B.S.",major,BS,,,,College of Letters & Science,895,true
