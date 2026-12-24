@@ -44,6 +44,8 @@ An exception names exactly one row and the exact value a gate flags in it: the g
 - Every exception must match exactly one row of the data on every run, whatever the pull request changes, and a `leaked_text` or `blank_instructor` exception in a term vet checks must excuse its finding. One that doesn't is stale and fails vet: fix the data or remove it.
 - The scorecard counts the findings each gate excused.
 
+A term file that a pull request deletes or leaves without rows fails vet too, so removing a term on purpose needs a change to the check in the same pull request.
+
 The file also lists PDGR reports whose layout differs from the usual one, grades by lecture section. 1032's report, made in 2003, lists grades by discussion section with Section Total lines, while the reports either side of it, made in 2013, list lecture sections. Vet compares each term's PDGR row count with the nearest earlier term of the same season and layout, so 1042 compares with 1022, not 1032.
 
 Changing the file is a non-data change, so it never auto-merges.
