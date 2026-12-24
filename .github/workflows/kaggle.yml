@@ -8,6 +8,11 @@ on:
     branches: [main]
     paths: [tables/**, kaggle/**, .github/workflows/kaggle.yml]
   workflow_dispatch:
+    inputs:
+      update_metadata:
+        description: Also replace the dataset's description, license, sources and collaborators
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -54,17 +59,22 @@ jobs:
       # Kaggle creates a version after the upload returns, and the metadata step is refused until
       # the dataset has the new version's files, so wait for it to be ready.
       - name: Wait for the new version
+        if: inputs.update_metadata
         run: |
           sleep 15
           for _ in $(seq 1 60); do
             status=$(kaggle datasets status Madgrades/uw-madison-courses | tr -d "[:space:]" | tr "[:upper:]" "[:lower:]")
             echo "$status"
-            if [ "$status" = "ready" ]; then exit 0; fi
+            # The CLI can print a notice of a newer version before the status.
+            case "$status" in *ready) exit 0 ;; esac
             sleep 10
           done
           echo "The new version was still not ready after 10 minutes." >&2
           exit 1
       # Versions carry files and column descriptions; the description, license, sources and update
-      # frequency are dataset-level metadata, set separately.
+      # frequency are dataset-level metadata, set separately. This replaces the collaborators too:
+      # one that kaggle/dataset-metadata.json leaves out loses access, and without keenant the next
+      # publish is refused. So it runs only when asked for, after changing those fields.
       - name: Update the dataset's metadata
+        if: inputs.update_metadata
         run: kaggle datasets metadata Madgrades/uw-madison-courses -p "$RUNNER_TEMP/dataset" --update
