@@ -1549,13 +1549,18 @@ def vet_repository(
                         f"term {term}: {g_hit}/{g_tot} ({join_rate * 100:.2f}% < {MIN_JOIN_RATE * 100:.1f}%)"
                     ))
 
-        # 5. Term files the pull request deletes. The checks above read only files that exist,
-        # so without this a term that disappears passes them all and merges by itself.
+        # 5. Term files the pull request deletes or empties. The checks above read only rows that
+        # exist, so without this a term that disappears passes them all and merges by itself. The
+        # row drop below can't catch the first report of a season, which has none to compare with.
         for rel_path in changed_files:
-            if extract_changed_terms([rel_path]) == [term] and not (repo / rel_path).is_file():
+            if extract_changed_terms([rel_path]) != [term]:
+                continue
+            if not (repo / rel_path).is_file():
                 sink[GATE_ROW_DROP].append(Finding(f"term {term}: {rel_path} was deleted"))
+            elif count_csv_rows_and_mismatches(repo / rel_path)[0] == 0:
+                sink[GATE_ROW_DROP].append(Finding(f"term {term}: {rel_path} has no rows"))
 
-        # 6. Row drop vs previous same-season term. A report with no rows left is a full drop.
+        # 6. Row drop vs previous same-season term.
         prev_pdgr_term, prev_pdgr_rows = find_previous_same_season_term(
             term, all_pdgr_counts, pdgr_layouts
         )

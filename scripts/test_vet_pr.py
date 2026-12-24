@@ -454,6 +454,28 @@ class TestVettingGates(unittest.TestCase):
             gate = {g.name: g for g in report.gates}["No >15% row drop vs prior same-season term"]
             self.assertFalse(gate.passed)
 
+    def test_emptied_first_term_of_a_season_fails(self) -> None:
+        # With no earlier term of the season, there is no row count to compare with.
+        for rel_path, header in (
+            ("raw/1214-PDGR.csv", GRADES_HEADER),
+            ("clean/grades/1214.csv", GRADES_HEADER),
+            ("raw/1214-DIR.csv", DIR_HEADER),
+            ("clean/dir/1214.csv", DIR_HEADER),
+        ):
+            with self.subTest(rel_path), tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                changed = populate_valid_repo(root)
+                for earlier in root.rglob("1204*.csv"):
+                    earlier.unlink()
+                self.assertTrue(vet_pr.vet_repository(root, changed).auto_merge_eligible)
+                write_csv(root / rel_path, header, [])
+                report = vet_pr.vet_repository(root, changed)
+                self.assertFalse(report.auto_merge_eligible)
+                gate = {g.name: g for g in report.gates}[
+                    "No >15% row drop vs prior same-season term"
+                ]
+                self.assertIn(f"term 1214: {rel_path} has no rows", gate.details)
+
     def test_cli_json_and_markdown_output(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
