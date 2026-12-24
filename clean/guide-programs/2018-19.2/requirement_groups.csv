@@ -336,7 +336,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 15,15,REQUIREMENTS FOR THE MAJOR,Microbiology Courses,,,,,109,1
 15,16,REQUIREMENTS FOR THE MAJOR,Microbiology Core (all required):,,,,,109,1
 15,17,REQUIREMENTS FOR THE MAJOR,"Except where noted, all Microbiology Core courses are offered every fall and spring semester.",,,,,109,1
-15,18,REQUIREMENTS FOR THE MAJOR,Microbiology Capstone (required):,,,,,109,1
+15,18,REQUIREMENTS FOR THE MAJOR,Microbiology Capstone (required):,all,,,,109,1
 15,19,REQUIREMENTS FOR THE MAJOR,Microbiology Electives,,,,,109,1
 15,20,REQUIREMENTS FOR THE MAJOR,Select at least 6 credits; at least 3 credits must come from Set A. Note that not all elective courses are offered every semester.,,,,,109,1
 15,21,REQUIREMENTS FOR THE MAJOR,Set A:,,,3,6,109,1
@@ -356,7 +356,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 16,13,BIOCHEMISTRY,"One set of introductory coursework and the capstone course are required, for a total of three BIOCHEM courses.",,,,,117,2
 16,14,Introductory Courses,Select one of the following options:,courses,1,,,118,1
 16,15,Introductory Courses,AND one of the following upper-level biochemistry electives:,courses,1,,,118,1
-16,16,Capstone Course (required),,,,,,118,1
+16,16,Capstone Course (required),,all,,,,118,1
 17,1,MAJOR REQUIREMENTS,Major Requirements,,,,,123,1
 17,2,MAJOR REQUIREMENTS,Common Requirements,,,53,53,123,1
 17,3,MAJOR REQUIREMENTS,General Program Classes and Technical Electives,,,43,43,123,1
@@ -1075,7 +1075,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 46,13,ELECTRICAL ENGINEERING CORE,,all,,,,272,1
 46,14,ELECTRICAL ENGINEERING ADVANCED ELECTIVES,"Students must take 22 credits in at least three of six areas and at least 2 credits in two laboratory courses. • At least 9 credits must be in courses numbered 400 and above. • At least one course must be a capstone design course. • Students can count 1 credit of E C E 1 Cooperative Education Program toward advanced electives. • Students can count up to 6 credits of E C E 399 Independent Study , E C E 489 Honors in Research or E C E 699 Advanced Independent Study towards advanced electives. • Students can take E C E 379 Special Topics in Electrical and Computer Engineering and E C E 601 Special Topics in Electrical and Computer Engineering as advanced electives.",,,,,272,2
 46,15,Laboratory,Select at least one course from E C E 301 to E C E 317,,,,,272,2
-46,16,Laboratory,An additional laboratory course must be taken from the following list:,,,,,272,2
+46,16,Laboratory,An additional laboratory course must be taken from the following list:,courses,1,,,272,2
 46,17,Fields & Waves,,,,,,272,2
 46,18,Systems & Control,,,,,,273,1
 46,19,Power & Machines,,,,,,273,1
@@ -1395,10 +1395,10 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 70,4,Methods,Complete 6 credits from:,credits,6,6,6,401,1
 70,5,Field course,,all,,,,401,2
 70,6,Capstone,Choose from:,,,3,4,401,2
-71,1,200-level ART HIST (two required),,,,,,404,2
-71,2,300-level ART HIST (three required),,,,,,405,1
-71,3,400-level ART HIST (two required),,,,,,405,2
-71,4,500-level ART HIST (one required),,,,,,406,1
+71,1,200-level ART HIST (two required),,courses,2,,,404,2
+71,2,300-level ART HIST (three required),,courses,3,,,405,1
+71,3,400-level ART HIST (two required),,courses,2,,,405,2
+71,4,500-level ART HIST (one required),,courses,1,,,406,1
 71,5,Electives to meet minimum nine courses required,ART HIST 100-699,,,,,406,1
 71,6,CHRONOLOGICAL DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from each area:",,,,,406,1
 71,7,Ancient to Medieval,,,,,,406,2
@@ -1440,10 +1440,10 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 71,43,ASIAN ART TRACK REQUIREMENTS,Select two courses,,,,,410,1
 71,44,ASIAN ART TRACK REQUIREMENTS,Introductory Course in Western Art,,,,,410,1
 71,45,ASIAN ART TRACK REQUIREMENTS,Select one of the following:,courses,1,,,410,1
-72,1,200-level ART HIST (two required),,,,,,413,2
-72,2,300-level ART HIST (three required),,,,,,413,2
-72,3,400-level ART HIST (two required),,,,,,414,1
-72,4,500-level ART HIST (one required),,,,,,414,2
+72,1,200-level ART HIST (two required),,courses,2,,,413,2
+72,2,300-level ART HIST (three required),,courses,3,,,413,2
+72,3,400-level ART HIST (two required),,courses,2,,,414,1
+72,4,500-level ART HIST (one required),,courses,1,,,414,2
 72,5,Electives to meet minimum nine courses required,ART HIST 100-699,,,,,415,1
 72,6,CHRONOLOGICAL DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from each area:",,,,,415,1
 72,7,Ancient to Medieval,,,,,,415,1
@@ -1830,9 +1830,9 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 106,7,CHEMISTRY,Inorganic Chemistry (1 course),courses,1,4,4,532,1
 106,8,CHEMISTRY,Organic Chemistry (3 courses),courses,3,8,8,532,1
 106,9,CHEMISTRY,Physical Chemistry,,,3,4,532,1
-106,10,CHEMISTRY,Part 1 (1 course),,,,,532,1
-106,11,CHEMISTRY,Part 2 (1 course),,,,,532,1
-106,12,CHEMISTRY,Part 3 (2 courses),,,,,532,1
+106,10,CHEMISTRY,Part 1 (1 course),courses,1,,,532,1
+106,11,CHEMISTRY,Part 2 (1 course),courses,1,,,532,1
+106,12,CHEMISTRY,Part 3 (2 courses),courses,2,,,532,1
 106,13,CHEMISTRY,"Advanced Non-laboratory Coursework non-laboratory courses CHEM 500–680, except CHEM 561-567",,,5,5,532,1
 106,14,CHEMISTRY,BIOCHEM 500-680,,,,,532,2
 106,15,CHEMISTRY,Additional Laboratory Work,,,3,3,532,2
@@ -1845,9 +1845,9 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 107,7,CHEMISTRY,Inorganic Chemistry (1 course),courses,1,4,4,538,1
 107,8,CHEMISTRY,Organic Chemistry (3 courses),courses,3,8,8,538,1
 107,9,CHEMISTRY,Physical Chemistry,,,3,4,538,1
-107,10,CHEMISTRY,Part 1 (1 course),,,,,538,1
-107,11,CHEMISTRY,Part 2 (1 course),,,,,538,1
-107,12,CHEMISTRY,Part 3 (2 courses),,,,,538,1
+107,10,CHEMISTRY,Part 1 (1 course),courses,1,,,538,1
+107,11,CHEMISTRY,Part 2 (1 course),courses,1,,,538,1
+107,12,CHEMISTRY,Part 3 (2 courses),courses,2,,,538,1
 107,13,CHEMISTRY,Advanced Non-laboratory Coursework,,,5,5,538,1
 107,14,CHEMISTRY,"non-laboratory courses CHEM 500–680, except CHEM 561-567",,,,,538,1
 107,15,CHEMISTRY,BIOCHEM 500-680,,,,,538,1
@@ -1910,8 +1910,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 115,2,REQUIREMENTS FOR THE MAJOR,Select four courses at the 500 level or above,courses,4,12,12,570,2
 115,3,REQUIREMENTS FOR THE MAJOR,Additional electives to reach the 26 credit minimum for the major,,,,,571,1
 117,1,COMMUNICATION SCIENCE AND RHETORICAL STUDIES,Fundamentals,,,,,577,2
-117,2,COMMUNICATION SCIENCE AND RHETORICAL STUDIES,Core - Part One (1 course),,,3,3,577,2
-117,3,COMMUNICATION SCIENCE AND RHETORICAL STUDIES,Core - Part Two (1 course),,,3,3,577,2
+117,2,COMMUNICATION SCIENCE AND RHETORICAL STUDIES,Core - Part One (1 course),courses,1,3,3,577,2
+117,3,COMMUNICATION SCIENCE AND RHETORICAL STUDIES,Core - Part Two (1 course),courses,1,3,3,577,2
 117,4,COMMUNICATION SCIENCE AND RHETORICAL STUDIES,Applied Communication (1 course),courses,1,3,3,577,2
 117,5,COMMUNICATION SCIENCE AND RHETORICAL STUDIES,Theory–History-Criticism (3 courses),courses,3,9,9,578,1
 117,6,COMMUNICATION SCIENCE AND RHETORICAL STUDIES,Radio–TV–Film (1 course),courses,1,3,3,578,2
@@ -1925,8 +1925,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 118,6,RADIO–TELEVISION–FILM,Electives,,,6,6,580,2
 118,7,RADIO–TELEVISION–FILM,Two COM ARTS courses numbered 200-699,,,,,580,2
 121,1,COMMUNICATION SCIENCE AND RHETORICAL STUDIES,Fundamentals,,,,,584,2
-121,2,COMMUNICATION SCIENCE AND RHETORICAL STUDIES,Core - Part One (1 course),,,3,3,584,2
-121,3,COMMUNICATION SCIENCE AND RHETORICAL STUDIES,Core - Part Two (1 course),,,3,3,584,2
+121,2,COMMUNICATION SCIENCE AND RHETORICAL STUDIES,Core - Part One (1 course),courses,1,3,3,584,2
+121,3,COMMUNICATION SCIENCE AND RHETORICAL STUDIES,Core - Part Two (1 course),courses,1,3,3,584,2
 121,4,COMMUNICATION SCIENCE AND RHETORICAL STUDIES,Applied Communication (1 course),courses,1,3,3,584,2
 121,5,COMMUNICATION SCIENCE AND RHETORICAL STUDIES,Theory–History-Criticism (3 courses),courses,3,9,9,584,2
 121,6,COMMUNICATION SCIENCE AND RHETORICAL STUDIES,Radio–TV–Film (1 course),courses,1,3,3,585,1
@@ -1941,7 +1941,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 122,7,RADIO–TELEVISION–FILM,Two COM ARTS courses numbered 200-699,,,,,587,2
 124,1,REQUIREMENTS,"The certiﬁcate requires a minimum of four courses, 13 credits.",,,,,587,2
 124,2,REQUIREMENTS,Elective for Eligibility (Admission),,,3,4,587,2
-124,3,REQUIREMENTS,Choose at least two additional courses from the following:,,,6,8,588,1
+124,3,REQUIREMENTS,Choose at least two additional courses from the following:,courses,2,6,8,588,1
 125,1,REQUIREMENTS,"To earn a digital studies certiﬁcate, students must complete all requirements for a bachelor's degree, requirements of the declared major(s), and graduate from UW–Madison. In addition, students must take all required certiﬁcate courses for a letter grade versus pass/fail and the capstone course is graded as credit/no credit. The certiﬁcate requires a minimum of six courses, totaling at least 16 credits. Students must complete one core course, one course from each of the four topics areas, and the capstone course.",,,,,589,1
 125,2,REQUIREMENTS,Certiﬁcate Requirements,,,,,589,1
 125,3,REQUIREMENTS,Digital Studies Core Course,,,3,4,589,1
@@ -1960,19 +1960,19 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 125,16,DIGITAL PRACTICES (P) COURSES,,,,,,590,2
 126,1,CS&D COURSES,10 courses and 30 credits from:,,,,,594,1
 126,2,COURSES IN RELATED AREAS,15 credits and one course from each of the following areas:,,,,,594,1
-126,3,Psychology,,,,,,594,1
-126,4,Statistics,,,,,,594,1
-126,5,Linguistics,,,,,,594,2
-126,6,Ethnic Studies,,,,,,594,2
-126,7,Biological Sciences,,,,,,595,1
+126,3,Psychology,,courses,1,,,594,1
+126,4,Statistics,,courses,1,,,594,1
+126,5,Linguistics,,courses,1,,,594,2
+126,6,Ethnic Studies,,courses,1,,,594,2
+126,7,Biological Sciences,,courses,1,,,595,1
 126,8,ELECTIVES,,,,,,595,1
 127,1,CS&D COURSES,10 courses and 30 credits from:,,,,,597,2
 127,2,COURSES IN RELATED AREAS,15 credits and one course from each of the following areas:,,,,,597,2
-127,3,Psychology,,,,,,597,2
-127,4,Statistics,,,,,,598,1
-127,5,Linguistics,,,,,,598,1
-127,6,Ethnic Studies,,,,,,598,1
-127,7,Biological Sciences,,,,,,598,2
+127,3,Psychology,,courses,1,,,597,2
+127,4,Statistics,,courses,1,,,598,1
+127,5,Linguistics,,courses,1,,,598,1
+127,6,Ethnic Studies,,courses,1,,,598,1
+127,7,Biological Sciences,,courses,1,,,598,2
 127,8,ELECTIVES,,,,,,598,2
 128,1,REQUIREMENTS FOR THE MAJOR,"The major requires a total of 30 credits in Comparative Literature (COMP LIT), plus 9 credits in literature in a single foreign language for a total of 39 credits.",,,,,602,2
 128,2,REQUIREMENTS FOR THE MAJOR,Comparative Literature Courses,,,,,602,2
@@ -2046,7 +2046,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 134,9,ECONOMICS,Select any Advanced level course not used above or one of these applied economics courses:,,,,,626,2
 135,1,MATHEMATICS & STATISTICS,Mathematics,,,15,16,628,2
 135,2,MATHEMATICS & STATISTICS,Option 1—four courses:,,,,,628,2
-135,3,MATHEMATICS & STATISTICS,Option 2—Honors sequence (3 courses):,,,,,628,2
+135,3,MATHEMATICS & STATISTICS,Option 2—Honors sequence (3 courses):,courses,3,,,628,2
 135,4,MATHEMATICS & STATISTICS,Statistics (1 course),courses,1,3,3,628,2
 135,5,ECONOMICS,30 credits to include:,,,,,629,1
 135,6,ECONOMICS,Microeconomics & Macroeconomics (Select one):,courses,1,4,8,629,1
@@ -2066,7 +2066,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 136,9,ECONOMICS,Select any Advanced level course not used above or one of these applied economics courses:,,,,,632,1
 137,1,MATHEMATICS & STATISTICS,Mathematics,,,15,16,634,1
 137,2,MATHEMATICS & STATISTICS,Option 1—four courses:,,,,,634,1
-137,3,MATHEMATICS & STATISTICS,Option 2—Honors sequence (3 courses):,,,,,634,1
+137,3,MATHEMATICS & STATISTICS,Option 2—Honors sequence (3 courses):,courses,3,,,634,1
 137,4,MATHEMATICS & STATISTICS,Statistics (1 course),courses,1,3,3,634,1
 137,5,ECONOMICS,30 credits to include:,,,,,634,2
 137,6,ECONOMICS,Microeconomics & Macroeconomics (Select one):,courses,1,4,8,634,2
@@ -2129,7 +2129,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 143,2,REQUIREMENTS,Foundation Courses,,,,,651,1
 143,3,REQUIREMENTS,Second Language Acquisition and Teaching Courses,,,,,651,1
 143,4,REQUIREMENTS,"Students must take 3 credits of TESOL Workshops during the same semester. Each spring, three of the six 1-credit workshops are offered in alternate years:",,,3,3,651,1
-143,5,REQUIREMENTS,Social Perspectives on English Courses (choose one of the following four courses):,,,3,3,651,1
+143,5,REQUIREMENTS,Social Perspectives on English Courses (choose one of the following four courses):,courses,1,3,3,651,1
 144,1,INTRODUCTORY AND INTERMEDIATE FRENCH LANGUAGE SEQUENCE,,,,,,658,2
 144,2,INTRODUCTORY AND INTERMEDIATE FRENCH LANGUAGE SEQUENCE,"After FRENCH 228, courses focus on language, culture, and literature.",,,,,659,1
 144,3,ADVANCED COURSES IN LANGUAGE,,,,,,659,1
@@ -2183,10 +2183,10 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 150,1,REQUIREMENTS FOR THE MAJOR,"Majors in gender and women’s studies are required to take foundational work in gender and women's studies, courses reflecting each of four approaches to knowledge (humanities, social science, theory, and biological or health sciences), one course from three of four issue areas (sexuality, disability and embodiment, race/ethnicity, and global), and a capstone seminar or thesis. All majors complete a minimum of 30 credits in GEN&WS including:",,,,,682,1
 150,2,INTRODUCTORY GEN&WS,,all,,,,682,1
 150,3,APPROACHES,1 course from each area:,,,,,682,2
-150,4,Biology and Health,,,,,,682,2
-150,5,Humanities,,,,,,682,2
-150,6,Social Science,,,,,,683,2
-150,7,Feminist Theory,,,,,,684,1
+150,4,Biology and Health,,courses,1,,,682,2
+150,5,Humanities,,courses,1,,,682,2
+150,6,Social Science,,courses,1,,,683,2
+150,7,Feminist Theory,,courses,1,,,684,1
 150,8,Race/Ethnicity,,,,,,684,2
 150,9,Global,,,,,,685,1
 150,10,Sexuality,,,,,,685,1
@@ -2195,10 +2195,10 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 151,1,REQUIREMENTS FOR THE MAJOR,"Majors in gender and women’s studies are required to take foundational work in gender and women's studies, courses reflecting each of four approaches to knowledge (humanities, social science, theory, and biological or health sciences), one course from three of four issue areas (sexuality, disability and embodiment, race/ethnicity, and global), and a capstone seminar or thesis. All majors complete a minimum of 30 credits in GEN&WS including:",,,,,689,2
 151,2,INTRODUCTORY GEN&WS,,all,,,,689,2
 151,3,APPROACHES,1 course from each area:,,,,,689,2
-151,4,Biology and Health,,,,,,689,2
-151,5,Humanities,,,,,,690,1
-151,6,Social Science,,,,,,690,2
-151,7,Feminist Theory,,,,,,691,2
+151,4,Biology and Health,,courses,1,,,689,2
+151,5,Humanities,,courses,1,,,690,1
+151,6,Social Science,,courses,1,,,690,2
+151,7,Feminist Theory,,courses,1,,,691,2
 151,8,Race/Ethnicity,,,,,,691,2
 151,9,Global,,,,,,692,1
 151,10,Sexuality,,,,,,692,2
@@ -3016,7 +3016,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 221,13,BIOCHEMISTRY,"One set of introductory coursework and the capstone course are required, for a total of three BIOCHEM courses.",,,,,1054,2
 221,14,Introductory Courses,Select one of the following options:,courses,1,,,1054,2
 221,15,Introductory Courses,AND one of the following upper-level biochemistry electives:,courses,1,,,1054,2
-221,16,Capstone Course (required),,,,,,1055,1
+221,16,Capstone Course (required),,all,,,,1055,1
 222,1,MATHEMATICS,Select one of the following options:,courses,1,,,1058,2
 222,2,General Chemistry,Select one of the following options:,courses,1,,,1058,2
 222,3,Organic Chemistry,Select ALL of the following courses:,all,,,,1058,2
@@ -3032,7 +3032,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 222,13,BIOCHEMISTRY,"One set of introductory coursework and the capstone course are required, for a total of three BIOCHEM courses.",,,,,1063,1
 222,14,Introductory Courses,Select one of the following options:,courses,1,,,1063,1
 222,15,Introductory Courses,AND one of the following upper-level biochemistry electives:,courses,1,,,1063,1
-222,16,Capstone Course (required),,,,,,1063,2
+222,16,Capstone Course (required),,all,,,,1063,2
 225,1,REQUIREMENTS FOR THE MAJOR,Mathematics,,,,,1073,2
 225,2,REQUIREMENTS FOR THE MAJOR,Select one of the following:,courses,1,5,10,1073,2
 225,3,REQUIREMENTS FOR THE MAJOR,Statistics,,,,,1073,2
@@ -3050,7 +3050,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 225,15,REQUIREMENTS FOR THE MAJOR,Microbiology Courses,,,,,1074,1
 225,16,REQUIREMENTS FOR THE MAJOR,Microbiology Core (all required):,,,,,1074,1
 225,17,REQUIREMENTS FOR THE MAJOR,"Except where noted, all Microbiology Core courses are offered every fall and spring semester.",,,,,1074,1
-225,18,REQUIREMENTS FOR THE MAJOR,Microbiology Capstone (required):,,,,,1074,1
+225,18,REQUIREMENTS FOR THE MAJOR,Microbiology Capstone (required):,all,,,,1074,1
 225,19,REQUIREMENTS FOR THE MAJOR,Microbiology Electives,,,,,1074,2
 225,20,REQUIREMENTS FOR THE MAJOR,Select at least 6 credits; at least 3 credits must come from Set A. Note that not all elective courses are offered every semester.,,,,,1074,2
 225,21,REQUIREMENTS FOR THE MAJOR,Set A:,,,3,6,1074,2
@@ -3072,7 +3072,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 226,15,REQUIREMENTS FOR THE MAJOR,Microbiology Courses,,,,,1078,1
 226,16,REQUIREMENTS FOR THE MAJOR,Microbiology Core (all required):,,,,,1078,1
 226,17,REQUIREMENTS FOR THE MAJOR,"Except where noted, all Microbiology Core courses are offered every fall and spring semester.",,,,,1078,1
-226,18,REQUIREMENTS FOR THE MAJOR,Microbiology Capstone (required):,,,,,1078,1
+226,18,REQUIREMENTS FOR THE MAJOR,Microbiology Capstone (required):,all,,,,1078,1
 226,19,REQUIREMENTS FOR THE MAJOR,Microbiology Electives,,,,,1078,1
 226,20,REQUIREMENTS FOR THE MAJOR,Select at least 6 credits; at least 3 credits must come from Set A. Note that not all elective courses are offered every semester.,,,,,1078,1
 226,21,REQUIREMENTS FOR THE MAJOR,Set A:,,,3,6,1078,1
@@ -4184,10 +4184,10 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 281,1,APPLICATION,• Complete the application and schedule an appointment with Danielle Zink danielle.zink@wisc.edu for review. Be sure to read the application carefully and complete all portions before scheduling an appointment.,,,,,1320,1
 281,2,REQUIREMENTS,REQUIRED COURSES FOR STUDENTS ADMITTED TO THE SCHOOL OF BUSINESS BEFORE FALL 2016.,,,,,1320,1
 281,3,REQUIREMENTS,A minimum average 2.0 GPA must be earned on all course work applied to meet the requirements of the certiﬁcate program. At least 50% of the certiﬁcate credits must be earned in residence at UW-Madison as a degree-seeking undergraduate.,,,,,1320,1
-281,4,REQUIREMENTS,Select ONE of the following three courses:,,,3,3,1320,1
+281,4,REQUIREMENTS,Select ONE of the following three courses:,courses,1,3,3,1320,1
 281,5,REQUIREMENTS,REQUIRED COURSES FOR STUDENTS ADMITTED TO THE SCHOOL OF BUSINESS FALL 2016 OR AFTER,,,,,1320,1
 281,6,REQUIREMENTS,A minimum average 2.0 GPA must be earned on all course work applied to meet the requirements of the certiﬁcate program. At least 50% of the certiﬁcate credits must be earned in residence at UW-Madison as a degree-seeking undergraduate.,,,,,1320,1
-281,7,REQUIREMENTS,Select ONE of the following three courses:,,,3,3,1320,2
+281,7,REQUIREMENTS,Select ONE of the following three courses:,courses,1,3,3,1320,2
 282,1,SCHOOL OF BUSINESS REQUIREMENTS,School of Business BBA Requirements,,,,,1324,2
 282,2,SCHOOL OF BUSINESS REQUIREMENTS,Complete requirements: (p. 1308),,,,,1324,2
 282,3,SCHOOL OF BUSINESS REQUIREMENTS,Pre-Business,,,,,1324,2
@@ -4403,7 +4403,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 299,17,ADDITIONAL CERTIFICATION REQUIREMENTS,"Students must complete all requirements and also obtain the endorsement of the program faculty to receive certiﬁcation through UW– Madison. These requirements include those required by UW–Madison, the Department of Public Instruction, and those mandated by state statutes. While most of these requirements are embedded in course content, some (e.g., the Wisconsin Foundations of Reading Test) are not related to course enrollment.",,,,,1416,1
 299,18,Environmental Education,"Select one Environmental Studies course or from the following list. If appropriate, this course may also be applied toward the liberal studies requirements.",,,,,1416,2
 300,1,AESTHETICS REQUIREMENTS,,,,,,1422,1
-300,2,AESTHETICS REQUIREMENTS,Select two additional courses from the following:,,,8,8,1422,1
+300,2,AESTHETICS REQUIREMENTS,Select two additional courses from the following:,courses,2,8,8,1422,1
 300,3,MAJOR REQUIREMENTS,"Complete a minimum of 45 studio credits, including the speciﬁc coursework below. No more than 58 studio credits will be counted toward the minimum 120 credits required for the B.S. degree. Thus, if a student wishes to graduate with the minimum of 120 credits, 62 of these credits must be ""non-studio"" coursework. Major residency requirement: Students completing the B.S. degree must complete at least 24 credits of major studio coursework in residence on the UW–Madison campus. Art and BFA degree students have priority access to studio courses. Note: Some courses are offered for 3 or 4 credits; it is preferred that the course be taken for 4 credits.",,,,,1422,1
 300,4,REQUIRED STUDIO FOUNDATIONS COURSES,Complete the following:,all,,,,1422,1
 300,5,REQUIRED STUDIO BREADTH COURSES,"Select one course in each of the 2D, 3D, 4D, and Graphics areas. Students will also take ART 508 Colloquium in Art at least once and complete a 500-level or 600-level art studio course in at least one discipline.",,,,,1422,2
@@ -4419,8 +4419,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 301,5,CRITERIA FOR ADMISSION,4D Studio,,,,,1427,1
 301,6,CRITERIA FOR ADMISSION,Graphics,,,,,1427,1
 301,7,AESTHETICS REQUIREMENTS,"The BFA program requires a total of 18 aesthetics credits, including four required courses. The remaining credits will be met by selecting from a list of aesthetics electives. Liberal studies coursework in ﬁne arts and literature can also can count as aesthetics electives. Additional courses may be approved by the art department advisor.",,,,,1428,2
-301,8,REQUIRED AESTHETICS COURSES,,,,,,1428,2
-301,9,REQUIRED AESTHETICS COURSES,Select two additional courses from the following:,,,8,8,1428,2
+301,8,REQUIRED AESTHETICS COURSES,,all,,,,1428,2
+301,9,REQUIRED AESTHETICS COURSES,Select two additional courses from the following:,courses,2,8,8,1428,2
 301,10,AESTHETICS ELECTIVES,Select from the following to complete the required 18 credits. Liberal studies coursework in ﬁne arts and literature can also double count as aesthetics electives.,,,,,1428,2
 301,11,Elective Courses,,,,,,1428,2
 301,12,Elective Courses,All Art History courses,,,,,1429,1

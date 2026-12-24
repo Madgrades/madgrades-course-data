@@ -269,7 +269,7 @@ guide-catalog:ay:2017-18:2,ay:2017-18,12,14,MAJOR REQUIREMENTS,Select one of the
 guide-catalog:ay:2017-18:2,ay:2017-18,12,15,MAJOR REQUIREMENTS,Microbiology Courses,,,,,98,1
 guide-catalog:ay:2017-18:2,ay:2017-18,12,16,MAJOR REQUIREMENTS,Microbiology Core (all required):,,,,,98,1
 guide-catalog:ay:2017-18:2,ay:2017-18,12,17,MAJOR REQUIREMENTS,"Except where noted, all Microbiology Core courses are offered every fall and spring semester.",,,,,98,1
-guide-catalog:ay:2017-18:2,ay:2017-18,12,18,MAJOR REQUIREMENTS,Microbiology Capstone (required):,,,,,98,1
+guide-catalog:ay:2017-18:2,ay:2017-18,12,18,MAJOR REQUIREMENTS,Microbiology Capstone (required):,all,,,,98,1
 guide-catalog:ay:2017-18:2,ay:2017-18,12,19,MAJOR REQUIREMENTS,Microbiology Electives,,,,,98,1
 guide-catalog:ay:2017-18:2,ay:2017-18,12,20,MAJOR REQUIREMENTS,Select at least 6 credits; at least 3 credits must come from Set A. Note that not all elective courses are offered every semester.,,,,,98,1
 guide-catalog:ay:2017-18:2,ay:2017-18,12,21,MAJOR REQUIREMENTS,Set A:,,,,,98,1
@@ -288,7 +288,7 @@ guide-catalog:ay:2017-18:2,ay:2017-18,13,11,PHYSICS (CALCULUS-BASED),Select one 
 guide-catalog:ay:2017-18:2,ay:2017-18,13,12,BIOCHEMISTRY,"One set of introductory coursework and the capstone course are required, for a total of three biochemistry courses.",,,,,106,2
 guide-catalog:ay:2017-18:2,ay:2017-18,13,13,Introductory Courses,Select one of the following options:,courses,1,,,106,2
 guide-catalog:ay:2017-18:2,ay:2017-18,13,14,Introductory Courses,AND one of the following upper-level biochemistry electives:,courses,1,,,106,2
-guide-catalog:ay:2017-18:2,ay:2017-18,13,15,Capstone Course (required),,,,,,107,1
+guide-catalog:ay:2017-18:2,ay:2017-18,13,15,Capstone Course (required),,all,,,,107,1
 guide-catalog:ay:2017-18:2,ay:2017-18,14,1,MAJOR REQUIREMENTS,Mathematics and Statistics,,,,,111,2
 guide-catalog:ay:2017-18:2,ay:2017-18,14,2,MAJOR REQUIREMENTS,Chemistry,,,,,111,2
 guide-catalog:ay:2017-18:2,ay:2017-18,14,3,MAJOR REQUIREMENTS,Select one of the following:,courses,1,5,9,111,2
@@ -987,7 +987,7 @@ guide-catalog:ay:2017-18:2,ay:2017-18,36,12,SCIENCE,Select one of the following:
 guide-catalog:ay:2017-18:2,ay:2017-18,36,13,ELECTRICAL ENGINEERING CORE,,all,,,,245,2
 guide-catalog:ay:2017-18:2,ay:2017-18,36,14,ELECTRICAL ENGINEERING ADVANCED ELECTIVES,"Students must take 22 credits in at least three of six areas and at least 2 credits in two laboratory courses. • At least 9 credits must be in courses numbered 400 and above. • At least one course must be a capstone design course. • Students can count 1 credit of E C E 1 Cooperative Education Program toward advanced electives. • Students can count up to 6 credits of E C E 399 Independent Study , E C E 489 Honors in Research or E C E 699 Advanced Independent Study towards advanced electives. • Students can take E C E 379 Special Topics in Electrical and Computer Engineering and E C E 601 Special Topics in Electrical and Computer Engineering as advanced electives.",,,,,245,2
 guide-catalog:ay:2017-18:2,ay:2017-18,36,15,Laboratory,Select at least one course from ECE 301 to ECE 317,,,,,245,2
-guide-catalog:ay:2017-18:2,ay:2017-18,36,16,Laboratory,An additional laboratory course must be taken from the following list:,,,,,245,2
+guide-catalog:ay:2017-18:2,ay:2017-18,36,16,Laboratory,An additional laboratory course must be taken from the following list:,courses,1,,,245,2
 guide-catalog:ay:2017-18:2,ay:2017-18,36,17,Fields & Waves,,,,,,246,1
 guide-catalog:ay:2017-18:2,ay:2017-18,36,18,Systems & Control,,,,,,246,1
 guide-catalog:ay:2017-18:2,ay:2017-18,36,19,Power & Machines,,,,,,246,1
@@ -1305,10 +1305,10 @@ guide-catalog:ay:2017-18:2,ay:2017-18,60,3,Area courses,Must be an archaeology t
 guide-catalog:ay:2017-18:2,ay:2017-18,60,4,Methods,Complete 6 credits from:,credits,6,6,6,367,1
 guide-catalog:ay:2017-18:2,ay:2017-18,60,5,Field course,,all,,,,368,1
 guide-catalog:ay:2017-18:2,ay:2017-18,60,6,Capstone,Choose from:,,,3,4,368,1
-guide-catalog:ay:2017-18:2,ay:2017-18,61,1,200-level ART HIST (two required),,,,,,371,1
-guide-catalog:ay:2017-18:2,ay:2017-18,61,2,300-level ART HIST (three required),,,,,,371,1
-guide-catalog:ay:2017-18:2,ay:2017-18,61,3,400-level ART HIST (two required),,,,,,372,1
-guide-catalog:ay:2017-18:2,ay:2017-18,61,4,500-level ART HIST (one required),,,,,,372,2
+guide-catalog:ay:2017-18:2,ay:2017-18,61,1,200-level ART HIST (two required),,courses,2,,,371,1
+guide-catalog:ay:2017-18:2,ay:2017-18,61,2,300-level ART HIST (three required),,courses,3,,,371,1
+guide-catalog:ay:2017-18:2,ay:2017-18,61,3,400-level ART HIST (two required),,courses,2,,,372,1
+guide-catalog:ay:2017-18:2,ay:2017-18,61,4,500-level ART HIST (one required),,courses,1,,,372,2
 guide-catalog:ay:2017-18:2,ay:2017-18,61,5,Electives to meet minimum nine courses required,ART HIST 100-699,,,,,372,2
 guide-catalog:ay:2017-18:2,ay:2017-18,61,6,CHRONOLOGICAL DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from each area:",,,,,372,2
 guide-catalog:ay:2017-18:2,ay:2017-18,61,7,Ancient to Medieval,,,,,,372,2
@@ -1350,10 +1350,10 @@ guide-catalog:ay:2017-18:2,ay:2017-18,61,42,ASIAN ART TRACK REQUIREMENTS,Non-Asi
 guide-catalog:ay:2017-18:2,ay:2017-18,61,43,ASIAN ART TRACK REQUIREMENTS,Select two courses,,,,,376,1
 guide-catalog:ay:2017-18:2,ay:2017-18,61,44,ASIAN ART TRACK REQUIREMENTS,Introductory Course in Western Art,,,,,376,1
 guide-catalog:ay:2017-18:2,ay:2017-18,61,45,ASIAN ART TRACK REQUIREMENTS,Select one of the following:,courses,1,,,376,1
-guide-catalog:ay:2017-18:2,ay:2017-18,62,1,200-level ART HIST (two required),,,,,,379,1
-guide-catalog:ay:2017-18:2,ay:2017-18,62,2,300-level ART HIST (three required),,,,,,379,2
-guide-catalog:ay:2017-18:2,ay:2017-18,62,3,400-level ART HIST (two required),,,,,,380,1
-guide-catalog:ay:2017-18:2,ay:2017-18,62,4,500-level ART HIST (one required),,,,,,380,2
+guide-catalog:ay:2017-18:2,ay:2017-18,62,1,200-level ART HIST (two required),,courses,2,,,379,1
+guide-catalog:ay:2017-18:2,ay:2017-18,62,2,300-level ART HIST (three required),,courses,3,,,379,2
+guide-catalog:ay:2017-18:2,ay:2017-18,62,3,400-level ART HIST (two required),,courses,2,,,380,1
+guide-catalog:ay:2017-18:2,ay:2017-18,62,4,500-level ART HIST (one required),,courses,1,,,380,2
 guide-catalog:ay:2017-18:2,ay:2017-18,62,5,Electives to meet minimum nine courses required,ART HIST 100-699,,,,,380,2
 guide-catalog:ay:2017-18:2,ay:2017-18,62,6,CHRONOLOGICAL DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from each area:",,,,,380,2
 guide-catalog:ay:2017-18:2,ay:2017-18,62,7,Ancient to Medieval,,,,,,380,2
@@ -1631,7 +1631,7 @@ guide-catalog:ay:2017-18:2,ay:2017-18,79,14,REQUIREMENTS FOR THE MAJOR,Select on
 guide-catalog:ay:2017-18:2,ay:2017-18,79,15,REQUIREMENTS FOR THE MAJOR,Microbiology Courses,,,,,453,2
 guide-catalog:ay:2017-18:2,ay:2017-18,79,16,REQUIREMENTS FOR THE MAJOR,Microbiology Core (all required):,,,,,453,2
 guide-catalog:ay:2017-18:2,ay:2017-18,79,17,REQUIREMENTS FOR THE MAJOR,"Except where noted, all Microbiology Core courses are offered every fall and spring semester.",,,,,453,2
-guide-catalog:ay:2017-18:2,ay:2017-18,79,18,REQUIREMENTS FOR THE MAJOR,Microbiology Capstone (required):,,,,,453,2
+guide-catalog:ay:2017-18:2,ay:2017-18,79,18,REQUIREMENTS FOR THE MAJOR,Microbiology Capstone (required):,all,,,,453,2
 guide-catalog:ay:2017-18:2,ay:2017-18,79,19,REQUIREMENTS FOR THE MAJOR,Microbiology Electives:,,,,,453,2
 guide-catalog:ay:2017-18:2,ay:2017-18,79,20,REQUIREMENTS FOR THE MAJOR,Select at least 6 credits; at least 3 credits must come from Set A. Note that not all elective courses are offered every semester.,,,,,453,2
 guide-catalog:ay:2017-18:2,ay:2017-18,79,21,REQUIREMENTS FOR THE MAJOR,Set A:,,,,,453,2
@@ -1653,7 +1653,7 @@ guide-catalog:ay:2017-18:2,ay:2017-18,80,14,REQUIREMENTS FOR THE MAJOR,Select on
 guide-catalog:ay:2017-18:2,ay:2017-18,80,15,REQUIREMENTS FOR THE MAJOR,Microbiology Courses,,,,,457,1
 guide-catalog:ay:2017-18:2,ay:2017-18,80,16,REQUIREMENTS FOR THE MAJOR,Microbiology Core (all required):,,,,,457,1
 guide-catalog:ay:2017-18:2,ay:2017-18,80,17,REQUIREMENTS FOR THE MAJOR,"Except where noted, all Microbiology Core courses are offered every fall and spring semester.",,,,,457,1
-guide-catalog:ay:2017-18:2,ay:2017-18,80,18,REQUIREMENTS FOR THE MAJOR,Microbiology Capstone (required):,,,,,457,1
+guide-catalog:ay:2017-18:2,ay:2017-18,80,18,REQUIREMENTS FOR THE MAJOR,Microbiology Capstone (required):,all,,,,457,1
 guide-catalog:ay:2017-18:2,ay:2017-18,80,19,REQUIREMENTS FOR THE MAJOR,Microbiology Electives:,,,,,457,1
 guide-catalog:ay:2017-18:2,ay:2017-18,80,20,REQUIREMENTS FOR THE MAJOR,Select at least 6 credits; at least 3 credits must come from Set A. Note that not all elective courses are offered every semester.,,,,,457,1
 guide-catalog:ay:2017-18:2,ay:2017-18,80,21,REQUIREMENTS FOR THE MAJOR,Set A:,,,,,457,1
@@ -1672,7 +1672,7 @@ guide-catalog:ay:2017-18:2,ay:2017-18,81,11,PHYSICS (CALCULUS-BASED),Select one 
 guide-catalog:ay:2017-18:2,ay:2017-18,81,12,BIOCHEMISTRY,"One set of introductory coursework and the capstone course are required, for a total of three BIOCHEM courses.",,,,,465,2
 guide-catalog:ay:2017-18:2,ay:2017-18,81,13,Introductory Courses,Select one of the following options:,courses,1,,,465,2
 guide-catalog:ay:2017-18:2,ay:2017-18,81,14,Introductory Courses,AND one of the following upper-level biochemistry electives:,courses,1,,,465,2
-guide-catalog:ay:2017-18:2,ay:2017-18,81,15,Capstone Course (required),,,,,,466,1
+guide-catalog:ay:2017-18:2,ay:2017-18,81,15,Capstone Course (required),,all,,,,466,1
 guide-catalog:ay:2017-18:2,ay:2017-18,82,1,MATHEMATICS,Select one of the following options:,courses,1,,,469,1
 guide-catalog:ay:2017-18:2,ay:2017-18,82,2,General Chemistry,Select one of the following options:,courses,1,,,469,1
 guide-catalog:ay:2017-18:2,ay:2017-18,82,3,Organic Chemistry,Select ALL of the following courses:,all,,,,469,1
@@ -1687,7 +1687,7 @@ guide-catalog:ay:2017-18:2,ay:2017-18,82,11,PHYSICS (CALCULUS-BASED),Select one 
 guide-catalog:ay:2017-18:2,ay:2017-18,82,12,BIOCHEMISTRY,"One set of introductory coursework and the capstone course are required, for a total of three BIOCHEM courses.",,,,,473,2
 guide-catalog:ay:2017-18:2,ay:2017-18,82,13,Introductory Courses,Select one of the following options:,courses,1,,,473,2
 guide-catalog:ay:2017-18:2,ay:2017-18,82,14,Introductory Courses,AND one of the following upper-level biochemistry electives:,courses,1,,,473,2
-guide-catalog:ay:2017-18:2,ay:2017-18,82,15,Capstone Course (required),,,,,,474,1
+guide-catalog:ay:2017-18:2,ay:2017-18,82,15,Capstone Course (required),,all,,,,474,1
 guide-catalog:ay:2017-18:2,ay:2017-18,83,1,REQUIREMENTS,Biology Core Curriculum Honors (Biocore) students must: 1. Complete all four BIOCORE lecture courses and two of three lab courses 2. Earn a ‘B’ grade or better in all BIOCORE courses 3. Complete degree with a cumulative GPA of 3.3 or higher,,,,,477,2
 guide-catalog:ay:2017-18:2,ay:2017-18,83,2,REQUIREMENTS,Complete the following lecture courses (in sequence):,all,,,,477,2
 guide-catalog:ay:2017-18:2,ay:2017-18,83,3,REQUIREMENTS,Complete two of the following lab courses (in any order):,courses,2,4,4,477,2
@@ -1851,9 +1851,9 @@ guide-catalog:ay:2017-18:2,ay:2017-18,91,6,CHEMISTRY,Analytical Chemistry (1 cou
 guide-catalog:ay:2017-18:2,ay:2017-18,91,7,CHEMISTRY,Inorganic Chemistry (1 course),courses,1,4,4,511,2
 guide-catalog:ay:2017-18:2,ay:2017-18,91,8,CHEMISTRY,Organic Chemistry (3 courses),courses,3,8,8,511,2
 guide-catalog:ay:2017-18:2,ay:2017-18,91,9,CHEMISTRY,Physical Chemistry,,,3,4,511,2
-guide-catalog:ay:2017-18:2,ay:2017-18,91,10,CHEMISTRY,Part 1 (1 course),,,,,511,2
-guide-catalog:ay:2017-18:2,ay:2017-18,91,11,CHEMISTRY,Part 2 (1 course),,,,,511,2
-guide-catalog:ay:2017-18:2,ay:2017-18,91,12,CHEMISTRY,Part 3 (2 courses),,,,,511,2
+guide-catalog:ay:2017-18:2,ay:2017-18,91,10,CHEMISTRY,Part 1 (1 course),courses,1,,,511,2
+guide-catalog:ay:2017-18:2,ay:2017-18,91,11,CHEMISTRY,Part 2 (1 course),courses,1,,,511,2
+guide-catalog:ay:2017-18:2,ay:2017-18,91,12,CHEMISTRY,Part 3 (2 courses),courses,2,,,511,2
 guide-catalog:ay:2017-18:2,ay:2017-18,91,13,CHEMISTRY,Advanced Non-laboratory Coursework,,,5,5,511,2
 guide-catalog:ay:2017-18:2,ay:2017-18,91,14,CHEMISTRY,non-lab CHEM 500–680; non-lab BIOCHEM 500-680,,,,,511,2
 guide-catalog:ay:2017-18:2,ay:2017-18,91,15,CHEMISTRY,Additional Laboratory Work,,,3,3,511,2
@@ -1866,9 +1866,9 @@ guide-catalog:ay:2017-18:2,ay:2017-18,92,6,CHEMISTRY,Analytical Chemistry (1 cou
 guide-catalog:ay:2017-18:2,ay:2017-18,92,7,CHEMISTRY,Inorganic Chemistry (1 course),courses,1,4,4,517,1
 guide-catalog:ay:2017-18:2,ay:2017-18,92,8,CHEMISTRY,Organic Chemistry (3 courses),courses,3,8,8,517,1
 guide-catalog:ay:2017-18:2,ay:2017-18,92,9,CHEMISTRY,Physical Chemistry,,,3,4,517,1
-guide-catalog:ay:2017-18:2,ay:2017-18,92,10,CHEMISTRY,Part 1 (1 course),,,,,517,1
-guide-catalog:ay:2017-18:2,ay:2017-18,92,11,CHEMISTRY,Part 2 (1 course),,,,,517,1
-guide-catalog:ay:2017-18:2,ay:2017-18,92,12,CHEMISTRY,Part 3 (2 courses),,,,,517,1
+guide-catalog:ay:2017-18:2,ay:2017-18,92,10,CHEMISTRY,Part 1 (1 course),courses,1,,,517,1
+guide-catalog:ay:2017-18:2,ay:2017-18,92,11,CHEMISTRY,Part 2 (1 course),courses,1,,,517,1
+guide-catalog:ay:2017-18:2,ay:2017-18,92,12,CHEMISTRY,Part 3 (2 courses),courses,2,,,517,1
 guide-catalog:ay:2017-18:2,ay:2017-18,92,13,CHEMISTRY,Advanced Non-laboratory Coursework,,,5,5,517,1
 guide-catalog:ay:2017-18:2,ay:2017-18,92,14,CHEMISTRY,non-lab CHEM 500–680; non-lab BIOCHEM 500-680,,,,,517,1
 guide-catalog:ay:2017-18:2,ay:2017-18,92,15,CHEMISTRY,Additional Laboratory Work,,,3,3,517,1
@@ -2081,7 +2081,7 @@ guide-catalog:ay:2017-18:2,ay:2017-18,112,7,"30 credits of ECON, from:",Addition
 guide-catalog:ay:2017-18:2,ay:2017-18,112,8,"30 credits of ECON, from:",Select any advanced course (above) or one of these applied economics courses:,,,,,592,1
 guide-catalog:ay:2017-18:2,ay:2017-18,112,9,Mathematics & Statistics,Calculus,,,,,592,2
 guide-catalog:ay:2017-18:2,ay:2017-18,112,10,Mathematics & Statistics,Option 1—four calculus courses:,,,,,592,2
-guide-catalog:ay:2017-18:2,ay:2017-18,112,11,Mathematics & Statistics,Option 2—Honors Calculus (3 courses):,,,,,592,2
+guide-catalog:ay:2017-18:2,ay:2017-18,112,11,Mathematics & Statistics,Option 2—Honors Calculus (3 courses):,courses,3,,,592,2
 guide-catalog:ay:2017-18:2,ay:2017-18,112,12,Mathematics & Statistics,Statistics,,,,,592,2
 guide-catalog:ay:2017-18:2,ay:2017-18,112,13,"30 credits of ECON, from:",Microeconomics & Macroeconomics (Select one):,courses,1,4,8,593,1
 guide-catalog:ay:2017-18:2,ay:2017-18,112,14,"30 credits of ECON, from:",Intermediate Theory (Select one):,courses,1,6,8,593,1
@@ -2099,7 +2099,7 @@ guide-catalog:ay:2017-18:2,ay:2017-18,113,7,"30 credits of ECON, from:",Addition
 guide-catalog:ay:2017-18:2,ay:2017-18,113,8,"30 credits of ECON, from:",Select any advanced course (above) or one of these applied economics courses:,,,,,597,1
 guide-catalog:ay:2017-18:2,ay:2017-18,113,9,Mathematics & Statistics,Calculus,,,,,597,2
 guide-catalog:ay:2017-18:2,ay:2017-18,113,10,Mathematics & Statistics,Option 1—four calculus courses:,,,,,597,2
-guide-catalog:ay:2017-18:2,ay:2017-18,113,11,Mathematics & Statistics,Option 2—Honors Calculus (3 courses):,,,,,598,1
+guide-catalog:ay:2017-18:2,ay:2017-18,113,11,Mathematics & Statistics,Option 2—Honors Calculus (3 courses):,courses,3,,,598,1
 guide-catalog:ay:2017-18:2,ay:2017-18,113,12,Mathematics & Statistics,Statistics,,,,,598,1
 guide-catalog:ay:2017-18:2,ay:2017-18,113,13,"30 credits of ECON, from:",Microeconomics & Macroeconomics (Select one):,courses,1,4,8,598,1
 guide-catalog:ay:2017-18:2,ay:2017-18,113,14,"30 credits of ECON, from:",Intermediate Theory (Select one):,courses,1,6,8,598,1
@@ -2177,7 +2177,7 @@ guide-catalog:ay:2017-18:2,ay:2017-18,117,1,REQUIREMENTS,The required 21 credits
 guide-catalog:ay:2017-18:2,ay:2017-18,117,2,REQUIREMENTS,Foundation Courses,,,,,627,1
 guide-catalog:ay:2017-18:2,ay:2017-18,117,3,REQUIREMENTS,Second Language Acquisition and Teaching Courses,,,,,627,1
 guide-catalog:ay:2017-18:2,ay:2017-18,117,4,REQUIREMENTS,"Students must take 3 credits of TESOL Workshops during the same semester. Each spring, three of the six 1-credit workshops are offered in alternate years:",,,3,3,627,1
-guide-catalog:ay:2017-18:2,ay:2017-18,117,5,REQUIREMENTS,Social Perspectives on English Courses (choose one of the following four courses):,,,3,3,627,1
+guide-catalog:ay:2017-18:2,ay:2017-18,117,5,REQUIREMENTS,Social Perspectives on English Courses (choose one of the following four courses):,courses,1,3,3,627,1
 guide-catalog:ay:2017-18:2,ay:2017-18,118,1,INTRODUCTORY AND INTERMEDIATE FRENCH LANGUAGE SEQUENCE,,,,,,634,2
 guide-catalog:ay:2017-18:2,ay:2017-18,118,2,INTRODUCTORY AND INTERMEDIATE FRENCH LANGUAGE SEQUENCE,"After French 228, courses focus on language, culture, and literature.",,,,,634,2
 guide-catalog:ay:2017-18:2,ay:2017-18,118,3,ADVANCED COURSES IN LANGUAGE,,,,,,634,2
@@ -2231,10 +2231,10 @@ guide-catalog:ay:2017-18:2,ay:2017-18,123,3,"15 CREDITS, TO INCLUDE:",One (and o
 guide-catalog:ay:2017-18:2,ay:2017-18,124,1,REQUIREMENTS FOR THE MAJOR,"Majors in gender and women’s studies are required to take foundational work in gender and women's studies, courses reflecting each of four approaches to knowledge (humanities, social science, theory, and biological or health sciences), one course from three of four issue areas (sexuality, disability and embodiment, race/ethnicity, and global), and a capstone seminar or thesis. All majors complete a minimum of 30 credits in GEN&WS including:",,,,,656,2
 guide-catalog:ay:2017-18:2,ay:2017-18,124,2,INTRODUCTORY GEN&WS,,all,,,,656,2
 guide-catalog:ay:2017-18:2,ay:2017-18,124,3,APPROACHES,1 course from each area:,,,,,656,2
-guide-catalog:ay:2017-18:2,ay:2017-18,124,4,Biology and Health,,,,,,656,2
-guide-catalog:ay:2017-18:2,ay:2017-18,124,5,Humanities,,,,,,657,1
-guide-catalog:ay:2017-18:2,ay:2017-18,124,6,Social Science,,,,,,657,2
-guide-catalog:ay:2017-18:2,ay:2017-18,124,7,Feminist Theory,,,,,,658,1
+guide-catalog:ay:2017-18:2,ay:2017-18,124,4,Biology and Health,,courses,1,,,656,2
+guide-catalog:ay:2017-18:2,ay:2017-18,124,5,Humanities,,courses,1,,,657,1
+guide-catalog:ay:2017-18:2,ay:2017-18,124,6,Social Science,,courses,1,,,657,2
+guide-catalog:ay:2017-18:2,ay:2017-18,124,7,Feminist Theory,,courses,1,,,658,1
 guide-catalog:ay:2017-18:2,ay:2017-18,124,8,Race/Ethnicity,,,,,,658,2
 guide-catalog:ay:2017-18:2,ay:2017-18,124,9,Global,,,,,,659,1
 guide-catalog:ay:2017-18:2,ay:2017-18,124,10,Sexuality,,,,,,659,1
@@ -2243,10 +2243,10 @@ guide-catalog:ay:2017-18:2,ay:2017-18,124,12,CAPSTONE,Capstone course or Thesis 
 guide-catalog:ay:2017-18:2,ay:2017-18,125,1,REQUIREMENTS FOR THE MAJOR,"Majors in gender and women’s studies are required to take foundational work in gender and women's studies, courses reflecting each of four approaches to knowledge (humanities, social science, theory, and biological or health sciences), one course from three of four issue areas (sexuality, disability and embodiment, race/ethnicity, and global), and a capstone seminar or thesis. All majors complete a minimum of 30 credits in GEN&WS including:",,,,,663,1
 guide-catalog:ay:2017-18:2,ay:2017-18,125,2,INTRODUCTORY GEN&WS,,all,,,,663,1
 guide-catalog:ay:2017-18:2,ay:2017-18,125,3,APPROACHES,1 course from each area:,,,,,663,2
-guide-catalog:ay:2017-18:2,ay:2017-18,125,4,Biology and Health,,,,,,663,2
-guide-catalog:ay:2017-18:2,ay:2017-18,125,5,Humanities,,,,,,663,2
-guide-catalog:ay:2017-18:2,ay:2017-18,125,6,Social Science,,,,,,664,2
-guide-catalog:ay:2017-18:2,ay:2017-18,125,7,Feminist Theory,,,,,,665,1
+guide-catalog:ay:2017-18:2,ay:2017-18,125,4,Biology and Health,,courses,1,,,663,2
+guide-catalog:ay:2017-18:2,ay:2017-18,125,5,Humanities,,courses,1,,,663,2
+guide-catalog:ay:2017-18:2,ay:2017-18,125,6,Social Science,,courses,1,,,664,2
+guide-catalog:ay:2017-18:2,ay:2017-18,125,7,Feminist Theory,,courses,1,,,665,1
 guide-catalog:ay:2017-18:2,ay:2017-18,125,8,Race/Ethnicity,,,,,,665,1
 guide-catalog:ay:2017-18:2,ay:2017-18,125,9,Global,,,,,,665,2
 guide-catalog:ay:2017-18:2,ay:2017-18,125,10,Sexuality,,,,,,666,1
@@ -4173,7 +4173,7 @@ guide-catalog:ay:2017-18:2,ay:2017-18,233,21,ART EDUCATION PROFESSIONAL SEQUENCE
 guide-catalog:ay:2017-18:2,ay:2017-18,233,22,ADDITIONAL CERTIFICATION REQUIREMENTS,"Students must complete all requirements and also obtain the endorsement of the program faculty to receive certiﬁcation through UW–Madison. These requirements include those required by UW– Madison, the Department of Public Instruction, and those mandated by state statutes. While most of these requirements are embedded in course content, some (e.g., the Basic Skills Requirement, the Wisconsin Foundations of Reading Test) are not related to course enrollment. Students pursuing certiﬁcation must complete the following requirements. See the school's website for additional information/ requirements.",,,,,1269,2
 guide-catalog:ay:2017-18:2,ay:2017-18,233,23,Environmental Education,"Select one Environmental Studies course or from the following list. If appropriate, this course may also be applied toward the liberal studies requirements.",,,,,1270,1
 guide-catalog:ay:2017-18:2,ay:2017-18,234,1,AESTHETICS REQUIREMENTS,,,,,,1276,2
-guide-catalog:ay:2017-18:2,ay:2017-18,234,2,AESTHETICS REQUIREMENTS,Select two additional courses from the following:,,,8,8,1276,2
+guide-catalog:ay:2017-18:2,ay:2017-18,234,2,AESTHETICS REQUIREMENTS,Select two additional courses from the following:,courses,2,8,8,1276,2
 guide-catalog:ay:2017-18:2,ay:2017-18,234,3,AESTHETICS REQUIREMENTS,Only Graphic Design students may count ART 438 toward either the aesthetics or studio requirements.,,,,,1276,2
 guide-catalog:ay:2017-18:2,ay:2017-18,234,4,MAJOR REQUIREMENTS,"Complete a minimum of 45 studio credits, including the speciﬁc coursework below. No more than 58 studio credits will be counted toward the minimum 120 credits required for the B.S. degree. Thus, if a student wishes to graduate with the minimum of 120 credits, 62 of these credits must be ""non-studio"" coursework. Major residency requirement—Students completing the B.S. degree must complete at least 24 credits of major studio coursework in residence on the UW–Madison campus. Art and BFA degree students have priority access to studio courses. Note: Some courses are offered for 3 or 4 credits; it is preferred that the course be taken for 4 credits.",,,,,1277,1
 guide-catalog:ay:2017-18:2,ay:2017-18,234,5,REQUIRED STUDIO FOUNDATIONS COURSES,Complete the following:,all,,,,1277,1
@@ -4184,8 +4184,8 @@ guide-catalog:ay:2017-18:2,ay:2017-18,234,9,4D Studio,Select one of the followin
 guide-catalog:ay:2017-18:2,ay:2017-18,234,10,Graphics,Select one of the following:,courses,1,,,1277,2
 guide-catalog:ay:2017-18:2,ay:2017-18,234,11,Art Colloquium,Complete the following:,all,,,,1277,2
 guide-catalog:ay:2017-18:2,ay:2017-18,235,1,AESTHETICS REQUIREMENTS,"The BFA program requires a total of 18 aesthetics credits, including four required courses. The remaining credits will be met by selecting from a list of aesthetics electives. Liberal studies coursework in ﬁne arts and literature can also can count as aesthetics electives. Additional courses may be approved by the art department advisor.",,,,,1283,1
-guide-catalog:ay:2017-18:2,ay:2017-18,235,2,REQUIRED AESTHETICS COURSES,,,,,,1283,1
-guide-catalog:ay:2017-18:2,ay:2017-18,235,3,REQUIRED AESTHETICS COURSES,Select two additional courses from the following:,,,8,8,1283,1
+guide-catalog:ay:2017-18:2,ay:2017-18,235,2,REQUIRED AESTHETICS COURSES,,all,,,,1283,1
+guide-catalog:ay:2017-18:2,ay:2017-18,235,3,REQUIRED AESTHETICS COURSES,Select two additional courses from the following:,courses,2,8,8,1283,1
 guide-catalog:ay:2017-18:2,ay:2017-18,235,4,REQUIRED AESTHETICS COURSES,Only Graphic Design students may count ART 438 toward either aesthetics or studio requirements.,,,,,1283,1
 guide-catalog:ay:2017-18:2,ay:2017-18,235,5,AESTHETICS ELECTIVES,Select from the following to complete the required 18 credits. Liberal studies coursework in ﬁne arts and literature can also double count as aesthetics electives.,,,,,1283,1
 guide-catalog:ay:2017-18:2,ay:2017-18,235,6,Elective Courses,,,,,,1283,1
