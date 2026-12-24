@@ -863,14 +863,26 @@ guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN AM/COM ARTS 420,ASIAN AM 101,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 351,ASIALANG 102,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 351,E ASIAN 102,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 353,ASIALANG 104,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 353,ASIALANG 356,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 353,E ASIAN 104,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 353,E ASIAN 312,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 354,ASIALANG 104,required
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 355,ASIALANG 104,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 355,ASIALANG 356,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 355,E ASIAN 104,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 355,E ASIAN 320,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 358,ASIALANG 104,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 358,ASIALANG 356,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 358,E ASIAN 104,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 358,E ASIAN 320,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 376,ASIALANG 104,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 376,E ASIAN 104,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 378,ASIALANG 104,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 378,E ASIAN 104,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 434,ASIALANG 104,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 434,ASIALANG 356,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 434,E ASIAN 104,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 434,E ASIAN 320,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 435,ASIALANG 204,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 435,E ASIAN 204,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 533,ASIALANG 404,one_of
@@ -880,11 +892,21 @@ guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 563,E ASIAN 303,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 573,ASIALANG 303,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 573,E ASIAN 303,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 631,ASIALANG 102,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 631,ASIALANG 356,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 631,E ASIAN 102,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 631,E ASIAN 312,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 641,ASIALANG 301,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 642,ASIALANG 301,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 672,ASIALANG 311,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIAN 672,E ASIAN 302,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 102,ASIALANG 101,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 102,ASIALANG 111,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 102,E ASIAN 101,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 102,E ASIAN 122,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 104,ASIALANG 103,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 104,ASIALANG 114,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 104,E ASIAN 103,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 104,E ASIAN 124,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 106,ASIALANG 105,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 106,E ASIAN 105,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 111,ASIALANG 110,one_of
@@ -924,6 +946,9 @@ guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 201,E ASIAN 102,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 202,ASIALANG 201,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 202,E ASIAN 201,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 203,ASIALANG 104,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 203,ASIALANG 356,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 203,E ASIAN 104,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 203,E ASIAN 320,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 204,ASIALANG 203,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 204,E ASIAN 203,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 204,ASIALANG 357,one_of
@@ -980,9 +1005,16 @@ guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 242,ASIALANG 142,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 242,LCA LANG 376,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 301,ASIALANG 202,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 301,ASIALANG 212,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 301,ASIALANG 358,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 301,E ASIAN 202,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 301,E ASIAN 214,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 301,E ASIAN 318,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 302,ASIALANG 301,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 302,E ASIAN 301,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 303,ASIALANG 204,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 303,ASIALANG 358,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 303,E ASIAN 204,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 303,E ASIAN 328,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 305,ASIALANG 206,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 305,ASIALANG 358,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 305,E ASIAN 346,one_of
@@ -995,6 +1027,9 @@ guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 311,E ASIA 318,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 312,ASIALANG 311,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 312,E ASIAN 321,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 313,ASIALANG 204,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 313,ASIALANG 358,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 313,E ASIAN 204,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 313,E ASIAN 320,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 316,ASIALANG 315,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 316,E ASIAN 341,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 321,ASIALANG 222,required
@@ -1052,6 +1087,9 @@ guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 377,E ASIAN 204,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 378,ASIALANG 202,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 378,E ASIAN 202,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 379,ASIALANG 202,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 379,ASIALANG 358,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 379,E ASIAN 202,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 379,E ASIAN 314,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 381,ASIALANG 305,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 381,E ASIAN 347,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ASIALANG 405,ASIALANG 306,one_of
@@ -2442,6 +2480,7 @@ guide-catalog:ay:2025-26:2,ay:2025-26,CNSR SCI 201,GEOG 360,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,CNSR SCI 201,GEN BUS 106,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,CNSR SCI 201,A A E 335,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,CNSR SCI 301,CNSR SCI 201,required
+guide-catalog:ay:2025-26:2,ay:2025-26,CNSR SCI 390,CNSR SCI 275,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,CNSR SCI 390,CNSR SCI 111,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,CNSR SCI 390,CNSR SCI 321,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,CNSR SCI 477,ECON 101,one_of
@@ -3038,11 +3077,7 @@ guide-catalog:ay:2025-26:2,ay:2025-26,E C E 447,E C E 320,required
 guide-catalog:ay:2025-26:2,ay:2025-26,E C E 447,E C E 340,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,E C E 453,E C E 315,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,E C E 453,COMP SCI 300,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,E C E 453,E C E 455,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,E C E 453,E C E 554,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,E C E 454,COMP SCI 400,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,E C E 454,E C E 455,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,E C E 454,E C E 554,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,E C E 455,COMP SCI 300,required
 guide-catalog:ay:2025-26:2,ay:2025-26,E C E 455,E C E 340,required
 guide-catalog:ay:2025-26:2,ay:2025-26,E C E 455,E C E 303,one_of
@@ -3087,8 +3122,6 @@ guide-catalog:ay:2025-26:2,ay:2025-26,E C E 553,COMP SCI/E C E 352,required
 guide-catalog:ay:2025-26:2,ay:2025-26,E C E 553,COMP SCI 300,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,E C E 554,E C E 551,required
 guide-catalog:ay:2025-26:2,ay:2025-26,E C E 554,COMP SCI/E C E 552,required
-guide-catalog:ay:2025-26:2,ay:2025-26,E C E 554,E C E 454,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,E C E 554,E C E 455,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,E C E 555,COMP SCI/E C E 352,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,E C E 555,E C E 340,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,E C E 556,COMP SCI/E C E 352,required
@@ -3230,13 +3263,6 @@ guide-catalog:ay:2025-26:2,ay:2025-26,E P D 650,E P D 636,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,E P D 650,E P D 640,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,E P D 650,CHEM/M S & E 421,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 307,ENGL 207,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 307,ENGL 408,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 307,ENGL 409,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 307,ENGL 410,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 307,ENGL 469,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 307,ENGL 508,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 307,ENGL 509,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 307,ENGL 695,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL/GEN&WS 350,GEN&WS 101,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL/GEN&WS 350,GEN&WS 102,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL/GEN&WS 350,GEN&WS 103,one_of
@@ -3248,10 +3274,6 @@ guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 407,ENGL 408,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 407,ENGL 409,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 407,ENGL 410,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 407,ENGL 411,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 407,ENGL 469,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 407,ENGL 508,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 407,ENGL 509,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 407,ENGL 695,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 408,ENGL 207,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 408,ENGL 307,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 408,ENGL 407,one_of
@@ -3259,10 +3281,6 @@ guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 408,ENGL 408,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 408,ENGL 409,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 408,ENGL 410,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 408,ENGL 411,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 408,ENGL 469,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 408,ENGL 508,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 408,ENGL 509,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 408,ENGL 695,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 409,ENGL 207,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 409,ENGL 307,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 409,ENGL 407,one_of
@@ -3270,10 +3288,6 @@ guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 409,ENGL 408,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 409,ENGL 409,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 409,ENGL 410,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 409,ENGL 411,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 409,ENGL 469,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 409,ENGL 508,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 409,ENGL 509,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 409,ENGL 695,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 410,ENGL 207,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 410,ENGL 307,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 410,ENGL 407,one_of
@@ -3281,10 +3295,6 @@ guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 410,ENGL 408,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 410,ENGL 409,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 410,ENGL 410,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 410,ENGL 411,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 410,ENGL 469,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 410,ENGL 508,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 410,ENGL 509,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 410,ENGL 695,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 411,ENGL 207,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 411,ENGL 307,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 411,ENGL 407,one_of
@@ -3293,21 +3303,7 @@ guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 411,ENGL 409,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 411,ENGL 410,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 411,ENGL 411,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 508,ENGL 408,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 508,ENGL 407,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 508,ENGL 409,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 508,ENGL 410,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 508,ENGL 411,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 508,ENGL 469,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 508,ENGL 509,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 508,ENGL 695,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 509,ENGL 409,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 509,ENGL 407,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 509,ENGL 408,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 509,ENGL 410,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 509,ENGL 411,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 509,ENGL 469,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 509,ENGL 508,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 509,ENGL 695,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 514,ENGL 314,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 515,ENGL 415,required
 guide-catalog:ay:2025-26:2,ay:2025-26,ENGL 516,ENGL 314,one_of
@@ -3792,7 +3788,6 @@ guide-catalog:ay:2025-26:2,ay:2025-26,GEN BUS 308,ECON 410,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,GEN BUS 317,MATH 331,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,GEN BUS 317,MATH/STAT 309,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,GEN BUS 317,MATH/STAT 431,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,GEN BUS 360,GEN BUS 120,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,GEN BUS 400,GEN BUS 360,required
 guide-catalog:ay:2025-26:2,ay:2025-26,GEN BUS 400,M H R 300,required
 guide-catalog:ay:2025-26:2,ay:2025-26,GEN BUS 400,OTM 300,required
@@ -3855,11 +3850,10 @@ guide-catalog:ay:2025-26:2,ay:2025-26,GENETICS 466,BIOLOGY/BOTANY/ZOOLOGY 151,on
 guide-catalog:ay:2025-26:2,ay:2025-26,GENETICS 466,BIOCORE 381,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,GENETICS 466,BIOLOGY/BOTANY 130,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,GENETICS 466,BIOLOGY/ZOOLOGY 101,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,GENETICS 466,BIOLOGY/ZOOLOGY 102,required
+guide-catalog:ay:2025-26:2,ay:2025-26,GENETICS 466,BIOLOGY/ZOOLOGY 102,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,GENETICS 466,CHEM 104,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,GENETICS 466,CHEM 109,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,GENETICS 466,CHEM 115,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,GENETICS 466,GENETICS 468,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,GENETICS 467,BIOLOGY/ZOOLOGY 101,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,GENETICS 467,BIOLOGY/ZOOLOGY 102,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,GENETICS 467,BIOLOGY/BOTANY/ZOOLOGY 151,one_of
@@ -4852,6 +4846,7 @@ guide-catalog:ay:2025-26:2,ay:2025-26,M S & E 461,M S & E 352,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,M S & E 463,M S & E 352,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,M S & E 465,M S & E 352,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,M S & E 470,M S & E 352,required
+guide-catalog:ay:2025-26:2,ay:2025-26,M S & E 470,M S & E 362,required
 guide-catalog:ay:2025-26:2,ay:2025-26,M S & E 471,M S & E 470,required
 guide-catalog:ay:2025-26:2,ay:2025-26,M S & E 521,CHEM/M S & E 421,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,M S & E 530,M S & E 330,one_of
@@ -6353,7 +6348,6 @@ guide-catalog:ay:2025-26:2,ay:2025-26,PLANTSCI 772,AN SCI 865,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,PLANTSCI 772,PLANTSCI 771,required
 guide-catalog:ay:2025-26:2,ay:2025-26,PLANTSCI 811,F&W ECOL/STAT 572,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,PLANTSCI 811,AN SCI 865,one_of
-guide-catalog:ay:2025-26:2,ay:2025-26,POLI SCI 104,POLI SCI 404,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,POLI SCI 304,POLI SCI 104,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,POLI SCI 304,POLI SCI 184,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,POLI SCI 304,LEGAL ST/POLI SCI 217,one_of
@@ -6368,6 +6362,9 @@ guide-catalog:ay:2025-26:2,ay:2025-26,POLI SCI 320,POLI SCI 104,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,POLI SCI 320,POLI SCI 140,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,POLI SCI 329,POLI SCI 120,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,POLI SCI 329,POLI SCI 182,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,POLI SCI 329,AFRICAN/AFROAMER/ANTHRO/GEOG/HISTORY/POLI SCI/SOC 277,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,POLI SCI 329,POLI SCI 106,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,POLI SCI 329,POLI SCI 186,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,POLI SCI 339,POLI SCI 120,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,POLI SCI 339,POLI SCI 182,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,POLI SCI 343,POLI SCI 140,one_of
@@ -6806,6 +6803,7 @@ guide-catalog:ay:2025-26:2,ay:2025-26,RP & SE 520,PSYCH 202,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,RP & SE 535,RP & SE 125,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,RP & SE 535,RP & SE 325,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,RP & SE 872,RP & SE 871,required
+guide-catalog:ay:2025-26:2,ay:2025-26,RP & SE 900,RP & SE 880,required
 guide-catalog:ay:2025-26:2,ay:2025-26,RP & SE 900,RP & SE 890,required
 guide-catalog:ay:2025-26:2,ay:2025-26,RP & SE 955,RP & SE 945,required
 guide-catalog:ay:2025-26:2,ay:2025-26,R M I 300,ECON 101,one_of
@@ -7374,6 +7372,7 @@ guide-catalog:ay:2025-26:2,ay:2025-26,THEATRE 541,THEATRE 240,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,THEATRE 541,THEATRE 350,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,THEATRE 563,THEATRE 363,required
 guide-catalog:ay:2025-26:2,ay:2025-26,THEATRE 570,THEATRE 270,one_of
+guide-catalog:ay:2025-26:2,ay:2025-26,THEATRE 570,THEATRE 370,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,THEATRE 579,THEATRE 379,required
 guide-catalog:ay:2025-26:2,ay:2025-26,THEATRE 631,ENGL/THEATRE 120,one_of
 guide-catalog:ay:2025-26:2,ay:2025-26,URB R PL 912,URB R PL 791,required
