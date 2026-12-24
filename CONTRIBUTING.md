@@ -48,6 +48,16 @@ The file also lists PDGR reports whose layout differs from the usual one, grades
 
 Changing the file is a non-data change, so it never auto-merges.
 
+## Second reading
+
+Regenerating the data repeats any mistake the extractor makes, so [`scripts/reread_pdfs.py`](scripts/reread_pdfs.py) reads each changed term's grade and schedule PDFs again with `pdftotext` and its own small parsers, and the vet check fails when a row differs. It also checks each printed Course, Dept. and College Total against the rows filed under it. To run it on every term, which takes about six minutes:
+
+```bash
+python3 scripts/reread_pdfs.py --pdf-archive ../madgrades-pdf-archive --all-terms
+```
+
+A difference means one of the two misread the PDF, so open the page it names. A new report layout can fail it while the data is right: teach the script the layout and add a test. When the extractor's corrections remove an instructor from more schedule rows, raise that term's count in `INSTRUCTORS_REMOVED`. The Vet PR workflow also reads every term when it's run by hand with `reread_all_terms`.
+
 ## Kaggle
 
 When `tables/` changes on `main`, CI publishes it as a new version of the [Kaggle dataset](https://www.kaggle.com/datasets/Madgrades/uw-madison-courses), along with the getting-started notebook in `kaggle/notebook/`. The extractor's `export` command builds the files, and [`kaggle/metadata.jq`](kaggle/metadata.jq) adds Kaggle's metadata. To preview a release:
