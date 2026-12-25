@@ -384,10 +384,10 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 14,53,TECHNICAL ELECTIVES,Select courses from one or more of the following four technical elective categories to bring the total number of credits in the General Program Area or in the selected specialization area to 43. See the BSE Undergraduate Student Handbook for a list of recommended technical electives for various areas of specialization.,,,,,114,1
 14,54,A. INTRODUCTION TO ENGINEERING COURSES (FRESHMEN ONLY),,,,,,114,1
 14,55,TECHNICAL ELECTIVES: B. INDEPENDENT STUDY/INSTRUCTION COURSES,"CALS or CoE courses with a 001, 299, 399, or 699 course number. No more than 3 credits of coursework in this category can be used to meet technical elective requirements.",,,,,114,1
-14,56,Part 1. Upper-Level Engineering Courses,This includes BSE courses not taken to meet other curricular requirements. This does not include independent study/instruction courses.,,,,,114,1
-14,57,Part 1. Upper-Level Engineering Courses,Any Engineering course numbered 300 or above,,,,,114,1
-14,58,Part 2. Upper-Level Science Courses,This includes BSE courses not taken to meet other curricular requirements. This does not include independent study/instruction courses.,,,,,114,2
-14,59,Part 2. Upper-Level Science Courses,"Advanced biological, natural, and physical science courses (i.e., courses with a B, N, or P designation)",,,,,114,2
+14,56,C. UPPER-LEVEL COURSES: Part 1. Upper-Level Engineering Courses,This includes BSE courses not taken to meet other curricular requirements. This does not include independent study/instruction courses.,,,,,114,1
+14,57,C. UPPER-LEVEL COURSES: Part 1. Upper-Level Engineering Courses,Any Engineering course numbered 300 or above,,,,,114,1
+14,58,C. UPPER-LEVEL COURSES: Part 2. Upper-Level Science Courses,This includes BSE courses not taken to meet other curricular requirements. This does not include independent study/instruction courses.,,,,,114,2
+14,59,C. UPPER-LEVEL COURSES: Part 2. Upper-Level Science Courses,"Advanced biological, natural, and physical science courses (i.e., courses with a B, N, or P designation)",,,,,114,2
 14,60,"D. LOWER-LEVEL SCIENCE AND ENGINEERING COURSES, BREADTH COURSES","Elementary and intermediate biological, natural and physical science courses except elementary and intermediate math courses; College of Engineering courses with a 100 or 200 level designation; College of Agricultural and Life Sciences courses, Institute of Environmental Studies courses, and/or School of Business courses. Independent study/ instruction courses cannot be counted in this category. No more than 12 credits of coursework in this category can be used to meet technical elective requirements.",,,,,114,2
 15,1,MAJOR REQUIREMENTS,Core,all,,,,120,1
 15,2,MAJOR REQUIREMENTS,Electives within the Major,,,,,120,1
@@ -2148,8 +2148,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 89,14,REQUIREMENTS FOR THE MAJOR,A Senior Thesis (6 credits),,,,,500,1
 89,15,REQUIREMENTS FOR THE MAJOR,Two additional courses from the ﬁve Theme Groups,,,,,500,2
 89,16,REQUIREMENTS FOR THE MAJOR,"Select one of the following Core Perspectives courses: All legal studies majors are required to take one Core Perspectives course. The following courses count as Core Perspectives courses if they are taught by core legal studies faculty; if any of these courses is taught by non–legal studies faculty, the determination of whether they will count for Core Perspectives credit will be made prior to the beginning of the semester in which the course is offered. Each of these courses is intended to provide a broad and intellectually flexible perspective that can serve as a framework for gaining a deeper understanding of the material taught in other courses in the program. The Core Perspectives courses do not necessarily overlap; the criterion for inclusion of courses in the list below is that each explores its substantive content area through a range of social, scientiﬁc and humanistic approaches.",,,,,500,2
-89,17,IMPORTANT CONSIDERATIONS,"No more than four (4) courses from a single department or program will count toward the legal studies major; this restriction does not apply to courses listed in or cross listed with legal studies. Courses may appear in more than one Theme Group and/or Core Perspective but each course will only satisfy one requirement. Courses will not be double counted. At least two courses in the major must have substantial content dealing with countries or cultures other than the United States. ""A"" in the list of courses below designates courses meeting this requirement.",,,,,500,2
-89,18,REQUIREMENTS FOR THE MAJOR,LEGAL ST 409: This course has substantial content dealing with countries or cultures other than the United States.,,,,,501,1
+89,17,REQUIREMENTS FOR THE MAJOR,LEGAL ST 409: This course has substantial content dealing with countries or cultures other than the United States.,,,,,501,1
+89,18,IMPORTANT CONSIDERATIONS,"No more than four (4) courses from a single department or program will count toward the legal studies major; this restriction does not apply to courses listed in or cross listed with legal studies. Courses may appear in more than one Theme Group and/or Core Perspective but each course will only satisfy one requirement. Courses will not be double counted. At least two courses in the major must have substantial content dealing with countries or cultures other than the United States. ""A"" in the list of courses below designates courses meeting this requirement.",,,,,500,2
 89,19,Theme Group 1: Legal Institutions,Theme Group 1: Legal Institutions,,,,,500,2
 89,20,Theme Group 2: Process of Legal Order and Disorder,Theme Group 2: Process of Legal Order and Disorder,,,,,501,1
 89,21,Theme Group 3: Law and Social Forces,Theme Group 3: Law and Social Forces,,,,,501,2
@@ -2174,8 +2174,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 90,14,REQUIREMENTS FOR THE MAJOR,A Senior Thesis (6 credits),,,,,505,2
 90,15,REQUIREMENTS FOR THE MAJOR,Two additional courses from the ﬁve Theme Groups,,,,,505,2
 90,16,REQUIREMENTS FOR THE MAJOR,"Select one of the following Core Perspectives courses: All legal studies majors are required to take one Core Perspectives course. The following courses count as Core Perspectives courses if they are taught by core legal studies faculty; if any of these courses is taught by non–legal studies faculty, the determination of whether they will count for Core Perspectives credit will be made prior to the beginning of the semester in which the course is offered. Each of these courses is intended to provide a broad and intellectually flexible perspective that can serve as a framework for gaining a deeper understanding of the material taught in other courses in the program. The Core Perspectives courses do not necessarily overlap; the criterion for inclusion of courses in the list below is that each explores its substantive content area through a range of social, scientiﬁc and humanistic approaches.",,,,,505,2
-90,17,IMPORTANT CONSIDERATIONS,"No more than four (4) courses from a single department or program will count toward the legal studies major; this restriction does not apply to courses listed in or cross listed with legal studies. Courses may appear in more than one Theme Group and/or Core Perspective but each course will only satisfy one requirement. Courses will not be double counted. At least two courses in the major must have substantial content dealing with countries or cultures other than the United States. ""A"" in the list of courses below designates courses meeting this requirement.",,,,,505,2
-90,18,REQUIREMENTS FOR THE MAJOR,LEGAL ST 409: This course has substantial content dealing with countries or cultures other than the United States.,,,,,506,1
+90,17,REQUIREMENTS FOR THE MAJOR,LEGAL ST 409: This course has substantial content dealing with countries or cultures other than the United States.,,,,,506,1
+90,18,IMPORTANT CONSIDERATIONS,"No more than four (4) courses from a single department or program will count toward the legal studies major; this restriction does not apply to courses listed in or cross listed with legal studies. Courses may appear in more than one Theme Group and/or Core Perspective but each course will only satisfy one requirement. Courses will not be double counted. At least two courses in the major must have substantial content dealing with countries or cultures other than the United States. ""A"" in the list of courses below designates courses meeting this requirement.",,,,,505,2
 90,19,Theme Group 1: Legal Institutions,Theme Group 1: Legal Institutions,,,,,506,1
 90,20,Theme Group 2: Process of Legal Order and Disorder,Theme Group 2: Process of Legal Order and Disorder,,,,,506,1
 90,21,Theme Group 3: Law and Social Forces,Theme Group 3: Law and Social Forces,,,,,506,2
@@ -2679,9 +2679,9 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 124,1,REQUIREMENTS FOR THE MAJOR,"Majors in gender and women’s studies are required to take foundational work in gender and women's studies, courses reflecting each of four approaches to knowledge (humanities, social science, theory, and biological or health sciences), one course from three of four issue areas (sexuality, disability and embodiment, race/ethnicity, and global), and a capstone seminar or thesis.",,,,,656,2
 124,2,REQUIREMENTS FOR THE MAJOR,All majors complete a minimum of 30 credits in GEN&WS including:,,,,,656,2
 124,3,REQUIREMENTS FOR THE MAJOR,"A maximum three courses designated as Elementary level may apply in the major, overall. Directed Study courses typically do not count toward the minimum credits required in the major.",,,,,659,2
-124,4,INTRODUCTORY GEN&WS,,all,,,,656,2
-124,5,APPROACHES,1 course from each area:,,,,,656,2
-124,6,REQUIREMENTS FOR THE MAJOR,"APPROACHES, ISSUE AREAS: A single course may apply to both Approach and Issues but a course may not apply to more than one Approach and it may not more than one Issue area.",,,,,659,2
+124,4,REQUIREMENTS FOR THE MAJOR,"APPROACHES, ISSUE AREAS: A single course may apply to both Approach and Issues but a course may not apply to more than one Approach and it may not more than one Issue area.",,,,,659,2
+124,5,INTRODUCTORY GEN&WS,,all,,,,656,2
+124,6,APPROACHES,1 course from each area:,,,,,656,2
 124,7,Biology and Health,,courses,1,,,656,2
 124,8,Humanities,,courses,1,,,657,1
 124,9,Social Science,,courses,1,,,657,2
@@ -2696,9 +2696,9 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 125,1,REQUIREMENTS FOR THE MAJOR,"Majors in gender and women’s studies are required to take foundational work in gender and women's studies, courses reflecting each of four approaches to knowledge (humanities, social science, theory, and biological or health sciences), one course from three of four issue areas (sexuality, disability and embodiment, race/ethnicity, and global), and a capstone seminar or thesis.",,,,,663,1
 125,2,REQUIREMENTS FOR THE MAJOR,All majors complete a minimum of 30 credits in GEN&WS including:,,,,,663,1
 125,3,REQUIREMENTS FOR THE MAJOR,"A maximum three courses designated as Elementary level may apply in the major, overall. Directed Study courses typically do not count toward the minimum credits required in the major.",,,,,666,2
-125,4,INTRODUCTORY GEN&WS,,all,,,,663,1
-125,5,APPROACHES,1 course from each area:,,,,,663,2
-125,6,REQUIREMENTS FOR THE MAJOR,"APPROACHES, ISSUE AREAS: A single course may apply to both Approach and Issues but a course may not apply to more than one Approach and it may not more than one Issue area.",,,,,666,2
+125,4,REQUIREMENTS FOR THE MAJOR,"APPROACHES, ISSUE AREAS: A single course may apply to both Approach and Issues but a course may not apply to more than one Approach and it may not more than one Issue area.",,,,,666,2
+125,5,INTRODUCTORY GEN&WS,,all,,,,663,1
+125,6,APPROACHES,1 course from each area:,,,,,663,2
 125,7,Biology and Health,,courses,1,,,663,2
 125,8,Humanities,,courses,1,,,663,2
 125,9,Social Science,,courses,1,,,664,2
@@ -3006,12 +3006,12 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 143,3,"A. LANGUAGE, CULTURE AND HISTORY",,,,,,727,2
 143,4,B. SCANDINAVIAN LITERATURE,,,,,,728,1
 144,1,CERTIFICATE REQUIREMENTS,"The Scandinavian studies certiﬁcate requires 18 credits of SCAND ST, 9 credits must be taken at the 300 level or higher. Select at least one course from each of the following areas:",,,,,730,1
-144,2,DANISH,,,,,,730,1
-144,3,FINNISH,,,,,,730,1
-144,4,ICELANDIC,,,,,,730,1
-144,5,NORWEGIAN,,,,,,730,1
-144,6,SAMI,,,,,,730,1
-144,7,SWEDISH,,,,,,730,1
+144,2,A. LANGUAGES: DANISH,,,,,,730,1
+144,3,A. LANGUAGES: FINNISH,,,,,,730,1
+144,4,A. LANGUAGES: ICELANDIC,,,,,,730,1
+144,5,A. LANGUAGES: NORWEGIAN,,,,,,730,1
+144,6,A. LANGUAGES: SAMI,,,,,,730,1
+144,7,A. LANGUAGES: SWEDISH,,,,,,730,1
 144,8,"B. LANGUAGE, CULTURE, AND HISTORY COURSES",,,,,,730,1
 144,9,C. SCANDINAVIAN LITERATURE COURSES,,,,,,730,2
 144,10,RESIDENCE AND QUALITY OF WORK,At least 9 credits must be taken in residence. A UW–Madison- sponsored study abroad program applies as in-residence credit. A 2.000 cumulative GPA is required in all courses eligible for the certiﬁcate.,,,,,731,1
@@ -3477,12 +3477,12 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 172,6,"MATH, STATISTICS, CHEMISTRY & PHYSICS",General Physics 2,,,4,4,940,2
 172,7,"MATH, STATISTICS, CHEMISTRY & PHYSICS",Select one of the following:,courses,1,,,940,2
 172,8,"MATH, STATISTICS, CHEMISTRY & PHYSICS",Total Credits,,,24,28,940,2
-172,9,General Biology,Complete one General Biology sequence:,,,,,940,2
-172,10,General Biology,Introductory Biology,,,10,16,940,2
-172,11,General Biology,BIOCORE,,,,,940,2
-172,12,General Biology,Plus two from:,courses,2,,,941,1
-172,13,General Biology,Animal Biology,,,,,941,1
-172,14,30 CREDITS OF BIOLOGY AND NEUROBIOLOGY,"BIOCORE, Directed Study—3 credits from: Only Directed Study courses taken after — and not concurrent with or prior to — the completion of an Introductory Biology sequence are accepted in the major.",,,,,942,2
+172,9,30 CREDITS OF BIOLOGY AND NEUROBIOLOGY,"BIOCORE, Directed Study—3 credits from: Only Directed Study courses taken after — and not concurrent with or prior to — the completion of an Introductory Biology sequence are accepted in the major.",,,,,942,2
+172,10,General Biology,Complete one General Biology sequence:,,,,,940,2
+172,11,General Biology,Introductory Biology,,,10,16,940,2
+172,12,General Biology,BIOCORE,,,,,940,2
+172,13,General Biology,Plus two from:,courses,2,,,941,1
+172,14,General Biology,Animal Biology,,,,,941,1
 172,15,Neurobiology,Neurobiology:,all,,,,941,1
 172,16,Neurobiology,Behavioral Neuroscience:,all,,,,941,1
 172,17,Neurobiology,Neuroscience Seminar:,all,,,,941,1
@@ -3506,12 +3506,12 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 173,6,"MATH, STATISTICS, CHEMISTRY & PHYSICS",General Physics 2,,,4,4,946,1
 173,7,"MATH, STATISTICS, CHEMISTRY & PHYSICS",Select one of the following:,courses,1,,,946,1
 173,8,"MATH, STATISTICS, CHEMISTRY & PHYSICS",Total Credits,,,24,28,946,1
-173,9,General Biology,Complete one General Biology sequence:,,,,,946,1
-173,10,General Biology,Introductory Biology,,,10,16,946,1
-173,11,General Biology,BIOCORE,,,,,946,2
-173,12,General Biology,Plus two from:,courses,2,,,946,2
-173,13,General Biology,Animal Biology,,,,,946,2
-173,14,30 CREDITS OF BIOLOGY AND NEUROBIOLOGY,"BIOCORE, Directed Study—3 credits from: Only Directed Study courses taken after — and not concurrent with or prior to — the completion of an Introductory Biology sequence are accepted in the major.",,,,,948,1
+173,9,30 CREDITS OF BIOLOGY AND NEUROBIOLOGY,"BIOCORE, Directed Study—3 credits from: Only Directed Study courses taken after — and not concurrent with or prior to — the completion of an Introductory Biology sequence are accepted in the major.",,,,,948,1
+173,10,General Biology,Complete one General Biology sequence:,,,,,946,1
+173,11,General Biology,Introductory Biology,,,10,16,946,1
+173,12,General Biology,BIOCORE,,,,,946,2
+173,13,General Biology,Plus two from:,courses,2,,,946,2
+173,14,General Biology,Animal Biology,,,,,946,2
 173,15,Neurobiology,Neurobiology:,all,,,,946,2
 173,16,Neurobiology,Behavioral Neuroscience:,all,,,,946,2
 173,17,Neurobiology,Neuroscience Seminar:,all,,,,946,2
@@ -4441,21 +4441,21 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 203,5,REQUIREMENTS FOR THE CERTIFICATE IN RELIGIOUS STUDIES,Total Credits,,,18,18,1102,1
 203,6,REQUIREMENTS FOR THE CERTIFICATE IN RELIGIOUS STUDIES,Additional requirements: • 2.000 GPA in all RELIG ST and certiﬁcate courses. • At least 9 credits for the certiﬁcate must be earned in residence.,,,,,1102,1
 203,7,ADDITIONAL COURSES COURSE LIST,,,,,,1102,1
-204,1,INTRODUCTORY REQUIREMENTS,Introduction to Journalism,,,,,1106,2
-204,2,INTRODUCTORY REQUIREMENTS,"Introductory Social Science: three courses from three areas, one of which must be either POLI SCI or ECON:",,,9,9,1106,2
-204,3,INTRODUCTORY REQUIREMENTS,Anthropology:,,,,,1106,2
-204,4,INTRODUCTORY REQUIREMENTS,Economics:,,,,,1107,1
-204,5,INTRODUCTORY REQUIREMENTS,Geography:,,,,,1107,1
-204,6,INTRODUCTORY REQUIREMENTS,Integrated Liberal Studies:,,,,,1107,1
-204,7,INTRODUCTORY REQUIREMENTS,Philosophy:,,,,,1107,1
-204,8,INTRODUCTORY REQUIREMENTS,Political Science:,,,,,1107,1
-204,9,INTRODUCTORY REQUIREMENTS,Psychology:,,,,,1107,1
-204,10,INTRODUCTORY REQUIREMENTS,Sociology:,,,,,1107,1
-204,11,INTRODUCTORY REQUIREMENTS,Intermediate/Advanced Social Sciences or Humanities Courses,,,12,12,1107,1
-204,12,INTRODUCTORY REQUIREMENTS,"Take courses with an I, A or D level and H, S, L or Z Breadth",,,,,1107,1
-204,13,INTRODUCTORY REQUIREMENTS,One course must be from HISTORY,,,,,1107,1
-204,14,INTRODUCTORY REQUIREMENTS,Total Credits,,,31,31,1107,1
-204,15,REQUIREMENTS FOR THE MAJOR,"Take courses with an I, A or D level and H, S, L or Z Breadth, JOURN 475: Special Topics courses may count for either track, or no track, depending on Topic. Consult the advisor for this major to determine eligibility of JOURN 475 to meet a major requirement.",,,,,1108,1
+204,1,REQUIREMENTS FOR THE MAJOR,"Take courses with an I, A or D level and H, S, L or Z Breadth, JOURN 475: Special Topics courses may count for either track, or no track, depending on Topic. Consult the advisor for this major to determine eligibility of JOURN 475 to meet a major requirement.",,,,,1108,1
+204,2,INTRODUCTORY REQUIREMENTS,Introduction to Journalism,,,,,1106,2
+204,3,INTRODUCTORY REQUIREMENTS,"Introductory Social Science: three courses from three areas, one of which must be either POLI SCI or ECON:",,,9,9,1106,2
+204,4,INTRODUCTORY REQUIREMENTS,Anthropology:,,,,,1106,2
+204,5,INTRODUCTORY REQUIREMENTS,Economics:,,,,,1107,1
+204,6,INTRODUCTORY REQUIREMENTS,Geography:,,,,,1107,1
+204,7,INTRODUCTORY REQUIREMENTS,Integrated Liberal Studies:,,,,,1107,1
+204,8,INTRODUCTORY REQUIREMENTS,Philosophy:,,,,,1107,1
+204,9,INTRODUCTORY REQUIREMENTS,Political Science:,,,,,1107,1
+204,10,INTRODUCTORY REQUIREMENTS,Psychology:,,,,,1107,1
+204,11,INTRODUCTORY REQUIREMENTS,Sociology:,,,,,1107,1
+204,12,INTRODUCTORY REQUIREMENTS,Intermediate/Advanced Social Sciences or Humanities Courses,,,12,12,1107,1
+204,13,INTRODUCTORY REQUIREMENTS,"Take courses with an I, A or D level and H, S, L or Z Breadth",,,,,1107,1
+204,14,INTRODUCTORY REQUIREMENTS,One course must be from HISTORY,,,,,1107,1
+204,15,INTRODUCTORY REQUIREMENTS,Total Credits,,,31,31,1107,1
 204,16,THEORIES AND TOPICS,"Three courses, to include one from each group",,,9,12,1107,2
 204,17,THEORIES AND TOPICS,Group B:,,,,,1107,2
 204,18,THEORIES AND TOPICS,Group C:,,,,,1107,2
@@ -4471,21 +4471,21 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 204,28,RESIDENCE AND QUALITY OF WORK,2.000 GPA in all JOURN and major courses,,,,,1108,1
 204,29,RESIDENCE AND QUALITY OF WORK,"2.000 GPA on 15 upper-level major credits, taken in residence 15 credits in JOURN, taken on the UW–Madison campus",,,,,1108,1
 204,30,RESIDENCE AND QUALITY OF WORK,JOURN 400–699 are upper level in the major.,,,,,1108,1
-205,1,INTRODUCTORY REQUIREMENTS,Introduction to Journalism,,,,,1110,2
-205,2,INTRODUCTORY REQUIREMENTS,"Introductory Social Science: three courses from three areas, one of which must be either POLI SCI or ECON:",,,9,9,1110,2
-205,3,INTRODUCTORY REQUIREMENTS,Anthropology:,,,,,1110,2
-205,4,INTRODUCTORY REQUIREMENTS,Economics:,,,,,1110,2
-205,5,INTRODUCTORY REQUIREMENTS,Geography:,,,,,1110,2
-205,6,INTRODUCTORY REQUIREMENTS,Integrated Liberal Studies:,,,,,1110,2
-205,7,INTRODUCTORY REQUIREMENTS,Philosophy:,,,,,1111,1
-205,8,INTRODUCTORY REQUIREMENTS,Political Science:,,,,,1111,1
-205,9,INTRODUCTORY REQUIREMENTS,Psychology:,,,,,1111,1
-205,10,INTRODUCTORY REQUIREMENTS,Sociology:,,,,,1111,1
-205,11,INTRODUCTORY REQUIREMENTS,Intermediate/Advanced Social Sciences or Humanities Courses,,,12,12,1111,1
-205,12,INTRODUCTORY REQUIREMENTS,"Take courses with an I, A or D level and H, S, L or Z Breadth",,,,,1111,1
-205,13,INTRODUCTORY REQUIREMENTS,One course must be from HISTORY,,,,,1111,1
-205,14,INTRODUCTORY REQUIREMENTS,Total Credits,,,31,31,1111,1
-205,15,REQUIREMENTS FOR THE MAJOR,"Take courses with an I, A or D level and H, S, L or Z Breadth, JOURN 475: Special Topics courses may count for either track, or no track, depending on Topic. Consult the advisor for this major to determine eligibility of JOURN 475 to meet a major requirement.",,,,,1112,1
+205,1,REQUIREMENTS FOR THE MAJOR,"Take courses with an I, A or D level and H, S, L or Z Breadth, JOURN 475: Special Topics courses may count for either track, or no track, depending on Topic. Consult the advisor for this major to determine eligibility of JOURN 475 to meet a major requirement.",,,,,1112,1
+205,2,INTRODUCTORY REQUIREMENTS,Introduction to Journalism,,,,,1110,2
+205,3,INTRODUCTORY REQUIREMENTS,"Introductory Social Science: three courses from three areas, one of which must be either POLI SCI or ECON:",,,9,9,1110,2
+205,4,INTRODUCTORY REQUIREMENTS,Anthropology:,,,,,1110,2
+205,5,INTRODUCTORY REQUIREMENTS,Economics:,,,,,1110,2
+205,6,INTRODUCTORY REQUIREMENTS,Geography:,,,,,1110,2
+205,7,INTRODUCTORY REQUIREMENTS,Integrated Liberal Studies:,,,,,1110,2
+205,8,INTRODUCTORY REQUIREMENTS,Philosophy:,,,,,1111,1
+205,9,INTRODUCTORY REQUIREMENTS,Political Science:,,,,,1111,1
+205,10,INTRODUCTORY REQUIREMENTS,Psychology:,,,,,1111,1
+205,11,INTRODUCTORY REQUIREMENTS,Sociology:,,,,,1111,1
+205,12,INTRODUCTORY REQUIREMENTS,Intermediate/Advanced Social Sciences or Humanities Courses,,,12,12,1111,1
+205,13,INTRODUCTORY REQUIREMENTS,"Take courses with an I, A or D level and H, S, L or Z Breadth",,,,,1111,1
+205,14,INTRODUCTORY REQUIREMENTS,One course must be from HISTORY,,,,,1111,1
+205,15,INTRODUCTORY REQUIREMENTS,Total Credits,,,31,31,1111,1
 205,16,THEORIES AND TOPICS,"Three courses, to include one from each group",,,9,12,1111,1
 205,17,THEORIES AND TOPICS,Group B:,,,,,1111,1
 205,18,THEORIES AND TOPICS,Group C:,,,,,1111,1
@@ -6130,10 +6130,10 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 297,10,MATH,A minimum score of 4 on the AP Calculus BC exam: This option provides credit for both MATH 221 Calculus and Analytic Geometry 1 & MATH 222 Calculus and Analytic Geometry 2.,,,,,1565,2
 297,11,PHYSICS,Select one of the following:,courses,1,4,5,1565,2
 297,12,B.S.–PHARMACOLOGY & TOXICOLOGY CURRICULUM,"Students in the pharmacology and toxicology program largely have a semester-by-semester map to follow to complete their requirements in the major. However the major's required statistics course may be taken at any point in time. The laboratory-based Advanced Independent Study may be taken in semester 1, 2, or 3 of the four-semester curriculum. See the following course list for details.",,,,,1566,1
-297,13,COURSES THAT CAN BE TAKEN AT ANY TIME,Statistics (listed in order of popularity) Select one of the following:,courses,1,3,4,1566,1
-297,14,COURSES THAT CAN BE TAKEN AT ANY TIME,Independent Study,,,2,2,1566,1
-297,15,COURSES THAT CAN BE TAKEN AT ANY TIME,"Must be completed in semester 1, 2, or 3 of the PharmTox curricular sequence. Must have prior approval to meet PharmTox major curriculum requirement.s A wet-lab basic science experience available in a variety of academic departments can fulﬁll the requirement.",,,,,1566,2
-297,16,B.S.–PHARMACOLOGY & TOXICOLOGY CURRICULUM,"STAT/B M I 541, STAT/F&W ECOL/HORT 571, PHM SCI 679: Students need to take PHM SCI 679 in both the junior and senior year; the course is repeatable for credit.",,,,,1566,2
+297,13,B.S.–PHARMACOLOGY & TOXICOLOGY CURRICULUM,"STAT/B M I 541, STAT/F&W ECOL/HORT 571, PHM SCI 679: Students need to take PHM SCI 679 in both the junior and senior year; the course is repeatable for credit.",,,,,1566,2
+297,14,COURSES THAT CAN BE TAKEN AT ANY TIME,Statistics (listed in order of popularity) Select one of the following:,courses,1,3,4,1566,1
+297,15,COURSES THAT CAN BE TAKEN AT ANY TIME,Independent Study,,,2,2,1566,1
+297,16,COURSES THAT CAN BE TAKEN AT ANY TIME,"Must be completed in semester 1, 2, or 3 of the PharmTox curricular sequence. Must have prior approval to meet PharmTox major curriculum requirement.s A wet-lab basic science experience available in a variety of academic departments can fulﬁll the requirement.",,,,,1566,2
 297,17,MAJOR REQUIREMENTS,Junior Fall Semester,all,,,,1566,2
 297,18,MAJOR REQUIREMENTS,Select one of the following options:,courses,1,5,5,1566,2
 297,19,MAJOR REQUIREMENTS,Electives,,,5,5,1566,2

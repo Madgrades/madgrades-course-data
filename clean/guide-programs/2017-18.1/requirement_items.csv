@@ -10453,9 +10453,9 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 119,3,6,1,LITTRANS 260,Italy and the Invention of America: from Columbus to World War II,,,631,2
 119,3,7,1,LITTRANS 400,Machiavelli and His World,,,631,2
 119,3,8,1,LITTRANS 410,In Translation: Special Topics in Italian Literature,,,631,2
-120,4,1,1,GEN&WS 101,"Gender, Women, and Cultural Representation (only one of these courses may count toward the major)",3,3,633,2
-120,4,1,2,GEN&WS 102,"Gender, Women, and Society in Global Perspective",,,633,2
-120,4,2,1,GEN&WS 103,Women and Their Bodies in Health and Disease,3,3,633,2
+120,5,1,1,GEN&WS 101,"Gender, Women, and Cultural Representation (only one of these courses may count toward the major)",3,3,633,2
+120,5,1,2,GEN&WS 102,"Gender, Women, and Society in Global Perspective",,,633,2
+120,5,2,1,GEN&WS 103,Women and Their Bodies in Health and Disease,3,3,633,2
 120,7,1,1,GEN&WS/HIST SCI/MED HIST 431,Childbirth in the United States,3,3,633,2
 120,7,2,1,GEN&WS/HIST SCI/MED HIST 524,The Medical History of Sex and Sexuality,3,3,633,2
 120,7,3,1,GEN&WS 530,Biology and Gender,3,3,633,2
@@ -10604,9 +10604,9 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 120,15,1,1,GEN&WS 640,Capstone Seminar in Gender and Women's Studies,,,636,2
 120,15,2,1,GEN&WS 681 & GEN&WS 682,Senior Honors Thesis I and Senior Honors Thesis II,,,636,2
 120,15,3,1,GEN&WS 691 & GEN&WS 682,Senior Thesis I and Senior Honors Thesis II,,,636,2
-121,4,1,1,GEN&WS 101,"Gender, Women, and Cultural Representation (only one of these courses may count toward the major)",3,3,640,1
-121,4,1,2,GEN&WS 102,"Gender, Women, and Society in Global Perspective",,,640,1
-121,4,2,1,GEN&WS 103,Women and Their Bodies in Health and Disease,3,3,640,1
+121,5,1,1,GEN&WS 101,"Gender, Women, and Cultural Representation (only one of these courses may count toward the major)",3,3,640,1
+121,5,1,2,GEN&WS 102,"Gender, Women, and Society in Global Perspective",,,640,1
+121,5,2,1,GEN&WS 103,Women and Their Bodies in Health and Disease,3,3,640,1
 121,7,1,1,GEN&WS/HIST SCI/MED HIST 431,Childbirth in the United States,3,3,640,2
 121,7,2,1,GEN&WS/HIST SCI/MED HIST 524,The Medical History of Sex and Sexuality,3,3,640,2
 121,7,3,1,GEN&WS 530,Biology and Gender,3,3,640,2
@@ -23245,40 +23245,40 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 194,7,89,1,RELIG ST/LCA/SOC 634,Social Structure of India,3,3,1044,1
 194,7,90,1,RELIG ST/LCA 650,Proseminar in Buddhist Thought,2,3,1044,2
 194,7,91,1,RELIG ST/ANTHRO 666,The Anthropology of Shamanism and Occult Experience,3,3,1044,2
-195,1,1,1,JOURN 201,Introduction to Mass Communication,4,4,1047,1
-195,1,2,1,JOURN 202,Mass Communication Practices,6,6,1047,1
-195,3,1,1,ANTHRO 100,General Anthropology,,,1047,1
-195,3,2,1,ANTHRO 102,Archaeology and the Prehistoric World,,,1047,1
-195,3,3,1,ANTHRO 104,Cultural Anthropology and Human Diversity,,,1047,1
-195,4,1,1,ECON 100,Economic Approach to Current Issues,,,1047,2
-195,4,2,1,ECON 101,Principles of Microeconomics,,,1047,2
-195,4,3,1,ECON 102,Principles of Macroeconomics,,,1047,2
-195,4,4,1,ECON 111,Principles of Economics- Accelerated Treatment,,,1047,2
-195,5,1,1,GEOG 101,Introduction to Human Geography,,,1047,2
-195,5,2,1,GEOG/ENVIR ST 139,Living in the Global Environment: An Introduction to People-Environment Geography,,,1047,2
-195,6,1,1,ILS 205,"Western Culture: Political, Economic, and Social Thought I",,,1047,2
-195,6,2,1,ILS 206,"Western Culture: Political, Economic, and Social Thought II",,,1047,2
-195,6,3,1,ILS 208,History of Western Culture II,,,1047,2
-195,6,4,1,ILS 209,Introduction to Global Cultures,,,1047,2
-195,7,1,1,PHILOS 101,Introduction to Philosophy,,,1047,2
-195,8,1,1,POLI SCI 104,Introduction to American Politics and Government,,,1047,2
-195,8,2,1,POLI SCI 140,Introduction to International Relations,,,1047,2
-195,8,3,1,POLI SCI 181,Topics in Political Analysis-Honors,,,1047,2
-195,8,4,1,POLI SCI 182,Politics Around the World (Honors),,,1047,2
-195,8,5,1,POLI SCI 184,Introduction to American Politics,,,1047,2
-195,9,1,1,PSYCH 201,Introduction to Psychology,,,1047,2
-195,9,2,1,PSYCH 202,Introduction to Psychology,,,1047,2
-195,9,3,1,PSYCH 281,Honors Course-Introduction to Psychology,,,1047,2
-195,10,1,1,SOC 120,Marriage and Family,,,1047,2
-195,10,2,1,SOC 125,American Society: How It Really Works,,,1047,2
-195,10,3,1,SOC 130,Social Problems,,,1047,2
-195,10,4,1,SOC/LEGAL ST 131,Criminal Justice in America,,,1047,2
-195,10,5,1,SOC 134,Problems of American Racial and Ethnic Minorities,,,1047,2
-195,10,6,1,SOC 138,The Sociology of Gender,,,1047,2
-195,10,7,1,SOC/C&E SOC 140,Introduction to Community and Environmental Sociology,,,1047,2
-195,10,8,1,SOC/PSYCH 160,Human Sexuality: Social and Psychological Issues,,,1047,2
-195,10,9,1,SOC 170,Population Problems,,,1047,2
-195,10,10,1,SOC 181,Honors Introductory Seminar-The Sociological Enterprise,,,1047,2
+195,2,1,1,JOURN 201,Introduction to Mass Communication,4,4,1047,1
+195,2,2,1,JOURN 202,Mass Communication Practices,6,6,1047,1
+195,4,1,1,ANTHRO 100,General Anthropology,,,1047,1
+195,4,2,1,ANTHRO 102,Archaeology and the Prehistoric World,,,1047,1
+195,4,3,1,ANTHRO 104,Cultural Anthropology and Human Diversity,,,1047,1
+195,5,1,1,ECON 100,Economic Approach to Current Issues,,,1047,2
+195,5,2,1,ECON 101,Principles of Microeconomics,,,1047,2
+195,5,3,1,ECON 102,Principles of Macroeconomics,,,1047,2
+195,5,4,1,ECON 111,Principles of Economics- Accelerated Treatment,,,1047,2
+195,6,1,1,GEOG 101,Introduction to Human Geography,,,1047,2
+195,6,2,1,GEOG/ENVIR ST 139,Living in the Global Environment: An Introduction to People-Environment Geography,,,1047,2
+195,7,1,1,ILS 205,"Western Culture: Political, Economic, and Social Thought I",,,1047,2
+195,7,2,1,ILS 206,"Western Culture: Political, Economic, and Social Thought II",,,1047,2
+195,7,3,1,ILS 208,History of Western Culture II,,,1047,2
+195,7,4,1,ILS 209,Introduction to Global Cultures,,,1047,2
+195,8,1,1,PHILOS 101,Introduction to Philosophy,,,1047,2
+195,9,1,1,POLI SCI 104,Introduction to American Politics and Government,,,1047,2
+195,9,2,1,POLI SCI 140,Introduction to International Relations,,,1047,2
+195,9,3,1,POLI SCI 181,Topics in Political Analysis-Honors,,,1047,2
+195,9,4,1,POLI SCI 182,Politics Around the World (Honors),,,1047,2
+195,9,5,1,POLI SCI 184,Introduction to American Politics,,,1047,2
+195,10,1,1,PSYCH 201,Introduction to Psychology,,,1047,2
+195,10,2,1,PSYCH 202,Introduction to Psychology,,,1047,2
+195,10,3,1,PSYCH 281,Honors Course-Introduction to Psychology,,,1047,2
+195,11,1,1,SOC 120,Marriage and Family,,,1047,2
+195,11,2,1,SOC 125,American Society: How It Really Works,,,1047,2
+195,11,3,1,SOC 130,Social Problems,,,1047,2
+195,11,4,1,SOC/LEGAL ST 131,Criminal Justice in America,,,1047,2
+195,11,5,1,SOC 134,Problems of American Racial and Ethnic Minorities,,,1047,2
+195,11,6,1,SOC 138,The Sociology of Gender,,,1047,2
+195,11,7,1,SOC/C&E SOC 140,Introduction to Community and Environmental Sociology,,,1047,2
+195,11,8,1,SOC/PSYCH 160,Human Sexuality: Social and Psychological Issues,,,1047,2
+195,11,9,1,SOC 170,Population Problems,,,1047,2
+195,11,10,1,SOC 181,Honors Introductory Seminar-The Sociological Enterprise,,,1047,2
 195,17,1,1,JOURN/HISTORY 560,History of Mass Communication,,,1048,1
 195,17,2,1,JOURN 561,Mass Communication and Society,,,1048,1
 195,17,3,1,JOURN 563,Law of Mass Communication,,,1048,1
@@ -23319,40 +23319,40 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 195,26,7,1,JOURN 463,Digital Media Strategies,,,1048,2
 195,26,8,1,JOURN 464,Public Relations Strategies,,,1048,2
 195,26,9,1,JOURN 475,Special Topics in Advanced Concepts and Skills,,,1048,2
-196,1,1,1,JOURN 201,Introduction to Mass Communication,4,4,1051,1
-196,1,2,1,JOURN 202,Mass Communication Practices,6,6,1051,1
-196,3,1,1,ANTHRO 100,General Anthropology,,,1051,1
-196,3,2,1,ANTHRO 102,Archaeology and the Prehistoric World,,,1051,1
-196,3,3,1,ANTHRO 104,Cultural Anthropology and Human Diversity,,,1051,1
-196,4,1,1,ECON 100,Economic Approach to Current Issues,,,1051,1
-196,4,2,1,ECON 101,Principles of Microeconomics,,,1051,1
-196,4,3,1,ECON 102,Principles of Macroeconomics,,,1051,1
-196,4,4,1,ECON 111,Principles of Economics- Accelerated Treatment,,,1051,1
-196,5,1,1,GEOG 101,Introduction to Human Geography,,,1051,1
-196,5,2,1,GEOG/ENVIR ST 139,Living in the Global Environment: An Introduction to People-Environment Geography,,,1051,1
-196,6,1,1,ILS 205,"Western Culture: Political, Economic, and Social Thought I",,,1051,1
-196,6,2,1,ILS 206,"Western Culture: Political, Economic, and Social Thought II",,,1051,1
-196,6,3,1,ILS 208,History of Western Culture II,,,1051,1
-196,6,4,1,ILS 209,Introduction to Global Cultures,,,1051,1
-196,7,1,1,PHILOS 101,Introduction to Philosophy,,,1051,2
-196,8,1,1,POLI SCI 104,Introduction to American Politics and Government,,,1051,2
-196,8,2,1,POLI SCI 140,Introduction to International Relations,,,1051,2
-196,8,3,1,POLI SCI 181,Topics in Political Analysis-Honors,,,1051,2
-196,8,4,1,POLI SCI 182,Politics Around the World (Honors),,,1051,2
-196,8,5,1,POLI SCI 184,Introduction to American Politics,,,1051,2
-196,9,1,1,PSYCH 201,Introduction to Psychology,,,1051,2
-196,9,2,1,PSYCH 202,Introduction to Psychology,,,1051,2
-196,9,3,1,PSYCH 281,Honors Course-Introduction to Psychology,,,1051,2
-196,10,1,1,SOC 120,Marriage and Family,,,1051,2
-196,10,2,1,SOC 125,American Society: How It Really Works,,,1051,2
-196,10,3,1,SOC 130,Social Problems,,,1051,2
-196,10,4,1,SOC/LEGAL ST 131,Criminal Justice in America,,,1051,2
-196,10,5,1,SOC 134,Problems of American Racial and Ethnic Minorities,,,1051,2
-196,10,6,1,SOC 138,The Sociology of Gender,,,1051,2
-196,10,7,1,SOC/C&E SOC 140,Introduction to Community and Environmental Sociology,,,1051,2
-196,10,8,1,SOC/PSYCH 160,Human Sexuality: Social and Psychological Issues,,,1051,2
-196,10,9,1,SOC 170,Population Problems,,,1051,2
-196,10,10,1,SOC 181,Honors Introductory Seminar-The Sociological Enterprise,,,1051,2
+196,2,1,1,JOURN 201,Introduction to Mass Communication,4,4,1051,1
+196,2,2,1,JOURN 202,Mass Communication Practices,6,6,1051,1
+196,4,1,1,ANTHRO 100,General Anthropology,,,1051,1
+196,4,2,1,ANTHRO 102,Archaeology and the Prehistoric World,,,1051,1
+196,4,3,1,ANTHRO 104,Cultural Anthropology and Human Diversity,,,1051,1
+196,5,1,1,ECON 100,Economic Approach to Current Issues,,,1051,1
+196,5,2,1,ECON 101,Principles of Microeconomics,,,1051,1
+196,5,3,1,ECON 102,Principles of Macroeconomics,,,1051,1
+196,5,4,1,ECON 111,Principles of Economics- Accelerated Treatment,,,1051,1
+196,6,1,1,GEOG 101,Introduction to Human Geography,,,1051,1
+196,6,2,1,GEOG/ENVIR ST 139,Living in the Global Environment: An Introduction to People-Environment Geography,,,1051,1
+196,7,1,1,ILS 205,"Western Culture: Political, Economic, and Social Thought I",,,1051,1
+196,7,2,1,ILS 206,"Western Culture: Political, Economic, and Social Thought II",,,1051,1
+196,7,3,1,ILS 208,History of Western Culture II,,,1051,1
+196,7,4,1,ILS 209,Introduction to Global Cultures,,,1051,1
+196,8,1,1,PHILOS 101,Introduction to Philosophy,,,1051,2
+196,9,1,1,POLI SCI 104,Introduction to American Politics and Government,,,1051,2
+196,9,2,1,POLI SCI 140,Introduction to International Relations,,,1051,2
+196,9,3,1,POLI SCI 181,Topics in Political Analysis-Honors,,,1051,2
+196,9,4,1,POLI SCI 182,Politics Around the World (Honors),,,1051,2
+196,9,5,1,POLI SCI 184,Introduction to American Politics,,,1051,2
+196,10,1,1,PSYCH 201,Introduction to Psychology,,,1051,2
+196,10,2,1,PSYCH 202,Introduction to Psychology,,,1051,2
+196,10,3,1,PSYCH 281,Honors Course-Introduction to Psychology,,,1051,2
+196,11,1,1,SOC 120,Marriage and Family,,,1051,2
+196,11,2,1,SOC 125,American Society: How It Really Works,,,1051,2
+196,11,3,1,SOC 130,Social Problems,,,1051,2
+196,11,4,1,SOC/LEGAL ST 131,Criminal Justice in America,,,1051,2
+196,11,5,1,SOC 134,Problems of American Racial and Ethnic Minorities,,,1051,2
+196,11,6,1,SOC 138,The Sociology of Gender,,,1051,2
+196,11,7,1,SOC/C&E SOC 140,Introduction to Community and Environmental Sociology,,,1051,2
+196,11,8,1,SOC/PSYCH 160,Human Sexuality: Social and Psychological Issues,,,1051,2
+196,11,9,1,SOC 170,Population Problems,,,1051,2
+196,11,10,1,SOC 181,Honors Introductory Seminar-The Sociological Enterprise,,,1051,2
 196,17,1,1,JOURN/HISTORY 560,History of Mass Communication,,,1051,2
 196,17,2,1,JOURN 561,Mass Communication and Society,,,1051,2
 196,17,3,1,JOURN 563,Law of Mass Communication,,,1051,2
@@ -25610,18 +25610,18 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 214,7,3,1,PHYSICS 208,General Physics,,,1142,2
 214,7,4,1,PHYSICS 248,A Modern Introduction to Physics,,,1142,2
 214,7,5,1,M E 240,Dynamics,,,1143,1
-214,10,1,1,ZOOLOGY/BIOLOGY/BOTANY 151,Introductory Biology,,,1143,1
-214,10,2,1,ZOOLOGY/BIOLOGY/BOTANY 152,Introductory Biology,,,1143,1
-214,11,1,1,BIOCORE 381,"Evolution, Ecology, and Genetics",,,1143,1
-214,11,2,1,BIOCORE 383,Cellular Biology,,,1143,1
-214,11,3,1,BIOCORE 485,Organismal Biology,,,1143,1
-214,11,4,1,BIOCORE 587,Biological Interactions,,,1143,1
-214,12,1,1,BIOCORE 382,"Evolution, Ecology, and Genetics Laboratory",,,1143,1
-214,12,2,1,BIOCORE 384,Cellular Biology Laboratory,,,1143,1
-214,12,3,1,BIOCORE 486,Organismal Biology Laboratory,,,1143,1
-214,13,1,1,ZOOLOGY/BIOLOGY 101,Animal Biology,,,1143,1
-214,13,2,1,ZOOLOGY/BIOLOGY 102,Animal Biology Laboratory,,,1143,1
-214,13,3,1,BOTANY/BIOLOGY 130,General Botany,,,1143,1
+214,11,1,1,ZOOLOGY/BIOLOGY/BOTANY 151,Introductory Biology,,,1143,1
+214,11,2,1,ZOOLOGY/BIOLOGY/BOTANY 152,Introductory Biology,,,1143,1
+214,12,1,1,BIOCORE 381,"Evolution, Ecology, and Genetics",,,1143,1
+214,12,2,1,BIOCORE 383,Cellular Biology,,,1143,1
+214,12,3,1,BIOCORE 485,Organismal Biology,,,1143,1
+214,12,4,1,BIOCORE 587,Biological Interactions,,,1143,1
+214,13,1,1,BIOCORE 382,"Evolution, Ecology, and Genetics Laboratory",,,1143,1
+214,13,2,1,BIOCORE 384,Cellular Biology Laboratory,,,1143,1
+214,13,3,1,BIOCORE 486,Organismal Biology Laboratory,,,1143,1
+214,14,1,1,ZOOLOGY/BIOLOGY 101,Animal Biology,,,1143,1
+214,14,2,1,ZOOLOGY/BIOLOGY 102,Animal Biology Laboratory,,,1143,1
+214,14,3,1,BOTANY/BIOLOGY 130,General Botany,,,1143,1
 214,15,1,1,ZOOLOGY/PSYCH 523,Neurobiology,3,3,1143,1
 214,16,1,1,PSYCH 454,Behavioral Neuroscience,3,3,1143,1
 214,16,1,2,ZOOLOGY/NTP/PHYSIOL/PSYCH 524,Neurobiology II: An Introduction to the Brain and Behavior,,,1143,1
@@ -25794,18 +25794,18 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 215,7,3,1,PHYSICS 208,General Physics,,,1148,2
 215,7,4,1,PHYSICS 248,A Modern Introduction to Physics,,,1148,2
 215,7,5,1,M E 240,Dynamics,,,1148,2
-215,10,1,1,ZOOLOGY/BIOLOGY/BOTANY 151,Introductory Biology,,,1148,2
-215,10,2,1,ZOOLOGY/BIOLOGY/BOTANY 152,Introductory Biology,,,1148,2
-215,11,1,1,BIOCORE 381,"Evolution, Ecology, and Genetics",,,1148,2
-215,11,2,1,BIOCORE 383,Cellular Biology,,,1148,2
-215,11,3,1,BIOCORE 485,Organismal Biology,,,1148,2
-215,11,4,1,BIOCORE 587,Biological Interactions,,,1148,2
-215,12,1,1,BIOCORE 382,"Evolution, Ecology, and Genetics Laboratory",,,1148,2
-215,12,2,1,BIOCORE 384,Cellular Biology Laboratory,,,1148,2
-215,12,3,1,BIOCORE 486,Organismal Biology Laboratory,,,1148,2
-215,13,1,1,ZOOLOGY/BIOLOGY 101,Animal Biology,,,1148,2
-215,13,2,1,ZOOLOGY/BIOLOGY 102,Animal Biology Laboratory,,,1148,2
-215,13,3,1,BOTANY/BIOLOGY 130,General Botany,,,1148,2
+215,11,1,1,ZOOLOGY/BIOLOGY/BOTANY 151,Introductory Biology,,,1148,2
+215,11,2,1,ZOOLOGY/BIOLOGY/BOTANY 152,Introductory Biology,,,1148,2
+215,12,1,1,BIOCORE 381,"Evolution, Ecology, and Genetics",,,1148,2
+215,12,2,1,BIOCORE 383,Cellular Biology,,,1148,2
+215,12,3,1,BIOCORE 485,Organismal Biology,,,1148,2
+215,12,4,1,BIOCORE 587,Biological Interactions,,,1148,2
+215,13,1,1,BIOCORE 382,"Evolution, Ecology, and Genetics Laboratory",,,1148,2
+215,13,2,1,BIOCORE 384,Cellular Biology Laboratory,,,1148,2
+215,13,3,1,BIOCORE 486,Organismal Biology Laboratory,,,1148,2
+215,14,1,1,ZOOLOGY/BIOLOGY 101,Animal Biology,,,1148,2
+215,14,2,1,ZOOLOGY/BIOLOGY 102,Animal Biology Laboratory,,,1148,2
+215,14,3,1,BOTANY/BIOLOGY 130,General Botany,,,1148,2
 215,15,1,1,ZOOLOGY/PSYCH 523,Neurobiology,3,3,1149,1
 215,16,1,1,PSYCH 454,Behavioral Neuroscience,3,3,1149,1
 215,16,1,2,ZOOLOGY/NTP/PHYSIOL/PSYCH 524,Neurobiology II: An Introduction to the Brain and Behavior,,,1149,1
@@ -30113,11 +30113,11 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 296,11,1,1,PHYSICS 103,General Physics,,,1553,2
 296,11,2,1,PHYSICS 201,General Physics,,,1553,2
 296,11,3,1,PHYSICS 207,General Physics,,,1553,2
-296,13,1,1,STAT 371,Introductory Applied Statistics for the Life Sciences,,,1554,1
-296,13,2,1,STAT 301,Introduction to Statistical Methods,,,1554,1
-296,13,3,1,BOTANY 575,Special Topics (Introduction to Modern Statistical Methods for Biologists),,,1554,1
-296,13,4,1,STAT/B M I 541,Introduction to Biostatistics,,,1554,1
-296,13,5,1,STAT/F&W ECOL/HORT 571,Statistical Methods for Bioscience I,,,1554,1
+296,14,1,1,STAT 371,Introductory Applied Statistics for the Life Sciences,,,1554,1
+296,14,2,1,STAT 301,Introduction to Statistical Methods,,,1554,1
+296,14,3,1,BOTANY 575,Special Topics (Introduction to Modern Statistical Methods for Biologists),,,1554,1
+296,14,4,1,STAT/B M I 541,Introduction to Biostatistics,,,1554,1
+296,14,5,1,STAT/F&W ECOL/HORT 571,Statistical Methods for Bioscience I,,,1554,1
 296,17,1,1,BIOCHEM 507,General Biochemistry I,3,3,1554,2
 296,17,2,1,PHM SCI 558,Laboratory Techniques in Pharmacology and Toxicology,2,2,1554,2
 296,18,1,1,PHYSIOL 335,Physiology (Most common selection),,,1554,2
