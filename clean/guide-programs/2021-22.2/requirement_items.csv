@@ -1027,8 +1027,6 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 12,22,18,1,PATH-BIO/M M & I 528,Immunology,,,91,2
 12,22,19,1,PL PATH 622,Plant-Bacterial Interactions,,,91,2
 12,22,20,1,PL PATH/BOTANY/GENETICS/M M & I 655,Biology and Genetics of Fungi,,,91,2
-12,24,1,1,INTER-AG 140,CALS QuickStart: Foundations,1,1,93,2
-12,24,2,1,INTER-AG 141,QuickStart: Connect2Campus,1,1,93,2
 13,1,1,1,MATH 221 & MATH 222,Calculus and Analytic Geometry 1 and Calculus and Analytic Geometry 2,9,9,96,1
 13,1,2,1,MATH 171 & MATH 217 & MATH 222,Calculus with Algebra and Trigonometry I and Calculus with Algebra and Trigonometry II and Calculus and Analytic Geometry 2,14,14,96,1
 13,1,3,1,MATH 275 & MATH 276,Topics in Calculus I and Topics in Calculus II,10,10,96,1
@@ -3366,20 +3364,20 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 39,30,1,1,CIV ENGR 573,Geometric Design of Transport Facilities,,,239,1
 39,30,2,1,CIV ENGR 574,Trafﬁc Control,,,239,1
 39,30,3,1,CIV ENGR 576,Advanced Pavement Design,,,239,1
-39,32,1,1,ENGL 100,Introduction to College Composition,,,239,2
-39,32,2,1,LSC 100,Science and Storytelling,,,239,2
-39,32,3,1,COM ARTS 100,Introduction to Speech Composition,,,239,2
-39,32,4,1,ESL 118,Academic Writing II,,,239,2
-39,33,1,1,E P D 275,Technical Presentations,,,239,2
-39,33,2,1,COM ARTS 105,Public Speaking,,,239,2
-39,33,3,1,COM ARTS 181,Elements of Speech-Honors Course,,,239,2
-39,33,4,1,COM ARTS 262,Theory and Practice of Argumentation and Debate,,,239,2
-39,33,5,1,COM ARTS 266,Theory and Practice of Group Discussion,,,239,2
-39,34,1,1,INTEREGR 397,Engineering Communication (was EPD 397 before Fall 2020),,,239,2
-39,34,2,1,ENGL 201,Intermediate Composition,,,239,2
-39,38,1,1,ECON 101,Principles of Microeconomics,,,239,2
-39,38,2,1,ECON 102,Principles of Macroeconomics,,,239,2
-39,38,3,1,ECON 111,Principles of Economics- Accelerated Treatment,,,239,2
+39,33,1,1,ENGL 100,Introduction to College Composition,,,239,2
+39,33,2,1,LSC 100,Science and Storytelling,,,239,2
+39,33,3,1,COM ARTS 100,Introduction to Speech Composition,,,239,2
+39,33,4,1,ESL 118,Academic Writing II,,,239,2
+39,34,1,1,E P D 275,Technical Presentations,,,239,2
+39,34,2,1,COM ARTS 105,Public Speaking,,,239,2
+39,34,3,1,COM ARTS 181,Elements of Speech-Honors Course,,,239,2
+39,34,4,1,COM ARTS 262,Theory and Practice of Argumentation and Debate,,,239,2
+39,34,5,1,COM ARTS 266,Theory and Practice of Group Discussion,,,239,2
+39,35,1,1,INTEREGR 397,Engineering Communication (was EPD 397 before Fall 2020),,,239,2
+39,35,2,1,ENGL 201,Intermediate Composition,,,239,2
+39,39,1,1,ECON 101,Principles of Microeconomics,,,239,2
+39,39,2,1,ECON 102,Principles of Macroeconomics,,,239,2
+39,39,3,1,ECON 111,Principles of Economics- Accelerated Treatment,,,239,2
 40,1,1,1,CIV ENGR 445,Steel Structures I,,,241,2
 40,1,2,1,CIV ENGR 447,Concrete Structures I,,,241,2
 40,2,1,1,CIV ENGR 578,Senior Capstone Design,4,4,241,2
@@ -3419,30 +3417,30 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 41,7,1,1,CIV ENGR 573,Geometric Design of Transport Facilities,,,243,2
 41,7,2,1,CIV ENGR 574,Trafﬁc Control,,,243,2
 41,7,3,1,CIV ENGR 576,Advanced Pavement Design,,,243,2
-41,10,1,1,CIV ENGR 410,Hydraulic Engineering,3,3,244,1
-41,10,2,1,CIV ENGR 412,Groundwater Hydraulics,3,3,244,1
-41,10,3,1,CIV ENGR 414,Hydrologic Design,3,3,244,1
-41,10,4,1,CIV ENGR 415,Hydrology,3,3,244,1
-41,10,5,1,CIV ENGR 416,Water Resources Systems Analysis,3,3,244,1
-41,10,6,1,CIV ENGR 619,Special Topics in Hydrology,1,3,244,1
-41,11,1,1,CIV ENGR 411,Open Channel Hydraulics,3,3,244,1
-41,11,2,1,CIV ENGR 514,Coastal Engineering,2,3,244,1
-41,11,3,1,CIV ENGR 618,Special Topics in Hydraulics and Fluid Mechanics,1,3,244,1
-41,12,1,1,CIV ENGR 500,Water Chemistry,3,3,244,1
-41,12,2,1,CIV ENGR 501,Water Analysis-Intermediate,3,3,244,1
-41,12,3,1,CIV ENGR/SOIL SCI 623,Microbiology of Waterborne Pathogens and Indicator Organisms,3,3,244,1
-41,12,4,1,CIV ENGR 629,Special Topics in Environmental Engineering (Topic: Environmental Microbial Biotechnology),1,3,244,1
-41,13,1,1,CIV ENGR 322,Environmental Engineering Processes,3,3,244,1
-41,13,2,1,CIV ENGR/BSE/SOIL SCI 372,On-Site Waste Water Treatment and Dispersal,2,2,244,1
-41,13,3,1,CIV ENGR 426,Design of Wastewater Treatment Plants,3,3,244,1
-41,13,4,1,CIV ENGR 428,Water Treatment Plant Design,3,3,244,1
-41,14,1,1,CIV ENGR/G L E 421,Environmental Sustainability Engineering,3,3,244,2
-41,14,2,1,CIV ENGR 427,Solid and Hazardous Wastes Engineering,3,3,244,2
-41,14,3,1,CIV ENGR 522,Hazardous Waste Management,3,3,244,2
-41,14,4,1,CIV ENGR/G L E 635,Remediation Geotechnics,3,3,244,2
-41,15,1,1,CIV ENGR 422,Elements of Public Health Engineering,3,3,244,2
-41,16,1,1,CIV ENGR 423,"Air Pollution Effects, Measurement and Control",3,3,244,2
-41,16,2,1,CIV ENGR 609,Special Topics in Water Chemistry (Topic: Aerosol and Air Pollution Lab),1,3,244,2
+41,11,1,1,CIV ENGR 410,Hydraulic Engineering,3,3,244,1
+41,11,2,1,CIV ENGR 412,Groundwater Hydraulics,3,3,244,1
+41,11,3,1,CIV ENGR 414,Hydrologic Design,3,3,244,1
+41,11,4,1,CIV ENGR 415,Hydrology,3,3,244,1
+41,11,5,1,CIV ENGR 416,Water Resources Systems Analysis,3,3,244,1
+41,11,6,1,CIV ENGR 619,Special Topics in Hydrology,1,3,244,1
+41,12,1,1,CIV ENGR 411,Open Channel Hydraulics,3,3,244,1
+41,12,2,1,CIV ENGR 514,Coastal Engineering,2,3,244,1
+41,12,3,1,CIV ENGR 618,Special Topics in Hydraulics and Fluid Mechanics,1,3,244,1
+41,13,1,1,CIV ENGR 500,Water Chemistry,3,3,244,1
+41,13,2,1,CIV ENGR 501,Water Analysis-Intermediate,3,3,244,1
+41,13,3,1,CIV ENGR/SOIL SCI 623,Microbiology of Waterborne Pathogens and Indicator Organisms,3,3,244,1
+41,13,4,1,CIV ENGR 629,Special Topics in Environmental Engineering (Topic: Environmental Microbial Biotechnology),1,3,244,1
+41,14,1,1,CIV ENGR 322,Environmental Engineering Processes,3,3,244,1
+41,14,2,1,CIV ENGR/BSE/SOIL SCI 372,On-Site Waste Water Treatment and Dispersal,2,2,244,1
+41,14,3,1,CIV ENGR 426,Design of Wastewater Treatment Plants,3,3,244,1
+41,14,4,1,CIV ENGR 428,Water Treatment Plant Design,3,3,244,1
+41,15,1,1,CIV ENGR/G L E 421,Environmental Sustainability Engineering,3,3,244,2
+41,15,2,1,CIV ENGR 427,Solid and Hazardous Wastes Engineering,3,3,244,2
+41,15,3,1,CIV ENGR 522,Hazardous Waste Management,3,3,244,2
+41,15,4,1,CIV ENGR/G L E 635,Remediation Geotechnics,3,3,244,2
+41,16,1,1,CIV ENGR 422,Elements of Public Health Engineering,3,3,244,2
+41,17,1,1,CIV ENGR 423,"Air Pollution Effects, Measurement and Control",3,3,244,2
+41,17,2,1,CIV ENGR 609,Special Topics in Water Chemistry (Topic: Aerosol and Air Pollution Lab),1,3,244,2
 42,10,1,1,INTEREGR 170,Design Practicum,3,3,246,2
 42,11,1,1,MATH 221,Calculus and Analytic Geometry 1,5,5,247,1
 42,11,1,2,MATH 217,Calculus with Algebra and Trigonometry II,,,247,1
@@ -3503,20 +3501,20 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 42,31,2,1,CBE 512,Energy Technologies and Sustainability,,,248,1
 42,31,3,1,CIV ENGR/G L E 421,Environmental Sustainability Engineering,,,248,1
 42,31,4,1,GEOSCI/ENVIR ST 411,Energy Resources,,,248,1
-42,32,1,1,ENGL 100,Introduction to College Composition,,,248,2
-42,32,2,1,LSC 100,Science and Storytelling,,,248,2
-42,32,3,1,COM ARTS 100,Introduction to Speech Composition,,,248,2
-42,32,4,1,ESL 118,Academic Writing II,,,248,2
-42,33,1,1,E P D 275,Technical Presentations,,,248,2
-42,33,2,1,COM ARTS 105,Public Speaking,,,248,2
-42,33,3,1,COM ARTS 181,Elements of Speech-Honors Course,,,248,2
-42,33,4,1,COM ARTS 262,Theory and Practice of Argumentation and Debate,,,248,2
-42,33,5,1,COM ARTS 266,Theory and Practice of Group Discussion,,,248,2
-42,34,1,1,INTEREGR 397,Engineering Communication,,,248,2
-42,34,2,1,ENGL 201,Intermediate Composition,,,248,2
-42,38,1,1,ECON 101,Principles of Microeconomics,,,248,2
-42,38,2,1,ECON 102,Principles of Macroeconomics,,,248,2
-42,38,3,1,ECON 111,Principles of Economics- Accelerated Treatment,,,248,2
+42,33,1,1,ENGL 100,Introduction to College Composition,,,248,2
+42,33,2,1,LSC 100,Science and Storytelling,,,248,2
+42,33,3,1,COM ARTS 100,Introduction to Speech Composition,,,248,2
+42,33,4,1,ESL 118,Academic Writing II,,,248,2
+42,34,1,1,E P D 275,Technical Presentations,,,248,2
+42,34,2,1,COM ARTS 105,Public Speaking,,,248,2
+42,34,3,1,COM ARTS 181,Elements of Speech-Honors Course,,,248,2
+42,34,4,1,COM ARTS 262,Theory and Practice of Argumentation and Debate,,,248,2
+42,34,5,1,COM ARTS 266,Theory and Practice of Group Discussion,,,248,2
+42,35,1,1,INTEREGR 397,Engineering Communication,,,248,2
+42,35,2,1,ENGL 201,Intermediate Composition,,,248,2
+42,39,1,1,ECON 101,Principles of Microeconomics,,,248,2
+42,39,2,1,ECON 102,Principles of Macroeconomics,,,248,2
+42,39,3,1,ECON 111,Principles of Economics- Accelerated Treatment,,,248,2
 43,10,1,1,MATH 221,Calculus and Analytic Geometry 1,5,5,251,2
 43,10,1,2,MATH 217,Calculus with Algebra and Trigonometry II,,,251,2
 43,10,1,3,MATH 275,Topics in Calculus I,,,251,2
@@ -4285,66 +4283,66 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 55,12,8,1,M E 364,Elementary Heat Transfer,3,3,290,2
 55,12,8,2,M S & E 331,Transport Phenomena in Materials,,,290,2
 55,12,9,1,INTEREGR 170,Design Practicum,3,3,290,2
-55,13,1,1,E P 468,Introduction to Engineering Research,1,1,290,2
-55,13,2,1,E P 469,Research Proposal in Engineering Physics,1,1,290,2
-55,13,3,1,E P 568,Research Practicum in Engineering Physics I,3,3,290,2
-55,13,4,1,E P 569,Research Practicum in Engineering Physics II,3,3,290,2
-55,15,1,1,PHYSICS 551,Solid State Physics,3,3,291,1
-55,16,1,1,E P/E M A 615,Micro- and Nanoscale Mechanics,3,3,291,1
-55,16,2,1,M S & E 553,Nanomaterials & Nanotechnology,3,3,291,1
-55,17,1,1,E M A 506,Advanced Mechanics of Materials I,3,3,291,1
-55,17,2,1,E M A 622,Mechanics of Continua,3,3,291,1
-55,17,3,1,E M A 519,Fracture Mechanics,3,3,291,1
-55,18,1,1,M S & E 448,Crystallography and X-Ray Diffraction,3,3,291,1
-55,18,2,1,E M A 611,Advanced Mechanical Testing of Materials,3,3,291,1
-55,18,3,1,M E 601,Special Topics in Mechanical Engineering (Micro & Nano Fabrication),1,3,291,1
-55,18,4,1,N E 602,Special Topics in Reactor Engineering (Vacuum Technology Lab),0,3,291,1
-55,18,5,1,PHYSICS 623,Electronic Aids to Measurement,4,4,291,1
-55,18,6,1,PHYSICS 625,Applied Optics,4,4,291,1
-55,18,7,1,M S & E 748,Structural Analysis of Materials,3,3,291,1
-55,19,1,1,M S & E 333,Microprocessing of Materials,3,3,291,1
-55,19,2,1,E C E 335,Microelectronic Devices,3,3,291,1
-55,19,3,1,M S & E 434,Introduction to Thin-Film Deposition Processes,3,3,291,1
-55,19,4,1,M S & E 441,Deformation of Solids,3,3,291,1
-55,19,5,1,E C E 445,Semiconductor Physics and Devices,3,3,291,1
-55,19,6,1,M S & E 451,Introduction to Ceramic Materials,3,3,291,1
-55,19,7,1,E M A/M S & E 541,Heterogeneous and Multiphase Materials,3,3,291,1
-55,19,8,1,M S & E 560,Fundamentals of Atomistic Modeling,3,3,291,1
-55,19,9,1,M S & E 570,Properties of Solid Surfaces,3,3,291,1
-55,19,10,1,CHEM 630,Selected Topics in Analytical Chemistry,1,3,291,1
-55,19,11,1,M S & E 756,Structure and Properties of Advanced Electronic Materials,3,3,291,1
-55,21,1,1,N E/E C E/PHYSICS 525,Introduction to Plasmas,3,3,291,1
-55,22,1,1,N E/E C E/PHYSICS 527,Plasma Conﬁnement and Heating,3,3,291,1
-55,22,2,1,N E/E C E 528,Plasma Processing and Technology,3,3,291,2
-55,23,1,1,N E 526,Laboratory Course in Plasmas,3,3,291,2
-55,24,1,1,N E 408,Ionizing Radiation,3,3,291,2
-55,24,2,1,N E 536,Feasibility St of Power from Controlled Thermonuclear Fusion,3,3,291,2
-55,24,3,1,PHYSICS 415,Thermal Physics,3,3,291,2
-55,24,4,1,PHYSICS 623,Electronic Aids to Measurement,4,4,291,2
-55,24,5,1,PHYSICS 625,Applied Optics,4,4,291,2
-55,24,6,1,N E/E C E/PHYSICS 724,Waves and Instabilities in Plasmas,3,3,291,2
-55,24,7,1,N E/E C E/PHYSICS 725,Plasma Kinetic Theory and Radiation Processes,3,3,291,2
-55,24,8,1,N E/E C E/PHYSICS 726,Plasma Magnetohydrodynamics,3,3,291,2
-55,27,1,1,N E/MED PHYS 506,Monte Carlo Radiation Transport,3,3,291,2
-55,27,2,1,M E 573,Computational Fluid Dynamics,3,3,291,2
-55,27,3,1,E M A 605,Introduction to Finite Elements,3,3,291,2
-55,27,4,1,E C E 742,Computational Methods in Electromagnetics,3,3,291,2
-55,30,1,1,E P/E M A 476,Introduction to Scientiﬁc Computing for Engineering Physics,3,3,291,2
-55,30,2,1,COMP SCI 300,Programming II,3,3,291,2
-55,30,3,1,COMP SCI/MATH 513,Numerical Linear Algebra,3,3,291,2
-55,30,4,1,COMP SCI/MATH 514,Numerical Analysis,3,3,291,2
-55,30,5,1,COMP SCI/I SY E/MATH/STAT 525,Linear Optimization,3,3,291,2
-55,30,6,1,COMP SCI 577,Introduction to Algorithms,4,4,291,2
-55,30,7,1,COMP SCI/MATH 714,Methods of Computational Mathematics I,3,3,291,2
-55,30,8,1,COMP SCI/MATH 715,Methods of Computational Mathematics II,3,3,291,2
-55,30,9,1,M S & E 560,Fundamentals of Atomistic Modeling,3,3,291,2
-55,30,10,1,M E/COMP SCI/E C E/E M A/E P 759,High Performance Computing for Applications in Engineering,3,3,291,2
-55,37,1,1,ENGL 100,Introduction to College Composition,3,3,292,1
-55,37,1,2,COM ARTS 100,Introduction to Speech Composition,,,292,1
-55,37,1,3,LSC 100,Science and Storytelling,,,292,1
-55,37,1,4,ESL 118,Academic Writing II,,,292,1
-55,37,2,1,E P D 275,Technical Presentations,2,2,292,1
-55,37,3,1,INTEREGR 397,Engineering Communication (was EPD 397 before Fall 2020),3,3,292,1
+55,15,1,1,E P 468,Introduction to Engineering Research,1,1,290,2
+55,15,2,1,E P 469,Research Proposal in Engineering Physics,1,1,290,2
+55,15,3,1,E P 568,Research Practicum in Engineering Physics I,3,3,290,2
+55,15,4,1,E P 569,Research Practicum in Engineering Physics II,3,3,290,2
+55,17,1,1,PHYSICS 551,Solid State Physics,3,3,291,1
+55,18,1,1,E P/E M A 615,Micro- and Nanoscale Mechanics,3,3,291,1
+55,18,2,1,M S & E 553,Nanomaterials & Nanotechnology,3,3,291,1
+55,19,1,1,E M A 506,Advanced Mechanics of Materials I,3,3,291,1
+55,19,2,1,E M A 622,Mechanics of Continua,3,3,291,1
+55,19,3,1,E M A 519,Fracture Mechanics,3,3,291,1
+55,20,1,1,M S & E 448,Crystallography and X-Ray Diffraction,3,3,291,1
+55,20,2,1,E M A 611,Advanced Mechanical Testing of Materials,3,3,291,1
+55,20,3,1,M E 601,Special Topics in Mechanical Engineering (Micro & Nano Fabrication),1,3,291,1
+55,20,4,1,N E 602,Special Topics in Reactor Engineering (Vacuum Technology Lab),0,3,291,1
+55,20,5,1,PHYSICS 623,Electronic Aids to Measurement,4,4,291,1
+55,20,6,1,PHYSICS 625,Applied Optics,4,4,291,1
+55,20,7,1,M S & E 748,Structural Analysis of Materials,3,3,291,1
+55,21,1,1,M S & E 333,Microprocessing of Materials,3,3,291,1
+55,21,2,1,E C E 335,Microelectronic Devices,3,3,291,1
+55,21,3,1,M S & E 434,Introduction to Thin-Film Deposition Processes,3,3,291,1
+55,21,4,1,M S & E 441,Deformation of Solids,3,3,291,1
+55,21,5,1,E C E 445,Semiconductor Physics and Devices,3,3,291,1
+55,21,6,1,M S & E 451,Introduction to Ceramic Materials,3,3,291,1
+55,21,7,1,E M A/M S & E 541,Heterogeneous and Multiphase Materials,3,3,291,1
+55,21,8,1,M S & E 560,Fundamentals of Atomistic Modeling,3,3,291,1
+55,21,9,1,M S & E 570,Properties of Solid Surfaces,3,3,291,1
+55,21,10,1,CHEM 630,Selected Topics in Analytical Chemistry,1,3,291,1
+55,21,11,1,M S & E 756,Structure and Properties of Advanced Electronic Materials,3,3,291,1
+55,23,1,1,N E/E C E/PHYSICS 525,Introduction to Plasmas,3,3,291,1
+55,24,1,1,N E/E C E/PHYSICS 527,Plasma Conﬁnement and Heating,3,3,291,1
+55,24,2,1,N E/E C E 528,Plasma Processing and Technology,3,3,291,2
+55,25,1,1,N E 526,Laboratory Course in Plasmas,3,3,291,2
+55,26,1,1,N E 408,Ionizing Radiation,3,3,291,2
+55,26,2,1,N E 536,Feasibility St of Power from Controlled Thermonuclear Fusion,3,3,291,2
+55,26,3,1,PHYSICS 415,Thermal Physics,3,3,291,2
+55,26,4,1,PHYSICS 623,Electronic Aids to Measurement,4,4,291,2
+55,26,5,1,PHYSICS 625,Applied Optics,4,4,291,2
+55,26,6,1,N E/E C E/PHYSICS 724,Waves and Instabilities in Plasmas,3,3,291,2
+55,26,7,1,N E/E C E/PHYSICS 725,Plasma Kinetic Theory and Radiation Processes,3,3,291,2
+55,26,8,1,N E/E C E/PHYSICS 726,Plasma Magnetohydrodynamics,3,3,291,2
+55,29,1,1,N E/MED PHYS 506,Monte Carlo Radiation Transport,3,3,291,2
+55,29,2,1,M E 573,Computational Fluid Dynamics,3,3,291,2
+55,29,3,1,E M A 605,Introduction to Finite Elements,3,3,291,2
+55,29,4,1,E C E 742,Computational Methods in Electromagnetics,3,3,291,2
+55,32,1,1,E P/E M A 476,Introduction to Scientiﬁc Computing for Engineering Physics,3,3,291,2
+55,32,2,1,COMP SCI 300,Programming II,3,3,291,2
+55,32,3,1,COMP SCI/MATH 513,Numerical Linear Algebra,3,3,291,2
+55,32,4,1,COMP SCI/MATH 514,Numerical Analysis,3,3,291,2
+55,32,5,1,COMP SCI/I SY E/MATH/STAT 525,Linear Optimization,3,3,291,2
+55,32,6,1,COMP SCI 577,Introduction to Algorithms,4,4,291,2
+55,32,7,1,COMP SCI/MATH 714,Methods of Computational Mathematics I,3,3,291,2
+55,32,8,1,COMP SCI/MATH 715,Methods of Computational Mathematics II,3,3,291,2
+55,32,9,1,M S & E 560,Fundamentals of Atomistic Modeling,3,3,291,2
+55,32,10,1,M E/COMP SCI/E C E/E M A/E P 759,High Performance Computing for Applications in Engineering,3,3,291,2
+55,39,1,1,ENGL 100,Introduction to College Composition,3,3,292,1
+55,39,1,2,COM ARTS 100,Introduction to Speech Composition,,,292,1
+55,39,1,3,LSC 100,Science and Storytelling,,,292,1
+55,39,1,4,ESL 118,Academic Writing II,,,292,1
+55,39,2,1,E P D 275,Technical Presentations,2,2,292,1
+55,39,3,1,INTEREGR 397,Engineering Communication (was EPD 397 before Fall 2020),3,3,292,1
 56,1,1,1,N E/M S & E 423,Nuclear Engineering Materials,3,3,294,1
 56,1,2,1,N E 424,Nuclear Materials Laboratory,1,1,294,1
 56,1,3,1,M S & E/M E 462,Welding Metallurgy,3,3,294,2
@@ -5254,530 +5252,530 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 71,4,1,1,ANTHRO 370,Field Course in Archaeology,3,6,406,1
 71,5,1,1,ANTHRO 352,Ancient Technology and Invention,,,406,1
 71,5,2,1,ANTHRO 490,Undergraduate Seminar,,,406,1
-72,1,1,1,ART HIST 104,The Art of Diversity: Race and Representation in the Art and Visual Culture of the United States,,,409,2
-72,1,2,1,ART HIST 201,History of Western Art I: From Pyramids to Cathedrals,,,409,2
-72,1,3,1,ART HIST 202,History of Western Art II: From Renaissance to Contemporary,,,409,2
-72,1,4,1,ART HIST 203,Survey of Asian Art,,,409,2
-72,1,5,1,ART HIST 205,Global Arts,,,409,2
-72,1,6,1,ART HIST 210,A History of the World in 20 Buildings,,,409,2
-72,1,7,1,ART HIST 227,The Ends of Modernism,,,409,2
-72,1,8,1,ART HIST/AFROAMER 241,Introduction to African Art and Architecture,,,409,2
-72,1,9,1,ART HIST/ANTHRO/DS/HISTORY/LAND ARC 264,Dimensions of Material Culture,,,409,2
-72,2,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,409,2
-72,2,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,409,2
-72,2,3,1,ART HIST 302,Greek Sculpture,,,409,2
-72,2,4,1,ART HIST 303,Topics in Art History,,,409,2
-72,2,5,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,409,2
-72,2,6,1,ART HIST 305,History of Islamic Art and Architecture,,,409,2
-72,2,7,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,409,2
-72,2,8,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,409,2
-72,2,9,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,409,2
-72,2,10,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,409,2
-72,2,11,1,ART HIST 320,Italian Renaissance Art,,,409,2
-72,2,12,1,ART HIST 321,,,,409,2
-72,2,13,1,ART HIST 322,"Italian Art from Donatello to Leonardo da Vinci, 1400-1500",,,409,2
-72,2,14,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,409,2
-72,2,15,1,ART HIST 331,"Angels, Demons, and Nudes: Early Netherlandish Painting from Bosch to Bruegel",,,409,2
-72,2,16,1,ART HIST 332,,,,409,2
-72,2,17,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,410,1
-72,2,18,1,ART HIST 336,Study Abroad in Renaissance/ Baroque/Northern Art,,,410,1
-72,2,19,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,410,1
-72,2,20,1,ART HIST 338,Study Abroad in African/Asian Art,,,410,1
-72,2,21,1,ART HIST 341,Italian Baroque Art,,,410,1
-72,2,22,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,410,1
-72,2,23,1,ART HIST 350,19th Century Painting in Europe,,,410,1
-72,2,24,1,ART HIST 351,20th Century Art in Europe,,,410,1
-72,2,25,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,410,1
-72,2,26,1,ART HIST 355,History of Photography,,,410,1
-72,2,27,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,410,1
-72,2,28,1,ART HIST/AMER IND 359,American Indian Art History: Contemporary Issues,,,410,1
-72,2,29,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,410,1
-72,2,30,1,ART HIST/DS 363,American Decorative Arts and Interiors: 1620-1840,,,410,1
-72,2,31,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,410,1
-72,2,32,1,ART HIST 365,The Concept of Contemporary Art,,,410,1
-72,2,33,1,ART HIST 368,,,,410,1
-72,2,34,1,ART HIST 371,,,,410,1
-72,2,35,1,ART HIST 372,Arts of Japan,,,410,1
-72,2,36,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,410,1
-72,2,37,1,ART HIST 375,Later Japanese Painting and Woodblock Prints,,,410,1
-72,2,38,1,ART HIST/ASIAN 379,Cities of Asia,,,410,1
-72,3,1,1,ART HIST 403,Topics in Art History,,,410,1
-72,3,2,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,410,1
-72,3,3,1,ART HIST 407,Topics in Nineteenth Century Art,,,410,1
-72,3,4,1,ART HIST 408,Topics in Twentieth-Century Art,,,410,1
-72,3,5,1,ART HIST 409,Topics in Contemporary Art,,,410,1
-72,3,6,1,ART HIST 411,Topics in Asian Art,,,410,1
-72,3,7,1,ART HIST 412,Topics in African and African Diaspora Art History,,,410,1
-72,3,8,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,410,1
-72,3,9,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,410,1
-72,3,10,1,ART HIST 420,Topics in Italian Renaissance Art,,,410,1
-72,3,11,1,ART HIST 425,Race and Gender in Italian Early Modern Art,,,410,1
-72,3,12,1,ART HIST/ASIAN 428,Visual Cultures of India,,,410,2
-72,3,13,1,ART HIST 430,Topics in Visual Culture,,,410,2
-72,3,14,1,ART HIST 431,Topics in Theory,,,410,2
-72,3,15,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,410,2
-72,3,16,1,ART HIST 436,Study Abroad in Renaissance/ Baroque/Northern Art,,,410,2
-72,3,17,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,410,2
-72,3,18,1,ART HIST 438,Study Abroad in African/Asian Art,,,410,2
-72,3,19,1,ART HIST 440,Art and Power in the Arab World,,,410,2
-72,3,20,1,ART HIST 449,Topics in Architectural History,,,410,2
-72,3,21,1,ART HIST 454,"Art in Germany, 1900-1945",,,410,2
-72,3,22,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,410,2
-72,3,23,1,ART HIST 463,,,,410,2
-72,3,24,1,ART HIST/DS/HISTORY 464,Dimensions of Material Culture,,,410,2
-72,3,25,1,ART HIST 468,Frank Lloyd Wright,,,410,2
-72,3,26,1,ART HIST 469,Interdisciplinary Studies in the Arts,,,410,2
-72,3,27,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,410,2
-72,3,28,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,410,2
-72,3,29,1,ART HIST 479,Art and History in Africa,,,410,2
-72,3,30,1,ART HIST 601,Introduction to Museum Studies I,,,410,2
-72,3,31,1,ART HIST 602,Introduction to Museum Studies II,,,410,2
-72,3,32,1,ART HIST 603,Curatorial Studies Colloquium,,,410,2
-72,4,1,1,ART HIST 500,Proseminar: Special Topics in Art History,,,410,2
-72,4,2,1,ART HIST 505,Proseminar in Ancient Art,,,410,2
-72,4,3,1,ART HIST 506,Curatorial Studies Exhibition Practice,,,410,2
-72,4,4,1,ART HIST 515,Proseminar in Medieval Art,,,410,2
-72,4,5,1,ART HIST 525,Proseminar in Italian Renaissance Art,,,410,2
-72,4,6,1,ART HIST 535,Proseminar in Northern European Painting,,,410,2
-72,4,7,1,ART HIST 555,Proseminar in 19th Century European Art,,,410,2
-72,4,8,1,ART HIST 556,Proseminar in 20th Century European Art,,,410,2
-72,4,9,1,ART HIST 563,Proseminar in Material Culture,,,410,2
-72,4,10,1,ART HIST 565,,,,410,2
-72,4,11,1,ART HIST 567,Proseminar in American Architecture,,,410,2
-72,4,12,1,ART HIST 569,Interdisciplinary Studies in the Arts,,,410,2
-72,4,13,1,ART HIST 575,Proseminar in Japanese Art,,,410,2
-72,4,14,1,ART HIST 576,Proseminar in Chinese Art,,,410,2
-72,4,15,1,ART HIST 579,Proseminar in African Art,,,410,2
-72,7,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,411,1
-72,7,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,411,1
-72,7,3,1,ART HIST 302,Greek Sculpture,,,411,1
-72,7,4,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,411,1
-72,7,5,1,ART HIST 305,History of Islamic Art and Architecture,,,411,1
-72,7,6,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,411,1
-72,7,7,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,411,1
-72,7,8,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,411,1
-72,7,9,1,ART HIST 321,,,,411,1
-72,7,10,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,411,1
-72,7,11,1,ART HIST 371,,,,411,1
-72,7,12,1,ART HIST 372,Arts of Japan,,,411,1
-72,7,13,1,ART HIST/ASIAN 379,Cities of Asia,,,411,1
-72,7,14,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,411,1
-72,7,15,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,411,1
-72,7,16,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,411,1
-72,7,17,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,411,1
-72,7,18,1,ART HIST 440,Art and Power in the Arab World,,,411,1
-72,7,19,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,411,1
-72,7,20,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,411,1
-72,8,1,1,ART HIST 305,History of Islamic Art and Architecture,,,411,1
-72,8,2,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,411,1
-72,8,3,1,ART HIST 320,Italian Renaissance Art,,,411,1
-72,8,4,1,ART HIST 322,"Italian Art from Donatello to Leonardo da Vinci, 1400-1500",,,411,2
-72,8,5,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,411,2
-72,8,6,1,ART HIST 331,"Angels, Demons, and Nudes: Early Netherlandish Painting from Bosch to Bruegel",,,411,2
-72,8,7,1,ART HIST 332,,,,411,2
-72,8,8,1,ART HIST 336,Study Abroad in Renaissance/ Baroque/Northern Art,,,411,2
-72,8,9,1,ART HIST 341,Italian Baroque Art,,,411,2
-72,8,10,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,411,2
-72,8,11,1,ART HIST/DS 363,American Decorative Arts and Interiors: 1620-1840,,,411,2
-72,8,12,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,411,2
-72,8,13,1,ART HIST 371,,,,411,2
-72,8,14,1,ART HIST 372,Arts of Japan,,,411,2
-72,8,15,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,411,2
-72,8,16,1,ART HIST 375,Later Japanese Painting and Woodblock Prints,,,411,2
-72,8,17,1,ART HIST/ASIAN 379,Cities of Asia,,,411,2
-72,8,18,1,ART HIST 420,Topics in Italian Renaissance Art,,,411,2
-72,8,19,1,ART HIST 425,Race and Gender in Italian Early Modern Art,,,411,2
-72,8,20,1,ART HIST 436,Study Abroad in Renaissance/ Baroque/Northern Art,,,411,2
-72,8,21,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,411,2
-72,8,22,1,ART HIST 479,Art and History in Africa,,,411,2
-72,9,1,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,411,2
-72,9,2,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,411,2
-72,9,3,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,411,2
-72,9,4,1,ART HIST 350,19th Century Painting in Europe,,,411,2
-72,9,5,1,ART HIST 351,20th Century Art in Europe,,,411,2
-72,9,6,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,411,2
-72,9,7,1,ART HIST 355,History of Photography,,,411,2
-72,9,8,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,411,2
-72,9,9,1,ART HIST/DS 363,American Decorative Arts and Interiors: 1620-1840,,,411,2
-72,9,10,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,411,2
-72,9,11,1,ART HIST 368,,,,412,1
-72,9,12,1,ART HIST 371,,,,412,1
-72,9,13,1,ART HIST 372,Arts of Japan,,,412,1
-72,9,14,1,ART HIST/ASIAN 379,Cities of Asia,,,412,1
-72,9,15,1,ART HIST 407,Topics in Nineteenth Century Art,,,412,1
-72,9,16,1,ART HIST 408,Topics in Twentieth-Century Art,,,412,1
-72,9,17,1,ART HIST/ASIAN 428,Visual Cultures of India,,,412,1
-72,9,18,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,412,1
-72,9,19,1,ART HIST 454,"Art in Germany, 1900-1945",,,412,1
-72,9,20,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,412,1
-72,9,21,1,ART HIST 463,,,,412,1
-72,9,22,1,ART HIST 468,Frank Lloyd Wright,,,412,1
-72,9,23,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,412,1
-72,10,1,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,412,1
-72,10,2,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,412,1
-72,10,3,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,412,1
-72,10,4,1,ART HIST 351,20th Century Art in Europe,,,412,1
-72,10,5,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,412,1
-72,10,6,1,ART HIST 355,History of Photography,,,412,1
-72,10,7,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,412,1
-72,10,8,1,ART HIST 365,The Concept of Contemporary Art,,,412,1
-72,10,9,1,ART HIST 371,,,,412,1
-72,10,10,1,ART HIST 372,Arts of Japan,,,412,1
-72,10,11,1,ART HIST/ASIAN 379,Cities of Asia,,,412,1
-72,10,12,1,ART HIST 408,Topics in Twentieth-Century Art,,,412,1
-72,10,13,1,ART HIST 409,Topics in Contemporary Art,,,412,1
-72,10,14,1,ART HIST/ASIAN 428,Visual Cultures of India,,,412,1
-72,10,15,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,412,1
-72,10,16,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,412,1
-72,10,17,1,ART HIST 463,,,,412,1
-72,10,18,1,ART HIST 468,Frank Lloyd Wright,,,412,1
-72,10,19,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,412,1
-72,10,20,1,ART HIST 479,Art and History in Africa,,,412,1
-72,12,1,1,ART HIST/AFROAMER 242,Introduction to Afro-American Art,,,412,2
-72,12,2,1,ART HIST 305,History of Islamic Art and Architecture,,,412,2
-72,12,3,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,412,2
-72,12,4,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,412,2
-72,12,5,1,ART HIST/ASIAN 379,Cities of Asia,,,412,2
-72,12,6,1,ART HIST 412,Topics in African and African Diaspora Art History,,,412,2
-72,12,7,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,412,2
-72,12,8,1,ART HIST 440,Art and Power in the Arab World,,,412,2
-72,12,9,1,ART HIST/AFROAMER 643,Selected Topics in African Diaspora Art History,,,412,2
-72,13,1,1,ART HIST 305,History of Islamic Art and Architecture,,,412,2
-72,13,2,1,ART HIST 338,Study Abroad in African/Asian Art,,,412,2
-72,13,3,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,412,2
-72,13,4,1,ART HIST 412,Topics in African and African Diaspora Art History,,,412,2
-72,13,5,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,412,2
-72,13,6,1,ART HIST 440,Art and Power in the Arab World,,,412,2
-72,13,7,1,ART HIST 479,Art and History in Africa,,,412,2
-72,14,1,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,412,2
-72,14,2,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,412,2
-72,14,3,1,ART HIST 338,Study Abroad in African/Asian Art,,,412,2
-72,14,4,1,ART HIST 371,,,,412,2
-72,14,5,1,ART HIST 372,Arts of Japan,,,412,2
-72,14,6,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,412,2
-72,14,7,1,ART HIST 375,Later Japanese Painting and Woodblock Prints,,,412,2
-72,14,8,1,ART HIST/ASIAN 379,Cities of Asia,,,412,2
-72,14,9,1,ART HIST 411,Topics in Asian Art,,,412,2
-72,14,10,1,ART HIST/ASIAN 428,Visual Cultures of India,,,413,1
-72,14,11,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,413,1
-72,14,12,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,413,1
-72,15,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,413,1
-72,15,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,413,1
-72,15,3,1,ART HIST 302,Greek Sculpture,,,413,1
-72,15,4,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,413,1
-72,15,5,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,413,1
-72,15,6,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,413,1
-72,15,7,1,ART HIST 320,Italian Renaissance Art,,,413,1
-72,15,8,1,ART HIST 321,,,,413,1
-72,15,9,1,ART HIST 322,"Italian Art from Donatello to Leonardo da Vinci, 1400-1500",,,413,1
-72,15,10,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,413,1
-72,15,11,1,ART HIST 331,"Angels, Demons, and Nudes: Early Netherlandish Painting from Bosch to Bruegel",,,413,1
-72,15,12,1,ART HIST 332,,,,413,1
-72,15,13,1,ART HIST 341,Italian Baroque Art,,,413,1
-72,15,14,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,413,1
-72,15,15,1,ART HIST 350,19th Century Painting in Europe,,,413,1
-72,15,16,1,ART HIST 351,20th Century Art in Europe,,,413,1
-72,15,17,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,413,1
-72,15,18,1,ART HIST 355,History of Photography,,,413,1
-72,15,19,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,413,1
-72,15,20,1,ART HIST 365,The Concept of Contemporary Art,,,413,1
-72,15,21,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,413,1
-72,15,22,1,ART HIST 407,Topics in Nineteenth Century Art,,,413,1
-72,15,23,1,ART HIST 408,Topics in Twentieth-Century Art,,,413,1
-72,15,24,1,ART HIST 409,Topics in Contemporary Art,,,413,1
-72,15,25,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,413,1
-72,15,26,1,ART HIST 420,Topics in Italian Renaissance Art,,,413,1
-72,15,27,1,ART HIST 425,Race and Gender in Italian Early Modern Art,,,413,1
-72,15,28,1,ART HIST 454,"Art in Germany, 1900-1945",,,413,1
-72,16,1,1,ART HIST 355,History of Photography,,,413,2
-72,16,2,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,413,2
-72,16,3,1,ART HIST/AMER IND 359,American Indian Art History: Contemporary Issues,,,413,2
-72,16,4,1,ART HIST/DS 363,American Decorative Arts and Interiors: 1620-1840,,,413,2
-72,16,5,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,413,2
-72,16,6,1,ART HIST 365,The Concept of Contemporary Art,,,413,2
-72,16,7,1,ART HIST 368,,,,413,2
-72,16,8,1,ART HIST 409,Topics in Contemporary Art,,,413,2
-72,16,9,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,413,2
-72,16,10,1,ART HIST 463,,,,413,2
-72,16,11,1,ART HIST 468,Frank Lloyd Wright,,,413,2
-72,17,1,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,413,2
-72,17,2,1,ART HIST 355,History of Photography,,,413,2
-72,17,3,1,ART HIST 365,The Concept of Contemporary Art,,,413,2
-72,17,4,1,ART HIST 409,Topics in Contemporary Art,,,413,2
-72,17,5,1,ART HIST/ASIAN 428,Visual Cultures of India,,,413,2
-72,17,6,1,ART HIST 430,Topics in Visual Culture,,,413,2
-72,17,7,1,ART HIST 431,Topics in Theory,,,413,2
-72,17,8,1,ART HIST 449,Topics in Architectural History,,,413,2
-72,17,9,1,ART HIST 463,,,,413,2
-72,17,10,1,ART HIST/DS/HISTORY 464,Dimensions of Material Culture,,,413,2
-72,17,11,1,ART HIST 469,Interdisciplinary Studies in the Arts,,,413,2
-72,17,12,1,ART HIST 601,Introduction to Museum Studies I,,,413,2
-72,17,13,1,ART HIST 602,Introduction to Museum Studies II,,,413,2
-72,17,14,1,ART HIST 603,Curatorial Studies Colloquium,,,413,2
-72,17,15,1,ART HIST/ASIAN 621,"Mapping, Making, and Representing Colonial Spaces",,,413,2
-72,17,16,1,ART HIST/HISTORY/JOURN/L I S 650,History of Books and Print Culture in Europe and North America,,,413,2
-73,1,1,1,ART HIST 104,The Art of Diversity: Race and Representation in the Art and Visual Culture of the United States,,,417,2
-73,1,2,1,ART HIST 201,History of Western Art I: From Pyramids to Cathedrals,,,417,2
-73,1,3,1,ART HIST 202,History of Western Art II: From Renaissance to Contemporary,,,417,2
-73,1,4,1,ART HIST 203,Survey of Asian Art,,,417,2
-73,1,5,1,ART HIST 205,Global Arts,,,417,2
-73,1,6,1,ART HIST 210,A History of the World in 20 Buildings,,,417,2
-73,1,7,1,ART HIST 227,The Ends of Modernism,,,417,2
-73,1,8,1,ART HIST/AFROAMER 241,Introduction to African Art and Architecture,,,417,2
-73,1,9,1,ART HIST/ANTHRO/DS/HISTORY/LAND ARC 264,Dimensions of Material Culture,,,417,2
-73,2,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,417,2
-73,2,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,417,2
-73,2,3,1,ART HIST 302,Greek Sculpture,,,417,2
-73,2,4,1,ART HIST 303,Topics in Art History,,,417,2
-73,2,5,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,417,2
-73,2,6,1,ART HIST 305,History of Islamic Art and Architecture,,,417,2
-73,2,7,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,417,2
-73,2,8,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,418,1
-73,2,9,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,418,1
-73,2,10,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,418,1
-73,2,11,1,ART HIST 320,Italian Renaissance Art,,,418,1
-73,2,12,1,ART HIST 321,,,,418,1
-73,2,13,1,ART HIST 322,"Italian Art from Donatello to Leonardo da Vinci, 1400-1500",,,418,1
-73,2,14,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,418,1
-73,2,15,1,ART HIST 331,"Angels, Demons, and Nudes: Early Netherlandish Painting from Bosch to Bruegel",,,418,1
-73,2,16,1,ART HIST 332,,,,418,1
-73,2,17,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,418,1
-73,2,18,1,ART HIST 336,Study Abroad in Renaissance/ Baroque/Northern Art,,,418,1
-73,2,19,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,418,1
-73,2,20,1,ART HIST 338,Study Abroad in African/Asian Art,,,418,1
-73,2,21,1,ART HIST 341,Italian Baroque Art,,,418,1
-73,2,22,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,418,1
-73,2,23,1,ART HIST 350,19th Century Painting in Europe,,,418,1
-73,2,24,1,ART HIST 351,20th Century Art in Europe,,,418,1
-73,2,25,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,418,1
-73,2,26,1,ART HIST 355,History of Photography,,,418,1
-73,2,27,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,418,1
-73,2,28,1,ART HIST/AMER IND 359,American Indian Art History: Contemporary Issues,,,418,1
-73,2,29,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,418,1
-73,2,30,1,ART HIST/DS 363,American Decorative Arts and Interiors: 1620-1840,,,418,1
-73,2,31,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,418,1
-73,2,32,1,ART HIST 365,The Concept of Contemporary Art,,,418,1
-73,2,33,1,ART HIST 368,,,,418,1
-73,2,34,1,ART HIST 371,,,,418,1
-73,2,35,1,ART HIST 372,Arts of Japan,,,418,1
-73,2,36,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,418,1
-73,2,37,1,ART HIST 375,Later Japanese Painting and Woodblock Prints,,,418,1
-73,2,38,1,ART HIST/ASIAN 379,Cities of Asia,,,418,1
-73,3,1,1,ART HIST 403,Topics in Art History,,,418,2
-73,3,2,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,418,2
-73,3,3,1,ART HIST 407,Topics in Nineteenth Century Art,,,418,2
-73,3,4,1,ART HIST 408,Topics in Twentieth-Century Art,,,418,2
-73,3,5,1,ART HIST 409,Topics in Contemporary Art,,,418,2
-73,3,6,1,ART HIST 411,Topics in Asian Art,,,418,2
-73,3,7,1,ART HIST 412,Topics in African and African Diaspora Art History,,,418,2
-73,3,8,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,418,2
-73,3,9,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,418,2
-73,3,10,1,ART HIST 420,Topics in Italian Renaissance Art,,,418,2
-73,3,11,1,ART HIST 425,Race and Gender in Italian Early Modern Art,,,418,2
-73,3,12,1,ART HIST/ASIAN 428,Visual Cultures of India,,,418,2
-73,3,13,1,ART HIST 430,Topics in Visual Culture,,,418,2
-73,3,14,1,ART HIST 431,Topics in Theory,,,418,2
-73,3,15,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,418,2
-73,3,16,1,ART HIST 436,Study Abroad in Renaissance/ Baroque/Northern Art,,,418,2
-73,3,17,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,418,2
-73,3,18,1,ART HIST 438,Study Abroad in African/Asian Art,,,418,2
-73,3,19,1,ART HIST 440,Art and Power in the Arab World,,,418,2
-73,3,20,1,ART HIST 449,Topics in Architectural History,,,418,2
-73,3,21,1,ART HIST 454,"Art in Germany, 1900-1945",,,418,2
-73,3,22,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,418,2
-73,3,23,1,ART HIST 463,,,,418,2
-73,3,24,1,ART HIST/DS/HISTORY 464,Dimensions of Material Culture,,,418,2
-73,3,25,1,ART HIST 468,Frank Lloyd Wright,,,418,2
-73,3,26,1,ART HIST 469,Interdisciplinary Studies in the Arts,,,418,2
-73,3,27,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,418,2
-73,3,28,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,418,2
-73,3,29,1,ART HIST 479,Art and History in Africa,,,418,2
-73,3,30,1,ART HIST 601,Introduction to Museum Studies I,,,418,2
-73,3,31,1,ART HIST 602,Introduction to Museum Studies II,,,418,2
-73,3,32,1,ART HIST 603,Curatorial Studies Colloquium,,,418,2
-73,4,1,1,ART HIST 500,Proseminar: Special Topics in Art History,,,418,2
-73,4,2,1,ART HIST 505,Proseminar in Ancient Art,,,418,2
-73,4,3,1,ART HIST 506,Curatorial Studies Exhibition Practice,,,418,2
-73,4,4,1,ART HIST 515,Proseminar in Medieval Art,,,418,2
-73,4,5,1,ART HIST 525,Proseminar in Italian Renaissance Art,,,419,1
-73,4,6,1,ART HIST 535,Proseminar in Northern European Painting,,,419,1
-73,4,7,1,ART HIST 555,Proseminar in 19th Century European Art,,,419,1
-73,4,8,1,ART HIST 556,Proseminar in 20th Century European Art,,,419,1
-73,4,9,1,ART HIST 563,Proseminar in Material Culture,,,419,1
-73,4,10,1,ART HIST 565,,,,419,1
-73,4,11,1,ART HIST 567,Proseminar in American Architecture,,,419,1
-73,4,12,1,ART HIST 569,Interdisciplinary Studies in the Arts,,,419,1
-73,4,13,1,ART HIST 575,Proseminar in Japanese Art,,,419,1
-73,4,14,1,ART HIST 576,Proseminar in Chinese Art,,,419,1
-73,4,15,1,ART HIST 579,Proseminar in African Art,,,419,1
-73,7,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,419,1
-73,7,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,419,1
-73,7,3,1,ART HIST 302,Greek Sculpture,,,419,1
-73,7,4,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,419,1
-73,7,5,1,ART HIST 305,History of Islamic Art and Architecture,,,419,1
-73,7,6,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,419,1
-73,7,7,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,419,1
-73,7,8,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,419,1
-73,7,9,1,ART HIST 321,,,,419,1
-73,7,10,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,419,1
-73,7,11,1,ART HIST 371,,,,419,1
-73,7,12,1,ART HIST 372,Arts of Japan,,,419,1
-73,7,13,1,ART HIST/ASIAN 379,Cities of Asia,,,419,1
-73,7,14,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,419,1
-73,7,15,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,419,1
-73,7,16,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,419,2
-73,7,17,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,419,2
-73,7,18,1,ART HIST 440,Art and Power in the Arab World,,,419,2
-73,7,19,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,419,2
-73,7,20,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,419,2
-73,8,1,1,ART HIST 305,History of Islamic Art and Architecture,,,419,2
-73,8,2,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,419,2
-73,8,3,1,ART HIST 320,Italian Renaissance Art,,,419,2
-73,8,4,1,ART HIST 322,"Italian Art from Donatello to Leonardo da Vinci, 1400-1500",,,419,2
-73,8,5,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,419,2
-73,8,6,1,ART HIST 331,"Angels, Demons, and Nudes: Early Netherlandish Painting from Bosch to Bruegel",,,419,2
-73,8,7,1,ART HIST 332,,,,419,2
-73,8,8,1,ART HIST 336,Study Abroad in Renaissance/ Baroque/Northern Art,,,419,2
-73,8,9,1,ART HIST 341,Italian Baroque Art,,,419,2
-73,8,10,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,419,2
-73,8,11,1,ART HIST/DS 363,American Decorative Arts and Interiors: 1620-1840,,,419,2
-73,8,12,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,419,2
-73,8,13,1,ART HIST 371,,,,419,2
-73,8,14,1,ART HIST 372,Arts of Japan,,,419,2
-73,8,15,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,419,2
-73,8,16,1,ART HIST 375,Later Japanese Painting and Woodblock Prints,,,419,2
-73,8,17,1,ART HIST/ASIAN 379,Cities of Asia,,,419,2
-73,8,18,1,ART HIST 420,Topics in Italian Renaissance Art,,,419,2
-73,8,19,1,ART HIST 425,Race and Gender in Italian Early Modern Art,,,419,2
-73,8,20,1,ART HIST 436,Study Abroad in Renaissance/ Baroque/Northern Art,,,419,2
-73,8,21,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,419,2
-73,8,22,1,ART HIST 479,Art and History in Africa,,,419,2
-73,9,1,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,420,1
-73,9,2,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,420,1
-73,9,3,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,420,1
-73,9,4,1,ART HIST 350,19th Century Painting in Europe,,,420,1
-73,9,5,1,ART HIST 351,20th Century Art in Europe,,,420,1
-73,9,6,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,420,1
-73,9,7,1,ART HIST 355,History of Photography,,,420,1
-73,9,8,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,420,1
-73,9,9,1,ART HIST/DS 363,American Decorative Arts and Interiors: 1620-1840,,,420,1
-73,9,10,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,420,1
-73,9,11,1,ART HIST 368,,,,420,1
-73,9,12,1,ART HIST 371,,,,420,1
-73,9,13,1,ART HIST 372,Arts of Japan,,,420,1
-73,9,14,1,ART HIST/ASIAN 379,Cities of Asia,,,420,1
-73,9,15,1,ART HIST 407,Topics in Nineteenth Century Art,,,420,1
-73,9,16,1,ART HIST 408,Topics in Twentieth-Century Art,,,420,1
-73,9,17,1,ART HIST/ASIAN 428,Visual Cultures of India,,,420,1
-73,9,18,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,420,1
-73,9,19,1,ART HIST 454,"Art in Germany, 1900-1945",,,420,1
-73,9,20,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,420,1
-73,9,21,1,ART HIST 463,,,,420,1
-73,9,22,1,ART HIST 468,Frank Lloyd Wright,,,420,1
-73,9,23,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,420,1
+72,2,1,1,ART HIST 104,The Art of Diversity: Race and Representation in the Art and Visual Culture of the United States,,,409,2
+72,2,2,1,ART HIST 201,History of Western Art I: From Pyramids to Cathedrals,,,409,2
+72,2,3,1,ART HIST 202,History of Western Art II: From Renaissance to Contemporary,,,409,2
+72,2,4,1,ART HIST 203,Survey of Asian Art,,,409,2
+72,2,5,1,ART HIST 205,Global Arts,,,409,2
+72,2,6,1,ART HIST 210,A History of the World in 20 Buildings,,,409,2
+72,2,7,1,ART HIST 227,The Ends of Modernism,,,409,2
+72,2,8,1,ART HIST/AFROAMER 241,Introduction to African Art and Architecture,,,409,2
+72,2,9,1,ART HIST/ANTHRO/DS/HISTORY/LAND ARC 264,Dimensions of Material Culture,,,409,2
+72,3,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,409,2
+72,3,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,409,2
+72,3,3,1,ART HIST 302,Greek Sculpture,,,409,2
+72,3,4,1,ART HIST 303,Topics in Art History,,,409,2
+72,3,5,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,409,2
+72,3,6,1,ART HIST 305,History of Islamic Art and Architecture,,,409,2
+72,3,7,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,409,2
+72,3,8,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,409,2
+72,3,9,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,409,2
+72,3,10,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,409,2
+72,3,11,1,ART HIST 320,Italian Renaissance Art,,,409,2
+72,3,12,1,ART HIST 321,,,,409,2
+72,3,13,1,ART HIST 322,"Italian Art from Donatello to Leonardo da Vinci, 1400-1500",,,409,2
+72,3,14,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,409,2
+72,3,15,1,ART HIST 331,"Angels, Demons, and Nudes: Early Netherlandish Painting from Bosch to Bruegel",,,409,2
+72,3,16,1,ART HIST 332,,,,409,2
+72,3,17,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,410,1
+72,3,18,1,ART HIST 336,Study Abroad in Renaissance/ Baroque/Northern Art,,,410,1
+72,3,19,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,410,1
+72,3,20,1,ART HIST 338,Study Abroad in African/Asian Art,,,410,1
+72,3,21,1,ART HIST 341,Italian Baroque Art,,,410,1
+72,3,22,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,410,1
+72,3,23,1,ART HIST 350,19th Century Painting in Europe,,,410,1
+72,3,24,1,ART HIST 351,20th Century Art in Europe,,,410,1
+72,3,25,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,410,1
+72,3,26,1,ART HIST 355,History of Photography,,,410,1
+72,3,27,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,410,1
+72,3,28,1,ART HIST/AMER IND 359,American Indian Art History: Contemporary Issues,,,410,1
+72,3,29,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,410,1
+72,3,30,1,ART HIST/DS 363,American Decorative Arts and Interiors: 1620-1840,,,410,1
+72,3,31,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,410,1
+72,3,32,1,ART HIST 365,The Concept of Contemporary Art,,,410,1
+72,3,33,1,ART HIST 368,,,,410,1
+72,3,34,1,ART HIST 371,,,,410,1
+72,3,35,1,ART HIST 372,Arts of Japan,,,410,1
+72,3,36,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,410,1
+72,3,37,1,ART HIST 375,Later Japanese Painting and Woodblock Prints,,,410,1
+72,3,38,1,ART HIST/ASIAN 379,Cities of Asia,,,410,1
+72,4,1,1,ART HIST 403,Topics in Art History,,,410,1
+72,4,2,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,410,1
+72,4,3,1,ART HIST 407,Topics in Nineteenth Century Art,,,410,1
+72,4,4,1,ART HIST 408,Topics in Twentieth-Century Art,,,410,1
+72,4,5,1,ART HIST 409,Topics in Contemporary Art,,,410,1
+72,4,6,1,ART HIST 411,Topics in Asian Art,,,410,1
+72,4,7,1,ART HIST 412,Topics in African and African Diaspora Art History,,,410,1
+72,4,8,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,410,1
+72,4,9,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,410,1
+72,4,10,1,ART HIST 420,Topics in Italian Renaissance Art,,,410,1
+72,4,11,1,ART HIST 425,Race and Gender in Italian Early Modern Art,,,410,1
+72,4,12,1,ART HIST/ASIAN 428,Visual Cultures of India,,,410,2
+72,4,13,1,ART HIST 430,Topics in Visual Culture,,,410,2
+72,4,14,1,ART HIST 431,Topics in Theory,,,410,2
+72,4,15,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,410,2
+72,4,16,1,ART HIST 436,Study Abroad in Renaissance/ Baroque/Northern Art,,,410,2
+72,4,17,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,410,2
+72,4,18,1,ART HIST 438,Study Abroad in African/Asian Art,,,410,2
+72,4,19,1,ART HIST 440,Art and Power in the Arab World,,,410,2
+72,4,20,1,ART HIST 449,Topics in Architectural History,,,410,2
+72,4,21,1,ART HIST 454,"Art in Germany, 1900-1945",,,410,2
+72,4,22,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,410,2
+72,4,23,1,ART HIST 463,,,,410,2
+72,4,24,1,ART HIST/DS/HISTORY 464,Dimensions of Material Culture,,,410,2
+72,4,25,1,ART HIST 468,Frank Lloyd Wright,,,410,2
+72,4,26,1,ART HIST 469,Interdisciplinary Studies in the Arts,,,410,2
+72,4,27,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,410,2
+72,4,28,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,410,2
+72,4,29,1,ART HIST 479,Art and History in Africa,,,410,2
+72,4,30,1,ART HIST 601,Introduction to Museum Studies I,,,410,2
+72,4,31,1,ART HIST 602,Introduction to Museum Studies II,,,410,2
+72,4,32,1,ART HIST 603,Curatorial Studies Colloquium,,,410,2
+72,5,1,1,ART HIST 500,Proseminar: Special Topics in Art History,,,410,2
+72,5,2,1,ART HIST 505,Proseminar in Ancient Art,,,410,2
+72,5,3,1,ART HIST 506,Curatorial Studies Exhibition Practice,,,410,2
+72,5,4,1,ART HIST 515,Proseminar in Medieval Art,,,410,2
+72,5,5,1,ART HIST 525,Proseminar in Italian Renaissance Art,,,410,2
+72,5,6,1,ART HIST 535,Proseminar in Northern European Painting,,,410,2
+72,5,7,1,ART HIST 555,Proseminar in 19th Century European Art,,,410,2
+72,5,8,1,ART HIST 556,Proseminar in 20th Century European Art,,,410,2
+72,5,9,1,ART HIST 563,Proseminar in Material Culture,,,410,2
+72,5,10,1,ART HIST 565,,,,410,2
+72,5,11,1,ART HIST 567,Proseminar in American Architecture,,,410,2
+72,5,12,1,ART HIST 569,Interdisciplinary Studies in the Arts,,,410,2
+72,5,13,1,ART HIST 575,Proseminar in Japanese Art,,,410,2
+72,5,14,1,ART HIST 576,Proseminar in Chinese Art,,,410,2
+72,5,15,1,ART HIST 579,Proseminar in African Art,,,410,2
+72,8,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,411,1
+72,8,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,411,1
+72,8,3,1,ART HIST 302,Greek Sculpture,,,411,1
+72,8,4,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,411,1
+72,8,5,1,ART HIST 305,History of Islamic Art and Architecture,,,411,1
+72,8,6,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,411,1
+72,8,7,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,411,1
+72,8,8,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,411,1
+72,8,9,1,ART HIST 321,,,,411,1
+72,8,10,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,411,1
+72,8,11,1,ART HIST 371,,,,411,1
+72,8,12,1,ART HIST 372,Arts of Japan,,,411,1
+72,8,13,1,ART HIST/ASIAN 379,Cities of Asia,,,411,1
+72,8,14,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,411,1
+72,8,15,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,411,1
+72,8,16,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,411,1
+72,8,17,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,411,1
+72,8,18,1,ART HIST 440,Art and Power in the Arab World,,,411,1
+72,8,19,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,411,1
+72,8,20,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,411,1
+72,9,1,1,ART HIST 305,History of Islamic Art and Architecture,,,411,1
+72,9,2,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,411,1
+72,9,3,1,ART HIST 320,Italian Renaissance Art,,,411,1
+72,9,4,1,ART HIST 322,"Italian Art from Donatello to Leonardo da Vinci, 1400-1500",,,411,2
+72,9,5,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,411,2
+72,9,6,1,ART HIST 331,"Angels, Demons, and Nudes: Early Netherlandish Painting from Bosch to Bruegel",,,411,2
+72,9,7,1,ART HIST 332,,,,411,2
+72,9,8,1,ART HIST 336,Study Abroad in Renaissance/ Baroque/Northern Art,,,411,2
+72,9,9,1,ART HIST 341,Italian Baroque Art,,,411,2
+72,9,10,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,411,2
+72,9,11,1,ART HIST/DS 363,American Decorative Arts and Interiors: 1620-1840,,,411,2
+72,9,12,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,411,2
+72,9,13,1,ART HIST 371,,,,411,2
+72,9,14,1,ART HIST 372,Arts of Japan,,,411,2
+72,9,15,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,411,2
+72,9,16,1,ART HIST 375,Later Japanese Painting and Woodblock Prints,,,411,2
+72,9,17,1,ART HIST/ASIAN 379,Cities of Asia,,,411,2
+72,9,18,1,ART HIST 420,Topics in Italian Renaissance Art,,,411,2
+72,9,19,1,ART HIST 425,Race and Gender in Italian Early Modern Art,,,411,2
+72,9,20,1,ART HIST 436,Study Abroad in Renaissance/ Baroque/Northern Art,,,411,2
+72,9,21,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,411,2
+72,9,22,1,ART HIST 479,Art and History in Africa,,,411,2
+72,10,1,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,411,2
+72,10,2,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,411,2
+72,10,3,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,411,2
+72,10,4,1,ART HIST 350,19th Century Painting in Europe,,,411,2
+72,10,5,1,ART HIST 351,20th Century Art in Europe,,,411,2
+72,10,6,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,411,2
+72,10,7,1,ART HIST 355,History of Photography,,,411,2
+72,10,8,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,411,2
+72,10,9,1,ART HIST/DS 363,American Decorative Arts and Interiors: 1620-1840,,,411,2
+72,10,10,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,411,2
+72,10,11,1,ART HIST 368,,,,412,1
+72,10,12,1,ART HIST 371,,,,412,1
+72,10,13,1,ART HIST 372,Arts of Japan,,,412,1
+72,10,14,1,ART HIST/ASIAN 379,Cities of Asia,,,412,1
+72,10,15,1,ART HIST 407,Topics in Nineteenth Century Art,,,412,1
+72,10,16,1,ART HIST 408,Topics in Twentieth-Century Art,,,412,1
+72,10,17,1,ART HIST/ASIAN 428,Visual Cultures of India,,,412,1
+72,10,18,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,412,1
+72,10,19,1,ART HIST 454,"Art in Germany, 1900-1945",,,412,1
+72,10,20,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,412,1
+72,10,21,1,ART HIST 463,,,,412,1
+72,10,22,1,ART HIST 468,Frank Lloyd Wright,,,412,1
+72,10,23,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,412,1
+72,11,1,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,412,1
+72,11,2,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,412,1
+72,11,3,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,412,1
+72,11,4,1,ART HIST 351,20th Century Art in Europe,,,412,1
+72,11,5,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,412,1
+72,11,6,1,ART HIST 355,History of Photography,,,412,1
+72,11,7,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,412,1
+72,11,8,1,ART HIST 365,The Concept of Contemporary Art,,,412,1
+72,11,9,1,ART HIST 371,,,,412,1
+72,11,10,1,ART HIST 372,Arts of Japan,,,412,1
+72,11,11,1,ART HIST/ASIAN 379,Cities of Asia,,,412,1
+72,11,12,1,ART HIST 408,Topics in Twentieth-Century Art,,,412,1
+72,11,13,1,ART HIST 409,Topics in Contemporary Art,,,412,1
+72,11,14,1,ART HIST/ASIAN 428,Visual Cultures of India,,,412,1
+72,11,15,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,412,1
+72,11,16,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,412,1
+72,11,17,1,ART HIST 463,,,,412,1
+72,11,18,1,ART HIST 468,Frank Lloyd Wright,,,412,1
+72,11,19,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,412,1
+72,11,20,1,ART HIST 479,Art and History in Africa,,,412,1
+72,13,1,1,ART HIST/AFROAMER 242,Introduction to Afro-American Art,,,412,2
+72,13,2,1,ART HIST 305,History of Islamic Art and Architecture,,,412,2
+72,13,3,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,412,2
+72,13,4,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,412,2
+72,13,5,1,ART HIST/ASIAN 379,Cities of Asia,,,412,2
+72,13,6,1,ART HIST 412,Topics in African and African Diaspora Art History,,,412,2
+72,13,7,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,412,2
+72,13,8,1,ART HIST 440,Art and Power in the Arab World,,,412,2
+72,13,9,1,ART HIST/AFROAMER 643,Selected Topics in African Diaspora Art History,,,412,2
+72,14,1,1,ART HIST 305,History of Islamic Art and Architecture,,,412,2
+72,14,2,1,ART HIST 338,Study Abroad in African/Asian Art,,,412,2
+72,14,3,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,412,2
+72,14,4,1,ART HIST 412,Topics in African and African Diaspora Art History,,,412,2
+72,14,5,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,412,2
+72,14,6,1,ART HIST 440,Art and Power in the Arab World,,,412,2
+72,14,7,1,ART HIST 479,Art and History in Africa,,,412,2
+72,15,1,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,412,2
+72,15,2,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,412,2
+72,15,3,1,ART HIST 338,Study Abroad in African/Asian Art,,,412,2
+72,15,4,1,ART HIST 371,,,,412,2
+72,15,5,1,ART HIST 372,Arts of Japan,,,412,2
+72,15,6,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,412,2
+72,15,7,1,ART HIST 375,Later Japanese Painting and Woodblock Prints,,,412,2
+72,15,8,1,ART HIST/ASIAN 379,Cities of Asia,,,412,2
+72,15,9,1,ART HIST 411,Topics in Asian Art,,,412,2
+72,15,10,1,ART HIST/ASIAN 428,Visual Cultures of India,,,413,1
+72,15,11,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,413,1
+72,15,12,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,413,1
+72,16,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,413,1
+72,16,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,413,1
+72,16,3,1,ART HIST 302,Greek Sculpture,,,413,1
+72,16,4,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,413,1
+72,16,5,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,413,1
+72,16,6,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,413,1
+72,16,7,1,ART HIST 320,Italian Renaissance Art,,,413,1
+72,16,8,1,ART HIST 321,,,,413,1
+72,16,9,1,ART HIST 322,"Italian Art from Donatello to Leonardo da Vinci, 1400-1500",,,413,1
+72,16,10,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,413,1
+72,16,11,1,ART HIST 331,"Angels, Demons, and Nudes: Early Netherlandish Painting from Bosch to Bruegel",,,413,1
+72,16,12,1,ART HIST 332,,,,413,1
+72,16,13,1,ART HIST 341,Italian Baroque Art,,,413,1
+72,16,14,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,413,1
+72,16,15,1,ART HIST 350,19th Century Painting in Europe,,,413,1
+72,16,16,1,ART HIST 351,20th Century Art in Europe,,,413,1
+72,16,17,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,413,1
+72,16,18,1,ART HIST 355,History of Photography,,,413,1
+72,16,19,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,413,1
+72,16,20,1,ART HIST 365,The Concept of Contemporary Art,,,413,1
+72,16,21,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,413,1
+72,16,22,1,ART HIST 407,Topics in Nineteenth Century Art,,,413,1
+72,16,23,1,ART HIST 408,Topics in Twentieth-Century Art,,,413,1
+72,16,24,1,ART HIST 409,Topics in Contemporary Art,,,413,1
+72,16,25,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,413,1
+72,16,26,1,ART HIST 420,Topics in Italian Renaissance Art,,,413,1
+72,16,27,1,ART HIST 425,Race and Gender in Italian Early Modern Art,,,413,1
+72,16,28,1,ART HIST 454,"Art in Germany, 1900-1945",,,413,1
+72,17,1,1,ART HIST 355,History of Photography,,,413,2
+72,17,2,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,413,2
+72,17,3,1,ART HIST/AMER IND 359,American Indian Art History: Contemporary Issues,,,413,2
+72,17,4,1,ART HIST/DS 363,American Decorative Arts and Interiors: 1620-1840,,,413,2
+72,17,5,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,413,2
+72,17,6,1,ART HIST 365,The Concept of Contemporary Art,,,413,2
+72,17,7,1,ART HIST 368,,,,413,2
+72,17,8,1,ART HIST 409,Topics in Contemporary Art,,,413,2
+72,17,9,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,413,2
+72,17,10,1,ART HIST 463,,,,413,2
+72,17,11,1,ART HIST 468,Frank Lloyd Wright,,,413,2
+72,18,1,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,413,2
+72,18,2,1,ART HIST 355,History of Photography,,,413,2
+72,18,3,1,ART HIST 365,The Concept of Contemporary Art,,,413,2
+72,18,4,1,ART HIST 409,Topics in Contemporary Art,,,413,2
+72,18,5,1,ART HIST/ASIAN 428,Visual Cultures of India,,,413,2
+72,18,6,1,ART HIST 430,Topics in Visual Culture,,,413,2
+72,18,7,1,ART HIST 431,Topics in Theory,,,413,2
+72,18,8,1,ART HIST 449,Topics in Architectural History,,,413,2
+72,18,9,1,ART HIST 463,,,,413,2
+72,18,10,1,ART HIST/DS/HISTORY 464,Dimensions of Material Culture,,,413,2
+72,18,11,1,ART HIST 469,Interdisciplinary Studies in the Arts,,,413,2
+72,18,12,1,ART HIST 601,Introduction to Museum Studies I,,,413,2
+72,18,13,1,ART HIST 602,Introduction to Museum Studies II,,,413,2
+72,18,14,1,ART HIST 603,Curatorial Studies Colloquium,,,413,2
+72,18,15,1,ART HIST/ASIAN 621,"Mapping, Making, and Representing Colonial Spaces",,,413,2
+72,18,16,1,ART HIST/HISTORY/JOURN/L I S 650,History of Books and Print Culture in Europe and North America,,,413,2
+73,2,1,1,ART HIST 104,The Art of Diversity: Race and Representation in the Art and Visual Culture of the United States,,,417,2
+73,2,2,1,ART HIST 201,History of Western Art I: From Pyramids to Cathedrals,,,417,2
+73,2,3,1,ART HIST 202,History of Western Art II: From Renaissance to Contemporary,,,417,2
+73,2,4,1,ART HIST 203,Survey of Asian Art,,,417,2
+73,2,5,1,ART HIST 205,Global Arts,,,417,2
+73,2,6,1,ART HIST 210,A History of the World in 20 Buildings,,,417,2
+73,2,7,1,ART HIST 227,The Ends of Modernism,,,417,2
+73,2,8,1,ART HIST/AFROAMER 241,Introduction to African Art and Architecture,,,417,2
+73,2,9,1,ART HIST/ANTHRO/DS/HISTORY/LAND ARC 264,Dimensions of Material Culture,,,417,2
+73,3,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,417,2
+73,3,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,417,2
+73,3,3,1,ART HIST 302,Greek Sculpture,,,417,2
+73,3,4,1,ART HIST 303,Topics in Art History,,,417,2
+73,3,5,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,417,2
+73,3,6,1,ART HIST 305,History of Islamic Art and Architecture,,,417,2
+73,3,7,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,417,2
+73,3,8,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,418,1
+73,3,9,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,418,1
+73,3,10,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,418,1
+73,3,11,1,ART HIST 320,Italian Renaissance Art,,,418,1
+73,3,12,1,ART HIST 321,,,,418,1
+73,3,13,1,ART HIST 322,"Italian Art from Donatello to Leonardo da Vinci, 1400-1500",,,418,1
+73,3,14,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,418,1
+73,3,15,1,ART HIST 331,"Angels, Demons, and Nudes: Early Netherlandish Painting from Bosch to Bruegel",,,418,1
+73,3,16,1,ART HIST 332,,,,418,1
+73,3,17,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,418,1
+73,3,18,1,ART HIST 336,Study Abroad in Renaissance/ Baroque/Northern Art,,,418,1
+73,3,19,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,418,1
+73,3,20,1,ART HIST 338,Study Abroad in African/Asian Art,,,418,1
+73,3,21,1,ART HIST 341,Italian Baroque Art,,,418,1
+73,3,22,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,418,1
+73,3,23,1,ART HIST 350,19th Century Painting in Europe,,,418,1
+73,3,24,1,ART HIST 351,20th Century Art in Europe,,,418,1
+73,3,25,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,418,1
+73,3,26,1,ART HIST 355,History of Photography,,,418,1
+73,3,27,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,418,1
+73,3,28,1,ART HIST/AMER IND 359,American Indian Art History: Contemporary Issues,,,418,1
+73,3,29,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,418,1
+73,3,30,1,ART HIST/DS 363,American Decorative Arts and Interiors: 1620-1840,,,418,1
+73,3,31,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,418,1
+73,3,32,1,ART HIST 365,The Concept of Contemporary Art,,,418,1
+73,3,33,1,ART HIST 368,,,,418,1
+73,3,34,1,ART HIST 371,,,,418,1
+73,3,35,1,ART HIST 372,Arts of Japan,,,418,1
+73,3,36,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,418,1
+73,3,37,1,ART HIST 375,Later Japanese Painting and Woodblock Prints,,,418,1
+73,3,38,1,ART HIST/ASIAN 379,Cities of Asia,,,418,1
+73,4,1,1,ART HIST 403,Topics in Art History,,,418,2
+73,4,2,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,418,2
+73,4,3,1,ART HIST 407,Topics in Nineteenth Century Art,,,418,2
+73,4,4,1,ART HIST 408,Topics in Twentieth-Century Art,,,418,2
+73,4,5,1,ART HIST 409,Topics in Contemporary Art,,,418,2
+73,4,6,1,ART HIST 411,Topics in Asian Art,,,418,2
+73,4,7,1,ART HIST 412,Topics in African and African Diaspora Art History,,,418,2
+73,4,8,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,418,2
+73,4,9,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,418,2
+73,4,10,1,ART HIST 420,Topics in Italian Renaissance Art,,,418,2
+73,4,11,1,ART HIST 425,Race and Gender in Italian Early Modern Art,,,418,2
+73,4,12,1,ART HIST/ASIAN 428,Visual Cultures of India,,,418,2
+73,4,13,1,ART HIST 430,Topics in Visual Culture,,,418,2
+73,4,14,1,ART HIST 431,Topics in Theory,,,418,2
+73,4,15,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,418,2
+73,4,16,1,ART HIST 436,Study Abroad in Renaissance/ Baroque/Northern Art,,,418,2
+73,4,17,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,418,2
+73,4,18,1,ART HIST 438,Study Abroad in African/Asian Art,,,418,2
+73,4,19,1,ART HIST 440,Art and Power in the Arab World,,,418,2
+73,4,20,1,ART HIST 449,Topics in Architectural History,,,418,2
+73,4,21,1,ART HIST 454,"Art in Germany, 1900-1945",,,418,2
+73,4,22,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,418,2
+73,4,23,1,ART HIST 463,,,,418,2
+73,4,24,1,ART HIST/DS/HISTORY 464,Dimensions of Material Culture,,,418,2
+73,4,25,1,ART HIST 468,Frank Lloyd Wright,,,418,2
+73,4,26,1,ART HIST 469,Interdisciplinary Studies in the Arts,,,418,2
+73,4,27,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,418,2
+73,4,28,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,418,2
+73,4,29,1,ART HIST 479,Art and History in Africa,,,418,2
+73,4,30,1,ART HIST 601,Introduction to Museum Studies I,,,418,2
+73,4,31,1,ART HIST 602,Introduction to Museum Studies II,,,418,2
+73,4,32,1,ART HIST 603,Curatorial Studies Colloquium,,,418,2
+73,5,1,1,ART HIST 500,Proseminar: Special Topics in Art History,,,418,2
+73,5,2,1,ART HIST 505,Proseminar in Ancient Art,,,418,2
+73,5,3,1,ART HIST 506,Curatorial Studies Exhibition Practice,,,418,2
+73,5,4,1,ART HIST 515,Proseminar in Medieval Art,,,418,2
+73,5,5,1,ART HIST 525,Proseminar in Italian Renaissance Art,,,419,1
+73,5,6,1,ART HIST 535,Proseminar in Northern European Painting,,,419,1
+73,5,7,1,ART HIST 555,Proseminar in 19th Century European Art,,,419,1
+73,5,8,1,ART HIST 556,Proseminar in 20th Century European Art,,,419,1
+73,5,9,1,ART HIST 563,Proseminar in Material Culture,,,419,1
+73,5,10,1,ART HIST 565,,,,419,1
+73,5,11,1,ART HIST 567,Proseminar in American Architecture,,,419,1
+73,5,12,1,ART HIST 569,Interdisciplinary Studies in the Arts,,,419,1
+73,5,13,1,ART HIST 575,Proseminar in Japanese Art,,,419,1
+73,5,14,1,ART HIST 576,Proseminar in Chinese Art,,,419,1
+73,5,15,1,ART HIST 579,Proseminar in African Art,,,419,1
+73,8,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,419,1
+73,8,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,419,1
+73,8,3,1,ART HIST 302,Greek Sculpture,,,419,1
+73,8,4,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,419,1
+73,8,5,1,ART HIST 305,History of Islamic Art and Architecture,,,419,1
+73,8,6,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,419,1
+73,8,7,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,419,1
+73,8,8,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,419,1
+73,8,9,1,ART HIST 321,,,,419,1
+73,8,10,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,419,1
+73,8,11,1,ART HIST 371,,,,419,1
+73,8,12,1,ART HIST 372,Arts of Japan,,,419,1
+73,8,13,1,ART HIST/ASIAN 379,Cities of Asia,,,419,1
+73,8,14,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,419,1
+73,8,15,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,419,1
+73,8,16,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,419,2
+73,8,17,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,419,2
+73,8,18,1,ART HIST 440,Art and Power in the Arab World,,,419,2
+73,8,19,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,419,2
+73,8,20,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,419,2
+73,9,1,1,ART HIST 305,History of Islamic Art and Architecture,,,419,2
+73,9,2,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,419,2
+73,9,3,1,ART HIST 320,Italian Renaissance Art,,,419,2
+73,9,4,1,ART HIST 322,"Italian Art from Donatello to Leonardo da Vinci, 1400-1500",,,419,2
+73,9,5,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,419,2
+73,9,6,1,ART HIST 331,"Angels, Demons, and Nudes: Early Netherlandish Painting from Bosch to Bruegel",,,419,2
+73,9,7,1,ART HIST 332,,,,419,2
+73,9,8,1,ART HIST 336,Study Abroad in Renaissance/ Baroque/Northern Art,,,419,2
+73,9,9,1,ART HIST 341,Italian Baroque Art,,,419,2
+73,9,10,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,419,2
+73,9,11,1,ART HIST/DS 363,American Decorative Arts and Interiors: 1620-1840,,,419,2
+73,9,12,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,419,2
+73,9,13,1,ART HIST 371,,,,419,2
+73,9,14,1,ART HIST 372,Arts of Japan,,,419,2
+73,9,15,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,419,2
+73,9,16,1,ART HIST 375,Later Japanese Painting and Woodblock Prints,,,419,2
+73,9,17,1,ART HIST/ASIAN 379,Cities of Asia,,,419,2
+73,9,18,1,ART HIST 420,Topics in Italian Renaissance Art,,,419,2
+73,9,19,1,ART HIST 425,Race and Gender in Italian Early Modern Art,,,419,2
+73,9,20,1,ART HIST 436,Study Abroad in Renaissance/ Baroque/Northern Art,,,419,2
+73,9,21,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,419,2
+73,9,22,1,ART HIST 479,Art and History in Africa,,,419,2
 73,10,1,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,420,1
 73,10,2,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,420,1
 73,10,3,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,420,1
-73,10,4,1,ART HIST 351,20th Century Art in Europe,,,420,1
-73,10,5,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,420,1
-73,10,6,1,ART HIST 355,History of Photography,,,420,1
-73,10,7,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,420,1
-73,10,8,1,ART HIST 365,The Concept of Contemporary Art,,,420,2
-73,10,9,1,ART HIST 371,,,,420,2
-73,10,10,1,ART HIST 372,Arts of Japan,,,420,2
-73,10,11,1,ART HIST/ASIAN 379,Cities of Asia,,,420,2
-73,10,12,1,ART HIST 408,Topics in Twentieth-Century Art,,,420,2
-73,10,13,1,ART HIST 409,Topics in Contemporary Art,,,420,2
-73,10,14,1,ART HIST/ASIAN 428,Visual Cultures of India,,,420,2
-73,10,15,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,420,2
-73,10,16,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,420,2
-73,10,17,1,ART HIST 463,,,,420,2
-73,10,18,1,ART HIST 468,Frank Lloyd Wright,,,420,2
-73,10,19,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,420,2
-73,10,20,1,ART HIST 479,Art and History in Africa,,,420,2
-73,12,1,1,ART HIST/AFROAMER 242,Introduction to Afro-American Art,,,420,2
-73,12,2,1,ART HIST 305,History of Islamic Art and Architecture,,,420,2
-73,12,3,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,420,2
-73,12,4,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,420,2
-73,12,5,1,ART HIST/ASIAN 379,Cities of Asia,,,420,2
-73,12,6,1,ART HIST 412,Topics in African and African Diaspora Art History,,,420,2
-73,12,7,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,420,2
-73,12,8,1,ART HIST 440,Art and Power in the Arab World,,,420,2
-73,12,9,1,ART HIST/AFROAMER 643,Selected Topics in African Diaspora Art History,,,420,2
-73,13,1,1,ART HIST 305,History of Islamic Art and Architecture,,,420,2
-73,13,2,1,ART HIST 338,Study Abroad in African/Asian Art,,,420,2
-73,13,3,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,420,2
-73,13,4,1,ART HIST 412,Topics in African and African Diaspora Art History,,,420,2
-73,13,5,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,420,2
-73,13,6,1,ART HIST 440,Art and Power in the Arab World,,,420,2
-73,13,7,1,ART HIST 479,Art and History in Africa,,,420,2
-73,14,1,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,421,1
-73,14,2,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,421,1
-73,14,3,1,ART HIST 338,Study Abroad in African/Asian Art,,,421,1
-73,14,4,1,ART HIST 371,,,,421,1
-73,14,5,1,ART HIST 372,Arts of Japan,,,421,1
-73,14,6,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,421,1
-73,14,7,1,ART HIST 375,Later Japanese Painting and Woodblock Prints,,,421,1
-73,14,8,1,ART HIST/ASIAN 379,Cities of Asia,,,421,1
-73,14,9,1,ART HIST 411,Topics in Asian Art,,,421,1
-73,14,10,1,ART HIST/ASIAN 428,Visual Cultures of India,,,421,1
-73,14,11,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,421,1
-73,14,12,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,421,1
-73,15,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,421,1
-73,15,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,421,1
-73,15,3,1,ART HIST 302,Greek Sculpture,,,421,1
-73,15,4,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,421,1
-73,15,5,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,421,1
-73,15,6,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,421,1
-73,15,7,1,ART HIST 320,Italian Renaissance Art,,,421,1
-73,15,8,1,ART HIST 321,,,,421,1
-73,15,9,1,ART HIST 322,"Italian Art from Donatello to Leonardo da Vinci, 1400-1500",,,421,1
-73,15,10,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,421,1
-73,15,11,1,ART HIST 331,"Angels, Demons, and Nudes: Early Netherlandish Painting from Bosch to Bruegel",,,421,1
-73,15,12,1,ART HIST 332,,,,421,1
-73,15,13,1,ART HIST 341,Italian Baroque Art,,,421,1
-73,15,14,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,421,1
-73,15,15,1,ART HIST 350,19th Century Painting in Europe,,,421,1
-73,15,16,1,ART HIST 351,20th Century Art in Europe,,,421,1
-73,15,17,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,421,1
-73,15,18,1,ART HIST 355,History of Photography,,,421,1
-73,15,19,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,421,2
-73,15,20,1,ART HIST 365,The Concept of Contemporary Art,,,421,2
-73,15,21,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,421,2
-73,15,22,1,ART HIST 407,Topics in Nineteenth Century Art,,,421,2
-73,15,23,1,ART HIST 408,Topics in Twentieth-Century Art,,,421,2
-73,15,24,1,ART HIST 409,Topics in Contemporary Art,,,421,2
-73,15,25,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,421,2
-73,15,26,1,ART HIST 420,Topics in Italian Renaissance Art,,,421,2
-73,15,27,1,ART HIST 425,Race and Gender in Italian Early Modern Art,,,421,2
-73,15,28,1,ART HIST 454,"Art in Germany, 1900-1945",,,421,2
-73,16,1,1,ART HIST 355,History of Photography,,,421,2
-73,16,2,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,421,2
-73,16,3,1,ART HIST/AMER IND 359,American Indian Art History: Contemporary Issues,,,421,2
-73,16,4,1,ART HIST/DS 363,American Decorative Arts and Interiors: 1620-1840,,,421,2
-73,16,5,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,421,2
-73,16,6,1,ART HIST 365,The Concept of Contemporary Art,,,421,2
-73,16,7,1,ART HIST 368,,,,421,2
-73,16,8,1,ART HIST 409,Topics in Contemporary Art,,,421,2
-73,16,9,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,421,2
-73,16,10,1,ART HIST 463,,,,421,2
-73,16,11,1,ART HIST 468,Frank Lloyd Wright,,,421,2
-73,17,1,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,421,2
-73,17,2,1,ART HIST 355,History of Photography,,,421,2
-73,17,3,1,ART HIST 365,The Concept of Contemporary Art,,,421,2
-73,17,4,1,ART HIST 409,Topics in Contemporary Art,,,421,2
-73,17,5,1,ART HIST/ASIAN 428,Visual Cultures of India,,,421,2
-73,17,6,1,ART HIST 430,Topics in Visual Culture,,,421,2
-73,17,7,1,ART HIST 431,Topics in Theory,,,421,2
-73,17,8,1,ART HIST 449,Topics in Architectural History,,,421,2
-73,17,9,1,ART HIST 463,,,,421,2
-73,17,10,1,ART HIST/DS/HISTORY 464,Dimensions of Material Culture,,,421,2
-73,17,11,1,ART HIST 469,Interdisciplinary Studies in the Arts,,,421,2
-73,17,12,1,ART HIST 601,Introduction to Museum Studies I,,,421,2
-73,17,13,1,ART HIST 602,Introduction to Museum Studies II,,,422,1
-73,17,14,1,ART HIST 603,Curatorial Studies Colloquium,,,422,1
-73,17,15,1,ART HIST/ASIAN 621,"Mapping, Making, and Representing Colonial Spaces",,,422,1
-73,17,16,1,ART HIST/HISTORY/JOURN/L I S 650,History of Books and Print Culture in Europe and North America,,,422,1
+73,10,4,1,ART HIST 350,19th Century Painting in Europe,,,420,1
+73,10,5,1,ART HIST 351,20th Century Art in Europe,,,420,1
+73,10,6,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,420,1
+73,10,7,1,ART HIST 355,History of Photography,,,420,1
+73,10,8,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,420,1
+73,10,9,1,ART HIST/DS 363,American Decorative Arts and Interiors: 1620-1840,,,420,1
+73,10,10,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,420,1
+73,10,11,1,ART HIST 368,,,,420,1
+73,10,12,1,ART HIST 371,,,,420,1
+73,10,13,1,ART HIST 372,Arts of Japan,,,420,1
+73,10,14,1,ART HIST/ASIAN 379,Cities of Asia,,,420,1
+73,10,15,1,ART HIST 407,Topics in Nineteenth Century Art,,,420,1
+73,10,16,1,ART HIST 408,Topics in Twentieth-Century Art,,,420,1
+73,10,17,1,ART HIST/ASIAN 428,Visual Cultures of India,,,420,1
+73,10,18,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,420,1
+73,10,19,1,ART HIST 454,"Art in Germany, 1900-1945",,,420,1
+73,10,20,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,420,1
+73,10,21,1,ART HIST 463,,,,420,1
+73,10,22,1,ART HIST 468,Frank Lloyd Wright,,,420,1
+73,10,23,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,420,1
+73,11,1,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,420,1
+73,11,2,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,420,1
+73,11,3,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,420,1
+73,11,4,1,ART HIST 351,20th Century Art in Europe,,,420,1
+73,11,5,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,420,1
+73,11,6,1,ART HIST 355,History of Photography,,,420,1
+73,11,7,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,420,1
+73,11,8,1,ART HIST 365,The Concept of Contemporary Art,,,420,2
+73,11,9,1,ART HIST 371,,,,420,2
+73,11,10,1,ART HIST 372,Arts of Japan,,,420,2
+73,11,11,1,ART HIST/ASIAN 379,Cities of Asia,,,420,2
+73,11,12,1,ART HIST 408,Topics in Twentieth-Century Art,,,420,2
+73,11,13,1,ART HIST 409,Topics in Contemporary Art,,,420,2
+73,11,14,1,ART HIST/ASIAN 428,Visual Cultures of India,,,420,2
+73,11,15,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,420,2
+73,11,16,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,420,2
+73,11,17,1,ART HIST 463,,,,420,2
+73,11,18,1,ART HIST 468,Frank Lloyd Wright,,,420,2
+73,11,19,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,420,2
+73,11,20,1,ART HIST 479,Art and History in Africa,,,420,2
+73,13,1,1,ART HIST/AFROAMER 242,Introduction to Afro-American Art,,,420,2
+73,13,2,1,ART HIST 305,History of Islamic Art and Architecture,,,420,2
+73,13,3,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,420,2
+73,13,4,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,420,2
+73,13,5,1,ART HIST/ASIAN 379,Cities of Asia,,,420,2
+73,13,6,1,ART HIST 412,Topics in African and African Diaspora Art History,,,420,2
+73,13,7,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,420,2
+73,13,8,1,ART HIST 440,Art and Power in the Arab World,,,420,2
+73,13,9,1,ART HIST/AFROAMER 643,Selected Topics in African Diaspora Art History,,,420,2
+73,14,1,1,ART HIST 305,History of Islamic Art and Architecture,,,420,2
+73,14,2,1,ART HIST 338,Study Abroad in African/Asian Art,,,420,2
+73,14,3,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,420,2
+73,14,4,1,ART HIST 412,Topics in African and African Diaspora Art History,,,420,2
+73,14,5,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,420,2
+73,14,6,1,ART HIST 440,Art and Power in the Arab World,,,420,2
+73,14,7,1,ART HIST 479,Art and History in Africa,,,420,2
+73,15,1,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,421,1
+73,15,2,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,421,1
+73,15,3,1,ART HIST 338,Study Abroad in African/Asian Art,,,421,1
+73,15,4,1,ART HIST 371,,,,421,1
+73,15,5,1,ART HIST 372,Arts of Japan,,,421,1
+73,15,6,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,421,1
+73,15,7,1,ART HIST 375,Later Japanese Painting and Woodblock Prints,,,421,1
+73,15,8,1,ART HIST/ASIAN 379,Cities of Asia,,,421,1
+73,15,9,1,ART HIST 411,Topics in Asian Art,,,421,1
+73,15,10,1,ART HIST/ASIAN 428,Visual Cultures of India,,,421,1
+73,15,11,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,421,1
+73,15,12,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,421,1
+73,16,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,421,1
+73,16,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,421,1
+73,16,3,1,ART HIST 302,Greek Sculpture,,,421,1
+73,16,4,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,421,1
+73,16,5,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,421,1
+73,16,6,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,421,1
+73,16,7,1,ART HIST 320,Italian Renaissance Art,,,421,1
+73,16,8,1,ART HIST 321,,,,421,1
+73,16,9,1,ART HIST 322,"Italian Art from Donatello to Leonardo da Vinci, 1400-1500",,,421,1
+73,16,10,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,421,1
+73,16,11,1,ART HIST 331,"Angels, Demons, and Nudes: Early Netherlandish Painting from Bosch to Bruegel",,,421,1
+73,16,12,1,ART HIST 332,,,,421,1
+73,16,13,1,ART HIST 341,Italian Baroque Art,,,421,1
+73,16,14,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,421,1
+73,16,15,1,ART HIST 350,19th Century Painting in Europe,,,421,1
+73,16,16,1,ART HIST 351,20th Century Art in Europe,,,421,1
+73,16,17,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,421,1
+73,16,18,1,ART HIST 355,History of Photography,,,421,1
+73,16,19,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,421,2
+73,16,20,1,ART HIST 365,The Concept of Contemporary Art,,,421,2
+73,16,21,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,421,2
+73,16,22,1,ART HIST 407,Topics in Nineteenth Century Art,,,421,2
+73,16,23,1,ART HIST 408,Topics in Twentieth-Century Art,,,421,2
+73,16,24,1,ART HIST 409,Topics in Contemporary Art,,,421,2
+73,16,25,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,421,2
+73,16,26,1,ART HIST 420,Topics in Italian Renaissance Art,,,421,2
+73,16,27,1,ART HIST 425,Race and Gender in Italian Early Modern Art,,,421,2
+73,16,28,1,ART HIST 454,"Art in Germany, 1900-1945",,,421,2
+73,17,1,1,ART HIST 355,History of Photography,,,421,2
+73,17,2,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,421,2
+73,17,3,1,ART HIST/AMER IND 359,American Indian Art History: Contemporary Issues,,,421,2
+73,17,4,1,ART HIST/DS 363,American Decorative Arts and Interiors: 1620-1840,,,421,2
+73,17,5,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,421,2
+73,17,6,1,ART HIST 365,The Concept of Contemporary Art,,,421,2
+73,17,7,1,ART HIST 368,,,,421,2
+73,17,8,1,ART HIST 409,Topics in Contemporary Art,,,421,2
+73,17,9,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,421,2
+73,17,10,1,ART HIST 463,,,,421,2
+73,17,11,1,ART HIST 468,Frank Lloyd Wright,,,421,2
+73,18,1,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,421,2
+73,18,2,1,ART HIST 355,History of Photography,,,421,2
+73,18,3,1,ART HIST 365,The Concept of Contemporary Art,,,421,2
+73,18,4,1,ART HIST 409,Topics in Contemporary Art,,,421,2
+73,18,5,1,ART HIST/ASIAN 428,Visual Cultures of India,,,421,2
+73,18,6,1,ART HIST 430,Topics in Visual Culture,,,421,2
+73,18,7,1,ART HIST 431,Topics in Theory,,,421,2
+73,18,8,1,ART HIST 449,Topics in Architectural History,,,421,2
+73,18,9,1,ART HIST 463,,,,421,2
+73,18,10,1,ART HIST/DS/HISTORY 464,Dimensions of Material Culture,,,421,2
+73,18,11,1,ART HIST 469,Interdisciplinary Studies in the Arts,,,421,2
+73,18,12,1,ART HIST 601,Introduction to Museum Studies I,,,421,2
+73,18,13,1,ART HIST 602,Introduction to Museum Studies II,,,422,1
+73,18,14,1,ART HIST 603,Curatorial Studies Colloquium,,,422,1
+73,18,15,1,ART HIST/ASIAN 621,"Mapping, Making, and Representing Colonial Spaces",,,422,1
+73,18,16,1,ART HIST/HISTORY/JOURN/L I S 650,History of Books and Print Culture in Europe and North America,,,422,1
 74,2,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,3,4,425,1
 74,2,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",3,4,425,1
 74,2,3,1,ART HIST 302,Greek Sculpture,3,4,425,1
@@ -28157,38 +28155,38 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 265,14,6,1,SOC/AMER IND/C&E SOC 578,Poverty and Place,3,3,1338,2
 265,14,7,1,SOC/C&E SOC/URB R PL 617,Community Development,3,3,1338,2
 265,14,8,1,SOC/C&E SOC 650,Sociology of Agriculture,3,3,1338,2
-266,2,1,1,SOC/C&E SOC 361,Statistics for Sociologists II,3,3,1341,2
-266,2,1,2,ECON 410,Introductory Econometrics,,,1341,2
-266,2,1,3,POLI SCI 552,,,,1341,2
-266,2,1,4,STAT 302,Accelerated Introduction to Statistical Methods,,,1341,2
-266,2,2,1,SOC 362,Statistics for Sociologists III,3,3,1341,2
-266,2,2,2,STAT 312,Introduction to Theory and Methods of Mathematical Statistics II,,,1341,2
-266,3,1,1,SOC/C&E SOC 365,Data Management for Social Science Research,3,4,1341,2
-266,4,1,1,SOC 351,Introduction to Survey Methods for Social Research,,,1341,2
-266,4,2,1,SOC 375,Introduction to Mathematical Sociology,,,1341,2
-266,4,3,1,SOC 376,Mathematical Models of Social Systems,,,1341,2
-266,4,4,1,SOC 535,Talk and Social Interaction,,,1341,2
-266,4,5,1,SOC 575,Sociological Perspectives on the Life Course and Aging,,,1341,2
-266,4,6,1,SOC/AMER IND/C&E SOC 578,Poverty and Place,,,1341,2
-266,4,7,1,SOC 633,Social Stratiﬁcation,,,1341,2
-266,4,8,1,SOC 674,Demographic Techniques I,,,1341,2
-266,4,9,1,SOC/C&E SOC 676,Applied Demography: Planning and Policy,,,1341,2
-266,4,10,1,COMP SCI 371,,,,1341,2
-266,4,11,1,MATH 415,"Applied Dynamical Systems, Chaos and Modeling",,,1341,2
-266,4,12,1,MATH/I SY E/OTM/STAT 632,Introduction to Stochastic Processes,,,1341,2
-266,4,13,1,POLI SCI 305,Elections and Voting Behavior,,,1342,1
-266,4,14,1,POLI SCI 515,Public Opinion,,,1342,1
-266,4,15,1,PSYCH 225,Research Methods,,,1342,1
-266,4,16,1,STAT 349,Introduction to Time Series,,,1342,1
-266,4,17,1,STAT 351,Introductory Nonparametric Statistics,,,1342,1
-266,4,18,1,STAT 411,An Introduction to Sample Survey Theory and Methods,,,1342,1
-266,4,19,1,STAT 421,Applied Categorical Data Analysis,,,1342,1
-266,4,20,1,STAT/B M I 642,Statistical Methods for Epidemiology,,,1342,1
-266,4,21,1,INFO SYS 371,Technology of Computer-Based Business Systems,,,1342,1
-266,4,22,1,MARKETNG 310,Marketing Research,,,1342,1
-266,4,23,1,OTM 410,,,,1342,1
-266,4,24,1,OTM 411,,,,1342,1
-266,5,1,1,SOC/C&E SOC 693,Practicum in Analysis and Research,3,3,1342,1
+266,3,1,1,SOC/C&E SOC 361,Statistics for Sociologists II,3,3,1341,2
+266,3,1,2,ECON 410,Introductory Econometrics,,,1341,2
+266,3,1,3,POLI SCI 552,,,,1341,2
+266,3,1,4,STAT 302,Accelerated Introduction to Statistical Methods,,,1341,2
+266,3,2,1,SOC 362,Statistics for Sociologists III,3,3,1341,2
+266,3,2,2,STAT 312,Introduction to Theory and Methods of Mathematical Statistics II,,,1341,2
+266,4,1,1,SOC/C&E SOC 365,Data Management for Social Science Research,3,4,1341,2
+266,5,1,1,SOC 351,Introduction to Survey Methods for Social Research,,,1341,2
+266,5,2,1,SOC 375,Introduction to Mathematical Sociology,,,1341,2
+266,5,3,1,SOC 376,Mathematical Models of Social Systems,,,1341,2
+266,5,4,1,SOC 535,Talk and Social Interaction,,,1341,2
+266,5,5,1,SOC 575,Sociological Perspectives on the Life Course and Aging,,,1341,2
+266,5,6,1,SOC/AMER IND/C&E SOC 578,Poverty and Place,,,1341,2
+266,5,7,1,SOC 633,Social Stratiﬁcation,,,1341,2
+266,5,8,1,SOC 674,Demographic Techniques I,,,1341,2
+266,5,9,1,SOC/C&E SOC 676,Applied Demography: Planning and Policy,,,1341,2
+266,5,10,1,COMP SCI 371,,,,1341,2
+266,5,11,1,MATH 415,"Applied Dynamical Systems, Chaos and Modeling",,,1341,2
+266,5,12,1,MATH/I SY E/OTM/STAT 632,Introduction to Stochastic Processes,,,1341,2
+266,5,13,1,POLI SCI 305,Elections and Voting Behavior,,,1342,1
+266,5,14,1,POLI SCI 515,Public Opinion,,,1342,1
+266,5,15,1,PSYCH 225,Research Methods,,,1342,1
+266,5,16,1,STAT 349,Introduction to Time Series,,,1342,1
+266,5,17,1,STAT 351,Introductory Nonparametric Statistics,,,1342,1
+266,5,18,1,STAT 411,An Introduction to Sample Survey Theory and Methods,,,1342,1
+266,5,19,1,STAT 421,Applied Categorical Data Analysis,,,1342,1
+266,5,20,1,STAT/B M I 642,Statistical Methods for Epidemiology,,,1342,1
+266,5,21,1,INFO SYS 371,Technology of Computer-Based Business Systems,,,1342,1
+266,5,22,1,MARKETNG 310,Marketing Research,,,1342,1
+266,5,23,1,OTM 410,,,,1342,1
+266,5,24,1,OTM 411,,,,1342,1
+266,6,1,1,SOC/C&E SOC 693,Practicum in Analysis and Research,3,3,1342,1
 267,1,1,1,SOC/C&E SOC 357,Methods of Sociological Inquiry,3,4,1343,1
 267,1,2,1,SOC/C&E SOC 360,Statistics for Sociologists I,4,4,1343,1
 267,1,3,1,SOC/C&E SOC 361,Statistics for Sociologists II,3,3,1343,1
@@ -28273,38 +28271,38 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 267,14,6,1,SOC/AMER IND/C&E SOC 578,Poverty and Place,3,3,1345,2
 267,14,7,1,SOC/C&E SOC/URB R PL 617,Community Development,3,3,1345,2
 267,14,8,1,SOC/C&E SOC 650,Sociology of Agriculture,3,3,1345,2
-268,2,1,1,SOC/C&E SOC 361,Statistics for Sociologists II,3,3,1348,2
-268,2,1,2,ECON 410,Introductory Econometrics,,,1348,2
-268,2,1,3,POLI SCI 552,,,,1348,2
-268,2,1,4,STAT 302,Accelerated Introduction to Statistical Methods,,,1348,2
-268,2,2,1,SOC 362,Statistics for Sociologists III,3,3,1348,2
-268,2,2,2,STAT 312,Introduction to Theory and Methods of Mathematical Statistics II,,,1348,2
-268,3,1,1,SOC/C&E SOC 365,Data Management for Social Science Research,3,4,1348,2
-268,4,1,1,SOC 351,Introduction to Survey Methods for Social Research,,,1348,2
-268,4,2,1,SOC 375,Introduction to Mathematical Sociology,,,1348,2
-268,4,3,1,SOC 376,Mathematical Models of Social Systems,,,1348,2
-268,4,4,1,SOC 535,Talk and Social Interaction,,,1348,2
-268,4,5,1,SOC 575,Sociological Perspectives on the Life Course and Aging,,,1348,2
-268,4,6,1,SOC/AMER IND/C&E SOC 578,Poverty and Place,,,1348,2
-268,4,7,1,SOC 633,Social Stratiﬁcation,,,1348,2
-268,4,8,1,SOC 674,Demographic Techniques I,,,1348,2
-268,4,9,1,SOC/C&E SOC 676,Applied Demography: Planning and Policy,,,1348,2
-268,4,10,1,COMP SCI 371,,,,1348,2
-268,4,11,1,MATH 415,"Applied Dynamical Systems, Chaos and Modeling",,,1348,2
-268,4,12,1,MATH/I SY E/OTM/STAT 632,Introduction to Stochastic Processes,,,1349,1
-268,4,13,1,POLI SCI 305,Elections and Voting Behavior,,,1349,1
-268,4,14,1,POLI SCI 515,Public Opinion,,,1349,1
-268,4,15,1,PSYCH 225,Research Methods,,,1349,1
-268,4,16,1,STAT 349,Introduction to Time Series,,,1349,1
-268,4,17,1,STAT 351,Introductory Nonparametric Statistics,,,1349,1
-268,4,18,1,STAT 411,An Introduction to Sample Survey Theory and Methods,,,1349,1
-268,4,19,1,STAT 421,Applied Categorical Data Analysis,,,1349,1
-268,4,20,1,STAT/B M I 642,Statistical Methods for Epidemiology,,,1349,1
-268,4,21,1,INFO SYS 371,Technology of Computer-Based Business Systems,,,1349,1
-268,4,22,1,MARKETNG 310,Marketing Research,,,1349,1
-268,4,23,1,OTM 410,,,,1349,1
-268,4,24,1,OTM 411,,,,1349,1
-268,5,1,1,SOC/C&E SOC 693,Practicum in Analysis and Research,3,3,1349,1
+268,3,1,1,SOC/C&E SOC 361,Statistics for Sociologists II,3,3,1348,2
+268,3,1,2,ECON 410,Introductory Econometrics,,,1348,2
+268,3,1,3,POLI SCI 552,,,,1348,2
+268,3,1,4,STAT 302,Accelerated Introduction to Statistical Methods,,,1348,2
+268,3,2,1,SOC 362,Statistics for Sociologists III,3,3,1348,2
+268,3,2,2,STAT 312,Introduction to Theory and Methods of Mathematical Statistics II,,,1348,2
+268,4,1,1,SOC/C&E SOC 365,Data Management for Social Science Research,3,4,1348,2
+268,5,1,1,SOC 351,Introduction to Survey Methods for Social Research,,,1348,2
+268,5,2,1,SOC 375,Introduction to Mathematical Sociology,,,1348,2
+268,5,3,1,SOC 376,Mathematical Models of Social Systems,,,1348,2
+268,5,4,1,SOC 535,Talk and Social Interaction,,,1348,2
+268,5,5,1,SOC 575,Sociological Perspectives on the Life Course and Aging,,,1348,2
+268,5,6,1,SOC/AMER IND/C&E SOC 578,Poverty and Place,,,1348,2
+268,5,7,1,SOC 633,Social Stratiﬁcation,,,1348,2
+268,5,8,1,SOC 674,Demographic Techniques I,,,1348,2
+268,5,9,1,SOC/C&E SOC 676,Applied Demography: Planning and Policy,,,1348,2
+268,5,10,1,COMP SCI 371,,,,1348,2
+268,5,11,1,MATH 415,"Applied Dynamical Systems, Chaos and Modeling",,,1348,2
+268,5,12,1,MATH/I SY E/OTM/STAT 632,Introduction to Stochastic Processes,,,1349,1
+268,5,13,1,POLI SCI 305,Elections and Voting Behavior,,,1349,1
+268,5,14,1,POLI SCI 515,Public Opinion,,,1349,1
+268,5,15,1,PSYCH 225,Research Methods,,,1349,1
+268,5,16,1,STAT 349,Introduction to Time Series,,,1349,1
+268,5,17,1,STAT 351,Introductory Nonparametric Statistics,,,1349,1
+268,5,18,1,STAT 411,An Introduction to Sample Survey Theory and Methods,,,1349,1
+268,5,19,1,STAT 421,Applied Categorical Data Analysis,,,1349,1
+268,5,20,1,STAT/B M I 642,Statistical Methods for Epidemiology,,,1349,1
+268,5,21,1,INFO SYS 371,Technology of Computer-Based Business Systems,,,1349,1
+268,5,22,1,MARKETNG 310,Marketing Research,,,1349,1
+268,5,23,1,OTM 410,,,,1349,1
+268,5,24,1,OTM 411,,,,1349,1
+268,6,1,1,SOC/C&E SOC 693,Practicum in Analysis and Research,3,3,1349,1
 269,1,1,1,PORTUG 221,Introduction to Luso-Brazilian Literatures,4,4,1351,1
 269,2,1,1,PORTUG 411,Survey of Portuguese Literature before 1825,,,1351,1
 269,2,2,1,PORTUG 412,Survey of Brazilian Literature before 1890,,,1351,1
@@ -28751,230 +28749,230 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 279,3,19,1,ENVIR ST 413,Preserving Nature,3,3,1385,2
 279,3,20,1,F&W ECOL/BOTANY/ZOOLOGY 460,General Ecology,4,4,1385,2
 279,3,21,1,F&W ECOL 550,Forest Ecology,3,3,1385,2
-279,4,1,1,ENVIR ST/F&W ECOL 100,Forests of the World,3,3,1385,2
-279,4,2,1,F&W ECOL 110,"Living with Wildlife - Animals, Habitats, and Human Interactions",3,3,1385,2
-279,4,3,1,GEOSCI 110,Evolution and Extinction,4,4,1385,2
-279,4,4,1,BIOCORE 181,Becoming a Scientist: Doing Biology Research,2,2,1385,2
-279,4,5,1,ENVIR ST/ENTOM 201,Insects and Human Culture-a Survey Course in Entomology,3,3,1385,2
-279,4,6,1,BOTANY 240,Plants and Humans,3,3,1385,2
-279,4,7,1,ENVIR ST 251,Ecology and the Global Environment,3,3,1385,2
-279,4,8,1,ENVIR ST/BOTANY/ZOOLOGY 260,Introductory Ecology,3,3,1385,2
-279,4,9,1,ENTOM/ZOOLOGY 302,Introduction to Entomology,4,4,1385,2
-279,4,10,1,GEOG/BOTANY 338,Environmental Biogeography,3,3,1385,2
-279,4,11,1,ENVIR ST/F&W ECOL/ZOOLOGY 360,Extinction of Species,3,3,1385,2
-279,4,12,1,ENVIR ST/LAND ARC 361,Wetlands Ecology,3,3,1385,2
-279,4,13,1,SOIL SCI/AGRONOMY/BOTANY 370,Grassland Ecology,3,3,1385,2
-279,4,14,1,ENVIR ST 375,Field Ecology Workshop,3,3,1385,2
-279,4,15,1,BOTANY 401,Vascular Flora of Wisconsin,4,4,1385,2
-279,4,16,1,F&W ECOL 401,Physiological Animal Ecology,3,3,1385,2
-279,4,17,1,BOTANY/ANTHRO/ZOOLOGY 410,Evolutionary Biology,3,3,1385,2
-279,4,18,1,ENVIR ST 413,Preserving Nature,3,3,1385,2
-279,4,19,1,BOTANY 422,Plant Geography,3,3,1386,1
-279,4,20,1,ENVIR ST/C&E SOC/GEOG 434,"People, Wildlife and Landscapes",3,3,1386,1
-279,4,21,1,BOTANY/ZOOLOGY 450,Midwestern Ecological Issues: A Case Study Approach,2,2,1386,1
-279,4,22,1,BOTANY/F&W ECOL 455,The Vegetation of Wisconsin,4,4,1386,1
-279,4,23,1,BOTANY/F&W ECOL/ZOOLOGY 460,General Ecology,4,4,1386,1
-279,4,24,1,AN SCI/F&W ECOL/ZOOLOGY 520,Ornithology,3,3,1386,1
-279,4,25,1,AN SCI/F&W ECOL/ZOOLOGY 521,Birds of Southern Wisconsin,3,3,1386,1
-279,4,26,1,ATM OCN/AGRONOMY/SOIL SCI 532,Environmental Biophysics,3,3,1386,1
-279,4,27,1,GEOG 538,"The Humid Tropics: Ecology, Subsistence, and Development",4,4,1386,1
-279,4,28,1,F&W ECOL/SURG SCI 548,Diseases of Wildlife,3,3,1386,1
-279,4,29,1,F&W ECOL 550,Forest Ecology,3,3,1386,1
-279,4,30,1,F&W ECOL 551,Forest Ecology Lab,1,1,1386,1
-279,4,31,1,AGRONOMY/ENTOM/F&W ECOL/M&ENVTOX 634,"Ecotoxicology: Impacts on Populations, Communities and Ecosystems",1,1,1386,1
-279,4,32,1,ENVIR ST/BOTANY/F&W ECOL/ZOOLOGY 651,Conservation Biology,3,3,1386,1
-279,4,33,1,BOTANY/F&W ECOL/ZOOLOGY 672,Historical Ecology,2,2,1386,1
-279,5,1,1,ATM OCN 100,Weather and Climate,3,3,1386,1
-279,5,2,1,ATM OCN 101,Weather and Climate,4,4,1386,1
-279,5,3,1,ENVIR ST/ATM OCN/GEOSCI 102,Climate and Climate Change,3,3,1386,1
-279,5,4,1,ENVIR ST/ATM OCN 171,Global Change: Atmospheric Issues and Problems,2,3,1386,1
-279,5,5,1,SOIL SCI 211,Soils and Climate Change,2,2,1386,1
-279,5,6,1,A A E 246,Climate Change Economics and Policy,3,3,1386,1
-279,5,7,1,ENVIR ST/ATM OCN/GEOG 322,Polar Regions and Their Importance in the Global Environment,3,3,1386,1
-279,5,8,1,ENVIR ST/ATM OCN/GEOG/GEOSCI 335,Climatic Environments of the Past,3,3,1386,1
-279,5,9,1,ENVIR ST/ATM OCN/GEOG 332,Global Warming: Science and Impacts,3,3,1386,1
-279,5,10,1,ENVIR ST 349,Climate Change Governance,3,3,1386,1
-279,5,11,1,ENVIR ST/ATM OCN 355,Introduction to Air Quality,3,3,1386,1
-279,5,12,1,GEOG/GEOSCI 420,Glacial and Pleistocene Geology,3,3,1386,1
-279,5,13,1,ATM OCN 425,Global Climate Processes,3,3,1386,1
-279,5,14,1,M E 466,"Air Pollution Effects, Measurements and Control",3,3,1386,1
-279,5,15,1,ENVIR ST/PHYSICS 472,Scientiﬁc Background to Global Environmental Problems,3,3,1386,2
-279,5,16,1,ENVIR ST/ATM OCN 520,Bioclimatology,3,3,1386,2
-279,5,17,1,ATM OCN 522,Tropical Meteorology,3,3,1386,2
-279,5,18,1,GEOG 523,Advanced Paleoecology: Species Responses to Past Environmental Change,3,3,1386,2
-279,5,19,1,ENVIR ST/ATM OCN/GEOG 528,Past Climates and Climatic Change,3,3,1386,2
-279,5,20,1,ENVIR ST/ATM OCN 535,Atmospheric Dispersion and Air Pollution,3,3,1386,2
-279,6,1,1,PHYSICS 115,Energy,3,3,1386,2
-279,6,2,1,E C E 356,Electric Power Processing for Alternative Energy Systems,3,3,1386,2
-279,6,3,1,ENVIR ST/BSE 367,Renewable Energy Systems,3,3,1386,2
-279,6,4,1,A A E/ECON 371,"Energy, Resources and Economics",3,3,1386,2
-279,6,5,1,ENVIR ST/GEOSCI 411,Energy Resources,3,3,1386,2
-279,6,6,1,BSE 460,Bioreﬁning: Energy and Products from Renewable Resources,3,3,1386,2
-279,6,7,1,M E 461,Thermal Systems Modeling,3,3,1386,2
-279,6,8,1,M E 466,"Air Pollution Effects, Measurements and Control",3,3,1386,2
-279,6,9,1,CIV ENGR/G L E 535,Wind Energy Balance-of-Plant Design,3,3,1386,2
-279,6,10,1,ENVIR ST/ATM OCN 535,Atmospheric Dispersion and Air Pollution,3,3,1386,2
-279,6,11,1,ENVIR ST/A A E/CIV ENGR/URB R PL 561,Energy Markets,3,3,1386,2
-279,6,12,1,ENVIR ST/A A E/ECON/URB R PL 671,Energy Economics,3,3,1386,2
-279,7,1,1,ENVIR ST/AGROECOL/AGRONOMY/C&E SOC/ENTOM 103,Agroecology: An Introduction to the Ecology of Food and Agriculture,3,3,1386,2
-279,7,2,1,ENVIR ST 117,GreenHouse Roots Seminar,1,1,1386,2
-279,7,3,1,FOOD SCI 120,Science of Food,3,3,1386,2
-279,7,4,1,NUTR SCI 132,Nutrition Today,3,3,1386,2
-279,7,5,1,SOIL SCI 211,Soils and Climate Change,2,2,1386,2
-279,7,6,1,SOC/C&E SOC 222,"Food, Culture, and Society",3,3,1386,2
-279,7,7,1,HIST SCI/C&E SOC 230,Agriculture and Social Change in Western History,3,3,1386,2
-279,7,8,1,AGRONOMY 300,Cropping Systems,3,3,1386,2
-279,7,9,1,ENVIR ST/GEOG 309,"People, Land and Food: Comparative Study of Agriculture Systems",3,3,1386,2
-279,7,10,1,C&E SOC/A A E/SOC 340,Issues in Food Systems,3,4,1387,1
-279,7,11,1,MED HIST/PHILOS 344,Food Ethics,3,3,1387,1
-279,7,12,1,A A E/AGRONOMY/NUTR SCI 350,World Hunger and Malnutrition,3,3,1387,1
-279,7,13,1,CNSR SCI 360,Sustainable and Socially Just Consumption,3,3,1387,1
-279,7,14,1,HORT 370,World Vegetable Crops,3,3,1387,1
-279,7,15,1,AGRONOMY 377,Global Food Production and Health,3,3,1387,1
-279,7,16,1,FOLKLORE 439,Foodways,3,3,1387,1
-279,7,17,1,SOC/C&E SOC 650,Sociology of Agriculture,3,3,1387,1
-279,8,1,1,ENVIR ST/ENTOM 205,"Our Planet, Our Health",3,3,1387,1
-279,8,2,1,ENVIR ST/MED HIST 213,Global Environmental Health: An Interdisciplinary Introduction,3,3,1387,1
-279,8,3,1,A A E/AGRONOMY/NUTR SCI 350,World Hunger and Malnutrition,3,3,1387,1
-279,8,4,1,POP HLTH 370,Introduction to Public Health: Local to Global Perspectives,3,3,1387,1
-279,8,5,1,CIV ENGR 422,Elements of Public Health Engineering,3,3,1387,1
-279,8,6,1,CIV ENGR 423,"Air Pollution Effects, Measurement and Control",3,3,1387,1
-279,8,7,1,SOIL SCI 430,Environmental Soil Contamination,3,3,1387,1
-279,8,8,1,M E 466,"Air Pollution Effects, Measurements and Control",3,3,1387,1
-279,8,9,1,ENVIR ST/POP HLTH 471,Introduction to Environmental Health,3,3,1387,1
-279,8,10,1,ENVIR ST/POP HLTH 502,Air Pollution and Human Health,3,3,1387,1
-279,8,11,1,GEN&WS/INTL ST 535,Women's Global Health and Human Rights,3,3,1387,1
-279,8,12,1,POP HLTH/HIST SCI/MED HIST 553,International Health and Global Society,3,3,1387,1
-279,8,13,1,CIV ENGR/M&ENVTOX/SOIL SCI 631,"Toxicants in the Environment: Sources, Distribution, Fate, & Effects",3,3,1387,1
-279,8,14,1,AGRONOMY/ENTOM/F&W ECOL/M&ENVTOX 632,Ecotoxicology: The Chemical Players,1,1,1387,1
-279,8,15,1,AGRONOMY/ENTOM/F&W ECOL/M&ENVTOX 633,Ecotoxicology: Impacts on Individuals,1,1,1387,1
-279,8,16,1,AGRONOMY/ENTOM/F&W ECOL/M&ENVTOX 634,"Ecotoxicology: Impacts on Populations, Communities and Ecosystems",1,1,1387,1
-279,9,1,1,ENVIR ST 112,Environmental Studies: Social Science Perspectives,3,3,1387,1
-279,9,2,1,ENVIR ST 113,Environmental Studies: Environmental Humanities,3,3,1387,2
-279,9,3,1,ENVIR ST/HIST SCI/HISTORY 125,Green Screen: Environmental Perspectives through Film,3,3,1387,2
-279,9,4,1,ENVIR ST/ILS 126,Principles of Environmental Science,4,4,1387,2
-279,9,5,1,ENVIR ST/GEOG 139,Global Environmental Issues,3,3,1387,2
-279,9,6,1,SOC/C&E SOC 140,Introduction to Community and Environmental Sociology,4,4,1387,2
-279,9,7,1,HISTORY/CHICLA 151,The North American West to 1850,3,4,1387,2
-279,9,8,1,HISTORY/CHICLA 152,The U.S. West Since 1850,3,4,1387,2
-279,9,9,1,ENVIR ST/ENGL 153,Literature and the Environment,3,3,1387,2
-279,9,10,1,GNS/ENVIR ST 210,"Cultures of Sustainability: Central, Eastern, and Northern Europe",3,3,1387,2
-279,9,11,1,SOC/C&E SOC/F&W ECOL 248,"Environment, Natural Resources, and Society",3,3,1387,2
-279,9,12,1,ENVIR ST/RELIG ST 270,The Environment: Religion & Ethics,3,4,1387,2
-279,9,13,1,ENVIR ST/AMER IND 306,Indigenous Peoples and the Environment,3,3,1387,2
-279,9,14,1,ENVIR ST 307,Literature of the Environment: Speaking for Nature,3,3,1387,2
-279,9,15,1,ENVIR ST 308,Outdoors For All: Inequities in Environmentalism,3,3,1387,2
-279,9,16,1,ENVIR ST 317,Community Environmental Scholars Program Seminar,1,1,1387,2
-279,9,17,1,ENVIR ST/HISTORY 328,Environmental History of Europe,3,3,1387,2
-279,9,18,1,F&W ECOL/ZOOLOGY 335,Human/Animal Relationships: Biological and Philosophical Issues,3,3,1387,2
-279,9,19,1,GEOG/ENVIR ST 337,"Nature, Power and Society",3,3,1387,2
-279,9,20,1,ENVIR ST/GEOG 339,Environmental Conservation,4,4,1387,2
-279,9,21,1,ENVIR ST/HIST SCI 353,History of Ecology,3,3,1387,2
-279,9,22,1,ENVIR ST/HIST SCI/RELIG ST 356,"Islam, Science & Technology, and the Environment",3,4,1387,2
-279,9,23,1,LAND ARC 360,Earth Partnership Restoration Education: Indigenous Arts & Sciences,1,1,1387,2
-279,9,24,1,ENVIR ST/HISTORY 369,Thinking through History with Animals,3,4,1387,2
-279,9,25,1,AMER IND/GEOG 410,Critical Indigenous Ecological Knowledges,3,3,1387,2
-279,9,26,1,ENVIR ST/HISTORY/LEGAL ST 430,Law and Environment: Historical and Contemporary Perspectives,3,3,1387,2
-279,9,27,1,ENVIR ST/PHILOS 441,Environmental Ethics,3,4,1387,2
-279,9,28,1,LSC/AMER IND 444,Native American Environmental Issues and the Media,3,3,1387,2
-279,9,29,1,ENVIR ST/SPANISH 445,Culture and the Environment in the Luso-Hispanic World,3,3,1387,2
-279,9,30,1,ENVIR ST/GEOG/HISTORY 460,American Environmental History,4,4,1387,2
-279,9,31,1,ENVIR ST/HISTORY 465,Global Environmental History,3,4,1387,2
-279,9,32,1,ENVIR ST/GEOG/HISTORY 469,The Making of the American Landscape,4,4,1388,1
-279,9,33,1,ANTHRO 477,"Anthropology, Environment, and Development",3,3,1388,1
-279,9,34,1,HISTORY/AMER IND 490,American Indian History,3,4,1388,1
-279,9,35,1,ENGL/ENVIR ST 533,Topic in Literature and the Environment,3,3,1388,1
-279,9,36,1,ENVIR ST/GEOG 537,Culture and Environment,4,4,1388,1
-279,9,37,1,ENVIR ST/GEOG 557,Development and Environment in Southeast Asia,3,3,1388,1
-279,9,38,1,BOTANY/F&W ECOL/ZOOLOGY 672,Historical Ecology,2,2,1388,1
-279,10,1,1,ENVIR ST/GEOSCI 106,Environmental Geology,3,3,1388,1
-279,10,2,1,ENVIR ST/GEOG 120,Introduction to the Earth System,3,3,1388,1
-279,10,3,1,ENVIR ST/GEOG 127,Physical Systems of the Environment,5,5,1388,1
-279,10,4,1,ENVIR ST/GEOG/SOIL SCI 230,Soil: Ecosystem and Resource,3,3,1388,1
-279,10,5,1,SOIL SCI 301,General Soil Science,4,4,1388,1
-279,10,6,1,GEOG/URB R PL 305,Introduction to the City,3,4,1388,1
-279,10,7,1,A A E/ECON/REAL EST/URB R PL 306,The Real Estate Process,3,3,1388,1
-279,10,8,1,ENVIR ST/GEOG 309,"People, Land and Food: Comparative Study of Agriculture Systems",3,3,1388,1
-279,10,9,1,ENVIR ST/SOIL SCI 324,Soils and Environmental Quality,3,3,1388,1
-279,10,10,1,ENVIR ST/GEOG 337,"Nature, Power and Society",3,3,1388,1
-279,10,11,1,BOTANY/GEOG 338,Environmental Biogeography,3,3,1388,1
-279,10,12,1,ENVIR ST/GEOG 339,Environmental Conservation,4,4,1388,1
-279,10,13,1,GEOG 344,Changing Landscapes of the American West,3,3,1388,1
-279,10,14,1,BSE/DS/LAND ARC 356,Sustainable Residential Construction,3,3,1388,1
-279,10,15,1,CNSR SCI 360,Sustainable and Socially Just Consumption,3,3,1388,1
-279,10,16,1,F&W ECOL 410,Principles of Silviculture,3,3,1388,1
-279,10,17,1,ECON/REAL EST/URB R PL 420,Urban and Regional Economics,3,3,1388,1
-279,10,18,1,SOIL SCI 430,Environmental Soil Contamination,3,3,1388,1
-279,10,19,1,ENVIR ST/C&E SOC/GEOG 434,"People, Wildlife and Landscapes",3,3,1388,1
-279,10,20,1,LSC/AMER IND 444,Native American Environmental Issues and the Media,3,3,1388,1
-279,10,21,1,ENVIR ST/ECON/POLI SCI/URB R PL 449,Government and Natural Resources,3,4,1388,1
-279,10,22,1,F&W ECOL/SOIL SCI 451,Environmental Biogeochemistry,3,3,1388,1
-279,10,23,1,ENVIR ST/GEOG/HISTORY 460,American Environmental History,4,4,1388,2
-279,10,24,1,LAND ARC/URB R PL 463,Evolution of American Planning,3,3,1388,2
-279,10,25,1,GEOG/URB R PL 505,Urban Spatial Patterns and Theories,3,3,1388,2
-279,10,26,1,ENVIR ST/F&W ECOL 515,Natural Resources Policy,3,3,1388,2
-279,10,27,1,ENVIR ST/GEOG 537,Culture and Environment,4,4,1388,2
-279,10,28,1,GEOG 538,"The Humid Tropics: Ecology, Subsistence, and Development",4,4,1388,2
-279,10,29,1,ENVIR ST/GEOG 557,Development and Environment in Southeast Asia,3,3,1388,2
-279,10,30,1,ENVIR ST/SOIL SCI 575,Assessment of Environmental Impact,3,3,1388,2
-279,10,31,1,URB R PL 601,Site Planning,3,3,1388,2
-279,10,32,1,ENVIR ST/BOTANY/F&W ECOL/ZOOLOGY 651,Conservation Biology,3,3,1388,2
-279,10,33,1,LAND ARC 668,Restoration Ecology,3,3,1388,2
-279,10,34,1,LAND ARC 677,Cultural Resource Preservation and Landscape History,3,3,1388,2
-279,10,35,1,ENVIR ST/LAND ARC/SOIL SCI 695,Applications of Geographic Information Systems in Natural Resources,3,3,1388,2
-279,11,1,1,A A E/ENVIR ST 244,The Environment and the Global Economy,4,4,1388,2
-279,11,2,1,ENVIR ST 250,Introduction to Sustainability Science,3,3,1388,2
-279,11,3,1,POLI SCI 272,Introduction to Public Policy,3,4,1388,2
-279,11,4,1,ENVIR ST/GEOG 309,"People, Land and Food: Comparative Study of Agriculture Systems",3,3,1388,2
-279,11,5,1,ENVIR ST/M H R 310,Challenges & Solutions in Business Sustainability,3,3,1388,2
-279,11,6,1,ENVIR ST/GEOG 339,Environmental Conservation,4,4,1388,2
-279,11,7,1,ENVIR ST/A A E/ECON 343,Environmental Economics,3,4,1388,2
-279,11,8,1,ENVIR ST/AMER IND/GEOG 345,Managing Nature in Native North America,3,3,1388,2
-279,11,9,1,ENVIR ST 349,Climate Change Governance,3,3,1388,2
-279,11,10,1,BSE/DS/LAND ARC 356,Sustainable Residential Construction,3,3,1388,2
-279,11,11,1,ENVIR ST/PL PATH 368,"Environmental Law, Toxic Substances, and Conservation",2,2,1388,2
-279,11,12,1,OTM 370,Sustainable Approaches to System Improvement,3,3,1388,2
-279,11,13,1,CURRIC/C&E SOC/ENVIR ST 405,Education for Sustainable Communities,3,3,1388,2
-279,11,14,1,F&W ECOL 410,Principles of Silviculture,3,3,1388,2
-279,11,15,1,ENVIR ST 417,"Sustainability Science, Technology and Policy",1,1,1388,2
-279,11,16,1,ENVIR ST/HISTORY/LEGAL ST 430,Law and Environment: Historical and Contemporary Perspectives,3,3,1389,1
-279,11,17,1,ENVIR ST/GEOG 439,US Environmental Policy and Regulation,3,4,1389,1
-279,11,18,1,LSC/AMER IND 444,Native American Environmental Issues and the Media,3,3,1389,1
-279,11,19,1,ENVIR ST/ECON/POLI SCI/URB R PL 449,Government and Natural Resources,3,4,1389,1
-279,11,20,1,M E 466,"Air Pollution Effects, Measurements and Control",3,3,1389,1
-279,11,21,1,ENVIR ST/F&W ECOL 515,Natural Resources Policy,3,3,1389,1
-279,11,22,1,CIV ENGR 522,Hazardous Waste Management,3,3,1389,1
-279,11,23,1,ENVIR ST/PHILOS 523,Philosophical Problems of the Biological Sciences,3,3,1389,1
-279,11,24,1,ECON/A A E/F&W ECOL 531,Natural Resource Economics,3,3,1389,1
-279,11,25,1,ENVIR ST/GEOG 534,"Environmental Governance: Markets, States and Nature",3,3,1389,1
-279,11,26,1,ENVIR ST/C&E SOC/SOC 540,"Sociology of International Development, Environment, and Sustainability",3,3,1389,1
-279,11,27,1,SOC/C&E SOC 541,Environmental Stewardship and Social Justice,3,3,1389,1
-279,11,28,1,ENVIR ST/GEOG 557,Development and Environment in Southeast Asia,3,3,1389,1
-279,11,29,1,SOC/C&E SOC 573,Community Organization and Change,3,3,1389,1
-279,11,30,1,SOIL SCI/CIV ENGR/M&ENVTOX 631,"Toxicants in the Environment: Sources, Distribution, Fate, & Effects",3,3,1389,1
-279,11,31,1,R M I 650,"Sustainability, Environmental and Social Risk Management",3,3,1389,1
-279,11,32,1,SOC/ECON 663,Population and Society,3,3,1389,1
-279,11,33,1,ENVIR ST/URB R PL 668,"Green Politics: Global Experience, American Prospects",3,3,1389,1
-279,12,1,1,ENVIR ST/F&W ECOL/G L E/GEOG/GEOSCI/LAND ARC 371,Introduction to Environmental Remote Sensing,3,3,1389,1
-279,12,2,1,GEOG/CIV ENGR/ENVIR ST 377,An Introduction to Geographic Information Systems,4,4,1389,1
-279,12,3,1,GEOSCI/CIV ENGR/ENVIR ST/G L E 444,Practical Applications of GPS Surveying,2,2,1389,1
-279,12,4,1,GEOG/URB R PL 505,Urban Spatial Patterns and Theories,3,3,1389,1
-279,12,5,1,ENVIR ST/GEOG/LAND ARC/URB R PL 532,Applications of Geographic Information Systems in Planning,3,3,1389,1
-279,12,6,1,ENVIR ST/LAND ARC/SOIL SCI 695,Applications of Geographic Information Systems in Natural Resources,3,3,1389,1
-279,13,1,1,ATM OCN/GEOSCI 105,Survey of Oceanography,3,4,1389,2
-279,13,2,1,ATM OCN/SOIL SCI 132,Earth's Water: Natural Science and Human Use,3,3,1389,2
-279,13,3,1,CIV ENGR 311,Hydroscience,3,3,1389,2
-279,13,4,1,ENVIR ST/ZOOLOGY 315,Limnology-Conservation of Aquatic Resources,2,2,1389,2
-279,13,5,1,ZOOLOGY 316,Laboratory for Limnology- Conservation of Aquatic Resources,2,3,1389,2
-279,13,6,1,CIV ENGR 320,Environmental Engineering,3,3,1389,2
-279,13,7,1,CIV ENGR 322,Environmental Engineering Processes,3,3,1389,2
-279,13,8,1,SOIL SCI 322,Physical Principles of Soil and Water Management,3,3,1389,2
-279,13,9,1,ENVIR ST/LAND ARC 361,Wetlands Ecology,3,3,1389,2
-279,13,10,1,BSE 473,Water Management Systems,3,3,1389,2
-279,13,11,1,ENVIR ST/ZOOLOGY 510,Ecology of Fishes,3,3,1389,2
-279,13,12,1,ENVIR ST/ZOOLOGY 511,Ecology of Fishes Lab,2,2,1389,2
-279,13,13,1,G L E/GEOSCI 627,Hydrogeology,3,4,1389,2
-279,13,14,1,G L E/GEOSCI 629,Contaminant Hydrogeology,3,3,1389,2
+279,5,1,1,ENVIR ST/F&W ECOL 100,Forests of the World,3,3,1385,2
+279,5,2,1,F&W ECOL 110,"Living with Wildlife - Animals, Habitats, and Human Interactions",3,3,1385,2
+279,5,3,1,GEOSCI 110,Evolution and Extinction,4,4,1385,2
+279,5,4,1,BIOCORE 181,Becoming a Scientist: Doing Biology Research,2,2,1385,2
+279,5,5,1,ENVIR ST/ENTOM 201,Insects and Human Culture-a Survey Course in Entomology,3,3,1385,2
+279,5,6,1,BOTANY 240,Plants and Humans,3,3,1385,2
+279,5,7,1,ENVIR ST 251,Ecology and the Global Environment,3,3,1385,2
+279,5,8,1,ENVIR ST/BOTANY/ZOOLOGY 260,Introductory Ecology,3,3,1385,2
+279,5,9,1,ENTOM/ZOOLOGY 302,Introduction to Entomology,4,4,1385,2
+279,5,10,1,GEOG/BOTANY 338,Environmental Biogeography,3,3,1385,2
+279,5,11,1,ENVIR ST/F&W ECOL/ZOOLOGY 360,Extinction of Species,3,3,1385,2
+279,5,12,1,ENVIR ST/LAND ARC 361,Wetlands Ecology,3,3,1385,2
+279,5,13,1,SOIL SCI/AGRONOMY/BOTANY 370,Grassland Ecology,3,3,1385,2
+279,5,14,1,ENVIR ST 375,Field Ecology Workshop,3,3,1385,2
+279,5,15,1,BOTANY 401,Vascular Flora of Wisconsin,4,4,1385,2
+279,5,16,1,F&W ECOL 401,Physiological Animal Ecology,3,3,1385,2
+279,5,17,1,BOTANY/ANTHRO/ZOOLOGY 410,Evolutionary Biology,3,3,1385,2
+279,5,18,1,ENVIR ST 413,Preserving Nature,3,3,1385,2
+279,5,19,1,BOTANY 422,Plant Geography,3,3,1386,1
+279,5,20,1,ENVIR ST/C&E SOC/GEOG 434,"People, Wildlife and Landscapes",3,3,1386,1
+279,5,21,1,BOTANY/ZOOLOGY 450,Midwestern Ecological Issues: A Case Study Approach,2,2,1386,1
+279,5,22,1,BOTANY/F&W ECOL 455,The Vegetation of Wisconsin,4,4,1386,1
+279,5,23,1,BOTANY/F&W ECOL/ZOOLOGY 460,General Ecology,4,4,1386,1
+279,5,24,1,AN SCI/F&W ECOL/ZOOLOGY 520,Ornithology,3,3,1386,1
+279,5,25,1,AN SCI/F&W ECOL/ZOOLOGY 521,Birds of Southern Wisconsin,3,3,1386,1
+279,5,26,1,ATM OCN/AGRONOMY/SOIL SCI 532,Environmental Biophysics,3,3,1386,1
+279,5,27,1,GEOG 538,"The Humid Tropics: Ecology, Subsistence, and Development",4,4,1386,1
+279,5,28,1,F&W ECOL/SURG SCI 548,Diseases of Wildlife,3,3,1386,1
+279,5,29,1,F&W ECOL 550,Forest Ecology,3,3,1386,1
+279,5,30,1,F&W ECOL 551,Forest Ecology Lab,1,1,1386,1
+279,5,31,1,AGRONOMY/ENTOM/F&W ECOL/M&ENVTOX 634,"Ecotoxicology: Impacts on Populations, Communities and Ecosystems",1,1,1386,1
+279,5,32,1,ENVIR ST/BOTANY/F&W ECOL/ZOOLOGY 651,Conservation Biology,3,3,1386,1
+279,5,33,1,BOTANY/F&W ECOL/ZOOLOGY 672,Historical Ecology,2,2,1386,1
+279,6,1,1,ATM OCN 100,Weather and Climate,3,3,1386,1
+279,6,2,1,ATM OCN 101,Weather and Climate,4,4,1386,1
+279,6,3,1,ENVIR ST/ATM OCN/GEOSCI 102,Climate and Climate Change,3,3,1386,1
+279,6,4,1,ENVIR ST/ATM OCN 171,Global Change: Atmospheric Issues and Problems,2,3,1386,1
+279,6,5,1,SOIL SCI 211,Soils and Climate Change,2,2,1386,1
+279,6,6,1,A A E 246,Climate Change Economics and Policy,3,3,1386,1
+279,6,7,1,ENVIR ST/ATM OCN/GEOG 322,Polar Regions and Their Importance in the Global Environment,3,3,1386,1
+279,6,8,1,ENVIR ST/ATM OCN/GEOG/GEOSCI 335,Climatic Environments of the Past,3,3,1386,1
+279,6,9,1,ENVIR ST/ATM OCN/GEOG 332,Global Warming: Science and Impacts,3,3,1386,1
+279,6,10,1,ENVIR ST 349,Climate Change Governance,3,3,1386,1
+279,6,11,1,ENVIR ST/ATM OCN 355,Introduction to Air Quality,3,3,1386,1
+279,6,12,1,GEOG/GEOSCI 420,Glacial and Pleistocene Geology,3,3,1386,1
+279,6,13,1,ATM OCN 425,Global Climate Processes,3,3,1386,1
+279,6,14,1,M E 466,"Air Pollution Effects, Measurements and Control",3,3,1386,1
+279,6,15,1,ENVIR ST/PHYSICS 472,Scientiﬁc Background to Global Environmental Problems,3,3,1386,2
+279,6,16,1,ENVIR ST/ATM OCN 520,Bioclimatology,3,3,1386,2
+279,6,17,1,ATM OCN 522,Tropical Meteorology,3,3,1386,2
+279,6,18,1,GEOG 523,Advanced Paleoecology: Species Responses to Past Environmental Change,3,3,1386,2
+279,6,19,1,ENVIR ST/ATM OCN/GEOG 528,Past Climates and Climatic Change,3,3,1386,2
+279,6,20,1,ENVIR ST/ATM OCN 535,Atmospheric Dispersion and Air Pollution,3,3,1386,2
+279,7,1,1,PHYSICS 115,Energy,3,3,1386,2
+279,7,2,1,E C E 356,Electric Power Processing for Alternative Energy Systems,3,3,1386,2
+279,7,3,1,ENVIR ST/BSE 367,Renewable Energy Systems,3,3,1386,2
+279,7,4,1,A A E/ECON 371,"Energy, Resources and Economics",3,3,1386,2
+279,7,5,1,ENVIR ST/GEOSCI 411,Energy Resources,3,3,1386,2
+279,7,6,1,BSE 460,Bioreﬁning: Energy and Products from Renewable Resources,3,3,1386,2
+279,7,7,1,M E 461,Thermal Systems Modeling,3,3,1386,2
+279,7,8,1,M E 466,"Air Pollution Effects, Measurements and Control",3,3,1386,2
+279,7,9,1,CIV ENGR/G L E 535,Wind Energy Balance-of-Plant Design,3,3,1386,2
+279,7,10,1,ENVIR ST/ATM OCN 535,Atmospheric Dispersion and Air Pollution,3,3,1386,2
+279,7,11,1,ENVIR ST/A A E/CIV ENGR/URB R PL 561,Energy Markets,3,3,1386,2
+279,7,12,1,ENVIR ST/A A E/ECON/URB R PL 671,Energy Economics,3,3,1386,2
+279,8,1,1,ENVIR ST/AGROECOL/AGRONOMY/C&E SOC/ENTOM 103,Agroecology: An Introduction to the Ecology of Food and Agriculture,3,3,1386,2
+279,8,2,1,ENVIR ST 117,GreenHouse Roots Seminar,1,1,1386,2
+279,8,3,1,FOOD SCI 120,Science of Food,3,3,1386,2
+279,8,4,1,NUTR SCI 132,Nutrition Today,3,3,1386,2
+279,8,5,1,SOIL SCI 211,Soils and Climate Change,2,2,1386,2
+279,8,6,1,SOC/C&E SOC 222,"Food, Culture, and Society",3,3,1386,2
+279,8,7,1,HIST SCI/C&E SOC 230,Agriculture and Social Change in Western History,3,3,1386,2
+279,8,8,1,AGRONOMY 300,Cropping Systems,3,3,1386,2
+279,8,9,1,ENVIR ST/GEOG 309,"People, Land and Food: Comparative Study of Agriculture Systems",3,3,1386,2
+279,8,10,1,C&E SOC/A A E/SOC 340,Issues in Food Systems,3,4,1387,1
+279,8,11,1,MED HIST/PHILOS 344,Food Ethics,3,3,1387,1
+279,8,12,1,A A E/AGRONOMY/NUTR SCI 350,World Hunger and Malnutrition,3,3,1387,1
+279,8,13,1,CNSR SCI 360,Sustainable and Socially Just Consumption,3,3,1387,1
+279,8,14,1,HORT 370,World Vegetable Crops,3,3,1387,1
+279,8,15,1,AGRONOMY 377,Global Food Production and Health,3,3,1387,1
+279,8,16,1,FOLKLORE 439,Foodways,3,3,1387,1
+279,8,17,1,SOC/C&E SOC 650,Sociology of Agriculture,3,3,1387,1
+279,9,1,1,ENVIR ST/ENTOM 205,"Our Planet, Our Health",3,3,1387,1
+279,9,2,1,ENVIR ST/MED HIST 213,Global Environmental Health: An Interdisciplinary Introduction,3,3,1387,1
+279,9,3,1,A A E/AGRONOMY/NUTR SCI 350,World Hunger and Malnutrition,3,3,1387,1
+279,9,4,1,POP HLTH 370,Introduction to Public Health: Local to Global Perspectives,3,3,1387,1
+279,9,5,1,CIV ENGR 422,Elements of Public Health Engineering,3,3,1387,1
+279,9,6,1,CIV ENGR 423,"Air Pollution Effects, Measurement and Control",3,3,1387,1
+279,9,7,1,SOIL SCI 430,Environmental Soil Contamination,3,3,1387,1
+279,9,8,1,M E 466,"Air Pollution Effects, Measurements and Control",3,3,1387,1
+279,9,9,1,ENVIR ST/POP HLTH 471,Introduction to Environmental Health,3,3,1387,1
+279,9,10,1,ENVIR ST/POP HLTH 502,Air Pollution and Human Health,3,3,1387,1
+279,9,11,1,GEN&WS/INTL ST 535,Women's Global Health and Human Rights,3,3,1387,1
+279,9,12,1,POP HLTH/HIST SCI/MED HIST 553,International Health and Global Society,3,3,1387,1
+279,9,13,1,CIV ENGR/M&ENVTOX/SOIL SCI 631,"Toxicants in the Environment: Sources, Distribution, Fate, & Effects",3,3,1387,1
+279,9,14,1,AGRONOMY/ENTOM/F&W ECOL/M&ENVTOX 632,Ecotoxicology: The Chemical Players,1,1,1387,1
+279,9,15,1,AGRONOMY/ENTOM/F&W ECOL/M&ENVTOX 633,Ecotoxicology: Impacts on Individuals,1,1,1387,1
+279,9,16,1,AGRONOMY/ENTOM/F&W ECOL/M&ENVTOX 634,"Ecotoxicology: Impacts on Populations, Communities and Ecosystems",1,1,1387,1
+279,10,1,1,ENVIR ST 112,Environmental Studies: Social Science Perspectives,3,3,1387,1
+279,10,2,1,ENVIR ST 113,Environmental Studies: Environmental Humanities,3,3,1387,2
+279,10,3,1,ENVIR ST/HIST SCI/HISTORY 125,Green Screen: Environmental Perspectives through Film,3,3,1387,2
+279,10,4,1,ENVIR ST/ILS 126,Principles of Environmental Science,4,4,1387,2
+279,10,5,1,ENVIR ST/GEOG 139,Global Environmental Issues,3,3,1387,2
+279,10,6,1,SOC/C&E SOC 140,Introduction to Community and Environmental Sociology,4,4,1387,2
+279,10,7,1,HISTORY/CHICLA 151,The North American West to 1850,3,4,1387,2
+279,10,8,1,HISTORY/CHICLA 152,The U.S. West Since 1850,3,4,1387,2
+279,10,9,1,ENVIR ST/ENGL 153,Literature and the Environment,3,3,1387,2
+279,10,10,1,GNS/ENVIR ST 210,"Cultures of Sustainability: Central, Eastern, and Northern Europe",3,3,1387,2
+279,10,11,1,SOC/C&E SOC/F&W ECOL 248,"Environment, Natural Resources, and Society",3,3,1387,2
+279,10,12,1,ENVIR ST/RELIG ST 270,The Environment: Religion & Ethics,3,4,1387,2
+279,10,13,1,ENVIR ST/AMER IND 306,Indigenous Peoples and the Environment,3,3,1387,2
+279,10,14,1,ENVIR ST 307,Literature of the Environment: Speaking for Nature,3,3,1387,2
+279,10,15,1,ENVIR ST 308,Outdoors For All: Inequities in Environmentalism,3,3,1387,2
+279,10,16,1,ENVIR ST 317,Community Environmental Scholars Program Seminar,1,1,1387,2
+279,10,17,1,ENVIR ST/HISTORY 328,Environmental History of Europe,3,3,1387,2
+279,10,18,1,F&W ECOL/ZOOLOGY 335,Human/Animal Relationships: Biological and Philosophical Issues,3,3,1387,2
+279,10,19,1,GEOG/ENVIR ST 337,"Nature, Power and Society",3,3,1387,2
+279,10,20,1,ENVIR ST/GEOG 339,Environmental Conservation,4,4,1387,2
+279,10,21,1,ENVIR ST/HIST SCI 353,History of Ecology,3,3,1387,2
+279,10,22,1,ENVIR ST/HIST SCI/RELIG ST 356,"Islam, Science & Technology, and the Environment",3,4,1387,2
+279,10,23,1,LAND ARC 360,Earth Partnership Restoration Education: Indigenous Arts & Sciences,1,1,1387,2
+279,10,24,1,ENVIR ST/HISTORY 369,Thinking through History with Animals,3,4,1387,2
+279,10,25,1,AMER IND/GEOG 410,Critical Indigenous Ecological Knowledges,3,3,1387,2
+279,10,26,1,ENVIR ST/HISTORY/LEGAL ST 430,Law and Environment: Historical and Contemporary Perspectives,3,3,1387,2
+279,10,27,1,ENVIR ST/PHILOS 441,Environmental Ethics,3,4,1387,2
+279,10,28,1,LSC/AMER IND 444,Native American Environmental Issues and the Media,3,3,1387,2
+279,10,29,1,ENVIR ST/SPANISH 445,Culture and the Environment in the Luso-Hispanic World,3,3,1387,2
+279,10,30,1,ENVIR ST/GEOG/HISTORY 460,American Environmental History,4,4,1387,2
+279,10,31,1,ENVIR ST/HISTORY 465,Global Environmental History,3,4,1387,2
+279,10,32,1,ENVIR ST/GEOG/HISTORY 469,The Making of the American Landscape,4,4,1388,1
+279,10,33,1,ANTHRO 477,"Anthropology, Environment, and Development",3,3,1388,1
+279,10,34,1,HISTORY/AMER IND 490,American Indian History,3,4,1388,1
+279,10,35,1,ENGL/ENVIR ST 533,Topic in Literature and the Environment,3,3,1388,1
+279,10,36,1,ENVIR ST/GEOG 537,Culture and Environment,4,4,1388,1
+279,10,37,1,ENVIR ST/GEOG 557,Development and Environment in Southeast Asia,3,3,1388,1
+279,10,38,1,BOTANY/F&W ECOL/ZOOLOGY 672,Historical Ecology,2,2,1388,1
+279,11,1,1,ENVIR ST/GEOSCI 106,Environmental Geology,3,3,1388,1
+279,11,2,1,ENVIR ST/GEOG 120,Introduction to the Earth System,3,3,1388,1
+279,11,3,1,ENVIR ST/GEOG 127,Physical Systems of the Environment,5,5,1388,1
+279,11,4,1,ENVIR ST/GEOG/SOIL SCI 230,Soil: Ecosystem and Resource,3,3,1388,1
+279,11,5,1,SOIL SCI 301,General Soil Science,4,4,1388,1
+279,11,6,1,GEOG/URB R PL 305,Introduction to the City,3,4,1388,1
+279,11,7,1,A A E/ECON/REAL EST/URB R PL 306,The Real Estate Process,3,3,1388,1
+279,11,8,1,ENVIR ST/GEOG 309,"People, Land and Food: Comparative Study of Agriculture Systems",3,3,1388,1
+279,11,9,1,ENVIR ST/SOIL SCI 324,Soils and Environmental Quality,3,3,1388,1
+279,11,10,1,ENVIR ST/GEOG 337,"Nature, Power and Society",3,3,1388,1
+279,11,11,1,BOTANY/GEOG 338,Environmental Biogeography,3,3,1388,1
+279,11,12,1,ENVIR ST/GEOG 339,Environmental Conservation,4,4,1388,1
+279,11,13,1,GEOG 344,Changing Landscapes of the American West,3,3,1388,1
+279,11,14,1,BSE/DS/LAND ARC 356,Sustainable Residential Construction,3,3,1388,1
+279,11,15,1,CNSR SCI 360,Sustainable and Socially Just Consumption,3,3,1388,1
+279,11,16,1,F&W ECOL 410,Principles of Silviculture,3,3,1388,1
+279,11,17,1,ECON/REAL EST/URB R PL 420,Urban and Regional Economics,3,3,1388,1
+279,11,18,1,SOIL SCI 430,Environmental Soil Contamination,3,3,1388,1
+279,11,19,1,ENVIR ST/C&E SOC/GEOG 434,"People, Wildlife and Landscapes",3,3,1388,1
+279,11,20,1,LSC/AMER IND 444,Native American Environmental Issues and the Media,3,3,1388,1
+279,11,21,1,ENVIR ST/ECON/POLI SCI/URB R PL 449,Government and Natural Resources,3,4,1388,1
+279,11,22,1,F&W ECOL/SOIL SCI 451,Environmental Biogeochemistry,3,3,1388,1
+279,11,23,1,ENVIR ST/GEOG/HISTORY 460,American Environmental History,4,4,1388,2
+279,11,24,1,LAND ARC/URB R PL 463,Evolution of American Planning,3,3,1388,2
+279,11,25,1,GEOG/URB R PL 505,Urban Spatial Patterns and Theories,3,3,1388,2
+279,11,26,1,ENVIR ST/F&W ECOL 515,Natural Resources Policy,3,3,1388,2
+279,11,27,1,ENVIR ST/GEOG 537,Culture and Environment,4,4,1388,2
+279,11,28,1,GEOG 538,"The Humid Tropics: Ecology, Subsistence, and Development",4,4,1388,2
+279,11,29,1,ENVIR ST/GEOG 557,Development and Environment in Southeast Asia,3,3,1388,2
+279,11,30,1,ENVIR ST/SOIL SCI 575,Assessment of Environmental Impact,3,3,1388,2
+279,11,31,1,URB R PL 601,Site Planning,3,3,1388,2
+279,11,32,1,ENVIR ST/BOTANY/F&W ECOL/ZOOLOGY 651,Conservation Biology,3,3,1388,2
+279,11,33,1,LAND ARC 668,Restoration Ecology,3,3,1388,2
+279,11,34,1,LAND ARC 677,Cultural Resource Preservation and Landscape History,3,3,1388,2
+279,11,35,1,ENVIR ST/LAND ARC/SOIL SCI 695,Applications of Geographic Information Systems in Natural Resources,3,3,1388,2
+279,12,1,1,A A E/ENVIR ST 244,The Environment and the Global Economy,4,4,1388,2
+279,12,2,1,ENVIR ST 250,Introduction to Sustainability Science,3,3,1388,2
+279,12,3,1,POLI SCI 272,Introduction to Public Policy,3,4,1388,2
+279,12,4,1,ENVIR ST/GEOG 309,"People, Land and Food: Comparative Study of Agriculture Systems",3,3,1388,2
+279,12,5,1,ENVIR ST/M H R 310,Challenges & Solutions in Business Sustainability,3,3,1388,2
+279,12,6,1,ENVIR ST/GEOG 339,Environmental Conservation,4,4,1388,2
+279,12,7,1,ENVIR ST/A A E/ECON 343,Environmental Economics,3,4,1388,2
+279,12,8,1,ENVIR ST/AMER IND/GEOG 345,Managing Nature in Native North America,3,3,1388,2
+279,12,9,1,ENVIR ST 349,Climate Change Governance,3,3,1388,2
+279,12,10,1,BSE/DS/LAND ARC 356,Sustainable Residential Construction,3,3,1388,2
+279,12,11,1,ENVIR ST/PL PATH 368,"Environmental Law, Toxic Substances, and Conservation",2,2,1388,2
+279,12,12,1,OTM 370,Sustainable Approaches to System Improvement,3,3,1388,2
+279,12,13,1,CURRIC/C&E SOC/ENVIR ST 405,Education for Sustainable Communities,3,3,1388,2
+279,12,14,1,F&W ECOL 410,Principles of Silviculture,3,3,1388,2
+279,12,15,1,ENVIR ST 417,"Sustainability Science, Technology and Policy",1,1,1388,2
+279,12,16,1,ENVIR ST/HISTORY/LEGAL ST 430,Law and Environment: Historical and Contemporary Perspectives,3,3,1389,1
+279,12,17,1,ENVIR ST/GEOG 439,US Environmental Policy and Regulation,3,4,1389,1
+279,12,18,1,LSC/AMER IND 444,Native American Environmental Issues and the Media,3,3,1389,1
+279,12,19,1,ENVIR ST/ECON/POLI SCI/URB R PL 449,Government and Natural Resources,3,4,1389,1
+279,12,20,1,M E 466,"Air Pollution Effects, Measurements and Control",3,3,1389,1
+279,12,21,1,ENVIR ST/F&W ECOL 515,Natural Resources Policy,3,3,1389,1
+279,12,22,1,CIV ENGR 522,Hazardous Waste Management,3,3,1389,1
+279,12,23,1,ENVIR ST/PHILOS 523,Philosophical Problems of the Biological Sciences,3,3,1389,1
+279,12,24,1,ECON/A A E/F&W ECOL 531,Natural Resource Economics,3,3,1389,1
+279,12,25,1,ENVIR ST/GEOG 534,"Environmental Governance: Markets, States and Nature",3,3,1389,1
+279,12,26,1,ENVIR ST/C&E SOC/SOC 540,"Sociology of International Development, Environment, and Sustainability",3,3,1389,1
+279,12,27,1,SOC/C&E SOC 541,Environmental Stewardship and Social Justice,3,3,1389,1
+279,12,28,1,ENVIR ST/GEOG 557,Development and Environment in Southeast Asia,3,3,1389,1
+279,12,29,1,SOC/C&E SOC 573,Community Organization and Change,3,3,1389,1
+279,12,30,1,SOIL SCI/CIV ENGR/M&ENVTOX 631,"Toxicants in the Environment: Sources, Distribution, Fate, & Effects",3,3,1389,1
+279,12,31,1,R M I 650,"Sustainability, Environmental and Social Risk Management",3,3,1389,1
+279,12,32,1,SOC/ECON 663,Population and Society,3,3,1389,1
+279,12,33,1,ENVIR ST/URB R PL 668,"Green Politics: Global Experience, American Prospects",3,3,1389,1
+279,13,1,1,ENVIR ST/F&W ECOL/G L E/GEOG/GEOSCI/LAND ARC 371,Introduction to Environmental Remote Sensing,3,3,1389,1
+279,13,2,1,GEOG/CIV ENGR/ENVIR ST 377,An Introduction to Geographic Information Systems,4,4,1389,1
+279,13,3,1,GEOSCI/CIV ENGR/ENVIR ST/G L E 444,Practical Applications of GPS Surveying,2,2,1389,1
+279,13,4,1,GEOG/URB R PL 505,Urban Spatial Patterns and Theories,3,3,1389,1
+279,13,5,1,ENVIR ST/GEOG/LAND ARC/URB R PL 532,Applications of Geographic Information Systems in Planning,3,3,1389,1
+279,13,6,1,ENVIR ST/LAND ARC/SOIL SCI 695,Applications of Geographic Information Systems in Natural Resources,3,3,1389,1
+279,14,1,1,ATM OCN/GEOSCI 105,Survey of Oceanography,3,4,1389,2
+279,14,2,1,ATM OCN/SOIL SCI 132,Earth's Water: Natural Science and Human Use,3,3,1389,2
+279,14,3,1,CIV ENGR 311,Hydroscience,3,3,1389,2
+279,14,4,1,ENVIR ST/ZOOLOGY 315,Limnology-Conservation of Aquatic Resources,2,2,1389,2
+279,14,5,1,ZOOLOGY 316,Laboratory for Limnology- Conservation of Aquatic Resources,2,3,1389,2
+279,14,6,1,CIV ENGR 320,Environmental Engineering,3,3,1389,2
+279,14,7,1,CIV ENGR 322,Environmental Engineering Processes,3,3,1389,2
+279,14,8,1,SOIL SCI 322,Physical Principles of Soil and Water Management,3,3,1389,2
+279,14,9,1,ENVIR ST/LAND ARC 361,Wetlands Ecology,3,3,1389,2
+279,14,10,1,BSE 473,Water Management Systems,3,3,1389,2
+279,14,11,1,ENVIR ST/ZOOLOGY 510,Ecology of Fishes,3,3,1389,2
+279,14,12,1,ENVIR ST/ZOOLOGY 511,Ecology of Fishes Lab,2,2,1389,2
+279,14,13,1,G L E/GEOSCI 627,Hydrogeology,3,4,1389,2
+279,14,14,1,G L E/GEOSCI 629,Contaminant Hydrogeology,3,3,1389,2
 280,2,1,1,ENVIR ST/SOIL SCI 101,Forum on the Environment,1,2,1390,2
 280,2,2,1,ENVIR ST/ATM OCN/GEOSCI 102,Climate and Climate Change,3,3,1390,2
 280,2,3,1,ENVIR ST/GEOSCI 106,Environmental Geology,3,3,1390,2
@@ -31370,24 +31368,24 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 324,8,15,1,MUSIC 151,Basic Concepts of Music Theory,3,3,1579,1
 324,8,16,1,MUSIC/CURRIC 354,Teaching Music,3,3,1579,1
 324,8,17,1,THEATRE/CURRIC/SLAVIC 362,Drama for Teaching and Learning,3,3,1579,1
-324,9,1,1,CURRIC 311,"Language Acquisition and Use In and Out of Schools, Middle Childhood through Early Adolescence",3,3,1579,1
-324,9,2,1,CURRIC 312,ESL/Bilingual Issues,3,3,1579,1
-324,9,3,1,CURRIC 317,Dimensions of Literacy,3,3,1579,1
-324,9,4,1,CURRIC 339,Cultural Foundations of Learning and Development,3,3,1579,1
-324,9,5,1,CURRIC 340,Elementary Education Practicum One,3,3,1579,1
-324,10,1,1,CURRIC/RP & SE 506,Strategies for Inclusive Schooling,3,3,1579,1
-324,10,2,1,CURRIC 338,The Language of Schooling,3,3,1579,1
-324,10,3,1,CURRIC 371,Teaching Social Studies,3,3,1579,1
-324,10,4,1,CURRIC 372,Teaching Science,3,3,1579,1
-324,10,5,1,CURRIC 367,Elementary Teaching Practicum II,3,3,1579,1
-324,11,1,1,ED POL 300,School and Society,3,3,1579,2
-324,11,2,1,CURRIC 316,ESL/Bilingual Methods,3,3,1579,2
-324,11,3,1,CURRIC 370,Teaching Mathematics,3,3,1579,2
-324,11,4,1,CURRIC 373,Elementary Teaching Practicum III,3,3,1579,2
-324,11,5,1,CURRIC 318,Teaching Reading and Writing,3,3,1579,2
-324,12,1,1,CURRIC 463,Seminar in Pre-Kindergarten Through Middle School Teaching,2,2,1579,2
-324,12,2,1,CURRIC 464,Student Teaching in the Elementary School,10,10,1579,2
-324,12,2,2,CURRIC 454,Student Teaching in the Middle School,,,1579,2
+324,10,1,1,CURRIC 311,"Language Acquisition and Use In and Out of Schools, Middle Childhood through Early Adolescence",3,3,1579,1
+324,10,2,1,CURRIC 312,ESL/Bilingual Issues,3,3,1579,1
+324,10,3,1,CURRIC 317,Dimensions of Literacy,3,3,1579,1
+324,10,4,1,CURRIC 339,Cultural Foundations of Learning and Development,3,3,1579,1
+324,10,5,1,CURRIC 340,Elementary Education Practicum One,3,3,1579,1
+324,11,1,1,CURRIC/RP & SE 506,Strategies for Inclusive Schooling,3,3,1579,1
+324,11,2,1,CURRIC 338,The Language of Schooling,3,3,1579,1
+324,11,3,1,CURRIC 371,Teaching Social Studies,3,3,1579,1
+324,11,4,1,CURRIC 372,Teaching Science,3,3,1579,1
+324,11,5,1,CURRIC 367,Elementary Teaching Practicum II,3,3,1579,1
+324,12,1,1,ED POL 300,School and Society,3,3,1579,2
+324,12,2,1,CURRIC 316,ESL/Bilingual Methods,3,3,1579,2
+324,12,3,1,CURRIC 370,Teaching Mathematics,3,3,1579,2
+324,12,4,1,CURRIC 373,Elementary Teaching Practicum III,3,3,1579,2
+324,12,5,1,CURRIC 318,Teaching Reading and Writing,3,3,1579,2
+324,13,1,1,CURRIC 463,Seminar in Pre-Kindergarten Through Middle School Teaching,2,2,1579,2
+324,13,2,1,CURRIC 464,Student Teaching in the Elementary School,10,10,1579,2
+324,13,2,2,CURRIC 454,Student Teaching in the Middle School,,,1579,2
 325,1,1,1,RP & SE 300,Individuals with Disabilities,3,3,1580,1
 325,3,1,1,ATM OCN/SOIL SCI 132,Earth's Water: Natural Science and Human Use,3,3,1580,1
 325,3,2,1,BOTANY 100,Survey of Botany,3,3,1580,1
