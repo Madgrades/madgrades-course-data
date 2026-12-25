@@ -227,11 +227,13 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 14,18,GENERAL PROGRAM REQUIREMENTS,Select a minimum of 9 credits of coursework numbered 300 or above non-BSE engineering courses,,,9,9,124,1
 14,19,TECHNICAL ELECTIVES,Select courses from one or more of the following four technical elective categories to bring the total number of credits in the General Program Area or in the selected specialization area to 43. See the BSE Undergraduate Student Handbook for a list of recommended technical electives for various areas of specialization.,,,,,124,1
 14,20,A. INTRODUCTION TO ENGINEERING COURSES (FIRST-YEAR STUDENTS ONLY),,,,,,124,1
-14,21,Part 1. Upper-Level Engineering Courses,Any Engineering course numbered 300 or above,,,,,124,1
-14,22,Part 2. Upper-Level Science Courses,"Advanced biological, natural, and physical science courses (i.e., courses with a B, N, or P designation)",,,,,124,1
-14,23,CAPSTONE,,,,,,124,2
-14,24,CAPSTONE,Fundamentals of Engineering Exam,,,,,124,2
-14,25,CAPSTONE,Grades for BSE 509 will not be posted until proof of examination is presented.,,,,,124,2
+14,21,TECHNICAL ELECTIVES: B. INDEPENDENT STUDY/INSTRUCTION COURSES,"CALS or CoE courses with a 001, 299, 399, or 699 course number. No more than 3 credits of coursework in this category can be used to meet technical elective requirements.",,,,,124,1
+14,22,Part 1. Upper-Level Engineering Courses,Any Engineering course numbered 300 or above,,,,,124,1
+14,23,Part 2. Upper-Level Science Courses,"Advanced biological, natural, and physical science courses (i.e., courses with a B, N, or P designation)",,,,,124,1
+14,24,"TECHNICAL ELECTIVES: D. LOWER-LEVEL SCIENCE AND ENGINEERING COURSES, BREADTH COURSES","Elementary and intermediate biological, natural and physical science courses except elementary and intermediate math courses; College of Engineering courses numbered 100 through 299; College of Agricultural and Life Sciences courses, Institute of Environmental Studies courses, and/or School of Business courses. Independent study/instruction courses cannot be counted in this category. No more than 12 credits of coursework in this category can be used to meet technical elective requirements.",,,,,124,2
+14,25,CAPSTONE,,,,,,124,2
+14,26,CAPSTONE,Fundamentals of Engineering Exam,,,,,124,2
+14,27,CAPSTONE,Grades for BSE 509 will not be posted until proof of examination is presented.,,,,,124,2
 15,1,REQUIREMENTS,Major Requirements,,,,,127,2
 15,2,REQUIREMENTS,Common Requirements,,,53,53,127,2
 15,3,REQUIREMENTS,Specialization Technical Electives,,,43,43,127,2
@@ -829,6 +831,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 42,41,PROFESSIONAL BREADTH,The following courses may also be used:,,,,,271,1
 42,42,COMMUNICATION SKILLS,,,,,,271,2
 42,43,COMMUNICATION SKILLS,For Part A of the General Education Communication Requirement (3,,,,,271,2
+42,44,FREE ELECTIVES,Students fulfilling their course requirements with fewer than 132 credits must take additional free-elective credits to comply with the 132-credit minimum graduation requirement.,,,,,272,1
 43,1,REQUIREMENTS,"• Students must successfully complete at least 15 credits, including 9 credits in courses numbered 300 or higher. • Students must complete certificate courses with a GPA of 2.000 or higher.",,,,,275,2
 43,2,REQUIRED COURSEWORK,Studio Requirement,,,3,3,275,2
 43,3,REQUIRED COURSEWORK,Architectural History Course,,,3,4,276,1
@@ -964,6 +967,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 48,23,Infrastructure,,,,,,296,2
 48,24,Infrastructure,Only certain G L E 401 topics count as design courses. Please consult with your academic advisor for details.,,,,,296,2
 48,25,COMMUNICATION SKILLS,,all,,,,296,2
+48,26,LIBERAL STUDIES (16 CREDITS),Students must complete the 16 credits of College of Engineering Liberal Studies Requirements.,,,,,297,1
 49,1,SUMMARY OF REQUIREMENTS,Mathematics,,,19,19,302,1
 49,2,SUMMARY OF REQUIREMENTS,Science,,,20,21,302,1
 49,3,SUMMARY OF REQUIREMENTS,Computer Engineering Core,,,33,33,302,1
@@ -1729,6 +1733,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 109,8,Group 5—Ethnography–Internship Prep,,,,,,575,1
 109,9,Group 6—Fieldwork/Internship/Research Seminar,"The primary internship course administered by our program is LEGAL ST/ SOC 694 The course requires a concurrent internship. To be eligible for the course, students complete a pre-internship placement process the semester prior to the internship. The pre-internship process begins with a required orientation.",,,,,575,2
 109,10,Race and Justice Studies,"At least one course in the certificate must have substantial content dealing with race and justice studies. For this requirement, a course can count both for purposes of meeting a Group requirement and the Race and Justice Studies requirement. The following courses fulfill the Race and Justice Studies requirement.",,,,,575,2
+109,11,Electives,Students can take additional courses from any category as needed to meet the 14 credit minimum.,,,,,576,1
 110,1,REQUIREMENTS FOR THE MAJOR,11 total courses in the following categories and a minimum of 33 credits.,,,,,578,2
 110,2,THEME: LEGAL INSTITUTIONS,Two courses required from:,,,,,578,2
 110,3,THEME: LEGAL INSTITUTIONS,Theme Group 1: Legal Institutions,,,,,578,2
@@ -2027,15 +2032,17 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 148,3,REQUIREMENTS FOR THE CERTIFICATE,Second Language Acquisition and Teaching Courses,,,,,736,2
 148,4,REQUIREMENTS FOR THE CERTIFICATE,Students must take 3 credits of TESOL Workshops.,credits,3,3,3,737,1
 149,1,INTRODUCTORY COURSE (PREREQUISITE),,,,,,748,2
-149,2,REQUIRED COURSES IN FRENCH/ FRANCOPHONE LITERATURE AND CULTURE,,,,,,748,2
-149,3,FRENCH/FRANCOPHONE LITERATURE AND/ OR CULTURE COURSE NUMBERED 400 OR ABOVE,Complete One course from:,courses,1,,,748,2
-149,4,ADDITIONAL FRENCH/FRANCOPHONE LITERATURE AND/OR CULTURE COURSE,Complete One course from:,courses,1,,,749,1
-149,5,LANGUAGE COURSE NUMBERED 300 OR ABOVE,Complete One course from:,courses,1,,,750,1
+149,2,TOTAL CREDITS,"To complete the French major, 24 credits are needed beyond the introductory course (prerequisite). Please note that only one course taught in English may count towards the French Major.",,,,,748,2
+149,3,REQUIRED COURSES IN FRENCH/ FRANCOPHONE LITERATURE AND CULTURE,,,,,,748,2
+149,4,FRENCH/FRANCOPHONE LITERATURE AND/ OR CULTURE COURSE NUMBERED 400 OR ABOVE,Complete One course from:,courses,1,,,748,2
+149,5,ADDITIONAL FRENCH/FRANCOPHONE LITERATURE AND/OR CULTURE COURSE,Complete One course from:,courses,1,,,749,1
+149,6,LANGUAGE COURSE NUMBERED 300 OR ABOVE,Complete One course from:,courses,1,,,750,1
 150,1,INTRODUCTORY COURSE (PREREQUISITE),,,,,,753,1
-150,2,REQUIRED COURSES IN FRENCH/ FRANCOPHONE LITERATURE AND CULTURE,,,,,,753,2
-150,3,FRENCH/FRANCOPHONE LITERATURE AND/ OR CULTURE COURSE NUMBERED 400 OR ABOVE,Complete One course from:,courses,1,,,753,2
-150,4,ADDITIONAL FRENCH/FRANCOPHONE LITERATURE AND/OR CULTURE COURSE,Complete One course from:,courses,1,,,754,1
-150,5,LANGUAGE COURSE NUMBERED 300 OR ABOVE,Complete One course from:,courses,1,,,754,2
+150,2,TOTAL CREDITS,"To complete the French major, 24 credits are needed beyond the introductory course (prerequisite). Please note that only one course taught in English may count towards the French Major.",,,,,753,1
+150,3,REQUIRED COURSES IN FRENCH/ FRANCOPHONE LITERATURE AND CULTURE,,,,,,753,2
+150,4,FRENCH/FRANCOPHONE LITERATURE AND/ OR CULTURE COURSE NUMBERED 400 OR ABOVE,Complete One course from:,courses,1,,,753,2
+150,5,ADDITIONAL FRENCH/FRANCOPHONE LITERATURE AND/OR CULTURE COURSE,Complete One course from:,courses,1,,,754,1
+150,6,LANGUAGE COURSE NUMBERED 300 OR ABOVE,Complete One course from:,courses,1,,,754,2
 151,1,REQUIREMENTS,The undergraduate certificate in French requires 15 credits of French coursework (or 5 courses). Retroactive credits may not be applied toward the certificate.,,,,,757,1
 151,2,CERTIFICATE REQUIREMENTS,Core Courses,,,6,6,757,1
 151,3,CERTIFICATE REQUIREMENTS,Advanced Language Course,,,3,3,757,1
@@ -2311,30 +2318,31 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 193,5,"Fourth, Third, and Second Unit Courses",Second unit courses:,,,,,920,2
 193,6,EUROPEAN AREA STUDIES REQUIREMENT,"Complete seven courses and 21 credits, with courses being taken in at least two subjects, and distributed in one of two ways: 1. Option 1: Seven courses on Europe as a whole: focusing on topics such as the European Union, European history, or European literature. 2. Option 2: Seven courses distributed across three or more regional/national areas. (Students may use Europe as a whole courses in partial fulfillment of this option combined with courses on two other regional/national areas).",,,,,920,2
 193,7,Option 1: Europe as a Whole Europe as a Whole,Complete seven courses from at least two subjects:,,,21,21,920,2
-193,8,Ancient Europe,Ancient Europe,,,,,922,2
-193,9,Balkans,Balkans,,,,,923,2
-193,10,Belgium,Used for Brussels Study Abroad courses Belgium,,,,,923,2
-193,11,Central Europe,Also used for Central European Study Abroad Central Europe courses,,,,,923,2
-193,12,Denmark,Denmark,,,,,923,2
-193,13,Eastern Europe,Eastern Europe,,,,,923,2
-193,14,Europe as a Whole,Europe as a Whole,,,,,924,1
-193,15,Europe as a Whole,Please see Option 1's Europe as a Whole course list for courses approved for this category.,,,,,924,1
-193,16,Finland,Finland,,,,,924,1
-193,17,France,France,,,,,924,1
-193,18,Germany,Germany,,,,,925,1
-193,19,Iceland,Iceland,,,,,925,2
-193,20,Ireland,Ireland,,,,,925,2
-193,21,Italy,Italy,,,,,925,2
-193,22,Netherlands,Netherlands,,,,,926,1
-193,23,Norway,Norway,,,,,926,2
-193,24,Poland,Poland,,,,,926,2
-193,25,Portugal,Portugal,,,,,926,2
-193,26,Scandinavia,Scandinavia,,,,,926,2
-193,27,Spain,Spain,,,,,927,2
-193,28,Sweden,Sweden,,,,,927,2
-193,29,Switzerland,Switzerland,,,,,927,2
-193,30,Turkey,Turkey,,,,,927,2
-193,31,United Kingdom,United Kingdom,,,,,927,2
+193,8,Option 2: Three Regions/Countries,Complete seven courses from at least two subjects and from at least three regions/countries,,,,,922,2
+193,9,Ancient Europe,Ancient Europe,,,,,922,2
+193,10,Balkans,Balkans,,,,,923,2
+193,11,Belgium,Used for Brussels Study Abroad courses Belgium,,,,,923,2
+193,12,Central Europe,Also used for Central European Study Abroad Central Europe courses,,,,,923,2
+193,13,Denmark,Denmark,,,,,923,2
+193,14,Eastern Europe,Eastern Europe,,,,,923,2
+193,15,Europe as a Whole,Europe as a Whole,,,,,924,1
+193,16,Europe as a Whole,Please see Option 1's Europe as a Whole course list for courses approved for this category.,,,,,924,1
+193,17,Finland,Finland,,,,,924,1
+193,18,France,France,,,,,924,1
+193,19,Germany,Germany,,,,,925,1
+193,20,Iceland,Iceland,,,,,925,2
+193,21,Ireland,Ireland,,,,,925,2
+193,22,Italy,Italy,,,,,925,2
+193,23,Netherlands,Netherlands,,,,,926,1
+193,24,Norway,Norway,,,,,926,2
+193,25,Poland,Poland,,,,,926,2
+193,26,Portugal,Portugal,,,,,926,2
+193,27,Scandinavia,Scandinavia,,,,,926,2
+193,28,Spain,Spain,,,,,927,2
+193,29,Sweden,Sweden,,,,,927,2
+193,30,Switzerland,Switzerland,,,,,927,2
+193,31,Turkey,Turkey,,,,,927,2
+193,32,United Kingdom,United Kingdom,,,,,927,2
 194,1,INTRODUCTORY REQUIREMENTS,,,,,,931,1
 194,2,INTRODUCTORY REQUIREMENTS,Introductory Economics (complete one of the following):,courses,1,4,8,931,1
 194,3,INTRODUCTORY REQUIREMENTS,Foreign Language (Complete one):,courses,1,3,4,931,1
@@ -2420,6 +2428,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 208,3,HEALTH AND ILLNESS IN SOCIAL CONTEXT,Complete two courses with a specific focus on health and illness in social context:,,,,,1033,2
 208,4,CULTURAL COMPETENCY,"Complete one course aimed at understanding the social, cultural, and linguistic needs of patients:",courses,1,,,1034,1
 208,5,CAPSTONE,Complete one of the following health-focused service learning course:,courses,1,,,1034,2
+208,6,ELECTIVE (IF NEEDED),Complete additional coursework to reach 15 credits from any of the courses listed above or ENGL/HIST SCI/MED HIST 599 Directed Study in Health and the Humanities,,,,,1034,2
 209,1,REQUIREMENTS,"The certificate in Integrated Liberal Studies consists of two Core ILS courses, one additional ILS course, another non-ILS course from an approved list, and the ILS Capstone Integration Seminar. A total of 15 credits are required, of which 6 are in Core ILS courses, 3 in Integrative Breadth, 3 in Integrative Diversity, and 3 in the Capstone Integration Seminar.",,,,,1036,2
 209,2,CORE ILS COURSES,Complete any two of the following core ILS courses:,courses,2,6,6,1036,2
 209,3,INTEGRATIVE BREADTH,"Excluding any ILS courses used towards the required Core ILS courses above, complete one additional ILS course from the following:",,,3,3,1036,2
@@ -3052,6 +3061,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 249,17,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Foundations of the Profession (complete one):,courses,1,3,3,1234,1
 249,18,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Special Education,,,3,3,1234,1
 249,19,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Literacy,,,3,3,1234,1
+249,20,ELECTIVES FOR THE DEGREE TO REACH 120 CREDITS,"In addition to the requirements for the program, students need to earn additional free elective credit to total 120 credits to graduate.",,,,,1234,1
 250,1,REQUIREMENTS FOR ALL MUSIC PERFORMANCE PROGRAM OPTIONS,All students in the Bachelor of Music: Performance program must complete the following requirements:,,,,,1240,1
 250,2,REQUIREMENTS FOR ALL MUSIC PERFORMANCE PROGRAM OPTIONS,Music History,,,,,1240,1
 250,3,REQUIREMENTS FOR ALL MUSIC PERFORMANCE PROGRAM OPTIONS,Survey (complete both):,all,,6,6,1240,1
@@ -3173,8 +3183,9 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 263,4,Philosophy,,,,,,1308,2
 263,5,Political Science: Political Theory,,,,,,1308,2
 263,6,Political Science: Institutions and Political Economy,,,,,,1309,1
-263,7,CAPSTONE SEMINAR,,,,,,1309,1
-263,8,CAPSTONE SEMINAR,Courses taken Pass/Fail do not count,,,,,1309,1
+263,7,ELECTIVE DEPTH COURSE,Take one (1) additional course (3 credits) from the list of courses above in either Economics (p. 1308) or Philosophy (p. 1308).,,,,,1309,1
+263,8,CAPSTONE SEMINAR,,,,,,1309,1
+263,9,CAPSTONE SEMINAR,Courses taken Pass/Fail do not count,,,,,1309,1
 264,1,REQUIREMENTS FOR THE MAJOR,30 credits are required in the following areas:,,,,,1311,1
 264,2,DISTRIBUTION,Three courses and three areas required:,,,9,12,1311,2
 264,3,DISTRIBUTION,International Relations,,,,,1311,2
@@ -3182,6 +3193,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 264,5,DISTRIBUTION,Political Theory,,,,,1312,1
 264,6,DISTRIBUTION,Comparative Politics,,,,,1312,1
 264,7,RESEARCH METHODS,Complete one course from:,courses,1,3,4,1313,1
+264,8,ELECTIVES,Additional POLI SCI courses to attain 30 credits in the major.,,,,,1313,1
 265,1,REQUIREMENTS FOR THE MAJOR,30 credits are required in the following areas:,,,,,1317,2
 265,2,DISTRIBUTION,Three courses and three areas required:,,,9,12,1317,2
 265,3,DISTRIBUTION,International Relations,,,,,1317,2
@@ -3189,6 +3201,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 265,5,DISTRIBUTION,Political Theory,,,,,1318,1
 265,6,DISTRIBUTION,Comparative Politics,,,,,1318,2
 265,7,RESEARCH METHODS,Complete one course from:,courses,1,3,4,1319,1
+265,8,ELECTIVES,Additional POLI SCI courses to attain 30 credits in the major.,,,,,1319,1
 266,1,REQUIREMENTS,Only 4 credits of Introductory requirement coursework will count in the certificate. Students must take at least one 3 credit Reading and Writing in Political Science course. Students may take more than one Reading and Writing in Political Science course to meet the certificate requirements; additional Reading and Writing in Political Science courses after the first count toward the required Intermediate and Advanced level Elective courses.,,,,,1322,2
 266,2,REQUIREMENTS,Introductory Course (complete one),courses,1,3,4,1322,2
 266,3,REQUIREMENTS,Reading and Writing in Political Science (complete one),courses,1,3,4,1322,2
@@ -3207,6 +3220,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 267,11,Social and Personality,,,,,,1326,2
 267,12,DEPTH,"Depth courses allow students to engage in depth with material in specific content areas in psychology. Depth courses include both a lecture component and a required discussion/lab section for all students, and they help students develop a deeper understanding of particular areas of psychology. Two courses are required:",courses,2,,,1327,1
 267,13,CAPSTONE,Capstone courses allow students to explore current research in psychology in a seminar setting. One course is required:,courses,1,,,1327,1
+267,14,ELECTIVES,"In addition to completion of the courses required above, students must complete at least 3 additional credits in PSYCH in courses numbered 300 and above. Students may complete any additional PSYCH course(s), including courses from: the Breadth, Depth, or Capstone areas, or directed/independent study and mentored research.",,,,,1327,1
 268,1,REQUIREMENTS FOR THE MAJOR,"The major requires the completion of the six categories below (Foundation, Biology, Breadth, Depth, Capstone and Electives) and a minimum of 30 credits in PSYCH coursework.",,,,,1330,2
 268,2,FOUNDATION,Introductory Psychology—one course:,courses,1,3,4,1330,2
 268,3,FOUNDATION,Statistics—one course:,courses,1,3,3,1330,2
@@ -3220,6 +3234,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 268,11,Social and Personality,,,,,,1331,1
 268,12,DEPTH,"Depth courses allow students to engage in depth with material in specific content areas in psychology. Depth courses include both a lecture component and a required discussion/lab section for all students, and they help students develop a deeper understanding of particular areas of psychology. Two courses are required:",courses,2,,,1331,2
 268,13,CAPSTONE,Capstone courses allow students to explore current research in psychology in a seminar setting. One course is required:,courses,1,,,1331,2
+268,14,ELECTIVES,"In addition to completion of the courses required above, students must complete at least 3 additional credits in PSYCH in courses numbered 300 and above. Students may complete any additional PSYCH course(s), including courses from: the Breadth, Depth, or Capstone areas, or directed/independent study and mentored research.",,,,,1331,2
 269,1,REQUIREMENTS FOR THE MAJOR,"Students must complete 30 credits in Religious Studies course work, to include:",,,,,1336,1
 269,2,REQUIREMENTS FOR THE MAJOR,Gateway (Complete one course:),courses,1,3,3,1336,1
 269,3,REQUIREMENTS FOR THE MAJOR,Middle Sequence,,,15,15,1336,1
@@ -3347,6 +3362,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 279,11,Social Organization,,,,,,1389,2
 279,12,Demography and Ecology,,,,,,1389,2
 279,13,Community and Environmental Sociology,,,,,,1390,1
+279,14,ELECTIVES,"Additional SOC courses to achieve the required 30 credits for the major. A maximum one introductory course (SOC 181, SOC/C&E SOC 210, SOC/C&E SOC 211) may count toward the 30 required for the major.",,,,,1390,1
 280,1,REQUIREMENTS,"• at least 36 credits of coursework in the SOC subject, and",,,,,1393,1
 280,2,ADDITIONAL CAR REQUIREMENTS,Additional Statistics,,,,,1393,1
 280,3,ADDITIONAL CAR REQUIREMENTS,Complete two courses:,courses,2,,,1393,1
@@ -3367,6 +3383,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 281,11,Social Organization,,,,,,1396,2
 281,12,Demography and Ecology,,,,,,1396,2
 281,13,Community and Environmental Sociology,,,,,,1396,2
+281,14,ELECTIVES,"Additional SOC courses to achieve the required 30 credits for the major. A maximum one introductory course (SOC 181, SOC/C&E SOC 210, SOC/C&E SOC 211) may count toward the 30 required for the major.",,,,,1397,1
 282,1,REQUIREMENTS,"• at least 36 credits of coursework in the SOC subject, and",,,,,1400,1
 282,2,ADDITIONAL CAR REQUIREMENTS,Additional Statistics,,,,,1400,1
 282,3,ADDITIONAL CAR REQUIREMENTS,Complete two courses:,courses,2,,,1400,1
@@ -3590,57 +3607,57 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 301,14,BUSINESS: INTERNATIONAL BUSINESS MAJOR REQUIREMENTS,Semester Abroad,,,,,1480,1
 301,15,BUSINESS: INTERNATIONAL BUSINESS MAJOR REQUIREMENTS,Complete a semester abroad on an approved program within the region of emphasis selected (found below),,,,,1480,1
 301,16,REGIONS OF EMPHASIS,Students must take 9 credits of language or area studies courses applicable to the region of emphasis. It is recommended to take at least one 3 credit language course applicable to your study abroad destination (unless the official language of that nation is English). Students must also choose a study abroad program that aligns with their region of emphasis.,,,,,1480,1
-301,17,Language Courses,Arabic,,,,,1480,1
-301,18,Language Courses,Hausa,,,,,1480,1
-301,19,Language Courses,Swahili,,,,,1480,1
-301,20,Language Courses,Wolof,,,,,1480,1
-301,21,Language Courses,Zulu,,,,,1480,1
-301,22,Area Studies Courses,,,,,,1480,2
-301,23,Language Courses,Chinese,,,,,1481,1
-301,24,Language Courses,Japanese,,,,,1481,2
-301,25,Language Courses,Korean,,,,,1481,2
-301,26,Area Studies Courses,,,,,,1481,2
-301,27,Language Courses,Spanish,,,,,1482,1
-301,28,Language Courses,Portuguese,,,,,1483,1
-301,29,Language Courses,Quechua,,,,,1483,2
-301,30,Language Courses,Yucatec Maya,,,,,1483,2
-301,31,Area Studies Courses,,,,,,1483,2
-301,32,Language Courses,Arabic,,,,,1484,2
-301,33,Language Courses,Hebrew,,,,,1484,2
-301,34,Language Courses,Turkish,,,,,1484,2
-301,35,Language Courses,Persian,,,,,1484,2
-301,36,Area Studies Courses,,,,,,1484,2
-301,37,Language Courses,Czech,,,,,1485,1
-301,38,Language Courses,Kazakh,,,,,1485,1
-301,39,Language Courses,Polish,,,,,1485,1
-301,40,Language Courses,Russian,,,,,1485,2
-301,41,Language Courses,Serbo-Croatian,,,,,1485,2
-301,42,Area Studies Courses,,,,,,1485,2
-301,43,Language Courses,Hindi,,,,,1486,2
-301,44,Language Courses,Persian,,,,,1486,2
-301,45,Language Courses,Tibetan,,,,,1486,2
-301,46,Language Courses,Urdu,,,,,1486,2
-301,47,Area Studies Courses,,,,,,1487,1
-301,48,Language Courses,Filipino (Tagalong),,,,,1487,2
-301,49,Language Courses,Hmong,,,,,1487,2
-301,50,Language Courses,Indonesian,,,,,1487,2
-301,51,Language Courses,Khmer,,,,,1487,2
-301,52,Language Courses,Thai,,,,,1487,2
-301,53,Language Courses,Vietnamese,,,,,1487,2
-301,54,Area Studies Courses,,,,,,1488,1
-301,55,Language Courses,Czech,,,,,1488,2
-301,56,Language Courses,Danish,,,,,1488,2
-301,57,Language Courses,Dutch,,,,,1488,2
-301,58,Language Courses,Finnish,,,,,1488,2
-301,59,Language Courses,French,,,,,1488,2
-301,60,Language Courses,German,,,,,1489,1
-301,61,Language Courses,Italian,,,,,1489,2
-301,62,Language Courses,Norwegian,,,,,1489,2
-301,63,Language Courses,Polish,,,,,1489,2
-301,64,Language Courses,Portuguese,,,,,1490,1
-301,65,Language Courses,Spanish,,,,,1490,1
-301,66,Language Courses,Swedish,,,,,1491,1
-301,67,Area Studies Courses,,,,,,1491,1
+301,17,AFRICA: Language Courses,Arabic,,,,,1480,1
+301,18,AFRICA: Language Courses,Hausa,,,,,1480,1
+301,19,AFRICA: Language Courses,Swahili,,,,,1480,1
+301,20,AFRICA: Language Courses,Wolof,,,,,1480,1
+301,21,AFRICA: Language Courses,Zulu,,,,,1480,1
+301,22,AFRICA: Area Studies Courses,,,,,,1480,2
+301,23,EAST ASIA: Language Courses,Chinese,,,,,1481,1
+301,24,EAST ASIA: Language Courses,Japanese,,,,,1481,2
+301,25,EAST ASIA: Language Courses,Korean,,,,,1481,2
+301,26,EAST ASIA: Area Studies Courses,,,,,,1481,2
+301,27,LATIN AMERICA AND THE CARIBBEAN: Language Courses,Spanish,,,,,1482,1
+301,28,LATIN AMERICA AND THE CARIBBEAN: Language Courses,Portuguese,,,,,1483,1
+301,29,LATIN AMERICA AND THE CARIBBEAN: Language Courses,Quechua,,,,,1483,2
+301,30,LATIN AMERICA AND THE CARIBBEAN: Language Courses,Yucatec Maya,,,,,1483,2
+301,31,LATIN AMERICA AND THE CARIBBEAN: Area Studies Courses,,,,,,1483,2
+301,32,MIDDLE EAST: Language Courses,Arabic,,,,,1484,2
+301,33,MIDDLE EAST: Language Courses,Hebrew,,,,,1484,2
+301,34,MIDDLE EAST: Language Courses,Turkish,,,,,1484,2
+301,35,MIDDLE EAST: Language Courses,Persian,,,,,1484,2
+301,36,MIDDLE EAST: Area Studies Courses,,,,,,1484,2
+301,37,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Language Courses",Czech,,,,,1485,1
+301,38,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Language Courses",Kazakh,,,,,1485,1
+301,39,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Language Courses",Polish,,,,,1485,1
+301,40,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Language Courses",Russian,,,,,1485,2
+301,41,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Language Courses",Serbo-Croatian,,,,,1485,2
+301,42,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Area Studies Courses",,,,,,1485,2
+301,43,SOUTH ASIA: Language Courses,Hindi,,,,,1486,2
+301,44,SOUTH ASIA: Language Courses,Persian,,,,,1486,2
+301,45,SOUTH ASIA: Language Courses,Tibetan,,,,,1486,2
+301,46,SOUTH ASIA: Language Courses,Urdu,,,,,1486,2
+301,47,SOUTH ASIA: Area Studies Courses,,,,,,1487,1
+301,48,SOUTHEAST ASIA & OCEANIA: Language Courses,Filipino (Tagalong),,,,,1487,2
+301,49,SOUTHEAST ASIA & OCEANIA: Language Courses,Hmong,,,,,1487,2
+301,50,SOUTHEAST ASIA & OCEANIA: Language Courses,Indonesian,,,,,1487,2
+301,51,SOUTHEAST ASIA & OCEANIA: Language Courses,Khmer,,,,,1487,2
+301,52,SOUTHEAST ASIA & OCEANIA: Language Courses,Thai,,,,,1487,2
+301,53,SOUTHEAST ASIA & OCEANIA: Language Courses,Vietnamese,,,,,1487,2
+301,54,SOUTHEAST ASIA & OCEANIA: Area Studies Courses,,,,,,1488,1
+301,55,WESTERN EUROPE: Language Courses,Czech,,,,,1488,2
+301,56,WESTERN EUROPE: Language Courses,Danish,,,,,1488,2
+301,57,WESTERN EUROPE: Language Courses,Dutch,,,,,1488,2
+301,58,WESTERN EUROPE: Language Courses,Finnish,,,,,1488,2
+301,59,WESTERN EUROPE: Language Courses,French,,,,,1488,2
+301,60,WESTERN EUROPE: Language Courses,German,,,,,1489,1
+301,61,WESTERN EUROPE: Language Courses,Italian,,,,,1489,2
+301,62,WESTERN EUROPE: Language Courses,Norwegian,,,,,1489,2
+301,63,WESTERN EUROPE: Language Courses,Polish,,,,,1489,2
+301,64,WESTERN EUROPE: Language Courses,Portuguese,,,,,1490,1
+301,65,WESTERN EUROPE: Language Courses,Spanish,,,,,1490,1
+301,66,WESTERN EUROPE: Language Courses,Swedish,,,,,1491,1
+301,67,WESTERN EUROPE: Area Studies Courses,,,,,,1491,1
 302,1,SCHOOL OF BUSINESS REQUIREMENTS,School of Business BBA Requirements,,,,,1495,2
 302,2,SCHOOL OF BUSINESS REQUIREMENTS,Complete requirements: (p. 1462),,,,,1495,2
 302,3,SCHOOL OF BUSINESS REQUIREMENTS,School of Business Liberal Studies Requirements,,,,,1495,2
@@ -3785,6 +3802,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 322,9,4D Studio,Select one of the following:,courses,1,,,1579,2
 322,10,Graphics,Select one of the following:,courses,1,,,1579,2
 322,11,ART COLLOQUIUM,Complete the following:,all,,,,1579,2
+322,12,ADVANCED STUDIO REQUIREMENT,"Complete a 500-level or 600-level art studio course in at least one discipline. ART 508, ART 608, and ART 699 will not fulfill this requirement.",,,,,1579,2
+322,13,ELECTIVE STUDIO COURSES,Select elective studio courses to reach the minimum of 45 credits.,,,,,1579,2
 323,1,AESTHETICS REQUIREMENTS - GRAPHIC DESIGN OPTION,,,,,,1583,1
 323,2,AESTHETICS REQUIREMENTS - GRAPHIC DESIGN OPTION,Select one additional courses from the following:,courses,1,4,4,1583,2
 323,3,MAJOR REQUIREMENTS - GRAPHIC DESIGN OPTION,"Complete a minimum of 45 studio credits, including the specific coursework below. No more than 58 studio credits will be counted toward the minimum 120 credits required for the BS degree. Thus, if a student wishes to graduate with the minimum of 120 credits, 62 of these credits must be ""non-studio"" coursework. Major residency requirement: Students completing the BS degree must complete at least 24 credits of major studio coursework in residence on the UW–Madison campus. All graphic design coursework must be completed in residence. Art and BFA degree students have priority access to studio courses. Note: Some courses are offered for 3 or 4 credits; it is preferred that the course be taken for 4 credits.",,,,,1583,2
@@ -3796,6 +3815,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 323,9,4D Studio,Select one of the following:,courses,1,,,1584,1
 323,10,VISITING ARTIST LECTURE SERIES - GRAPHIC DESIGN OPTION,Complete the following:,all,,,,1584,1
 323,11,ADDITIONAL STUDIOS - GRAPHIC DESIGN OPTION,"Complete 12 Graphic Design elective credits from the following list, to include at least one 500 or 600 level course.",credits,12,,,1584,1
+323,12,ELECTIVE STUDIO COURSES,Select additional elective studio courses to reach the minimum of 45 credits.,,,,,1584,2
 324,1,AESTHETICS REQUIREMENTS,"The BFA programs require a total of 18 aesthetics credits, including four required courses. The remaining credits will be met by selecting from a list of aesthetics electives. Liberal studies coursework in fine arts and literature can also can count as aesthetics electives. Additional courses may be approved by the art department advisor.",,,,,1588,2
 324,2,REQUIRED AESTHETICS COURSES,,all,,,,1588,2
 324,3,REQUIRED AESTHETICS COURSES,Select two additional courses from the following:,,,8,8,1588,2
@@ -3811,6 +3831,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 324,13,4D Studio,Select one of the following:,courses,1,,,1592,1
 324,14,Graphics,Select one of the following:,courses,1,,,1592,1
 324,15,ART COLLOQUIUM,Complete the following:,all,,,,1592,2
+324,16,ADVANCED STUDIO REQUIREMENT,"Complete a 500-level or 600-level Art studio course in two disciplines. ART 508, ART 608, and ART 699 will not fulfill this requirement.",,,,,1592,2
+324,17,ELECTIVE STUDIO COURSES,Select elective studio courses to reach the minimum of 72 credits.,,,,,1592,2
 325,1,AESTHETICS REQUIREMENTS - GRAPHIC DESIGN OPTION,"The BFA Graphic Design option program requires a total of 18 aesthetics credits, including four required courses. The remaining credits will be met by selecting from a list of aesthetics electives. Additional aesthetics courses may be approved by the art department advisor.",,,,,1596,1
 325,2,REQUIRED AESTHETICS COURSES,,all,,,,1596,1
 325,3,REQUIRED AESTHETICS COURSES,Select one additional courses from the following:,courses,1,4,4,1596,1
@@ -3826,6 +3848,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 325,13,4D Studio,Select one of the following:,courses,1,,,1599,1
 325,14,VISITING ARTIST LECTURE SERIES - GRAPHIC DESIGN OPTION,Complete the following:,all,,,,1599,2
 325,15,ADDITIONAL STUDIOS - GRAPHIC DESIGN OPTION,"Complete at least 20 studio credits of graphic design coursework, to include at least one 500 or 600 level course, from the following list:",credits,20,,,1599,2
+325,16,ADVANCED LEVEL COURSE IN A SECOND DISCIPLINE,"BFA-Art Graphic Design option students must plan for and complete an advanced-level (500-600) studio course in a secondary discipline of their choice. Common selections are in digital media, drawing/painting, video, glass, printmaking, and photography.",,,,,1599,2
+325,17,ELECTIVE STUDIO COURSES,Select additional elective studio courses to reach the minimum of 72 credits.,,,,,1599,2
 326,1,REQUIREMENTS,The Graphic Design Certificate requires a minimum of 18 credits as distributed below. At least 12 credits must be completed in residence in the Art Department. Study abroad credits do not count toward the residency requirement.,,,,,1601,2
 326,2,REQUIREMENTS,"To declare the certificate, complete either course with a grade of B or better",,,,,1601,2
 326,3,REQUIREMENTS,"After certificate declaration, complete both courses",,,,,1601,2
@@ -3848,19 +3872,20 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 328,12,Electives,Area 2: Cell and Molecular Biology,,,,,1606,2
 328,13,Electives,Area 3: Physiology,,,,,1606,2
 328,14,Electives,Courses are lab or field courses.,,,,,1606,2
-329,1,MINOR REQUIREMENTS,"Complete at least 22 credits, including the following:",,,,,1607,2
-329,2,MINOR REQUIREMENTS,Introductory Chemistry,,,,,1607,2
-329,3,MINOR REQUIREMENTS,Select one of the following:,courses,1,5,9,1607,2
-329,4,MINOR REQUIREMENTS,Analytical Chemistry,,,,,1607,2
-329,5,MINOR REQUIREMENTS,Select one of the following:,courses,1,4,5,1607,2
-329,6,MINOR REQUIREMENTS,Organic Chemistry,,,,,1607,2
-329,7,MINOR REQUIREMENTS,Select one of the following options:,,,7,8,1607,2
-329,8,MINOR REQUIREMENTS,Option 1:,,,,,1607,2
-329,9,MINOR REQUIREMENTS,Option 2:,,,,,1607,2
-329,10,MINOR REQUIREMENTS,Inorganic Chemistry,,,4,4,1607,2
-329,11,MINOR REQUIREMENTS,Physical Chemistry,,,3,3,1607,2
-329,12,MINOR REQUIREMENTS,Electives,,,,,1607,2
-329,13,MINOR REQUIREMENTS,Complete Chemistry electives to total 22 credits,,,,,1607,2
+329,1,PREREQUISITE COURSEWORK,Students must complete prerequisite coursework (p. 1607) before enrolling in some of the required courses for minor.,,,,,1607,1
+329,2,MINOR REQUIREMENTS,"Complete at least 22 credits, including the following:",,,,,1607,2
+329,3,MINOR REQUIREMENTS,Introductory Chemistry,,,,,1607,2
+329,4,MINOR REQUIREMENTS,Select one of the following:,courses,1,5,9,1607,2
+329,5,MINOR REQUIREMENTS,Analytical Chemistry,,,,,1607,2
+329,6,MINOR REQUIREMENTS,Select one of the following:,courses,1,4,5,1607,2
+329,7,MINOR REQUIREMENTS,Organic Chemistry,,,,,1607,2
+329,8,MINOR REQUIREMENTS,Select one of the following options:,,,7,8,1607,2
+329,9,MINOR REQUIREMENTS,Option 1:,,,,,1607,2
+329,10,MINOR REQUIREMENTS,Option 2:,,,,,1607,2
+329,11,MINOR REQUIREMENTS,Inorganic Chemistry,,,4,4,1607,2
+329,12,MINOR REQUIREMENTS,Physical Chemistry,,,3,3,1607,2
+329,13,MINOR REQUIREMENTS,Electives,,,,,1607,2
+329,14,MINOR REQUIREMENTS,Complete Chemistry electives to total 22 credits,,,,,1607,2
 331,1,MAJOR REQUIREMENTS,"Complete all the courses listed below. At least 15 credits of upper-level major coursework (courses number 300–699) must be taken in residence on the UW–Madison campus for graduation. Students must complete the three ""gateway"" courses—CS&D 201, CS&D 202, and CS&D 240—to be eligible for admission. Prospective applicants typically begin taking the three-course “gateway” sequence as sophomores. A grade point average of 3.0 or better must also be earned across these three courses the first time these courses are attempted.",,,,,1610,2
 331,2,DISCIPLINE-RELATED COURSEWORK,Required Course,all,,,,1610,2
 331,3,DISCIPLINE-RELATED COURSEWORK,Select a statistics course; the following are recommended:,,,3,4,1610,2
@@ -3892,30 +3917,31 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 340,1,REQUIREMENTS,"Complete the following course work in addition to the degree requirements of Elementary Education. Certification in English as a Second Language, Kindergarten through Grade 12 requires the completion of the Elementary Education degree program. The four requirements listed here will also fulfill the 6 credits of electives required for Elementary Education.",,,,,1624,1
 340,2,REQUIREMENTS,"Complete 3 credits of Elementary Education K-9 program electives, excluding these three required courses.",,,3,3,1624,1
 341,1,REQUIREMENTS,"The English Language Arts minor requires the completion of 24 credits to include the requirements of each group of courses. A minimum cumulative grade point average of 2.75 is required, based on all UW–Madison coursework included in the minor.",,,,,1624,2
-341,2,INTERNATIONAL LITERATURE,Select one course from the following:,,,,,1624,2
-341,3,International Literature Courses,African Cultural Studies,,,,,1624,2
-341,4,International Literature Courses,Folklore,,,,,1624,2
-341,5,International Literature Courses,"Any Literature in Translation course with the ""L"" breadth code",,,,,1625,1
-341,6,AMERICAN SOCIAL LITERATURE,Select one course from the following:,,,,,1625,1
-341,7,American Social Literature Courses,African American Studies,,,,,1625,1
-341,8,American Social Literature Courses,American Indian Studies,,,,,1625,1
-341,9,American Social Literature Courses,English,,,,,1625,1
-341,10,MASS COMMUNICATION,Select one course from the following:,,,,,1625,2
-341,11,Mass Communication Courses,African American Studies,,,,,1625,2
-341,12,Mass Communication Courses,American Indian Studies,,,,,1625,2
-341,13,Mass Communication Courses,Asian American Studies,,,,,1625,2
-341,14,Mass Communication Courses,Chican@ and Latin@ Studies,,,,,1625,2
-341,15,Mass Communication Courses,Communication Arts,,,,,1625,2
-341,16,Mass Communication Courses,History,,,,,1625,2
-341,17,Mass Communication Courses,Journalism,,,,,1625,2
-341,18,Mass Communication Courses,Life Sciences Communication,,,,,1625,2
-341,19,SPEECH COMMUNICATION,Select one course from the following:,,,,,1625,2
-341,20,Speech Communication Courses,Communication Arts,,,,,1625,2
-341,21,Speech Communication Courses,Theatre,,,,,1626,1
-341,22,ENGLISH COMPOSITION,Select one course from the following:,,,,,1626,1
-341,23,English Composition Courses,,,,,,1626,1
-341,24,ELECTIVES,Select any course from the areas above (excluding introductory literature) or from the following options to reach the minimum of 24 credits:,,,,,1626,1
-341,25,Elective Courses,,,,,,1626,1
+341,2,INTRODUCTORY LITERATURE,"Complete two introductory literature courses. Courses with a Literature breadth designation from many departments—e.g., Comparative Literature, Classics, African Languages and Literature, English, or Theatre —may be selected to meet this requirement.",,,,,1624,2
+341,3,INTERNATIONAL LITERATURE,Select one course from the following:,,,,,1624,2
+341,4,International Literature Courses,African Cultural Studies,,,,,1624,2
+341,5,International Literature Courses,Folklore,,,,,1624,2
+341,6,International Literature Courses,"Any Literature in Translation course with the ""L"" breadth code",,,,,1625,1
+341,7,AMERICAN SOCIAL LITERATURE,Select one course from the following:,,,,,1625,1
+341,8,American Social Literature Courses,African American Studies,,,,,1625,1
+341,9,American Social Literature Courses,American Indian Studies,,,,,1625,1
+341,10,American Social Literature Courses,English,,,,,1625,1
+341,11,MASS COMMUNICATION,Select one course from the following:,,,,,1625,2
+341,12,Mass Communication Courses,African American Studies,,,,,1625,2
+341,13,Mass Communication Courses,American Indian Studies,,,,,1625,2
+341,14,Mass Communication Courses,Asian American Studies,,,,,1625,2
+341,15,Mass Communication Courses,Chican@ and Latin@ Studies,,,,,1625,2
+341,16,Mass Communication Courses,Communication Arts,,,,,1625,2
+341,17,Mass Communication Courses,History,,,,,1625,2
+341,18,Mass Communication Courses,Journalism,,,,,1625,2
+341,19,Mass Communication Courses,Life Sciences Communication,,,,,1625,2
+341,20,SPEECH COMMUNICATION,Select one course from the following:,,,,,1625,2
+341,21,Speech Communication Courses,Communication Arts,,,,,1625,2
+341,22,Speech Communication Courses,Theatre,,,,,1626,1
+341,23,ENGLISH COMPOSITION,Select one course from the following:,,,,,1626,1
+341,24,English Composition Courses,,,,,,1626,1
+341,25,ELECTIVES,Select any course from the areas above (excluding introductory literature) or from the following options to reach the minimum of 24 credits:,,,,,1626,1
+341,26,Elective Courses,,,,,,1626,1
 342,1,REQUIREMENTS,"The English minor requires the completion of 24–30 credits to include the coursework listed below. A minimum cumulative grade point average of 2.75 is required, based on all UW–Madison coursework included in the minor. Note: Six credits of introductory literature must be completed prior to enrolling in coursework required for the English minor. Courses with a Literature breadth designation from many subjects—e.g., Comparative Literature, Classical & Ancient Near Eastern Studies, African Cultural Studies, or Theatre and Drama—may be selected to meet this requirement. Students are encouraged to explore these options, although introductory English department coursework may also be used in this capacity.",,,,,1626,2
 342,2,REQUIREMENTS,Required Courses,,,,,1626,2
 342,3,REQUIREMENTS,Complete the following:,all,,,,1626,2
@@ -3962,6 +3988,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 349,13,Ancient/Medieval History Course Options,,,,,,1634,2
 349,14,HISTORICAL RESEARCH,Select one course. This course may also be counted toward the fulfillment of the other distribution requirements above. HISTORY 201 is specifically designed to be a research methods course and is strongly recommended. Multiple topics will be offered every fall and spring under this number.,,,,,1635,1
 349,15,Historical Research Course Options,,,,,,1635,1
+349,16,ELECTIVES,"Complete additional coursework, if necessary, to reach the minimum of 24 credits. It is recommended that students completing the history minor take a one-year continuous course in American history (e.g., HISTORY 101 Amer Hist to the Civil War Era, the Origin & Growth of the U S and HISTORY 102 American History, Civil War Era to the Present).",,,,,1635,2
 354,1,SCIENCE COMPONENT,"Complete the following requirements: • At least 18 credits from the courses listed below. Additional courses can be considered; please consult with an advisor in the School of Education Student Services office, 139 Education Building. • One course in each of three of the four science areas of biology, chemistry, physics, and earth and space science from the approved list, below. Integrated Liberal Studies 153 does not count in any of the areas, but can count toward the 18 credit total. • At least 6 credits of coursework from the courses listed below that are not marked with an asterisk (*). Courses with the asterisk are considered to be introductory level courses.",,,,,1636,2
 354,2,Biology course options,Biochemistry,,,,,1636,2
 354,3,Biology course options,All courses numbered 500 and above,,,,,1636,2
@@ -4017,6 +4044,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 358,8,American Government,,,,,,1640,1
 358,9,Comparative Politics,,,,,,1640,2
 358,10,International Relations,,,,,,1641,2
+358,11,ELECTIVES,"Complete additional coursework, if necessary, to reach the minimum of 24 credits.",,,,,1641,2
 361,1,REQUIREMENTS,"Complete a minimum of 26 credits. A minimum cumulative grade point average of 2.75 is required, based on all psychology minor coursework taken at UW–Madison. Students wishing to complete an additional major in psychology through the College of Letters & Science must also complete supporting coursework in introductory biology; see Requirements for the Major (p. 1325).",,,,,1642,1
 361,2,REQUIREMENTS,Select one of the following:,courses,1,3,4,1642,1
 361,3,REQUIREMENTS,"Select additional coursework, if necessary, to reach the minimum of 26 credits",,,,,1642,1
@@ -4078,6 +4106,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 363,56,Global Comparative or Non-Western Cultures,"Latin American, Caribbean, and Iberian Studies",,,,,1651,2
 363,57,Global Comparative or Non-Western Cultures,Political Science,,,,,1651,2
 363,58,Global Comparative or Non-Western Cultures,Sociology,,,,,1651,2
+363,59,ELECTIVES,"Choose additional electives to reach the minimum of 24 credits. Electives must be chosen from the courses listed above or from the departments of Economics, Geography, History, Political Science, Psychology and Sociology.",,,,,1652,1
 364,1,REQUIREMENTS,"Complete a minimum of 24 credits. A minimum cumulative grade point average of 2.75 is required, based on all sociology minor coursework taken on the UW–Madison campus.",,,,,1652,2
 364,2,Introduction,Select one of the following:,courses,1,,,1652,2
 364,3,Research Methods and Statistics,Research Methods,,,,,1652,2
@@ -4098,6 +4127,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 364,18,Demography and Ecology,,,,,,1654,1
 364,19,Demography and Ecology,"This course, taken abroad, could be a UW–Madison sociology course in the designated area although it is not a direct equivalent to a departmental offering.",,,,,1654,1
 364,20,Community and Environmental Sociology,,,,,,1654,1
+364,21,ELECTIVES,"Additional coursework, if needed, to reach the minimum of 24 credits.",,,,,1654,1
 367,1,REQUIREMENTS,The Dance Studies Certificate requires the following course distribution for a minimum of 14 credits. At least 7 credits must be completed in residence. Completion of the certificate requires a minimum GPA of 2.0 in certificate coursework.,,,,,1655,1
 367,2,FOUNDATIONAL COURSE,All students are required to complete the following:,all,,,,1655,1
 367,3,BODY STUDIES,Select 2 credits from the following:,credits,2,,,1655,1
@@ -4132,8 +4162,9 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 370,4,ADDITIONAL TECHNIQUES,Select 2 credits from the following. Students may also select from Additional Techniques workshops listed under DANCE 110 Workshop in Dance Activity or DANCE 560 Current Topics in Dance: Workshop .,,,,,1670,1
 370,5,ADDITIONAL REQUIRED COURSES,,all,,,,1670,1
 371,1,REQUIREMENTS,The Introductory Studies in Dance/Movement Therapy certificate requires a minimum of 19 credits.,,,,,1671,1
-371,2,BODY STUDIES,Select 2 courses from the following:,courses,2,,,1671,1
-371,3,REQUIRED DANCE DEPARTMENT COURSEWORK,All students are required to complete the following:,all,,,,1671,2
+371,2,SUPPORTIVE DISCIPLINARY COURSEWORK,"Choose a course (3-credit minimum) from the following departments: Counseling Psychology, Educational Psychology, Psychology, Rehabilitation Psychology and Special Education.",,,,,1671,1
+371,3,BODY STUDIES,Select 2 courses from the following:,courses,2,,,1671,1
+371,4,REQUIRED DANCE DEPARTMENT COURSEWORK,All students are required to complete the following:,all,,,,1671,2
 372,1,REQUIREMENTS,The Pilates certificate requires a minimum of 20 credits.,,,,,1672,1
 374,1,MAJOR REQUIREMENTS,"The Education Studies major requires 30 credits, to include core courses (9 credits), depth requirements (12 credits) and breadth requirements (9 credits). Students will select either a U.S. concentration or Global Concentration to fulfill the depth requirement of the major.",,,,,1679,2
 374,2,"CORE COURSES, 9 CREDITS",Complete the following:,all,,,,1680,1
@@ -4162,18 +4193,16 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 379,3,CORE REQUIREMENTS (23–24 CREDITS),Take one of the following:,courses,1,3,4,1689,2
 379,4,CORE REQUIREMENTS (23–24 CREDITS),,,,,,1689,2
 381,1,SCIENCE CORE,Select one of the following:,courses,1,5,10,1692,2
-381,2,SCIENCE CORE,Select one of the following:,,,5,5,1692,2
-381,3,SCIENCE CORE,AP or IB Biology score of 4 or above,,,,,1692,2
-381,4,SCIENCE CORE,Select one of the following:,courses,1,4,5,1692,2
-381,5,SCIENCE CORE,,,,,,1692,2
-381,6,SCIENCE CORE,Complete one option:,,,0,10,1692,2
-381,7,SCIENCE CORE,Placement into MATH 221,,,,,1692,2
-381,8,SCIENCE CORE,Select one of the following:,courses,1,3,3,1692,2
-381,9,SCIENCE CORE,,,,,,1692,2
-381,10,KINESIOLOGY CORE,,,,,,1692,2
-381,11,KINESIOLOGY CORE,Select one of the following:,courses,1,3,3,1693,1
-381,12,KINESIOLOGY CORE,"Students may exempt from KINES 116 First Aid and Basic Life Support by completing American Red Cross First Aid AND either American Red Cross Basic Life Support or American Red Cross CPR/AED for Professional Rescuers. If a student wishes to request that a different course (or courses) be considered, contact the Department of Kinesiology undergraduate office PRIOR to enrolling. Criminal background investigations may be conducted for some students, based on the site of the practicum assignment. The cooperating agency to which the student has been assigned will determine if a background check is necessary.",,,,,1693,1
-381,13,ADVANCED COURSEWORK IN KINESIOLOGY,Select a minimum of 11 credits from the following:,credits,11,,,1693,1
+381,2,SCIENCE CORE,Select one of the following: AP or IB Biology score of 4 or above,,,5,5,1692,2
+381,3,SCIENCE CORE,Select one of the following:,courses,1,4,5,1692,2
+381,4,SCIENCE CORE,,,,,,1692,2
+381,5,SCIENCE CORE,Complete one option: Placement into MATH 221,,,0,10,1692,2
+381,6,SCIENCE CORE,Select one of the following:,courses,1,3,3,1692,2
+381,7,SCIENCE CORE,,,,,,1692,2
+381,8,KINESIOLOGY CORE,,,,,,1692,2
+381,9,KINESIOLOGY CORE,Select one of the following:,courses,1,3,3,1693,1
+381,10,KINESIOLOGY CORE,"Students may exempt from KINES 116 First Aid and Basic Life Support by completing American Red Cross First Aid AND either American Red Cross Basic Life Support or American Red Cross CPR/AED for Professional Rescuers. If a student wishes to request that a different course (or courses) be considered, contact the Department of Kinesiology undergraduate office PRIOR to enrolling. Criminal background investigations may be conducted for some students, based on the site of the practicum assignment. The cooperating agency to which the student has been assigned will determine if a background check is necessary.",,,,,1693,1
+381,11,ADVANCED COURSEWORK IN KINESIOLOGY,Select a minimum of 11 credits from the following:,credits,11,,,1693,1
 382,1,Select at least 11 credits from the following:,,credits,11,,,1697,2
 382,2,Select one of the following:,,courses,1,,,1698,1
 383,1,SCIENCE AND KINESIOLOGY CORE COURSES,,,,,,1700,2
@@ -4188,11 +4217,13 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 385,2,REQUIREMENTS,Required courses,all,,,,1708,1
 385,3,REQUIREMENTS,Specialization courses,,,6,6,1708,1
 386,1,DIDACTIC CORE,Complete the following 21 credits:,all,,,,1710,2
-386,2,REHABILITATION PSYCHOLOGY AND SPECIAL EDUCATION ELECTIVES,Complete 12 credits from the following:,credits,12,,,1710,2
+386,2,SUPERVISED FIELD EXPERIENCE,Complete 6 credits of RP & SE 630 Internship in Rehabilitation or Special Education; once in conjunction with RP & SE 501 Rehabilitation- Counseling Psychology: Applications. The remaining 3 credits may be completed in another semester or during the summer.,,,,,1710,2
+386,3,REHABILITATION PSYCHOLOGY AND SPECIAL EDUCATION ELECTIVES,Complete 12 credits from the following:,credits,12,,,1710,2
 389,1,MAJOR REQUIREMENTS,"Complete a minimum of 43 credits. At least 15 credits of upper-level major coursework (courses designated intermediate or advanced, and/ or courses numbered 300 or above) must be taken in residence with a minimum 2.5 grade point average.",,,,,1724,2
 389,2,MAJOR REQUIREMENTS,Choose one of the following:,courses,1,3,3,1724,2
 389,3,MAJOR REQUIREMENTS,Required Electives - Complete a minimum of 9 credits; 6 credits must be at the 300 level or above. Practicum courses do not count as elective credit. The 4-credit option of ENGL/THEATRE 120 Introduction to Theatre and Dramatic Literature satisfies the General Education Communication Part B requirement. Or approved substitute.,,,9,9,1724,2
 389,4,MAJOR REQUIREMENTS,Also meets ethnic studies requirement.,,,,,1725,1
+389,5,Electives,"Select any Theatre and Drama department courses to total 43 credits. Majors are urged to consult the department academic advisor in selecting courses, especially when building an emphasis in any one area.",,,,,1725,1
 390,1,REQUIREMENTS,Complete a minimum of 45 credits to include the following:,,,,,1729,1
 390,2,REQUIREMENTS,Core,,,,,1729,1
 390,3,REQUIREMENTS,Choose four of the following:,courses,4,12,12,1729,1

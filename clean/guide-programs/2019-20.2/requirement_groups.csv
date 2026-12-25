@@ -275,11 +275,12 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 14,20,GENERAL PROGRAM REQUIREMENTS,Select a minimum of 9 credits of 300 level or above non- BSE engineering courses,,,9,9,109,2
 14,21,TECHNICAL ELECTIVES,Select courses from one or more of the following four technical elective categories to bring the total number of credits in the General Program Area or in the selected specialization area to 43. See the BSE Undergraduate Student Handbook for a list of recommended technical electives for various areas of specialization.,,,,,109,2
 14,22,A. INTRODUCTION TO ENGINEERING COURSES (FRESHMEN ONLY),,,,,,109,2
-14,23,Part 1. Upper-Level Engineering Courses,Any Engineering course numbered 300 or above,,,,,110,1
-14,24,Part 2. Upper-Level Science Courses,"Advanced biological, natural, and physical science courses (i.e., courses with a B, N, or P designation)",,,,,110,1
-14,25,CAPSTONE,,,,,,110,1
-14,26,CAPSTONE,Fundamentals of Engineering Exam,,,,,110,1
-14,27,CAPSTONE,Grades for BSE 509 will not be posted until proof of examination is presented.,,,,,110,1
+14,23,TECHNICAL ELECTIVES: B. INDEPENDENT STUDY/INSTRUCTION COURSES,"CALS or CoE courses with a 001, 299, 399, or 699 course number. No more than 3 credits of coursework in this category can be used to meet technical elective requirements.",,,,,110,1
+14,24,Part 1. Upper-Level Engineering Courses,Any Engineering course numbered 300 or above,,,,,110,1
+14,25,Part 2. Upper-Level Science Courses,"Advanced biological, natural, and physical science courses (i.e., courses with a B, N, or P designation)",,,,,110,1
+14,26,CAPSTONE,,,,,,110,1
+14,27,CAPSTONE,Fundamentals of Engineering Exam,,,,,110,1
+14,28,CAPSTONE,Grades for BSE 509 will not be posted until proof of examination is presented.,,,,,110,1
 15,1,REQUIREMENTS,Major Requirements,,,,,115,1
 15,2,REQUIREMENTS,Common Requirements,,,53,53,115,1
 15,3,REQUIREMENTS,Specialization & Technical Electives,,,43,43,115,1
@@ -674,21 +675,23 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 33,7,PHYSICS,Select on of the following:,,,8,10,193,2
 33,8,MAJOR FOUNDATION,Select one of the following:,courses,1,3,5,193,2
 33,9,MAJOR CORE,Complete at least one course and 3 credits from each of these following subsets:,,,,,194,1
-33,10,Ecology,,,,,,194,1
-33,11,Physical Environment,,,,,,194,1
-33,12,Geospatial Sciences,,,,,,194,2
-33,13,Environmental Policy & Social Perspectives,,,,,,195,1
+33,10,MAJOR CORE: Ecology,,,,,,194,1
+33,11,MAJOR CORE: Physical Environment,,,,,,194,1
+33,12,MAJOR CORE: Geospatial Sciences,,,,,,194,2
+33,13,MAJOR CORE: Environmental Policy & Social Perspectives,,,,,,195,1
 33,14,MAJOR ELECTIVES,"There are two ways to complete this requirement, either by distributing 12 credits across at least three categories, or by",,,,,195,1
-33,15,Ecology,,,,,,195,2
-33,16,Physical Environment,,,,,,195,2
-33,17,Geospatial Sciences,,,,,,196,1
-33,18,Ecology,,,,,,196,2
-33,19,Physical Environment,,,,,,196,2
-33,20,Geospatial Sciences,,,,,,197,1
-33,21,Environmental Policy & Social Perspectives,,,,,,197,2
-33,22,Environmental Policy & Social Perspectives,Students may consult their environmental sciences advisor regarding alternate ways to complete the major electives requirement.,,,,,198,1
-33,23,CAPSTONE,,,,,,198,1
-33,24,CAPSTONE,"Students may speak with their environmental science advisor about alternatives (e.g., courses, directed study, senior thesis) to complete",,,,,198,1
+33,15,MAJOR ELECTIVES: DISTRIBUTED ELECTIVES,"Students choosing the Distributed Electives path must complete a total of 12 credits of Environmental Sciences Electives from the categories below, including at least one course from each category.",,,,,195,2
+33,16,MAJOR ELECTIVES: Ecology,,,,,,195,2
+33,17,MAJOR ELECTIVES: Physical Environment,,,,,,195,2
+33,18,MAJOR ELECTIVES: Geospatial Sciences,,,,,,196,1
+33,19,MAJOR ELECTIVES: AREA OF FOCUS,Students choosing the Focused Electives path must complete a total of 12 credits of Environmental Sciences Electives from one of the following categories.,,,,,196,2
+33,20,MAJOR ELECTIVES: Ecology,,,,,,196,2
+33,21,MAJOR ELECTIVES: Physical Environment,,,,,,196,2
+33,22,MAJOR ELECTIVES: Geospatial Sciences,,,,,,197,1
+33,23,MAJOR ELECTIVES: Environmental Policy & Social Perspectives,,,,,,197,2
+33,24,MAJOR ELECTIVES: Environmental Policy & Social Perspectives,Students may consult their environmental sciences advisor regarding alternate ways to complete the major electives requirement.,,,,,198,1
+33,25,CAPSTONE,,,,,,198,1
+33,26,CAPSTONE,"Students may speak with their environmental science advisor about alternatives (e.g., courses, directed study, senior thesis) to complete",,,,,198,1
 34,1,MAJOR REQUIREMENTS,"Courses may not double count within the major (unless speciﬁcally noted otherwise), but courses counted toward the major requirements may also be used to satisfy a university requirement and/or a college requirement. A minimum of 15 credits must be completed in the major that are not used elsewhere.",,,,,200,2
 34,2,MAJOR REQUIREMENTS,Mathematics and Statistics,,,,,200,2
 34,3,MAJOR REQUIREMENTS,Select one of the following courses:,courses,1,3,5,200,2
@@ -836,6 +839,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 37,41,PROFESSIONAL BREADTH,The following courses may also be used:,,,,,231,1
 37,42,COMMUNICATION SKILLS,,,,,,231,2
 37,43,COMMUNICATION SKILLS,For Part A of the General Education Communication Requirement (3,,,,,231,2
+37,44,FREE ELECTIVES,Students fulﬁlling their course requirements with fewer than 132 credits must take additional free-elective credits to comply with the 132-credit minimum graduation requirement.,,,,,232,1
 38,1,SUMMARY OF REQUIREMENTS,Introduction to Engineering,,,3,3,236,2
 38,2,SUMMARY OF REQUIREMENTS,Mathematics and Statistics,,,19,19,236,2
 38,3,SUMMARY OF REQUIREMENTS,Basic Science,,,16,16,236,2
@@ -925,6 +929,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 41,24,Infrastructure,,,,,,246,1
 41,25,Infrastructure,Only certain G L E 401 topics count as design courses.,,,,,246,1
 41,26,COMMUNICATION SKILLS,,all,,,,246,1
+41,27,LIBERAL STUDIES (16 CREDITS),Students must complete the 16 credits of College of Engineering Liberal Studies Requirements.,,,,,246,1
 42,1,SUMMARY OF REQUIREMENTS,Mathematics,,,19,19,250,2
 42,2,SUMMARY OF REQUIREMENTS,Science,,,20,21,250,2
 42,3,SUMMARY OF REQUIREMENTS,Computer Engineering Core,,,32,32,250,2
@@ -1112,9 +1117,10 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 51,29,Scientiﬁc Computing,Students must take at least two credits of laboratory experience in the Physical or Biological Sciences beyond the required chemistry and mechanics of materials courses,,,,,279,1
 51,30,Scientiﬁc Computing,Open Electives:,,,,,279,1
 51,31,Scientiﬁc Computing,Any scientiﬁc-computing-related special topics course in NE,,,,,279,2
-51,32,COMMUNICATION SKILLS,,all,,,,279,2
-51,33,LIBERAL STUDIES,Complete Requirements (p. 214),,,,,279,2
-51,34,LIBERAL STUDIES,"Students must take 16 credits that carry H, S, L, or Z breadth designators. These credits must fulﬁll the following subrequirements:",,,,,279,2
+51,32,TECHNICAL ELECTIVE,Select 6 credits at a level that requires two semesters of calculus or two semesters of physics as a prerequisite.,,,,,279,2
+51,33,COMMUNICATION SKILLS,,all,,,,279,2
+51,34,LIBERAL STUDIES,Complete Requirements (p. 214),,,,,279,2
+51,35,LIBERAL STUDIES,"Students must take 16 credits that carry H, S, L, or Z breadth designators. These credits must fulﬁll the following subrequirements:",,,,,279,2
 52,1,REQUIREMENTS,Required courses (10 credits),,,,,281,2
 52,2,REQUIREMENTS,Elective courses (minimum 6 cr.),,,,,281,2
 52,3,REQUIREMENTS,"Because M S & E 350 Introduction to Materials Science or M S & E 351 Materials Science-Structure and Property Relations in Solids are prerequisites for N E/M S & E 423 Nuclear Engineering Materials and N E 541 Radiation Damage in Metals, students are expected to take one of the two of these courses as prerequisites for the certiﬁcate.",,,,,282,1
@@ -1224,6 +1230,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 55,19,MATERIALS SCIENCE AND ENGINEERING EMPHASIS ELECTIVES,"Select 6 credits from: M S & E courses numbered 400 or above, B M E/PHM SCI 430, M E 417, M E 418, or M E 419",,,6,6,298,2
 55,20,MATERIALS SCIENCE AND ENGINEERING EMPHASIS ELECTIVES,"Select 6 credits of select engineering, science and math/ statistics coursework in consultation with an M S & E faculty advisor",,,6,6,298,2
 55,21,COMMUNICATION SKILLS,,all,,,,298,2
+55,22,FREE ELECTIVES,Select 6-7 elective credits. The above subject requirements can be met with 121 credits of UW courses. Students must complete 128 credits of coursework to earn the B.S. in materials science and engineering. The 6-7 elective credits may be earned by choosing elective courses that carry more credits than the requirement’s minimum credit load or by taking any additional coursework of the student’s choice.,,,,,299,1
 56,1,COURSES,Mechanical Engineering,,,,,302,1
 56,2,COURSES,Chemical and Biological Engineering,,,,,302,1
 56,3,COURSES,Civil and Environmental Engineering,,,,,302,1
@@ -1533,21 +1540,23 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 91,6,PHYSICS,Complete one of the following:,courses,1,8,10,507,2
 91,7,MAJOR FOUNDATION,Complete one of the following:,courses,1,3,5,507,2
 91,8,MAJOR CORE,Complete at least one course and 3 credits from each of these following areas:,,,,,507,2
-91,9,Ecology,,,,,,508,1
-91,10,Physical Environment,,,,,,508,1
-91,11,Geospatial Sciences,,,,,,508,2
-91,12,Environmental Policy & Social Perspectives,,,,,,508,2
+91,9,MAJOR CORE: Ecology,,,,,,508,1
+91,10,MAJOR CORE: Physical Environment,,,,,,508,1
+91,11,MAJOR CORE: Geospatial Sciences,,,,,,508,2
+91,12,MAJOR CORE: Environmental Policy & Social Perspectives,,,,,,508,2
 91,13,MAJOR ELECTIVES,"There are two ways to complete this requirement, either by distributing 12 credits across at least three categories, or by concentrating those credits",,,,,509,1
-91,14,Ecology,,,,,,509,1
-91,15,Physical Environment,,,,,,509,2
-91,16,Geospatial Sciences,,,,,,510,1
-91,17,Ecology,,,,,,510,2
-91,18,Physical Environment,,,,,,510,2
-91,19,Geospatial Sciences,,,,,,511,1
-91,20,Environmental Policy & Social Perspectives,,,,,,511,2
-91,21,Environmental Policy & Social Perspectives,Students may consult their environmental sciences advisor regarding alternate ways to complete the major electives requirement.,,,,,511,2
-91,22,CAPSTONE,,,,,,511,2
-91,23,CAPSTONE,"Students may speak with their environmental science advisor about alternatives (e.g., courses, directed study, senior thesis) to complete",,,,,512,1
+91,14,MAJOR ELECTIVES: DISTRIBUTED Electives,"Students choosing the Distributed Electives path must complete a total of 12 credits of Environmental Sciences Electives from the categories below, including at least one course from each category.",,,,,509,1
+91,15,MAJOR ELECTIVES: Ecology,,,,,,509,1
+91,16,MAJOR ELECTIVES: Physical Environment,,,,,,509,2
+91,17,MAJOR ELECTIVES: Geospatial Sciences,,,,,,510,1
+91,18,MAJOR ELECTIVES: FOCUSED Electives,Students choosing the Focused Electives path must complete a total of 12 credits of Environmental Sciences Electives from one of the following categories.,,,,,510,1
+91,19,MAJOR ELECTIVES: Ecology,,,,,,510,2
+91,20,MAJOR ELECTIVES: Physical Environment,,,,,,510,2
+91,21,MAJOR ELECTIVES: Geospatial Sciences,,,,,,511,1
+91,22,MAJOR ELECTIVES: Environmental Policy & Social Perspectives,,,,,,511,2
+91,23,MAJOR ELECTIVES: Environmental Policy & Social Perspectives,Students may consult their environmental sciences advisor regarding alternate ways to complete the major electives requirement.,,,,,511,2
+91,24,CAPSTONE,,,,,,511,2
+91,25,CAPSTONE,"Students may speak with their environmental science advisor about alternatives (e.g., courses, directed study, senior thesis) to complete",,,,,512,1
 92,1,MATHEMATICS AND STATISTICS,Complete one of the following:,courses,1,5,10,515,1
 92,2,MATHEMATICS AND STATISTICS,Complete one of the following:,courses,1,3,3,515,1
 92,3,CHEMISTRY,,,,,,515,1
@@ -1556,21 +1565,23 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 92,6,PHYSICS,Complete one of the following:,courses,1,8,10,515,2
 92,7,MAJOR FOUNDATION,Complete one of the following:,courses,1,3,5,515,2
 92,8,MAJOR CORE,Complete at least one course and 3 credits from each of these following areas:,,,,,515,2
-92,9,Ecology,,,,,,515,2
-92,10,Physical Environment,,,,,,516,1
-92,11,Geospatial Sciences,,,,,,516,2
-92,12,Environmental Policy & Social Perspectives,,,,,,516,2
+92,9,MAJOR CORE: Ecology,,,,,,515,2
+92,10,MAJOR CORE: Physical Environment,,,,,,516,1
+92,11,MAJOR CORE: Geospatial Sciences,,,,,,516,2
+92,12,MAJOR CORE: Environmental Policy & Social Perspectives,,,,,,516,2
 92,13,MAJOR ELECTIVES,"There are two ways to complete this requirement, either by distributing 12 credits across at least three categories, or by concentrating those credits",,,,,517,1
-92,14,Ecology,,,,,,517,1
-92,15,Physical Environment,,,,,,517,2
-92,16,Geospatial Sciences,,,,,,518,1
-92,17,Ecology,,,,,,518,1
-92,18,Physical Environment,,,,,,518,2
-92,19,Geospatial Sciences,,,,,,519,1
-92,20,Environmental Policy & Social Perspectives,,,,,,519,2
-92,21,Environmental Policy & Social Perspectives,Students may consult their environmental sciences advisor regarding alternate ways to complete the major electives requirement.,,,,,519,2
-92,22,CAPSTONE,,,,,,519,2
-92,23,CAPSTONE,"Students may speak with their environmental science advisor about alternatives (e.g., courses, directed study, senior thesis) to complete",,,,,520,1
+92,14,MAJOR ELECTIVES: DISTRIBUTED Electives,"Students choosing the Distributed Electives path must complete a total of 12 credits of Environmental Sciences Electives from the categories below, including at least one course from each category.",,,,,517,1
+92,15,MAJOR ELECTIVES: Ecology,,,,,,517,1
+92,16,MAJOR ELECTIVES: Physical Environment,,,,,,517,2
+92,17,MAJOR ELECTIVES: Geospatial Sciences,,,,,,518,1
+92,18,MAJOR ELECTIVES: FOCUSED Electives,Students choosing the Focused Electives path must complete a total of 12 credits of Environmental Sciences Electives from one of the following categories.,,,,,518,1
+92,19,MAJOR ELECTIVES: Ecology,,,,,,518,1
+92,20,MAJOR ELECTIVES: Physical Environment,,,,,,518,2
+92,21,MAJOR ELECTIVES: Geospatial Sciences,,,,,,519,1
+92,22,MAJOR ELECTIVES: Environmental Policy & Social Perspectives,,,,,,519,2
+92,23,MAJOR ELECTIVES: Environmental Policy & Social Perspectives,Students may consult their environmental sciences advisor regarding alternate ways to complete the major electives requirement.,,,,,519,2
+92,24,CAPSTONE,,,,,,519,2
+92,25,CAPSTONE,"Students may speak with their environmental science advisor about alternatives (e.g., courses, directed study, senior thesis) to complete",,,,,520,1
 93,1,REQUIREMENTS,Complete the following lecture courses (in sequence):,all,,,,522,2
 93,2,REQUIREMENTS,Complete two of the following lab courses (in any order):,courses,2,4,4,522,2
 94,1,"MATH, CHEMISTRY, AND PHYSICS",Statistics/Mathematics (One course from the following):,courses,1,3,3,525,2
@@ -1682,6 +1693,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 99,15,CORE PERSPECTIVES,Electives,,,,,553,2
 99,16,CORE PERSPECTIVES,Choose either a Senior Thesis...,,,,,553,2
 99,17,CORE PERSPECTIVES,... or two additional Theme courses from above,,,,,553,2
+99,18,NON-US LEGAL SYSTEMS,"At least two courses in the major must have substantial content dealing with countries or cultures outside the United States. These courses are (1) footnoted with a number one in the lists of courses in each Theme group. For this requirement, a course can count both for purposes of meeting the Distribution requirement above and the Non-US Legal Systems requirement.",,,,,553,2
 100,1,REQUIREMENTS TO DECLARE THE MAJOR,"To declare the legal studies major, students must complete three (3) prerequisite courses with grades of C or better. Students may be exempt from COMM-A by their English Placement score and from QR-A by their Math Placement score. The three prerequisite courses consist of:",,,,,556,1
 100,2,GATEWAY COURSES,Select one of the following:,courses,1,3,4,556,2
 100,3,REQUIREMENTS FOR THE MAJOR,11 total courses in the following categories:,,,,,557,1
@@ -1699,6 +1711,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 100,15,CORE PERSPECTIVES,Electives,,,,,559,2
 100,16,CORE PERSPECTIVES,Choose either a Senior Thesis...,,,,,559,2
 100,17,CORE PERSPECTIVES,... or two additional Theme courses from above,,,,,559,2
+100,18,NON-US LEGAL SYSTEMS,"At least two courses in the major must have substantial content dealing with countries or cultures outside the United States. These courses are (1) footnoted with a number one in the lists of courses in each Theme group. For this requirement, a course can count both for purposes of meeting the Distribution requirement above and the Non-US Legal Systems requirement.",,,,,559,2
 101,1,MATH & PHYSICS,Mathematics (1 course),courses,1,4,5,565,1
 101,2,MATH & PHYSICS,Physics,,,10,10,565,1
 101,3,MATH & PHYSICS,First Introductory Course (1 course),courses,1,,,565,1
@@ -1967,10 +1980,11 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 138,5,ADVANCED COURSES IN LITERATURE,,,,,,704,1
 138,6,COURSES TAUGHT IN ENGLISH,,,,,,704,2
 138,7,INTRODUCTORY (PREREQUISITE) COURSES,,all,,,,705,2
-138,8,REQUIRED FRENCH/FRANCOPHONE LITERATURE AND CULTURE,,all,,,,705,2
-138,9,Complete One course from:,,courses,1,,,705,2
-138,10,Complete One course from:,,courses,1,,,706,2
-138,11,Complete One course from:,,courses,1,,,707,1
+138,8,TOTAL CREDITS,"To complete the French major, 24 credits are needed beyond the introductory (prerequisite) courses, at the 300 level or above. Literature in Translation (LITTRANS) courses do not count toward the major.",,,,,705,2
+138,9,REQUIRED FRENCH/FRANCOPHONE LITERATURE AND CULTURE,,all,,,,705,2
+138,10,AT LEAST ONE FRENCH/FRANCOPHONE LITERATURE AND/OR CULTURE COURSE AT THE 400 LEVEL OR HIGHER: Complete One course from:,,courses,1,,,705,2
+138,11,ADDITIONAL FRENCH/FRANCOPHONE LITERATURE AND/OR CULTURE: Complete One course from:,,courses,1,,,706,2
+138,12,LANGUAGE COURSE NUMBERED 300 OR ABOVE: Complete One course from:,,courses,1,,,707,1
 139,1,INTRODUCTORY AND INTERMEDIATE FRENCH LANGUAGE SEQUENCE,,,,,,709,2
 139,2,INTRODUCTORY AND INTERMEDIATE FRENCH LANGUAGE SEQUENCE,"After FRENCH 228, courses focus on language, culture, and literature.",,,,,709,2
 139,3,ADVANCED COURSES IN LANGUAGE,,,,,,710,1
@@ -1978,10 +1992,11 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 139,5,ADVANCED COURSES IN LITERATURE,,,,,,710,1
 139,6,COURSES TAUGHT IN ENGLISH,,,,,,710,2
 139,7,INTRODUCTORY (PREREQUISITE) COURSES,,all,,,,711,2
-139,8,REQUIRED FRENCH/FRANCOPHONE LITERATURE AND CULTURE,,all,,,,711,2
-139,9,Complete One course from:,,courses,1,,,711,2
-139,10,Complete One course from:,,courses,1,,,712,2
-139,11,Complete One course from:,,courses,1,,,713,1
+139,8,TOTAL CREDITS,"To complete the French major, 24 credits are needed beyond the introductory (prerequisite) courses, at the 300 level or above. Literature in Translation (LITTRANS) courses do not count toward the major.",,,,,711,2
+139,9,REQUIRED FRENCH/FRANCOPHONE LITERATURE AND CULTURE,,all,,,,711,2
+139,10,AT LEAST ONE FRENCH/FRANCOPHONE LITERATURE AND/OR CULTURE COURSE AT THE 400 LEVEL OR HIGHER: Complete One course from:,,courses,1,,,711,2
+139,11,ADDITIONAL FRENCH/FRANCOPHONE LITERATURE AND/OR CULTURE: Complete One course from:,,courses,1,,,712,2
+139,12,LANGUAGE COURSE NUMBERED 300 OR ABOVE: Complete One course from:,,courses,1,,,713,1
 140,1,CERTIFICATE REQUIREMENTS,Core Courses,,,6,6,715,2
 140,2,CERTIFICATE REQUIREMENTS,Advanced Language Course,,,3,3,715,2
 140,3,CERTIFICATE REQUIREMENTS,Electives:,,,6,6,716,1
@@ -2201,25 +2216,29 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 175,3,REQUIREMENTS FOR THE MAJOR,Select 6 credits in science or mathematics above the elementary level (not to include mathematics courses numbered 223 and below),,,6,6,828,2
 175,4,REQUIREMENTS FOR THE MAJOR,,,,,,828,2
 176,1,REQUIREMENTS OF THE MAJOR,"Students may use courses from History and History of Science to meet the requirements of the History major. A minimum of 30 credits in the major is required, including:",,,,,831,1
-176,2,CHRONOLOGICAL BREADTH COURSES,,,,,,831,1
-176,3,GEOGRAPHIC BREADTH: EUROPEAN HISTORY COURSES,,,,,,831,2
-176,4,GEOGRAPHIC BREADTH: AFRICAN HISTORY COURSES,,,,,,833,1
-176,5,GEOGRAPHIC BREADTH: CENTRAL OR EAST ASIAN HISTORY COURSES,,,,,,833,2
-176,6,GEOGRAPHIC BREADTH: SOUTH OR SOUTHEAST ASIAN HISTORY COURSES,,,,,,833,2
-176,7,GEOGRAPHIC BREADTH: LATIN AMERICAN HISTORY COURSES,,,,,,834,1
-176,8,GEOGRAPHIC BREADTH: MIDDLE EASTERN HISTORY COURSES,,,,,,834,1
-176,9,GEOGRAPHIC BREADTH: TRANSNATIONAL HISTORY COURSES,,,,,,834,2
-176,10,GEOGRAPHIC BREADTH: U.S. HISTORY COURSES,,,,,,835,1
+176,2,CHRONOLOGICAL BREADTH:,History majors must complete at least one course that deals with the history of Europe and/or the Mediterranean before C.E. 1500 or with the history of Africa or Asia before these areas fell heavily under European influence.,,,,,831,1
+176,3,CHRONOLOGICAL BREADTH COURSES,,,,,,831,1
+176,4,GEOGRAPHIC BREADTH:,"At minimum, history majors must complete one course from four of the eight geographic breadth categories.",,,,,831,2
+176,5,GEOGRAPHIC BREADTH: EUROPEAN HISTORY COURSES,,,,,,831,2
+176,6,GEOGRAPHIC BREADTH: AFRICAN HISTORY COURSES,,,,,,833,1
+176,7,GEOGRAPHIC BREADTH: CENTRAL OR EAST ASIAN HISTORY COURSES,,,,,,833,2
+176,8,GEOGRAPHIC BREADTH: SOUTH OR SOUTHEAST ASIAN HISTORY COURSES,,,,,,833,2
+176,9,GEOGRAPHIC BREADTH: LATIN AMERICAN HISTORY COURSES,,,,,,834,1
+176,10,GEOGRAPHIC BREADTH: MIDDLE EASTERN HISTORY COURSES,,,,,,834,1
+176,11,GEOGRAPHIC BREADTH: TRANSNATIONAL HISTORY COURSES,,,,,,834,2
+176,12,GEOGRAPHIC BREADTH: U.S. HISTORY COURSES,,,,,,835,1
 177,1,REQUIREMENTS OF THE MAJOR,"Students may use courses from History and History of Science to meet the requirements of the History major. A minimum of 30 credits in the major is required, including:",,,,,842,1
-177,2,CHRONOLOGICAL BREADTH COURSES,,,,,,842,1
-177,3,GEOGRAPHIC BREADTH: EUROPEAN HISTORY COURSES,,,,,,842,2
-177,4,GEOGRAPHIC BREADTH: AFRICAN HISTORY COURSES,,,,,,844,1
-177,5,GEOGRAPHIC BREADTH: CENTRAL OR EAST ASIAN HISTORY COURSES,,,,,,844,1
-177,6,GEOGRAPHIC BREADTH: SOUTH OR SOUTHEAST ASIAN HISTORY COURSES,,,,,,844,2
-177,7,GEOGRAPHIC BREADTH: LATIN AMERICAN HISTORY COURSES,,,,,,845,1
-177,8,GEOGRAPHIC BREADTH: MIDDLE EASTERN HISTORY COURSES,,,,,,845,1
-177,9,GEOGRAPHIC BREADTH: TRANSNATIONAL HISTORY COURSES,,,,,,845,1
-177,10,GEOGRAPHIC BREADTH: U.S. HISTORY COURSES,,,,,,846,1
+177,2,CHRONOLOGICAL BREADTH:,History majors must complete at least one course that deals with the history of Europe and/or the Mediterranean before C.E. 1500 or with the history of Africa or Asia before these areas fell heavily under European influence.,,,,,842,1
+177,3,CHRONOLOGICAL BREADTH COURSES,,,,,,842,1
+177,4,GEOGRAPHIC BREADTH:,"At minimum, history majors must complete one course from four of the eight geographic breadth categories.",,,,,842,2
+177,5,GEOGRAPHIC BREADTH: EUROPEAN HISTORY COURSES,,,,,,842,2
+177,6,GEOGRAPHIC BREADTH: AFRICAN HISTORY COURSES,,,,,,844,1
+177,7,GEOGRAPHIC BREADTH: CENTRAL OR EAST ASIAN HISTORY COURSES,,,,,,844,1
+177,8,GEOGRAPHIC BREADTH: SOUTH OR SOUTHEAST ASIAN HISTORY COURSES,,,,,,844,2
+177,9,GEOGRAPHIC BREADTH: LATIN AMERICAN HISTORY COURSES,,,,,,845,1
+177,10,GEOGRAPHIC BREADTH: MIDDLE EASTERN HISTORY COURSES,,,,,,845,1
+177,11,GEOGRAPHIC BREADTH: TRANSNATIONAL HISTORY COURSES,,,,,,845,1
+177,12,GEOGRAPHIC BREADTH: U.S. HISTORY COURSES,,,,,,846,1
 178,1,REQUIREMENTS,"The certiﬁcate requires the completion of ﬁve courses (15 credits) in the medieval area, according to the following distributional requirements.",,,,,852,2
 178,2,REQUIREMENTS,Select one of the following:,courses,1,3,4,852,2
 178,3,REQUIREMENTS,"Select two courses focused on the medieval period from Category A (history, history of science, philosophy, and political science)",,,6,6,852,2
@@ -2351,7 +2370,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 195,6,Economics,,,,,,990,2
 195,7,Geography,,,,,,990,2
 195,8,History,,,,,,990,2
-195,9,Jewish Studies,,,,,,991,1
+195,9,HISTORY AND THE SOCIAL SCIENCES (GROUP 2): Jewish Studies,,,,,,991,1
 195,10,Journalism and Mass Communication,,,,,,991,1
 195,11,Gender & Women's Studies,,,,,,991,1
 195,12,Gender & Women's Studies,Legal Studies,,,,,991,1
@@ -2364,7 +2383,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 195,19,Comparative Literature,,,,,,991,2
 195,20,English,,,,,,991,2
 195,21,Folklore,,,,,,991,2
-195,22,Jewish Studies,,,,,,991,2
+195,22,LITERATURE AND THE ARTS (GROUP 3): Jewish Studies,,,,,,991,2
 195,23,Literature in Translation,,,,,,991,2
 195,24,Scandinavian Studies,,,,,,992,1
 195,25,Slavic Languages and Literature,,,,,,992,1
@@ -3010,50 +3029,50 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 230,20,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT BAND OR ORCHESTRAL,Enrollment in a course from List A or List B is required each semester of enrollment in performance study.,,,,,1174,1
 230,21,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT BAND OR ORCHESTRAL,LIST A (6 credits required),,,6,6,1174,1
 230,22,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT BAND OR ORCHESTRAL,LIST B (2 credits required),,,2,2,1174,1
-230,23,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Performance Study,,,,,1174,1
-230,24,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"FIRST AND SECOND YEARS: 200-level performance study in piano or guitar, 4 semesters, 2 credits each semester",,,8,8,1174,1
-230,25,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"THIRD AND FOURTH YEARS: 400-level performance study in piano or guitar, 3 semesters, 2 credits each semester",,,6,6,1174,1
-230,26,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,ADDITIONAL PERFORMANCE STUDY: BAND OR ORCHESTRA INSTRUMENT,,,8,8,1174,1
-230,27,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"Additional study on a Band or Orchestra instrument is required: 200-level study, 4 semesters, 2 credits each semester",,,,,1174,1
-230,28,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Performing Organizations and Ensembles,,,,,1174,2
-230,29,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Enrollment in an organization or ensemble is required each semester of enrollment in performance study.,,,,,1174,2
-230,30,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,LIST A (6 credits required),,,6,6,1174,2
-230,31,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,LIST B (2 credits required),,,2,2,1174,2
-230,32,MUSIC CORE,Music Theory,,,,,1174,2
-230,33,MUSIC CORE,Amer-European Music History,,,,,1174,2
-230,34,MUSIC CORE,Select one of the following courses:,courses,1,3,3,1174,2
-230,35,MUSIC CORE,Global Music Cultures,,,5,5,1175,1
-230,36,MUSIC CORE,5 credits from any of the following courses:,credits,5,,,1175,1
-230,37,MUSIC CORE,Piano,,,0,2,1175,1
-230,38,MUSIC CORE,Complete the following course or pass a proﬁciency exam,,,,,1175,1
-230,39,MUSIC CORE,Jazz,,,2,2,1175,1
-230,40,MUSIC CORE,Select either of the following courses (both offered in fall semesters):,,,,,1175,1
-230,41,MUSIC CORE,Conducting,,,4,4,1175,1
-230,42,MUSIC CORE,Instrumental Fundamentals,,,7,7,1175,1
-230,43,MUSIC CORE,One semester selected from the following courses (woodwinds):,,,,,1175,1
-230,44,MUSIC CORE,One semester selected from one of the following courses (brass):,,,,,1175,1
-230,45,MUSIC CORE,One semester of the following course:,,,,,1175,1
-230,46,MUSIC CORE,One semester selected from the following courses (strings),,,,,1175,1
-230,47,MUSIC CORE,"Remaining 3 credits from the following courses, as advised:",,,,,1175,1
-230,48,MUSIC CORE,Voice Fundamentals,,,1,1,1175,1
-230,49,MUSIC CORE,Dance,,,,,1175,2
-230,50,MUSIC CORE,Select a Dance course that pairs movement and music.,,,1,1,1175,2
-230,51,PROFESSIONAL EDUCATION REQUIREMENTS,Educational Foundations,,,,,1175,2
-230,52,PROFESSIONAL EDUCATION REQUIREMENTS,Human Development,,,3,3,1175,2
-230,53,PROFESSIONAL EDUCATION REQUIREMENTS,Select one of the following courses:,courses,1,,,1175,2
-230,54,PROFESSIONAL EDUCATION REQUIREMENTS,Learning,,,3,3,1175,2
-230,55,PROFESSIONAL EDUCATION REQUIREMENTS,Foundations of the Profession,,,3,3,1175,2
-230,56,PROFESSIONAL EDUCATION REQUIREMENTS,Select one of the following courses:,courses,1,,,1175,2
-230,57,PROFESSIONAL EDUCATION REQUIREMENTS,"Literacy, including Reading",,,3,3,1175,2
-230,58,PROFESSIONAL EDUCATION REQUIREMENTS,Special Education,,,3,3,1175,2
-230,59,PROFESSIONAL EDUCATION REQUIREMENTS,Music Education Courses,,,,,1175,2
-230,60,PROFESSIONAL EDUCATION REQUIREMENTS,Music Education Professional Sequence,,,,,1175,2
-230,61,PROFESSIONAL EDUCATION REQUIREMENTS,Student Teaching,,,,,1175,2
-230,62,PROFESSIONAL EDUCATION REQUIREMENTS,Multicultural Education and Human Relations,,,,,1175,2
-230,63,PROFESSIONAL EDUCATION REQUIREMENTS,required for certiﬁcation: must complete before student teaching,,,,,1175,2
-230,64,PROFESSIONAL EDUCATION REQUIREMENTS,50 hours ﬁeld experience: fulﬁlled in conjunction with with Curric 506 and Music 337,,,,,1175,2
-230,65,PROFESSIONAL EDUCATION REQUIREMENTS,Conflict resolution workshop: fulﬁlled in conjunction with Music 300,,,,,1176,1
-230,66,PROFESSIONAL EDUCATION REQUIREMENTS,American Indian Studies and Education (Wis. Act 31): there are a variety of ways to earn certiﬁcation. Consult with advisor and music education faculty.,,,,,1176,1
+230,23,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Performance Study,,,,,1174,1
+230,24,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"FIRST AND SECOND YEARS: 200-level performance study in piano or guitar, 4 semesters, 2 credits each semester",,,8,8,1174,1
+230,25,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"THIRD AND FOURTH YEARS: 400-level performance study in piano or guitar, 3 semesters, 2 credits each semester",,,6,6,1174,1
+230,26,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,ADDITIONAL PERFORMANCE STUDY: BAND OR ORCHESTRA INSTRUMENT,,,8,8,1174,1
+230,27,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"Additional study on a Band or Orchestra instrument is required: 200-level study, 4 semesters, 2 credits each semester",,,,,1174,1
+230,28,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Performing Organizations and Ensembles,,,,,1174,2
+230,29,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Enrollment in an organization or ensemble is required each semester of enrollment in performance study.,,,,,1174,2
+230,30,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,LIST A (6 credits required),,,6,6,1174,2
+230,31,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,LIST B (2 credits required),,,2,2,1174,2
+230,32,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Music Theory,,,,,1174,2
+230,33,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Amer-European Music History,,,,,1174,2
+230,34,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Select one of the following courses:,courses,1,3,3,1174,2
+230,35,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Global Music Cultures,,,5,5,1175,1
+230,36,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,5 credits from any of the following courses:,credits,5,,,1175,1
+230,37,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Piano,,,0,2,1175,1
+230,38,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Complete the following course or pass a proﬁciency exam,,,,,1175,1
+230,39,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Jazz,,,2,2,1175,1
+230,40,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Select either of the following courses (both offered in fall semesters):,,,,,1175,1
+230,41,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Conducting,,,4,4,1175,1
+230,42,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Instrumental Fundamentals,,,7,7,1175,1
+230,43,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,One semester selected from the following courses (woodwinds):,,,,,1175,1
+230,44,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,One semester selected from one of the following courses (brass):,,,,,1175,1
+230,45,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,One semester of the following course:,,,,,1175,1
+230,46,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,One semester selected from the following courses (strings),,,,,1175,1
+230,47,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,"Remaining 3 credits from the following courses, as advised:",,,,,1175,1
+230,48,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Voice Fundamentals,,,1,1,1175,1
+230,49,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Dance,,,,,1175,2
+230,50,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Select a Dance course that pairs movement and music.,,,1,1,1175,2
+230,51,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Educational Foundations,,,,,1175,2
+230,52,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Human Development,,,3,3,1175,2
+230,53,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Select one of the following courses:,courses,1,,,1175,2
+230,54,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Learning,,,3,3,1175,2
+230,55,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Foundations of the Profession,,,3,3,1175,2
+230,56,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Select one of the following courses:,courses,1,,,1175,2
+230,57,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,"Literacy, including Reading",,,3,3,1175,2
+230,58,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Special Education,,,3,3,1175,2
+230,59,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Music Education Courses,,,,,1175,2
+230,60,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Music Education Professional Sequence,,,,,1175,2
+230,61,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Student Teaching,,,,,1175,2
+230,62,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Multicultural Education and Human Relations,,,,,1175,2
+230,63,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,required for certiﬁcation: must complete before student teaching,,,,,1175,2
+230,64,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,50 hours ﬁeld experience: fulﬁlled in conjunction with with Curric 506 and Music 337,,,,,1175,2
+230,65,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Conflict resolution workshop: fulﬁlled in conjunction with Music 300,,,,,1176,1
+230,66,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,American Indian Studies and Education (Wis. Act 31): there are a variety of ways to earn certiﬁcation. Consult with advisor and music education faculty.,,,,,1176,1
 230,67,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT VOICE,Peformance Study,,,,,1176,1
 230,68,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT VOICE,"FIRST AND SECOND YEARS: 200-level performance study, 4 semesters, 2 credits per semester",,,8,8,1176,1
 230,69,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT VOICE,"THIRD AND FOURTH YEARS: 400-level performance study, 3 semesters, 2 credits each semester",,,6,6,1176,1
@@ -3063,45 +3082,45 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 230,73,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT VOICE,LIST B (2 credits required):,,,2,2,1176,1
 230,74,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT VOICE,Piano,,,0,8,1176,1
 230,75,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT VOICE,Complete the following course or pass proﬁciency exam:,,,,,1176,1
-230,76,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Performance Study,,,,,1176,1
-230,77,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"FIRST AND SECOND YEARS: 200-level study on the principal instrument, 4 semesters, 2 credits each semester",,,8,8,1176,1
-230,78,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"THIRD AND FOURTH YEARS: 400-level study on principal instrument, 3 semesters, 2 credits each semester",,,6,6,1176,1
-230,79,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Additional Performance Study: Voice,,,,,1176,1
-230,80,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"FIRST AND SECOND YEARS: 200-level performance study in voice, 4 semesters, 2 credits each semester",,,8,8,1176,1
-230,81,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"THIRD AND FOURTH YEARS: 400-level performance study in voice, 2 semesters, 2 credits each semester",,,4,4,1176,1
-230,82,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Performing Organizations and Ensembles,,,,,1176,2
-230,83,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Enrollment in a choir or ensemble from List A or List B is required each semester enrolled in performance study.,,,,,1176,2
-230,84,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,List A (6 credits required):,,,6,6,1176,2
-230,85,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,List B (2 credits required):,,,2,2,1176,2
-230,86,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Piano,,,0,0,1176,2
-230,87,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,For students with principal instrument as guitar:,,,,,1176,2
-230,88,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Complete the following course or pass proﬁciency exam:,,,,,1176,2
-230,89,MUSIC CORE,Music Theory,,,,,1176,2
-230,90,MUSIC CORE,Amer-European Music History,,,,,1176,2
-230,91,MUSIC CORE,Select one of the following courses:,courses,1,3,3,1176,2
-230,92,MUSIC CORE,Global Music Cultures,,,,,1176,2
-230,93,MUSIC CORE,Select 5 credits from the following:,credits,5,,,1176,2
-230,94,MUSIC CORE,Jazz,,,2,2,1177,1
-230,95,MUSIC CORE,Select either of the following courses (both offered in fall semesters):,,,,,1177,1
-230,96,MUSIC CORE,Conducting,,,,,1177,1
-230,97,MUSIC CORE,Diction,,,,,1177,1
-230,98,MUSIC CORE,Dance,,,,,1177,1
-230,99,MUSIC CORE,Select a Dance course that pairs movement with music,,,1,1,1177,1
-230,100,PROFESSIONAL EDUCATION REQUIREMENTS,Educational Foundations,,,,,1177,1
-230,101,PROFESSIONAL EDUCATION REQUIREMENTS,Human Development,,,3,3,1177,1
-230,102,PROFESSIONAL EDUCATION REQUIREMENTS,Select one of the following courses:,courses,1,,,1177,1
-230,103,PROFESSIONAL EDUCATION REQUIREMENTS,Learning,,,,,1177,1
-230,104,PROFESSIONAL EDUCATION REQUIREMENTS,Foundations of the Profession,,,3,3,1177,1
-230,105,PROFESSIONAL EDUCATION REQUIREMENTS,Select one of the following courses:,courses,1,,,1177,1
-230,106,PROFESSIONAL EDUCATION REQUIREMENTS,"Literacy, including Reading",,,,,1177,1
-230,107,PROFESSIONAL EDUCATION REQUIREMENTS,Special Education,,,,,1177,1
-230,108,PROFESSIONAL EDUCATION REQUIREMENTS,Music Education Courses,,,,,1177,1
-230,109,PROFESSIONAL EDUCATION REQUIREMENTS,Music Education Professional Sequence,,,,,1177,1
-230,110,PROFESSIONAL EDUCATION REQUIREMENTS,Student Teaching,,,,,1177,2
-230,111,PROFESSIONAL EDUCATION REQUIREMENTS,Multicultural Education and Human Relations,,,,,1177,2
-230,112,PROFESSIONAL EDUCATION REQUIREMENTS,50 hours ﬁeld experience fulﬁlled in conjunction with Curric 506 and Music 337.,,,,,1177,2
-230,113,PROFESSIONAL EDUCATION REQUIREMENTS,Conflict resolution workshop fulﬁlled in conjunction with Music 300.,,,,,1177,2
-230,114,PROFESSIONAL EDUCATION REQUIREMENTS,American Indian Studies and Education (Wis. Act 31): There are a variety of ways to earn certiﬁcation. Consult with advisor and music education facuity.,,,,,1177,2
+230,76,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Performance Study,,,,,1176,1
+230,77,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"FIRST AND SECOND YEARS: 200-level study on the principal instrument, 4 semesters, 2 credits each semester",,,8,8,1176,1
+230,78,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"THIRD AND FOURTH YEARS: 400-level study on principal instrument, 3 semesters, 2 credits each semester",,,6,6,1176,1
+230,79,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Additional Performance Study: Voice,,,,,1176,1
+230,80,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"FIRST AND SECOND YEARS: 200-level performance study in voice, 4 semesters, 2 credits each semester",,,8,8,1176,1
+230,81,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"THIRD AND FOURTH YEARS: 400-level performance study in voice, 2 semesters, 2 credits each semester",,,4,4,1176,1
+230,82,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Performing Organizations and Ensembles,,,,,1176,2
+230,83,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Enrollment in a choir or ensemble from List A or List B is required each semester enrolled in performance study.,,,,,1176,2
+230,84,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,List A (6 credits required):,,,6,6,1176,2
+230,85,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,List B (2 credits required):,,,2,2,1176,2
+230,86,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Piano,,,0,0,1176,2
+230,87,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,For students with principal instrument as guitar:,,,,,1176,2
+230,88,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Complete the following course or pass proﬁciency exam:,,,,,1176,2
+230,89,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: MUSIC CORE,Music Theory,,,,,1176,2
+230,90,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: MUSIC CORE,Amer-European Music History,,,,,1176,2
+230,91,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: MUSIC CORE,Select one of the following courses:,courses,1,3,3,1176,2
+230,92,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: MUSIC CORE,Global Music Cultures,,,,,1176,2
+230,93,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: MUSIC CORE,Select 5 credits from the following:,credits,5,,,1176,2
+230,94,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: MUSIC CORE,Jazz,,,2,2,1177,1
+230,95,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: MUSIC CORE,Select either of the following courses (both offered in fall semesters):,,,,,1177,1
+230,96,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: MUSIC CORE,Conducting,,,,,1177,1
+230,97,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: MUSIC CORE,Diction,,,,,1177,1
+230,98,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: MUSIC CORE,Dance,,,,,1177,1
+230,99,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: MUSIC CORE,Select a Dance course that pairs movement with music,,,1,1,1177,1
+230,100,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Educational Foundations,,,,,1177,1
+230,101,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Human Development,,,3,3,1177,1
+230,102,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Select one of the following courses:,courses,1,,,1177,1
+230,103,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Learning,,,,,1177,1
+230,104,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Foundations of the Profession,,,3,3,1177,1
+230,105,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Select one of the following courses:,courses,1,,,1177,1
+230,106,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,"Literacy, including Reading",,,,,1177,1
+230,107,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Special Education,,,,,1177,1
+230,108,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Music Education Courses,,,,,1177,1
+230,109,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Music Education Professional Sequence,,,,,1177,1
+230,110,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Student Teaching,,,,,1177,2
+230,111,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Multicultural Education and Human Relations,,,,,1177,2
+230,112,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,50 hours ﬁeld experience fulﬁlled in conjunction with Curric 506 and Music 337.,,,,,1177,2
+230,113,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Conflict resolution workshop fulﬁlled in conjunction with Music 300.,,,,,1177,2
+230,114,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,American Indian Studies and Education (Wis. Act 31): There are a variety of ways to earn certiﬁcation. Consult with advisor and music education facuity.,,,,,1177,2
 231,1,TO DECLARE MAJOR,• 3.000 in all music courses,,,,,1183,1
 231,2,REQUIREMENTS FOR THE MAJOR,"The bachelor of music curriculum is speciﬁc for each major performance discipline. To assure satisfactory progress and avoid extending the time to complete the degree, courses must be taken in the proper sequence. The music advisor expects to see all students at least once each semester and is always available to answer students' questions.",,,,,1183,2
 231,3,TIMELINE FOR THE BACHELOR OF MUSIC MAJOR,The following table outlines the usual schedule by year for most bachelor of music students. Take note of the following: • Each semester students typically enroll in 5–6 credits of nonmusic coursework that satisfy other degree requirements.,,,,,1184,1
@@ -3492,8 +3511,9 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 245,4,Philosophy,,,,,,1253,2
 245,5,Political Science: Political Theory,,,,,,1253,2
 245,6,Political Science: Institutions and Political Economy,,,,,,1254,1
-245,7,CAPSTONE SEMINAR,,,,,,1254,1
-245,8,CAPSTONE SEMINAR,Courses taken Pass/Fail do not count,,,,,1254,1
+245,7,ELECTIVE DEPTH COURSE,Take one (1) additional course (3 credits) from the list of courses above in either Economics (p. 1253) or Philosophy (p. 1253).,,,,,1254,1
+245,8,CAPSTONE SEMINAR,,,,,,1254,1
+245,9,CAPSTONE SEMINAR,Courses taken Pass/Fail do not count,,,,,1254,1
 246,1,REQUIREMENTS FOR THE MAJOR,30 credits are required in the following areas:,,,,,1256,1
 246,2,DISTRIBUTION,Three courses and three areas required:,,,9,12,1256,1
 246,3,DISTRIBUTION,International Relations,,,,,1256,1
@@ -3501,6 +3521,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 246,5,DISTRIBUTION,Political Theory,,,,,1257,1
 246,6,DISTRIBUTION,Comparative Politics,,,,,1257,1
 246,7,RESEARCH METHODS,Complete one course from:,courses,1,3,4,1258,1
+246,8,ELECTIVES,Additional POLI SCI courses to attain 30 credits in the major.,,,,,1258,1
 247,1,REQUIREMENTS FOR THE MAJOR,30 credits are required in the following areas:,,,,,1262,1
 247,2,DISTRIBUTION,Three courses and three areas required:,,,9,12,1262,1
 247,3,DISTRIBUTION,International Relations,,,,,1262,1
@@ -3508,6 +3529,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 247,5,DISTRIBUTION,Political Theory,,,,,1263,1
 247,6,DISTRIBUTION,Comparative Politics,,,,,1263,1
 247,7,RESEARCH METHODS,Complete one course from:,courses,1,3,4,1263,2
+247,8,ELECTIVES,Additional POLI SCI courses to attain 30 credits in the major.,,,,,1264,1
 248,1,REQUIREMENTS FOR THE MAJOR,The major requires 33 credits in PSYCH and completion of these four learning areas:,,,,,1268,1
 248,2,FOUNDATION,Foundation courses provide a grounding in basic psychological facts and an understanding of the methodologies used to produce those facts. Four courses are required with grades of C or better in each course:,,,,,1268,1
 248,3,FOUNDATION,Introductory Psychology—one course:,courses,1,3,4,1268,1
@@ -3597,6 +3619,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 256,16,STATISTICS & RESEARCH,Complete one course from:,courses,1,3,4,1301,2
 256,17,STATISTICS & RESEARCH,Research,,,,,1302,1
 256,18,STATISTICS & RESEARCH,Complete one course from:,courses,1,3,4,1302,1
+256,19,ELECTIVES IN SOCIAL WELFARE,Complete two Intermediate or Advanced level SOC WORK courses. Courses must be selected from these approved lists. No more than 3 credits of SOC WORK 699 may be used to meet this requirement.,,,,,1302,1
 257,1,REQUIREMENTS FOR THE MAJOR,"Complete a minimum of 32 credits, to be attained via the requirements detailed below.",,,,,1305,1
 257,2,SOCIAL WELFARE POLICY & SERVICES,Complete both:,all,,,,1305,2
 257,3,SOCIAL SCIENCE CONCENTRATION,Complete two Intermediate or Advanced level courses from one of the,,,,,1305,2
@@ -3615,6 +3638,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 257,16,STATISTICS & RESEARCH,Complete one course from:,courses,1,3,4,1309,1
 257,17,STATISTICS & RESEARCH,Research,,,,,1309,1
 257,18,STATISTICS & RESEARCH,Complete one course from:,courses,1,3,4,1309,1
+257,19,ELECTIVES IN SOCIAL WELFARE,Complete two Intermediate or Advanced level SOC WORK courses. Courses must be selected from these approved lists. No more than 3 credits of SOC WORK 699 may be used to meet this requirement.,,,,,1309,1
 258,1,SOCIAL WELFARE POLICY & SERVICES,Complete both:,all,,,,1313,1
 258,2,SOCIAL SCIENCE CONCENTRATION,Complete two Intermediate or Advanced level courses from one of the following social science concentration areas:,,,,,1313,1
 258,3,Afro-American Studies,,,,,,1313,1
@@ -3632,7 +3656,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 258,15,STATISTICS AND RESEARCH,Complete one course from:,courses,1,3,3,1318,1
 258,16,STATISTICS AND RESEARCH,Research,,,,,1318,1
 258,17,STATISTICS AND RESEARCH,Complete one course from:,courses,1,3,4,1318,1
-258,18,INDEPENDENT WORK (NOT REQUIRED FOR BSW),,,,,,1318,2
+258,18,ELECTIVE,Complete one Intermediate or Advanced level SOC WORK course.,,,,,1318,2
+258,19,INDEPENDENT WORK (NOT REQUIRED FOR BSW),,,,,,1318,2
 259,1,"15 CREDITS, TO INCLUDE:",,,,,,1321,2
 259,2,"15 CREDITS, TO INCLUDE:",9 credits from one focus area:,,,9,9,1321,2
 259,3,"15 CREDITS, TO INCLUDE:",Ethics:,,,,,1321,2
@@ -3654,6 +3679,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 260,12,Social Organization,,,,,,1326,2
 260,13,Demography and Ecology,,,,,,1327,1
 260,14,Community and Environmental Sociology,,,,,,1327,1
+260,15,ELECTIVES,"Additional SOC courses to achieve the required 30 credits for the major. A maximum one introductory course (SOC 181, SOC/C&E SOC 210, SOC/C&E SOC 211) may count toward the 30 required for the major.",,,,,1327,2
 261,1,REQUIREMENTS,"36 credits in SOC courses to include Foundation (Core) requirements for the general Sociology major (above), plus these CAR-speciﬁc",,,,,1330,1
 261,2,CAR REQUIREMENTS,Two Additional Statistics courses are required,courses,2,,,1330,2
 261,3,CAR REQUIREMENTS,Data Management,,,,,1330,2
@@ -3673,6 +3699,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 262,12,Social Organization,,,,,,1334,1
 262,13,Demography and Ecology,,,,,,1334,1
 262,14,Community and Environmental Sociology,,,,,,1334,1
+262,15,ELECTIVES,"Additional SOC courses to achieve the required 30 credits for the major. A maximum one introductory course (SOC 181, SOC/C&E SOC 210, SOC/C&E SOC 211) may count toward the 30 required for the major.",,,,,1334,2
 263,1,REQUIREMENTS,"36 credits in SOC courses to include Foundation (Core) requirements for the general Sociology major (above), plus these CAR-speciﬁc",,,,,1337,2
 263,2,CAR REQUIREMENTS,Two Additional Statistics courses are required,courses,2,,,1337,2
 263,3,CAR REQUIREMENTS,Data Management,,,,,1337,2
@@ -3814,57 +3841,57 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 277,15,INTERNATIONAL BUSINESS MAJOR REQUIREMENTS,Semester Abroad,,,,,1395,1
 277,16,INTERNATIONAL BUSINESS MAJOR REQUIREMENTS,Complete a semester abroad on an approved program within the region of emphasis selected (found below),,,,,1395,1
 277,17,REGIONS OF EMPHASIS,Students must take 9 credits of language or area studies courses applicable to the region of emphasis. It is recommended to take at least one 3 credit language course applicable to your study abroad destination (unless the ofﬁcial language of that nation is English). Students must also choose a study abroad program that aligns with their region of emphasis.,,,,,1395,1
-277,18,Language Courses,Arabic,,,,,1395,1
-277,19,Language Courses,Hausa,,,,,1395,2
-277,20,Language Courses,Swahili,,,,,1395,2
-277,21,Language Courses,Wolof,,,,,1395,2
-277,22,Language Courses,Zulu,,,,,1395,2
-277,23,Area Studies Courses,,,,,,1395,2
-277,24,Language Courses,Chinese,,,,,1396,2
-277,25,Language Courses,Japanese,,,,,1396,2
-277,26,Language Courses,Korean,,,,,1397,1
-277,27,Area Studies Courses,,,,,,1397,1
-277,28,Language Courses,Spanish,,,,,1398,1
-277,29,Language Courses,Portuguese,,,,,1398,2
-277,30,Language Courses,Quechua,,,,,1399,1
-277,31,Language Courses,Yucatec Maya,,,,,1399,1
-277,32,Area Studies Courses,,,,,,1399,1
-277,33,Language Courses,Arabic,,,,,1400,1
-277,34,Language Courses,Hebrew,,,,,1400,1
-277,35,Language Courses,Turkish,,,,,1400,1
-277,36,Language Courses,Persian,,,,,1400,2
-277,37,Area Studies Courses,,,,,,1400,2
-277,38,Language Courses,Czech,,,,,1401,1
-277,39,Language Courses,Kazakh,,,,,1401,1
-277,40,Language Courses,Polish,,,,,1401,1
-277,41,Language Courses,Russian,,,,,1401,1
-277,42,Language Courses,Serbo-Croatian,,,,,1401,2
-277,43,Area Studies Courses,,,,,,1401,2
-277,44,Language Courses,Hindi,,,,,1402,2
-277,45,Language Courses,Persian,,,,,1402,2
-277,46,Language Courses,Tibetan,,,,,1402,2
-277,47,Language Courses,Urdu,,,,,1402,2
-277,48,Area Studies Courses,,,,,,1403,1
-277,49,Language Courses,Filipino (Tagalong),,,,,1403,2
-277,50,Language Courses,Hmong,,,,,1403,2
-277,51,Language Courses,Indonesian,,,,,1403,2
-277,52,Language Courses,Khmer,,,,,1403,2
-277,53,Language Courses,Thai,,,,,1403,2
-277,54,Language Courses,Vietnamese,,,,,1403,2
-277,55,Area Studies Courses,,,,,,1404,1
-277,56,Language Courses,Czech,,,,,1404,2
-277,57,Language Courses,Danish,,,,,1404,2
-277,58,Language Courses,Dutch,,,,,1404,2
-277,59,Language Courses,Finnish,,,,,1404,2
-277,60,Language Courses,French,,,,,1404,2
-277,61,Language Courses,German,,,,,1405,1
-277,62,Language Courses,Italian,,,,,1405,2
-277,63,Language Courses,Norwegian,,,,,1406,1
-277,64,Language Courses,Polish,,,,,1406,1
-277,65,Language Courses,Portuguese,,,,,1406,1
-277,66,Language Courses,Spanish,,,,,1406,2
-277,67,Language Courses,Swedish,,,,,1407,1
-277,68,Area Studies Courses,,,,,,1407,2
+277,18,AFRICA: Language Courses,Arabic,,,,,1395,1
+277,19,AFRICA: Language Courses,Hausa,,,,,1395,2
+277,20,AFRICA: Language Courses,Swahili,,,,,1395,2
+277,21,AFRICA: Language Courses,Wolof,,,,,1395,2
+277,22,AFRICA: Language Courses,Zulu,,,,,1395,2
+277,23,AFRICA: Area Studies Courses,,,,,,1395,2
+277,24,EAST ASIA: Language Courses,Chinese,,,,,1396,2
+277,25,EAST ASIA: Language Courses,Japanese,,,,,1396,2
+277,26,EAST ASIA: Language Courses,Korean,,,,,1397,1
+277,27,EAST ASIA: Area Studies Courses,,,,,,1397,1
+277,28,LATIN AMERICA AND THE CARIBBEAN: Language Courses,Spanish,,,,,1398,1
+277,29,LATIN AMERICA AND THE CARIBBEAN: Language Courses,Portuguese,,,,,1398,2
+277,30,LATIN AMERICA AND THE CARIBBEAN: Language Courses,Quechua,,,,,1399,1
+277,31,LATIN AMERICA AND THE CARIBBEAN: Language Courses,Yucatec Maya,,,,,1399,1
+277,32,LATIN AMERICA AND THE CARIBBEAN: Area Studies Courses,,,,,,1399,1
+277,33,MIDDLE EAST: Language Courses,Arabic,,,,,1400,1
+277,34,MIDDLE EAST: Language Courses,Hebrew,,,,,1400,1
+277,35,MIDDLE EAST: Language Courses,Turkish,,,,,1400,1
+277,36,MIDDLE EAST: Language Courses,Persian,,,,,1400,2
+277,37,MIDDLE EAST: Area Studies Courses,,,,,,1400,2
+277,38,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Language Courses",Czech,,,,,1401,1
+277,39,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Language Courses",Kazakh,,,,,1401,1
+277,40,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Language Courses",Polish,,,,,1401,1
+277,41,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Language Courses",Russian,,,,,1401,1
+277,42,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Language Courses",Serbo-Croatian,,,,,1401,2
+277,43,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Area Studies Courses",,,,,,1401,2
+277,44,SOUTH ASIA: Language Courses,Hindi,,,,,1402,2
+277,45,SOUTH ASIA: Language Courses,Persian,,,,,1402,2
+277,46,SOUTH ASIA: Language Courses,Tibetan,,,,,1402,2
+277,47,SOUTH ASIA: Language Courses,Urdu,,,,,1402,2
+277,48,SOUTH ASIA: Area Studies Courses,,,,,,1403,1
+277,49,SOUTHEAST ASIA & OCEANIA: Language Courses,Filipino (Tagalong),,,,,1403,2
+277,50,SOUTHEAST ASIA & OCEANIA: Language Courses,Hmong,,,,,1403,2
+277,51,SOUTHEAST ASIA & OCEANIA: Language Courses,Indonesian,,,,,1403,2
+277,52,SOUTHEAST ASIA & OCEANIA: Language Courses,Khmer,,,,,1403,2
+277,53,SOUTHEAST ASIA & OCEANIA: Language Courses,Thai,,,,,1403,2
+277,54,SOUTHEAST ASIA & OCEANIA: Language Courses,Vietnamese,,,,,1403,2
+277,55,SOUTHEAST ASIA & OCEANIA: Area Studies Courses,,,,,,1404,1
+277,56,WESTERN EUROPE: Language Courses,Czech,,,,,1404,2
+277,57,WESTERN EUROPE: Language Courses,Danish,,,,,1404,2
+277,58,WESTERN EUROPE: Language Courses,Dutch,,,,,1404,2
+277,59,WESTERN EUROPE: Language Courses,Finnish,,,,,1404,2
+277,60,WESTERN EUROPE: Language Courses,French,,,,,1404,2
+277,61,WESTERN EUROPE: Language Courses,German,,,,,1405,1
+277,62,WESTERN EUROPE: Language Courses,Italian,,,,,1405,2
+277,63,WESTERN EUROPE: Language Courses,Norwegian,,,,,1406,1
+277,64,WESTERN EUROPE: Language Courses,Polish,,,,,1406,1
+277,65,WESTERN EUROPE: Language Courses,Portuguese,,,,,1406,1
+277,66,WESTERN EUROPE: Language Courses,Spanish,,,,,1406,2
+277,67,WESTERN EUROPE: Language Courses,Swedish,,,,,1407,1
+277,68,WESTERN EUROPE: Area Studies Courses,,,,,,1407,2
 278,1,SCHOOL OF BUSINESS REQUIREMENTS,School of Business BBA Requirements,,,,,1412,2
 278,2,SCHOOL OF BUSINESS REQUIREMENTS,Complete requirements: (p. 1377),,,,,1412,2
 278,3,SCHOOL OF BUSINESS REQUIREMENTS,Pre-Business,,,,,1412,2
@@ -4037,6 +4064,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 294,8,4D Studio,Select one of the following:,courses,1,,,1490,1
 294,9,Graphics,Select one of the following:,courses,1,,,1490,2
 294,10,Art Colloquium,Complete the following:,all,,,,1490,2
+294,11,REQUIRED STUDIO BREADTH COURSES: Advanced Studio Requirement,"Complete a 500-level or 600-level art studio course in at least one discipline. ART 508, ART 608, and ART 699 will not fulﬁll this requirement.",,,,,1490,2
+294,12,ELECTIVE STUDIO COURSES,Select elective studio courses to reach the minimum of 45 credits.,,,,,1490,2
 295,1,CRITERIA FOR ADMISSION,"• Cumulative grade point average of at least a 2.5 based on UW–Madison campus coursework, as modiﬁed by the Last 60 Credits Rule (detailed below).",,,,,1495,1
 295,2,CRITERIA FOR ADMISSION,One course from each of the following. See Requirements section for course options:,,,,,1495,1
 295,3,CRITERIA FOR ADMISSION,2D Studio,,,,,1495,1
@@ -4057,6 +4086,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 295,18,4D Studio,Select one of the following:,courses,1,,,1500,2
 295,19,Graphics,Select one of the following:,courses,1,,,1500,2
 295,20,Art Colloquium,Complete the following:,all,,,,1500,2
+295,21,REQUIRED STUDIO BREADTH COURSES: Advanced Studio Requirement,"Complete a 500-level or 600-level Art studio course in two disciplines. ART 508, ART 608, and ART 699 will not fulﬁll this requirement.",,,,,1500,2
+295,22,ELECTIVE STUDIO COURSES,Select elective studio courses to reach the minimum of 72 credits.,,,,,1500,2
 296,1,REQUIREMENTS,The Graphic Design Certiﬁcate requires a minimum of 18 credits as distributed below. At least 12 credits must be completed in residence in the Art Department. Study abroad credits do not count toward the residency requirement.,,,,,1504,1
 296,2,REQUIREMENTS,"To declare the certiﬁcate, complete either course with a grade of B or better",,,,,1504,1
 296,3,REQUIREMENTS,"After certiﬁcate declaration, complete both courses",,,,,1504,1
@@ -4135,80 +4166,88 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 302,10,REQUIREMENTS,"If needed, additional Economics coursework to reach the minimim of 24 credits.",,,,,1527,1
 303,1,ADDITIONAL CERTIFICATION REQUIREMENTS,"Students must complete all requirements and also obtain the endorsement of the program faculty to receive certiﬁcation through UW– Madison. These requirements include those required by UW–Madison, the Department of Public Instruction, and those mandated by state statutes. While most of these requirements are embedded in course content, some (e.g., the Wisconsin Foundations of Reading Test) are not related to course enrollment.",,,,,1533,1
 303,2,Environmental Education,"Select one Environmental Studies course or from the following list. If appropriate, this course may also be applied toward the liberal studies requirements.",,,,,1533,2
-304,1,Environmental Education courses,,,,,,1536,2
-304,2,Mathematics for Elementary Teachers,,,,,,1537,1
-304,3,Mathematics for Elementary Teachers,Students with college-level calculus coursework or advanced placement credit should see the exemption rules for this course. More detailed information about this course is available on the math department website.,,,,,1537,1
-304,4,Professional Sequence,Admitted students complete a four-semester sequence of professional courses beginning in the fall semester after program admission. Each semester of the sequence must be followed sequentially and taken in consecutive semesters.,,,,,1537,1
-304,5,Professional Sequence,Semester 1,,,,,1537,1
-304,6,Professional Sequence,Semester 2,,,,,1537,1
-304,7,Professional Sequence,Semester 3,,,,,1537,1
-304,8,Professional Sequence,Semester 4,,,,,1537,1
-304,9,Related Courses,,,,,,1537,2
-305,1,Environmental Education courses,,,,,,1538,1
-305,2,Mathematics for Elementary Teachers,,,,,,1538,2
-305,3,Mathematics for Elementary Teachers,Students with college-level calculus coursework or advanced placement credit should see the exemption rules for this coursework. More detailed information about these courses is available on the math department website.,,,,,1538,2
-305,4,Education Coursework,Child and Adolescent Development,,,3,6,1538,2
-305,5,Education Coursework,Select one option:,courses,1,,,1538,2
-305,6,Education Coursework,Foundations of the Profession,,,6,6,1539,1
-305,7,Education Coursework,Select 6 credits of coursework numbered below 600 from the Educational Policy Studies department.,,,,,1539,1
-305,8,Education Coursework,Recommended courses include:,,,,,1539,1
-305,9,Education Coursework,"With permission, PSYCH 460 Child Development (formerly 560) may be substituted for ED PSYCH 320 Human Development in Infancy and Childhood. Students are strongly encouraged to complete this requirement before program admission.",,,,,1539,1
-305,10,• Biology (p. 1505) • Chemistry (p. 1507) • Earth Science (p. 1526) • Economics (p. 1526) • English (p. 1546) • English Language Arts (p. 1544) • Geography (p. 1560) • History (p. 1575) • Mathematics (p. 1619) • Mathematics and Science Dual (p. 1616) • Mathematics Specialized (p. 1618) • Physics (p. 1619) • Political Science (p. 1620) • Psychology (p. 1635) • Science Specialized (p. 1635) • Social Studies (p. 1636) • Sociology (p. 1644) Professional Sequence,"Admitted students complete a four-semester sequence of professional courses. Effective fall, 2018, admitted students will begin the four- semester professional sequence in the fall after admission instead of the spring semester. Professional sequence coursework listed here may be reordered slightly as part of this transition. Each semester of the sequence must be followed sequentially and taken in consecutive semesters.",,,,,1539,1
-305,11,• Biology (p. 1505) • Chemistry (p. 1507) • Earth Science (p. 1526) • Economics (p. 1526) • English (p. 1546) • English Language Arts (p. 1544) • Geography (p. 1560) • History (p. 1575) • Mathematics (p. 1619) • Mathematics and Science Dual (p. 1616) • Mathematics Specialized (p. 1618) • Physics (p. 1619) • Political Science (p. 1620) • Psychology (p. 1635) • Science Specialized (p. 1635) • Social Studies (p. 1636) • Sociology (p. 1644) Professional Sequence,Semester 1,,,,,1539,1
-305,12,• Biology (p. 1505) • Chemistry (p. 1507) • Earth Science (p. 1526) • Economics (p. 1526) • English (p. 1546) • English Language Arts (p. 1544) • Geography (p. 1560) • History (p. 1575) • Mathematics (p. 1619) • Mathematics and Science Dual (p. 1616) • Mathematics Specialized (p. 1618) • Physics (p. 1619) • Political Science (p. 1620) • Psychology (p. 1635) • Science Specialized (p. 1635) • Social Studies (p. 1636) • Sociology (p. 1644) Professional Sequence,Semester 2,,,,,1539,2
-305,13,• Biology (p. 1505) • Chemistry (p. 1507) • Earth Science (p. 1526) • Economics (p. 1526) • English (p. 1546) • English Language Arts (p. 1544) • Geography (p. 1560) • History (p. 1575) • Mathematics (p. 1619) • Mathematics and Science Dual (p. 1616) • Mathematics Specialized (p. 1618) • Physics (p. 1619) • Political Science (p. 1620) • Psychology (p. 1635) • Science Specialized (p. 1635) • Social Studies (p. 1636) • Sociology (p. 1644) Professional Sequence,Semester 3,,,,,1539,2
-305,14,• Biology (p. 1505) • Chemistry (p. 1507) • Earth Science (p. 1526) • Economics (p. 1526) • English (p. 1546) • English Language Arts (p. 1544) • Geography (p. 1560) • History (p. 1575) • Mathematics (p. 1619) • Mathematics and Science Dual (p. 1616) • Mathematics Specialized (p. 1618) • Physics (p. 1619) • Political Science (p. 1620) • Psychology (p. 1635) • Science Specialized (p. 1635) • Social Studies (p. 1636) • Sociology (p. 1644) Professional Sequence,Semester 4,,,,,1539,2
-306,1,Environmental Education courses,,,,,,1540,2
-306,2,Mathematics for Elementary Teachers,,,,,,1540,2
-306,3,Mathematics for Elementary Teachers,Students with college-level calculus coursework or advanced placement credit should see the exemption rules for this coursework. More detailed information (http://www.math.wisc.edu/,,,,,1540,2
-306,4,Mathematics for Elementary Teachers,~lempp/educ.html) about these courses is available on the math department website.,,,,,1541,1
-306,5,Educational Arts or Educational Technology courses,,,,,,1541,1
-306,6,Professional Sequence,Semester 1,,,,,1541,1
-306,7,Professional Sequence,Semester 2,,,,,1541,2
-306,8,Professional Sequence,Semester 3,,,,,1541,2
-306,9,Professional Sequence,Semester 4,,,,,1541,2
+304,1,Environmental Education Requirement,"Select one Environmental Studies course or from the following list. If appropriate, this course may also be applied toward the liberal studies requirements.",,,,,1536,2
+304,2,Environmental Education courses,,,,,,1536,2
+304,3,Mathematics for Elementary Teachers,,,,,,1537,1
+304,4,Mathematics for Elementary Teachers,Students with college-level calculus coursework or advanced placement credit should see the exemption rules for this course. More detailed information about this course is available on the math department website.,,,,,1537,1
+304,5,Professional Sequence,Admitted students complete a four-semester sequence of professional courses beginning in the fall semester after program admission. Each semester of the sequence must be followed sequentially and taken in consecutive semesters.,,,,,1537,1
+304,6,Professional Sequence,Semester 1,,,,,1537,1
+304,7,Professional Sequence,Semester 2,,,,,1537,1
+304,8,Professional Sequence,Semester 3,,,,,1537,1
+304,9,Professional Sequence,Semester 4,,,,,1537,1
+304,10,Related Courses,,,,,,1537,2
+305,1,Environmental Education Requirement,"Select one Environmental Studies course or from the following list. If appropriate, this course may also be applied toward the liberal studies requirements.",,,,,1538,1
+305,2,Environmental Education courses,,,,,,1538,1
+305,3,Fine Arts,Select 6 credits of ﬁne arts coursework. These credits may also be applied toward the liberal studies requirement. See a list of ﬁne arts courses under liberal studies (p. 1456).,,,,,1538,2
+305,4,Mathematics for Elementary Teachers,,,,,,1538,2
+305,5,Mathematics for Elementary Teachers,Students with college-level calculus coursework or advanced placement credit should see the exemption rules for this coursework. More detailed information about these courses is available on the math department website.,,,,,1538,2
+305,6,Education Coursework,Child and Adolescent Development,,,3,6,1538,2
+305,7,Education Coursework,Select one option:,courses,1,,,1538,2
+305,8,Education Coursework,Foundations of the Profession,,,6,6,1539,1
+305,9,Education Coursework,Select 6 credits of coursework numbered below 600 from the Educational Policy Studies department.,,,,,1539,1
+305,10,Education Coursework,Recommended courses include:,,,,,1539,1
+305,11,Education Coursework,"With permission, PSYCH 460 Child Development (formerly 560) may be substituted for ED PSYCH 320 Human Development in Infancy and Childhood. Students are strongly encouraged to complete this requirement before program admission.",,,,,1539,1
+305,12,Minor Requirement: Elementary Education,"Elementary Education majors choosing the Content Focus option are required to complete a minor area of study that will lead to Wisconsin licensing in English Language Arts, Mathematics, Science or Social Studies. Students can select from the minors listed below or complete the equivalent Letters & Science major in the subject area. For more details about the requirements of each minor, choose from the links below.",,,,,1539,1
+305,13,• Biology (p. 1505) • Chemistry (p. 1507) • Earth Science (p. 1526) • Economics (p. 1526) • English (p. 1546) • English Language Arts (p. 1544) • Geography (p. 1560) • History (p. 1575) • Mathematics (p. 1619) • Mathematics and Science Dual (p. 1616) • Mathematics Specialized (p. 1618) • Physics (p. 1619) • Political Science (p. 1620) • Psychology (p. 1635) • Science Specialized (p. 1635) • Social Studies (p. 1636) • Sociology (p. 1644) Professional Sequence,"Admitted students complete a four-semester sequence of professional courses. Effective fall, 2018, admitted students will begin the four- semester professional sequence in the fall after admission instead of the spring semester. Professional sequence coursework listed here may be reordered slightly as part of this transition. Each semester of the sequence must be followed sequentially and taken in consecutive semesters.",,,,,1539,1
+305,14,• Biology (p. 1505) • Chemistry (p. 1507) • Earth Science (p. 1526) • Economics (p. 1526) • English (p. 1546) • English Language Arts (p. 1544) • Geography (p. 1560) • History (p. 1575) • Mathematics (p. 1619) • Mathematics and Science Dual (p. 1616) • Mathematics Specialized (p. 1618) • Physics (p. 1619) • Political Science (p. 1620) • Psychology (p. 1635) • Science Specialized (p. 1635) • Social Studies (p. 1636) • Sociology (p. 1644) Professional Sequence,Semester 1,,,,,1539,1
+305,15,• Biology (p. 1505) • Chemistry (p. 1507) • Earth Science (p. 1526) • Economics (p. 1526) • English (p. 1546) • English Language Arts (p. 1544) • Geography (p. 1560) • History (p. 1575) • Mathematics (p. 1619) • Mathematics and Science Dual (p. 1616) • Mathematics Specialized (p. 1618) • Physics (p. 1619) • Political Science (p. 1620) • Psychology (p. 1635) • Science Specialized (p. 1635) • Social Studies (p. 1636) • Sociology (p. 1644) Professional Sequence,Semester 2,,,,,1539,2
+305,16,• Biology (p. 1505) • Chemistry (p. 1507) • Earth Science (p. 1526) • Economics (p. 1526) • English (p. 1546) • English Language Arts (p. 1544) • Geography (p. 1560) • History (p. 1575) • Mathematics (p. 1619) • Mathematics and Science Dual (p. 1616) • Mathematics Specialized (p. 1618) • Physics (p. 1619) • Political Science (p. 1620) • Psychology (p. 1635) • Science Specialized (p. 1635) • Social Studies (p. 1636) • Sociology (p. 1644) Professional Sequence,Semester 3,,,,,1539,2
+305,17,• Biology (p. 1505) • Chemistry (p. 1507) • Earth Science (p. 1526) • Economics (p. 1526) • English (p. 1546) • English Language Arts (p. 1544) • Geography (p. 1560) • History (p. 1575) • Mathematics (p. 1619) • Mathematics and Science Dual (p. 1616) • Mathematics Specialized (p. 1618) • Physics (p. 1619) • Political Science (p. 1620) • Psychology (p. 1635) • Science Specialized (p. 1635) • Social Studies (p. 1636) • Sociology (p. 1644) Professional Sequence,Semester 4,,,,,1539,2
+306,1,Environmental Education Requirement,"Select one Environmental Studies course or from the following list. If appropriate, this course may also be applied toward the liberal studies requirements.",,,,,1540,2
+306,2,Environmental Education courses,,,,,,1540,2
+306,3,Mathematics for Elementary Teachers,,,,,,1540,2
+306,4,Mathematics for Elementary Teachers,Students with college-level calculus coursework or advanced placement credit should see the exemption rules for this coursework. More detailed information (http://www.math.wisc.edu/,,,,,1540,2
+306,5,Mathematics for Elementary Teachers,~lempp/educ.html) about these courses is available on the math department website.,,,,,1541,1
+306,6,Educational Arts or Educational Technology,Select one of the following. Additional courses can be considered; consult with an advisor in Education Academic Services.,,,,,1541,1
+306,7,Educational Arts or Educational Technology courses,,,,,,1541,1
+306,8,Professional Sequence,Semester 1,,,,,1541,1
+306,9,Professional Sequence,Semester 2,,,,,1541,2
+306,10,Professional Sequence,Semester 3,,,,,1541,2
+306,11,Professional Sequence,Semester 4,,,,,1541,2
 307,1,RP & SE 300 Individuals with Disabilities—Admission Prerequisite,,,,,,1542,1
-307,2,Environmental Education courses,,,,,,1542,2
-307,3,Mathematics for Elementary Teachers,,,,,,1542,2
-307,4,Mathematics for Elementary Teachers,Students with college-level calculus coursework or advanced placement credit should see the exemption rules for this coursework. More detailed information about these courses is available on the math department website.,,,,,1542,2
-307,5,Education Coursework,Child and Adolescent Development,,,3,6,1543,1
-307,6,Education Coursework,Select one:,courses,1,,,1543,1
-307,7,Education Coursework,Learning,,,,,1543,1
-307,8,Education Coursework,Foundations of the Profession,,,3,3,1543,1
-307,9,Education Coursework,Select one:,,,,,1543,1
-307,10,Education Coursework,"With permission, PSYCH 460 Child Development (formerly 560) may be substituted for ED PSYCH 320 Human Development in Infancy and Childhood. Students are strongly encouraged to complete this requirement before program admission.",,,,,1543,1
-307,11,Professional Sequence,Admitted students complete a four-semester sequence of professional courses beginning in the fall semester after program admission. Each semester of the sequence must be followed sequentially and taken in consecutive semesters.,,,,,1543,1
-307,12,Professional Sequence,Semester 1,,,,,1543,1
-307,13,Professional Sequence,Semester 2,,,,,1543,1
-307,14,Professional Sequence,Semester 3,,,,,1543,1
-307,15,Professional Sequence,Semester 4,,,,,1543,2
+307,2,Environmental Education Requirement,"Select one Environmental Studies course or from the following list. If appropriate, this course may also be applied toward the liberal studies requirements.",,,,,1542,2
+307,3,Environmental Education courses,,,,,,1542,2
+307,4,Mathematics for Elementary Teachers,,,,,,1542,2
+307,5,Mathematics for Elementary Teachers,Students with college-level calculus coursework or advanced placement credit should see the exemption rules for this coursework. More detailed information about these courses is available on the math department website.,,,,,1542,2
+307,6,Education Coursework,Child and Adolescent Development,,,3,6,1543,1
+307,7,Education Coursework,Select one:,courses,1,,,1543,1
+307,8,Education Coursework,Learning,,,,,1543,1
+307,9,Education Coursework,Foundations of the Profession,,,3,3,1543,1
+307,10,Education Coursework,Select one:,,,,,1543,1
+307,11,Education Coursework,"With permission, PSYCH 460 Child Development (formerly 560) may be substituted for ED PSYCH 320 Human Development in Infancy and Childhood. Students are strongly encouraged to complete this requirement before program admission.",,,,,1543,1
+307,12,Professional Sequence,Admitted students complete a four-semester sequence of professional courses beginning in the fall semester after program admission. Each semester of the sequence must be followed sequentially and taken in consecutive semesters.,,,,,1543,1
+307,13,Professional Sequence,Semester 1,,,,,1543,1
+307,14,Professional Sequence,Semester 2,,,,,1543,1
+307,15,Professional Sequence,Semester 3,,,,,1543,1
+307,16,Professional Sequence,Semester 4,,,,,1543,2
 308,1,REQUIREMENTS,"The English language arts minor requires the completion of 24 credits to include the requirements of each group of courses. A minimum cumulative grade point average of 2.75 is required, based on all UW– Madison coursework included in the minor.",,,,,1544,1
-308,2,INTERNATIONAL LITERATURE,Select one course from the following:,,,,,1544,2
-308,3,International Literature Courses,African Languages and Literature,,,,,1544,2
-308,4,International Literature Courses,Folklore,,,,,1544,2
-308,5,International Literature Courses,English,,,,,1544,2
-308,6,International Literature Courses,Library and Information Studies,,,,,1544,2
-308,7,International Literature Courses,"Any Literature in Translation course with the ""L"" breadth code",,,,,1544,2
-308,8,AMERICAN SOCIAL LITERATURE,Select one course from the following:,,,,,1545,1
-308,9,American Social Literature courses,Afro-American Studies,,,,,1545,1
-308,10,American Social Literature courses,American Indian Studies,,,,,1545,1
-308,11,American Social Literature courses,English,,,,,1545,1
-308,12,MASS COMMUNICATION,Select one course from the following:,,,,,1545,1
-308,13,Mass Communication courses,Afro-American Studies,,,,,1545,1
-308,14,Mass Communication courses,American Indian Studies,,,,,1545,1
-308,15,Mass Communication courses,Asian American Studies,,,,,1545,1
-308,16,Mass Communication courses,Chican@ and Latin@ Studies,,,,,1545,2
-308,17,Mass Communication courses,Communication Arts,,,,,1545,2
-308,18,Mass Communication courses,History,,,,,1545,2
-308,19,Mass Communication courses,Journalism,,,,,1545,2
-308,20,Mass Communication courses,Life Sciences Communication,,,,,1545,2
-308,21,SPEECH COMMUNICATION,Select one course from the following:,,,,,1545,2
-308,22,Speech Communication courses,Communication Arts,,,,,1545,2
-308,23,Speech Communication courses,Theatre,,,,,1545,2
-308,24,ENGLISH COMPOSITION,Select one course from the following:,,,,,1545,2
-308,25,English Composition courses,,,,,,1545,2
-308,26,ELECTIVES,Select any course from the areas above (excluding introductory literature) or from the following options to reach the minimum of 24 credits:,,,,,1546,1
-308,27,Additional elective courses,,,,,,1546,1
+308,2,INTRODUCTORY LITERATURE,"Complete two introductory literature courses. Courses with a Literature breadth designation from many departments—e.g., Comparative Literature, Classics, African Languages and Literature, English, or Theatre —may be selected to meet this requirement.",,,,,1544,1
+308,3,INTERNATIONAL LITERATURE,Select one course from the following:,,,,,1544,2
+308,4,International Literature Courses,African Languages and Literature,,,,,1544,2
+308,5,International Literature Courses,Folklore,,,,,1544,2
+308,6,International Literature Courses,English,,,,,1544,2
+308,7,International Literature Courses,Library and Information Studies,,,,,1544,2
+308,8,International Literature Courses,"Any Literature in Translation course with the ""L"" breadth code",,,,,1544,2
+308,9,AMERICAN SOCIAL LITERATURE,Select one course from the following:,,,,,1545,1
+308,10,American Social Literature courses,Afro-American Studies,,,,,1545,1
+308,11,American Social Literature courses,American Indian Studies,,,,,1545,1
+308,12,American Social Literature courses,English,,,,,1545,1
+308,13,MASS COMMUNICATION,Select one course from the following:,,,,,1545,1
+308,14,Mass Communication courses,Afro-American Studies,,,,,1545,1
+308,15,Mass Communication courses,American Indian Studies,,,,,1545,1
+308,16,Mass Communication courses,Asian American Studies,,,,,1545,1
+308,17,Mass Communication courses,Chican@ and Latin@ Studies,,,,,1545,2
+308,18,Mass Communication courses,Communication Arts,,,,,1545,2
+308,19,Mass Communication courses,History,,,,,1545,2
+308,20,Mass Communication courses,Journalism,,,,,1545,2
+308,21,Mass Communication courses,Life Sciences Communication,,,,,1545,2
+308,22,SPEECH COMMUNICATION,Select one course from the following:,,,,,1545,2
+308,23,Speech Communication courses,Communication Arts,,,,,1545,2
+308,24,Speech Communication courses,Theatre,,,,,1545,2
+308,25,ENGLISH COMPOSITION,Select one course from the following:,,,,,1545,2
+308,26,English Composition courses,,,,,,1545,2
+308,27,ELECTIVES,Select any course from the areas above (excluding introductory literature) or from the following options to reach the minimum of 24 credits:,,,,,1546,1
+308,28,Additional elective courses,,,,,,1546,1
 309,1,REQUIREMENTS,"The English minor requires the completion of 24–30 credits to include the coursework listed below. A minimum cumulative grade point average of 2.75 is required, based on all UW–Madison coursework included in the minor.",,,,,1546,2
 309,2,REQUIREMENTS,Required Courses,,,,,1546,2
 309,3,REQUIREMENTS,Complete the following:,all,,,,1546,2
@@ -4307,6 +4346,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 316,13,Ancient/Medieval History course options,,,,,,1579,1
 316,14,HISTORICAL RESEARCH,Select one course. This course may also be counted toward the fulﬁllment of the other distribution requirements above. HISTORY 201 is speciﬁcally designed to be a research methods course and is strongly recommended. Multiple topics will be offered every fall and spring under this number.,,,,,1579,2
 316,15,Historical Research course options,,,,,,1579,2
+316,16,ELECTIVES,"Complete additional coursework, if necessary, to reach the minimum of 24 credits. It is recommended that students completing the history minor take a one-year continuous course in American history (e.g., HISTORY 101 Amer Hist to the Civil War Era, the Origin & Growth of the U S and HISTORY 102 American History, Civil War Era to the Present).",,,,,1579,2
 317,1,MAJOR REQUIREMENTS,Complete a minimum of 36 credits. Students must complete at least 15 credits of upper-level major coursework (numbered 300–699) in residence on the UW–Madison campus. Directed study coursework may not be applied to the major requirements.,,,,,1583,2
 317,2,MAJOR REQUIREMENTS,"Complete 16 credits of Elementary and Intermediate Italian, or demonstrate proﬁciency at the equivalent levels:",credits,16,,,1583,2
 317,3,MAJOR REQUIREMENTS,Select 20 hours beyond ITALIAN 204 to include:,,,,,1583,2
@@ -4354,21 +4394,22 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 320,2,REQUIRED COURSES,"Complete the following, 22 credits.",all,,,,1608,1
 320,3,READING COURSES,Select two Latin reading courses numbered 500 or above. Most courses require completion of LATIN 302 or consent of instructor. Suggested courses include:,,,,,1608,2
 320,4,THE CLASSICAL WORLD,Complete the following Classics courses:,all,,,,1608,2
-320,5,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,"Complete all of the courses listed below. Required courses must be taken during the semester listed. Other courses may be taken at any time, including summer, but a suggested course sequence is provided.",,,,,1609,2
-320,6,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Semester 1,,,,,1609,2
-320,7,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Required Courses,,,,,1609,2
-320,8,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Other Courses,,,,,1609,2
-320,9,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Semester 2,,,,,1609,2
-320,10,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Required Courses,,,,,1609,2
-320,11,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Other Courses,,,,,1609,2
-320,12,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Semester 3,,,,,1609,2
-320,13,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Required Courses,,,,,1609,2
-320,14,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Other Courses,,,,,1609,2
-320,15,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Semester 4,,,,,1609,2
-320,16,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Required Courses,all,,,,1609,2
-320,17,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,The practicum will take place three days a week; placement will,,,,,1609,2
-320,18,ADDITIONAL CERTIFICATION REQUIREMENTS,"Students must complete all requirements and also obtain the endorsement of the program faculty to receive certiﬁcation through UW– Madison. These requirements include those required by UW–Madison, the Department of Public Instruction, and those mandated by state statutes. While most of these requirements are embedded in course content, some (e.g., the Wisconsin Foundations of Reading Test) are not related to course enrollment.",,,,,1612,2
-320,19,Environmental Education,"Select one Environmental Studies course or from the following list. If appropriate, this course may also be applied toward the liberal studies requirements.",,,,,1613,2
+320,5,ELECTIVES,Complete additional upper-level Latin coursework to reach the minimum of 40 credits.,,,,,1608,2
+320,6,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,"Complete all of the courses listed below. Required courses must be taken during the semester listed. Other courses may be taken at any time, including summer, but a suggested course sequence is provided.",,,,,1609,2
+320,7,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Semester 1,,,,,1609,2
+320,8,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Required Courses,,,,,1609,2
+320,9,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Other Courses,,,,,1609,2
+320,10,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Semester 2,,,,,1609,2
+320,11,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Required Courses,,,,,1609,2
+320,12,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Other Courses,,,,,1609,2
+320,13,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Semester 3,,,,,1609,2
+320,14,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Required Courses,,,,,1609,2
+320,15,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Other Courses,,,,,1609,2
+320,16,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Semester 4,,,,,1609,2
+320,17,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Required Courses,all,,,,1609,2
+320,18,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,The practicum will take place three days a week; placement will,,,,,1609,2
+320,19,ADDITIONAL CERTIFICATION REQUIREMENTS,"Students must complete all requirements and also obtain the endorsement of the program faculty to receive certiﬁcation through UW– Madison. These requirements include those required by UW–Madison, the Department of Public Instruction, and those mandated by state statutes. While most of these requirements are embedded in course content, some (e.g., the Wisconsin Foundations of Reading Test) are not related to course enrollment.",,,,,1612,2
+320,20,Environmental Education,"Select one Environmental Studies course or from the following list. If appropriate, this course may also be applied toward the liberal studies requirements.",,,,,1613,2
 321,1,MATHEMATICS COMPONENT,Complete the following courses. Students completing this minor will take MATH 135 instead of MATH 132 in the Elementary Education sequence.,,,,,1616,2
 321,2,MATHEMATICS COMPONENT,"Offered each spring semester. For more detailed information about MATH 135, see this website.",,,,,1616,2
 321,3,MATHEMATICS COMPONENT,"This is a 6-credit course based on the large lecture of MATH 213 Calculus and Introduction to Differential Equations with a special discussion section for students completing this minor. Offered each fall semester. The following students will be exempt from this course requirement: students having taken MATH 213, MATH 217, MATH 221, MATH 222, MATH 234, MATH 275, MATH 276, or MATH 375 (or an exact transfer equivalent of any of these) with a",,,,,1616,2
@@ -4571,7 +4612,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 336,4,ADDITIONAL TECHNIQUES,Select 2 credits from the following. Students may also select from Additional Techniques workshops listed under DANCE 1 Workshop in Dance Activity or DANCE 560 Current Topics in Dance: Workshop .,,,,,1673,1
 336,5,ADDITIONAL REQUIRED COURSES,,all,,,,1673,2
 337,1,CERTIFICATE COURSE REQUIREMENTS,The DMT certiﬁcate requires a minimum of 19 credits.,,,,,1674,1
-337,2,DANCE DEPARTMENT COURSEWORK,,,,,,1674,2
+337,2,SUPPORTIVE DISCIPLINARY COURSEWORK,"Choose a course (3-credit minimum) from the following departments: Counseling Psychology, Educational Psychology, Psychology, Rehabilitation Psychology and Special Education.",,,,,1674,1
+337,3,DANCE DEPARTMENT COURSEWORK,,,,,,1674,2
 338,1,CERTIFICATE COURSE REQUIREMENTS,"The Pilates certiﬁcate requires a total of 20 credits. Collette Stewart is the advisor for the Pilates certiﬁcate, stewart1@wisc.edu; interested students should contact her for an advising appointment.",,,,,1675,1
 340,1,MAJOR REQUIREMENTS,"The education studies major requires 30 credits, to include core courses (9 credits), depth requirements (12 credits) and breadth requirements (9 credits). Students will select either a U.S. concentration or Global Concentration to fulﬁll the depth requirement of the major.",,,,,1682,2
 340,2,"CORE COURSES, 9 CREDITS",Complete the following:,all,,,,1683,1
@@ -4607,14 +4649,13 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 343,16,"To be eligible for admission, applicants must:",Athletic Training Sequence,,,,,1691,2
 343,17,"To be eligible for admission, applicants must:",Basic Life Support for Healthcare Providers certiﬁcation or CPR/,,,,,1691,2
 343,18,SCIENCE CORE,Select one of the following:,courses,1,5,10,1694,1
-343,19,SCIENCE CORE,Select one of the following:,,,4,10,1694,1
-343,20,SCIENCE CORE,AP or IB Biology score of 4 or above,,,,,1694,1
-343,21,SCIENCE CORE,Select one of the following:,courses,1,4,5,1694,1
-343,22,SCIENCE CORE,,,,,,1694,1
-343,23,SCIENCE CORE,"Effective fall 2017, ANATOMY/KINES 328 and 329 were replaced by KINES 337 and 338. These courses were subsequently moved to a new department as ANAT&PHY 337 Human Anatomy and ANAT&PHY 338 Human Anatomy Laboratory .",,,,,1694,1
-343,24,KINESIOLOGY CORE,,,,,,1694,1
-343,25,KINESIOLOGY CORE,Basic Life Support for Healthcare Providers certiﬁcation or CPR/,,,,,1694,2
-343,26,ATHLETIC TRAINING CORE,,,,,,1694,2
+343,19,SCIENCE CORE,Select one of the following: AP or IB Biology score of 4 or above,,,4,10,1694,1
+343,20,SCIENCE CORE,Select one of the following:,courses,1,4,5,1694,1
+343,21,SCIENCE CORE,,,,,,1694,1
+343,22,SCIENCE CORE,"Effective fall 2017, ANATOMY/KINES 328 and 329 were replaced by KINES 337 and 338. These courses were subsequently moved to a new department as ANAT&PHY 337 Human Anatomy and ANAT&PHY 338 Human Anatomy Laboratory .",,,,,1694,1
+343,23,KINESIOLOGY CORE,,,,,,1694,1
+343,24,KINESIOLOGY CORE,Basic Life Support for Healthcare Providers certiﬁcation or CPR/,,,,,1694,2
+343,25,ATHLETIC TRAINING CORE,,,,,,1694,2
 344,1,CORE REQUIREMENTS (23–24 CREDITS),,,,,,1698,2
 344,2,CORE REQUIREMENTS (23–24 CREDITS),Take one of the following:,courses,1,3,4,1699,1
 344,3,CORE REQUIREMENTS (23–24 CREDITS),,,,,,1699,1
@@ -4641,16 +4682,15 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 346,13,"To be eligible for admission, applicants must:",Credit awarded for BIOLOGY/BOTANY/ZOOLOGY 151 via an AP Biology exam score of 4 or 5 fulﬁlls the entire eligibility requirement for admission & the degree requirements.,,,,,1706,1
 346,14,"To be eligible for admission, applicants must:",Credit awarded for BIOLOGY/BOTANY/ZOOLOGY 151 via an IB Biology exam score of 4 or 5 fulﬁlls the entire eligibility requirement for admission & the degree requirements.,,,,,1706,1
 346,15,SCIENCE CORE,Select one of the following:,courses,1,5,10,1708,1
-346,16,SCIENCE CORE,Select one of the following:,,,4,10,1708,1
-346,17,SCIENCE CORE,AP or IB Biology score of 4 or above,,,,,1708,1
+346,16,SCIENCE CORE,Select one of the following: AP or IB Biology score of 4 or above,,,4,10,1708,1
+346,17,SCIENCE CORE,Select one of the following:,courses,1,4,5,1708,1
 346,18,SCIENCE CORE,Select one of the following:,courses,1,4,5,1708,1
-346,19,SCIENCE CORE,Select one of the following:,courses,1,4,5,1708,1
-346,20,SCIENCE CORE,,,,,,1708,1
-346,21,SCIENCE CORE,Complete the following:,all,,,,1708,1
-346,22,SCIENCE CORE,"Effective fall 2017, ANATOMY/KINES 328 and 329 were replaced by",,,,,1708,2
-346,23,KINESIOLOGY CORE,,,,,,1708,2
-346,24,KINESIOLOGY CORE,"KINES 116, KINES 119 and KINES 350 may be taken prior to admission into the professional part of the undergraduate program.",,,,,1708,2
-346,25,KINESIOLOGY CORE,Basic Life Support for Healthcare Providers certiﬁcation or CPR/,,,,,1708,2
+346,19,SCIENCE CORE,,,,,,1708,1
+346,20,SCIENCE CORE,Complete the following:,all,,,,1708,1
+346,21,SCIENCE CORE,"Effective fall 2017, ANATOMY/KINES 328 and 329 were replaced by",,,,,1708,2
+346,22,KINESIOLOGY CORE,,,,,,1708,2
+346,23,KINESIOLOGY CORE,"KINES 116, KINES 119 and KINES 350 may be taken prior to admission into the professional part of the undergraduate program.",,,,,1708,2
+346,24,KINESIOLOGY CORE,Basic Life Support for Healthcare Providers certiﬁcation or CPR/,,,,,1708,2
 347,1,Select at least 11 credits from the following:,,credits,11,,,1712,1
 347,2,Select one of the following:,,courses,1,,,1712,2
 348,1,SCIENCE AND KINESIOLOGY CORE COURSES,,,,,,1716,1
@@ -4671,12 +4711,15 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 350,1,REQUIREMENTS,Complete a minimum of 12 credits to include at least 6 credits in residence. Completion of the certiﬁcate requires a minimum GPA of 2.5 in certiﬁcate coursework.,,,,,1725,1
 350,2,REQUIREMENTS,"Required courses, 6 credits",,,,,1725,1
 350,3,REQUIREMENTS,"Specialization courses, 6 credits",,,,,1725,1
-351,1,EDUCATIONAL POLICY STUDIES,Complete a 3-credit course from Educational Policy Studies.,,,,,1728,1
-351,2,EDUCATIONAL POLICY STUDIES,Recommended Courses,,,,,1728,1
-351,3,DIDACTIC CORE,Complete the following 18 credits:,all,,,,1728,2
-351,4,REHABILITATION PSYCHOLOGY AND SPECIAL EDUCATION ELECTIVES,Complete 6 credits from the following:,credits,6,,,1728,2
-351,5,REHABILITATION PSYCHOLOGY AND SPECIAL EDUCATION ELECTIVES,,,,,,1729,1
-351,6,REHABILITATION PSYCHOLOGY AND SPECIAL EDUCATION ELECTIVES,The only topic accepted to meet the requirement is Adaptation of Physical Education Programs.,,,,,1729,1
+351,1,PSYCHOLOGY/EDUCATIONAL PSYCHOLOGY,"Complete 18 credits selected from Educational Psychology and/or Psychology to include PSYCH 405 Abnormal Psychology Note: Effective fall 2017, the course number of Abnormal Psychology changed from Psych 509 to PSYCH 405.",,,,,1728,1
+351,2,SOCIOLOGY/SOCIAL WORK,"Complete 9 credits selected from Sociology and/or Social Work. Recommended areas include social disorganization, deviant behavior, alcohol and other drug abuse, community development, and issues in social welfare.",,,,,1728,1
+351,3,EDUCATIONAL POLICY STUDIES,Complete a 3-credit course from Educational Policy Studies.,,,,,1728,1
+351,4,EDUCATIONAL POLICY STUDIES,Recommended Courses,,,,,1728,1
+351,5,DIDACTIC CORE,Complete the following 18 credits:,all,,,,1728,2
+351,6,SUPERVISED FIELD EXPERIENCE,Students are required to take 6 credits of RP & SE 630 Internship in Rehabilitation or Special Education; once in conjunction with RP & SE 501. The remaining 3 credits may be completed in another semester.,,,,,1728,2
+351,7,REHABILITATION PSYCHOLOGY AND SPECIAL EDUCATION ELECTIVES,Complete 6 credits from the following:,credits,6,,,1728,2
+351,8,REHABILITATION PSYCHOLOGY AND SPECIAL EDUCATION ELECTIVES,,,,,,1729,1
+351,9,REHABILITATION PSYCHOLOGY AND SPECIAL EDUCATION ELECTIVES,The only topic accepted to meet the requirement is Adaptation of Physical Education Programs.,,,,,1729,1
 352,1,Individuals with Disabilities,,,,,,1735,1
 352,2,Development (Minimum of 3 credits),Select one of the following options:,,,,,1735,2
 352,3,Development (Minimum of 3 credits),Option 1,,,3,3,1735,2
@@ -4689,29 +4732,32 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 352,10,SPECIAL EDUCATION PROFESSIONAL SEQUENCE,Semester 2,,,,,1735,2
 352,11,SPECIAL EDUCATION PROFESSIONAL SEQUENCE,Semester 3,,,,,1736,1
 352,12,SPECIAL EDUCATION PROFESSIONAL SEQUENCE,Semester 4,,,,,1736,1
-352,13,ADDITIONAL CERTIFICATION REQUIREMENTS,"Students must complete all requirements and also obtain the endorsement of the program faculty to receive certiﬁcation through UW– Madison. These requirements include those required by UW–Madison, the Department of Public Instruction, and those mandated by state statutes. While most of these requirements are embedded in course content, some (e.g., the Wisconsin Foundations of Reading Test) are not related to course enrollment.",,,,,1739,1
-352,14,Environmental Education,"Select one Environmental Studies course or from the following list. If appropriate, this course may also be applied toward the liberal studies requirements.",,,,,1739,2
+352,13,ELECTIVE COURSEWORK,Complete additional coursework to reach the minimum of 120 credits.,,,,,1736,1
+352,14,ADDITIONAL CERTIFICATION REQUIREMENTS,"Students must complete all requirements and also obtain the endorsement of the program faculty to receive certiﬁcation through UW– Madison. These requirements include those required by UW–Madison, the Department of Public Instruction, and those mandated by state statutes. While most of these requirements are embedded in course content, some (e.g., the Wisconsin Foundations of Reading Test) are not related to course enrollment.",,,,,1739,1
+352,15,Environmental Education,"Select one Environmental Studies course or from the following list. If appropriate, this course may also be applied toward the liberal studies requirements.",,,,,1739,2
 353,1,RP & SE 300 Individuals with Disabilities—Admission Prerequisite,,,,,,1742,2
-353,2,Environmental Education courses,,,,,,1743,1
-353,3,Mathematics for Elementary Teachers,,,,,,1743,1
-353,4,Mathematics for Elementary Teachers,Students with college-level calculus coursework or advanced placement credit should see the exemption rules for this coursework. More detailed information about these courses is available on the math department website.,,,,,1743,1
-353,5,Education Coursework,Child and Adolescent Development,,,3,6,1743,1
-353,6,Education Coursework,Select one:,courses,1,,,1743,1
-353,7,Education Coursework,Learning,,,,,1743,2
-353,8,Education Coursework,Foundations of the Profession,,,3,3,1743,2
-353,9,Education Coursework,Select one:,,,,,1743,2
-353,10,Education Coursework,"With permission, PSYCH 460 Child Development (formerly 560) may be substituted for ED PSYCH 320 Human Development in Infancy and Childhood. Students are strongly encouraged to complete this requirement before program admission.",,,,,1743,2
-353,11,Professional Sequence,Admitted students complete a four-semester sequence of professional courses beginning in the fall semester after program admission. Each semester of the sequence must be followed sequentially and taken in consecutive semesters.,,,,,1743,2
-353,12,Professional Sequence,Semester 1,,,,,1743,2
-353,13,Professional Sequence,Semester 2,,,,,1743,2
-353,14,Professional Sequence,Semester 3,,,,,1743,2
-353,15,Professional Sequence,Semester 4,,,,,1743,2
+353,2,Environmental Education Requirement,"Select one Environmental Studies course or from the following list. If appropriate, this course may also be applied toward the liberal studies requirements.",,,,,1742,2
+353,3,Environmental Education courses,,,,,,1743,1
+353,4,Mathematics for Elementary Teachers,,,,,,1743,1
+353,5,Mathematics for Elementary Teachers,Students with college-level calculus coursework or advanced placement credit should see the exemption rules for this coursework. More detailed information about these courses is available on the math department website.,,,,,1743,1
+353,6,Education Coursework,Child and Adolescent Development,,,3,6,1743,1
+353,7,Education Coursework,Select one:,courses,1,,,1743,1
+353,8,Education Coursework,Learning,,,,,1743,2
+353,9,Education Coursework,Foundations of the Profession,,,3,3,1743,2
+353,10,Education Coursework,Select one:,,,,,1743,2
+353,11,Education Coursework,"With permission, PSYCH 460 Child Development (formerly 560) may be substituted for ED PSYCH 320 Human Development in Infancy and Childhood. Students are strongly encouraged to complete this requirement before program admission.",,,,,1743,2
+353,12,Professional Sequence,Admitted students complete a four-semester sequence of professional courses beginning in the fall semester after program admission. Each semester of the sequence must be followed sequentially and taken in consecutive semesters.,,,,,1743,2
+353,13,Professional Sequence,Semester 1,,,,,1743,2
+353,14,Professional Sequence,Semester 2,,,,,1743,2
+353,15,Professional Sequence,Semester 3,,,,,1743,2
+353,16,Professional Sequence,Semester 4,,,,,1743,2
 354,1,MAJOR REQUIREMENTS,Complete a minimum of 43 credits. At least 15 credits of upper-level major coursework (courses designated intermediate or advanced) must be taken in residence with a minimum 2.5 grade point average.,,,,,1746,2
 354,2,STUDENTS PURSUING AN ADDITIONAL MAJOR IN THEATRE & DRAMA,,,,,,1747,1
 354,3,STUDENTS PURSUING AN ADDITIONAL MAJOR IN THEATRE & DRAMA,Choose one of the following:,courses,1,3,3,1747,1
 354,4,STUDENTS PURSUING AN ADDITIONAL MAJOR IN THEATRE & DRAMA,Required Electives - Complete a minimum of 9 credits; 6 credits must be at the 300 level or above. Practicum courses do not count as elective credit. The 4-credit option of ENGL/THEATRE 120 Introduction to Theatre and Dramatic Literature satisﬁes the General Education Communication Part B requirement.,,,9,9,1747,1
 354,5,STUDENTS PURSUING AN ADDITIONAL MAJOR IN THEATRE & DRAMA,Or approved substitute.,,,,,1747,1
 354,6,STUDENTS PURSUING AN ADDITIONAL MAJOR IN THEATRE & DRAMA,Also meets ethnic studies requirement.,,,,,1747,1
+354,7,STUDENTS PURSUING AN ADDITIONAL MAJOR IN THEATRE & DRAMA: Electives,"Select any Theatre and Drama department courses to total 43 credits. Majors are urged to consult the department academic advisor in selecting courses, especially when building an emphasis in any one area.",,,,,1747,1
 355,1,REQUIREMENTS,Complete a minimum of 45 credits to include the following:,,,,,1750,2
 355,2,REQUIREMENTS,Required Courses,all,,,,1750,2
 355,3,REQUIREMENTS,Choose four of the following:,courses,4,12,12,1750,2
@@ -4930,42 +4976,43 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 370,27,BSN@HOME NURSING COURSEWORK,Nursing,all,,,,1807,1
 371,1,PHARMACEUTICAL SCIENCES SPECIFIC COURSES,,all,,,,1813,1
 372,1,APPLICATION,"To strengthen applications for admission and demonstrate their preparedness for this rigorous academic major, applicants are encouraged to enroll in course loads of 14–16 credits per semester during pre–PharmTox studies. To be eligible to apply, students must complete the following courses by the end of the summer semester prior to entering the program. Potential transfer students from a wide variety of regional institutions can ﬁnd course equivalents (from their current university/college) on this School of Pharmacy webpage.",,,,,1814,2
-372,2,INTRODUCTORY BIOLOGY,Select one of the following options:,courses,1,,,1815,1
-372,3,GENERAL AND ORGANIC CHEMISTRY,Select one of the following general chemistry options:,courses,1,,,1815,1
-372,4,GENERAL AND ORGANIC CHEMISTRY,Select ALL of the following organic chemistry courses:,all,,,,1815,1
-372,5,CALCULUS I,Select one of the following options:,courses,1,,,1815,1
-372,6,PHYSICS I,"Select one of the following (please note that while Physics II is not a prerequisite, it is a graduation requirement):",courses,1,,,1815,1
+372,2,APPLICATION: INTRODUCTORY BIOLOGY,Select one of the following options:,courses,1,,,1815,1
+372,3,APPLICATION: GENERAL AND ORGANIC CHEMISTRY,Select one of the following general chemistry options:,courses,1,,,1815,1
+372,4,APPLICATION: GENERAL AND ORGANIC CHEMISTRY,Select ALL of the following organic chemistry courses:,all,,,,1815,1
+372,5,APPLICATION: CALCULUS I,Select one of the following options:,courses,1,,,1815,1
+372,6,APPLICATION: PHYSICS I,"Select one of the following (please note that while Physics II is not a prerequisite, it is a graduation requirement):",courses,1,,,1815,1
 372,7,PREREQUISITE REQUIREMENTS,"To be eligible to apply, students must complete the following courses by the end of the summer semester prior to entering the program. Potential transfer students from a wide variety of institutions can ﬁnd course equivalents (from their current university/college) on this School of Pharmacy webpage.",,,,,1816,1
-372,8,INTRODUCTORY BIOLOGY,Select one of the following options:,courses,1,,,1816,1
-372,9,GENERAL AND ORGANIC CHEMISTRY,Select one of the following general chemistry options:,courses,1,,,1816,1
-372,10,GENERAL AND ORGANIC CHEMISTRY,Select ALL of the following organic chemistry courses:,all,,,,1816,1
-372,11,CALCULUS I,Select one of the following options:,courses,1,,,1816,2
-372,12,PHYSICS I,"Select one of the following (please note that while Physics II is not a prerequisite, it is a graduation requirement):",courses,1,,,1816,2
-372,13,PHYSICS II,Select one of the following:,courses,1,,,1817,1
-372,14,STATISTICS,Select one of the following:,courses,1,,,1817,1
-372,15,BIOCHEMISTRY,,,,,,1817,1
-372,16,PHYSIOLOGY,Select one of the following:,courses,1,,,1817,1
-372,17,GENETICS,Select one of the following:,courses,1,,,1817,1
-372,18,GENETICS,"If students choose GENETICS 467 & GENETICS 468, 3 credits from this sequence will count towards the 5 required elective credits.",,,,,1817,1
-372,19,PHARMACUETICAL SCIENCES,All of the following are required:,all,,,,1817,2
-372,20,PHARMACUETICAL SCIENCES,Students need to take PHM SCI 679 in both their ﬁrst and second years in the major in spring semesters (typically junior and senior years); the course is repeatable for degree credit.,,,,,1817,2
-372,21,Pharmaceutical Sciences/Pharmacy,,,,,,1817,2
-372,22,Anatomy & Physiology,,,,,,1818,1
-372,23,Animal Sciences,,,,,,1818,1
-372,24,Biochemistry,,,,,,1818,1
-372,25,Biology Core Curriculum,,,,,,1818,1
-372,26,Chemical and Biological Engineering,,,,,,1818,1
-372,27,Chemistry,,,,,,1818,1
-372,28,Environmental Studies,,,,,,1818,1
-372,29,Food Science,,,,,,1818,1
-372,30,Genetics,,,,,,1818,1
-372,31,Math,,,,,,1818,1
-372,32,Medical Microbiology & Immunology,,,,,,1818,2
-372,33,Medical Physics,,,,,,1818,2
-372,34,Microbiology,,,,,,1818,2
-372,35,Neuroscience,,,,,,1818,2
-372,36,Oncology,,,,,,1818,2
-372,37,Pathobiological Sciences,,,,,,1818,2
-372,38,Psychology,,,,,,1818,2
-372,39,Toxicology (Molecular & Environmental Toxicology),,,,,,1818,2
-372,40,Zoology,,,,,,1819,1
+372,8,PREREQUISITE REQUIREMENTS: INTRODUCTORY BIOLOGY,Select one of the following options:,courses,1,,,1816,1
+372,9,PREREQUISITE REQUIREMENTS: GENERAL AND ORGANIC CHEMISTRY,Select one of the following general chemistry options:,courses,1,,,1816,1
+372,10,PREREQUISITE REQUIREMENTS: GENERAL AND ORGANIC CHEMISTRY,Select ALL of the following organic chemistry courses:,all,,,,1816,1
+372,11,PREREQUISITE REQUIREMENTS: CALCULUS I,Select one of the following options:,courses,1,,,1816,2
+372,12,PREREQUISITE REQUIREMENTS: PHYSICS I,"Select one of the following (please note that while Physics II is not a prerequisite, it is a graduation requirement):",courses,1,,,1816,2
+372,13,SOCIAL SCIENCE,"Any course that qualiﬁes as social science (S or Z) credit, 3 credits required.",,,,,1816,2
+372,14,PHYSICS II,Select one of the following:,courses,1,,,1817,1
+372,15,STATISTICS,Select one of the following:,courses,1,,,1817,1
+372,16,BIOCHEMISTRY,,,,,,1817,1
+372,17,PHYSIOLOGY,Select one of the following:,courses,1,,,1817,1
+372,18,GENETICS,Select one of the following:,courses,1,,,1817,1
+372,19,GENETICS,"If students choose GENETICS 467 & GENETICS 468, 3 credits from this sequence will count towards the 5 required elective credits.",,,,,1817,1
+372,20,PHARMACUETICAL SCIENCES,All of the following are required:,all,,,,1817,2
+372,21,PHARMACUETICAL SCIENCES,Students need to take PHM SCI 679 in both their ﬁrst and second years in the major in spring semesters (typically junior and senior years); the course is repeatable for degree credit.,,,,,1817,2
+372,22,Pharmaceutical Sciences/Pharmacy,,,,,,1817,2
+372,23,Anatomy & Physiology,,,,,,1818,1
+372,24,Animal Sciences,,,,,,1818,1
+372,25,Biochemistry,,,,,,1818,1
+372,26,Biology Core Curriculum,,,,,,1818,1
+372,27,Chemical and Biological Engineering,,,,,,1818,1
+372,28,Chemistry,,,,,,1818,1
+372,29,Environmental Studies,,,,,,1818,1
+372,30,Food Science,,,,,,1818,1
+372,31,Genetics,,,,,,1818,1
+372,32,Math,,,,,,1818,1
+372,33,Medical Microbiology & Immunology,,,,,,1818,2
+372,34,Medical Physics,,,,,,1818,2
+372,35,Microbiology,,,,,,1818,2
+372,36,Neuroscience,,,,,,1818,2
+372,37,Oncology,,,,,,1818,2
+372,38,Pathobiological Sciences,,,,,,1818,2
+372,39,Psychology,,,,,,1818,2
+372,40,Toxicology (Molecular & Environmental Toxicology),,,,,,1818,2
+372,41,Zoology,,,,,,1819,1

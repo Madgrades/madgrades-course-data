@@ -235,8 +235,8 @@ program,name,kind,degree,qualifier,parent,option,school,page,found
 234,Music: History,option,BS,,Music,History,College of Letters & Science,1117,true
 235,Music: Performance,option,BS,,Music,Performance,College of Letters & Science,1119,true
 236,Music: Theory,option,BS,,Music,Theory,College of Letters & Science,1120,true
-237,"Music: Education, B.M.",option,BM,,Music,Education,College of Letters & Science,1122,true
-238,"Music: Performance, B.M.",option,BM,,Music,Performance,College of Letters & Science,1133,true
+237,"Music: Education, B.M.",major,BM,,Music,Education,College of Letters & Science,1122,true
+238,"Music: Performance, B.M.",major,BM,,Music,Performance,College of Letters & Science,1133,true
 239,"Jewish Studies, B.A.",major,BA,,,,College of Letters & Science,1150,true
 240,Jewish Studies: Jewish Studies and Education,option,BA,,Jewish Studies,Jewish Studies and Education,College of Letters & Science,1155,true
 241,"Jewish Studies, B.S.",major,BS,,,,College of Letters & Science,1156,true

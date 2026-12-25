@@ -230,8 +230,8 @@ program,name,kind,degree,qualifier,parent,option,school,page,found
 229,Music: History,option,BS,,Music,History,College of Letters & Science,1125,true
 230,Music: Performance,option,BS,,Music,Performance,College of Letters & Science,1125,true
 231,Music: Theory,option,BS,,Music,Theory,College of Letters & Science,1129,true
-232,"Music: Education, B.M.",option,BM,,Music,Education,College of Letters & Science,1129,true
-233,"Music: Performance, B.M.",option,BM,,Music,Performance,College of Letters & Science,1141,true
+232,"Music: Education, B.M.",major,BM,,Music,Education,College of Letters & Science,1129,true
+233,"Music: Performance, B.M.",major,BM,,Music,Performance,College of Letters & Science,1141,true
 234,"Jewish Studies, B.A.",major,BA,,,,College of Letters & Science,1157,true
 235,Jewish Studies: Jewish Studies and Education,option,BA,,Jewish Studies,Jewish Studies and Education,College of Letters & Science,1162,false
 236,"Jewish Studies, B.S.",major,BS,,,,College of Letters & Science,1162,true
