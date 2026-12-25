@@ -1761,21 +1761,21 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 103,4,REQUIREMENTS,At least 9 credits of advanced courses:,,,9,9,579,1
 104,1,REQUIREMENTS FOR THE MAJOR,"Students typically earn 32–34 credits from these three areas to complete the major requirements; 18 credits are required in the Literature and Culture, and Seminar categories. The requirements for the major are:",,,,,583,1
 104,2,LANGUAGE,Complete one of the following language tracks:,,,,,583,1
-104,3,LANGUAGE,4 semesters of Greek,,,,,583,1
-104,4,LANGUAGE,4 semesters of Latin,,,,,583,1
-104,5,LANGUAGE,"2 semesters of Greek, 2 semesters of Latin",,,,,583,1
-104,6,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Greek",,,,,583,1
-104,7,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Latin",,,,,583,1
+104,3,LANGUAGE,4 semesters of Greek,,,14,14,583,1
+104,4,LANGUAGE,4 semesters of Latin,,,16,16,583,1
+104,5,LANGUAGE,"2 semesters of Greek, 2 semesters of Latin",,,16,16,583,1
+104,6,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Greek",,,16,16,583,1
+104,7,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Latin",,,16,16,583,1
 104,8,LANGUAGE,Students who place into higher than the ﬁrst-semester language course may be eligible to earn retroactive language credits (p. 313).,,,,,583,1
 104,9,LITERATURE AND CULTURE,"15 credits, of which 9 credits must be numbered 300 and higher. A maximum 6 credits may come from courses outside of and that are not cross-listed in CLASSICS, GREEK and LATIN. Up to 6 credits of courses from GREEK and LATIN above the second-year level may count. That is, courses numbered higher than Greek 306 and Latin 204, with the exception Latin 391 and 392.",,,15,15,583,1
 104,10,SEMINAR,,all,,,,584,2
 105,1,REQUIREMENTS FOR THE MAJOR,"Students typically earn 32–34 credits from these three areas to complete the major requirements; 18 credits are required in the Literature and Culture, and Seminar categories. The requirements for the major are:",,,,,588,2
 105,2,LANGUAGE,Complete one of the following language tracks:,,,,,588,2
-105,3,LANGUAGE,4 semesters of Greek,,,,,588,2
-105,4,LANGUAGE,4 semesters of Latin,,,,,588,2
-105,5,LANGUAGE,"2 semesters of Greek, 2 semesters of Latin",,,,,588,2
-105,6,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Greek",,,,,588,2
-105,7,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Latin",,,,,588,2
+105,3,LANGUAGE,4 semesters of Greek,,,14,14,588,2
+105,4,LANGUAGE,4 semesters of Latin,,,16,16,588,2
+105,5,LANGUAGE,"2 semesters of Greek, 2 semesters of Latin",,,16,16,588,2
+105,6,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Greek",,,16,16,588,2
+105,7,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Latin",,,16,16,588,2
 105,8,LANGUAGE,Students who place into higher than the ﬁrst-semester language course may be eligible to earn retroactive language credits (p. 313).,,,,,588,2
 105,9,LITERATURE AND CULTURE,"15 credits, of which 9 credits must be numbered 300 and higher. A maximum 6 credits may come from courses outside of and that are not cross-listed in CLASSICS, GREEK and LATIN. Up to 6 credits of courses from GREEK and LATIN above the second-year level may count. That is, courses numbered higher than Greek 306 and Latin 204, with the exception Latin 391 and 392.",,,15,15,589,1
 105,10,SEMINAR,,all,,,,590,1
@@ -2807,7 +2807,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 221,6,Mathematics requirements: Six courses required,Math 500-699 (complete two):,courses,2,3,3,1125,2
 221,7,Mathematics requirements: Six courses required,Additional Math to achieve six MATH courses,,,9,9,1126,1
 221,8,FOCUSED PATH: Applied Concentration Area,"Four additional courses focused in an applied area. • The following focus areas have been pre-approved and may be useful for planning purposes, though any collection of four courses approved by a mathematics advisor can be used to fulﬁll the focus area requirement. • Math courses may fulﬁll the requirements in the focus, but cannot also count for the six mathematics courses required. • Course listed here may have prerequisites. Students should plan for appropriate prerequisite coursework for approved courses. Permission to enroll in courses taught outside of MATH is determined by the subject-area department.",,,,,1126,2
-221,9,Pre-Approved Focus areas:,,all,,,,1127,1
+221,9,Pre-Approved Focus areas:,Actuarial Mathematics,all,,,,1127,1
 221,10,Astronomy,Select two from the following:,courses,2,12,12,1127,1
 221,11,Astronomy,"Any two 3-credit PHYSICS courses numbered 400 and above, excluding labs",,,,,1127,1
 221,12,Atmospheric & Oceanic Studies,,all,,,,1127,1
@@ -2863,7 +2863,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 222,6,Mathematics requirements: Six courses required,Math 500-699 (complete two):,courses,2,3,3,1136,2
 222,7,Mathematics requirements: Six courses required,Additional Math to achieve six MATH courses,,,9,9,1137,2
 222,8,FOCUSED PATH: Applied Concentration Area,"Four additional courses focused in an applied area. • The following focus areas have been pre-approved and may be useful for planning purposes, though any collection of four courses approved by a mathematics advisor can be used to fulﬁll the focus area requirement. • Math courses may fulﬁll the requirements in the focus, but cannot also count for the six mathematics courses required. • Course listed here may have prerequisites. Students should plan for appropriate prerequisite coursework for approved courses. Permission to enroll in courses taught outside of MATH is determined by the subject-area department.",,,,,1138,1
-222,9,Pre-Approved Focus areas:,,all,,,,1138,2
+222,9,Pre-Approved Focus areas:,Actuarial Mathematics,all,,,,1138,2
 222,10,Astronomy,Select two from the following:,courses,2,12,12,1138,2
 222,11,Astronomy,"Any two 3-credit PHYSICS courses numbered 400 and above, excluding labs",,,,,1138,2
 222,12,Atmospheric & Oceanic Studies,,all,,,,1138,2

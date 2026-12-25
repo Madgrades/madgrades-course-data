@@ -901,7 +901,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 45,18,ENGINEERING TOOLS,,all,,,,279,1
 45,19,FUNDAMENTAL ENVIRONMENTAL ENGINEERING PRINCIPLES,,all,,,,279,1
 45,20,Environmental Engineering Experiments,One of the following lab courses:,courses,1,3,3,279,2
-45,21,Environmental Engineering Experiments,,all,,,,279,2
+45,21,Environmental Engineering Experiments,Senior Capstone Design,all,,,,279,2
 45,22,Environmental Engineering Experiments,"At least one class in at least four of the following sub-disciplines. At least two of the courses must be designated as an engineering design course (*) and must be from different sub-disciplines. If more than one course is taken from a sub-discipline, then the additional course(s) will be counted towards the Technical and Professional Electives Requirement.",,,12,12,279,2
 45,23,Environmental Engineering Experiments,Environmental Chemistry,,,,,279,2
 45,24,Environmental Engineering Experiments,Health Hazards and Risk Assessment,,,,,279,2
@@ -1794,20 +1794,20 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 113,4,REQUIREMENTS FOR THE CERTIFICATE,Complete at least 9 credits of advanced courses:,credits,9,9,9,602,1
 114,1,REQUIREMENTS FOR THE MAJOR,The major requires a minimum of 28 credits and the specific requirements include:,,,,,605,2
 114,2,LANGUAGE,Complete one of the following:,,,,,605,2
-114,3,LANGUAGE,2 semesters of Greek,,,,,605,2
-114,4,LANGUAGE,2 semesters of Latin,,,,,605,2
-114,5,LANGUAGE,1 semester of accelerated Latin,,,,,605,2
-114,6,LANGUAGE,2 semesters of Biblical Hebrew,,,,,605,2
+114,3,LANGUAGE,2 semesters of Greek,,,8,8,605,2
+114,4,LANGUAGE,2 semesters of Latin,,,8,8,605,2
+114,5,LANGUAGE,1 semester of accelerated Latin,,,4,4,605,2
+114,6,LANGUAGE,2 semesters of Biblical Hebrew,,,8,8,605,2
 114,7,LITERATURE AND CULTURE,21 credits as follows:,,,,,606,1
 114,8,LITERATURE AND CULTURE,Intermediate/Advanced Literature and Culture,,,12,12,606,1
 114,9,LITERATURE AND CULTURE,Literature and Culture Electives,,,9,9,606,2
 114,10,SEMINAR,1 course from the following:,courses,1,3,3,607,1
 115,1,REQUIREMENTS FOR THE MAJOR,The major requires a minimum of 28 credits and the specific requirements include:,,,,,611,1
 115,2,LANGUAGE,Complete one of the following:,,,,,611,1
-115,3,LANGUAGE,2 semesters of Greek,,,,,611,1
-115,4,LANGUAGE,2 semesters of Latin,,,,,611,1
-115,5,LANGUAGE,1 semester of accelerated Latin,,,,,611,1
-115,6,LANGUAGE,2 semesters of Biblical Hebrew,,,,,611,1
+115,3,LANGUAGE,2 semesters of Greek,,,8,8,611,1
+115,4,LANGUAGE,2 semesters of Latin,,,8,8,611,1
+115,5,LANGUAGE,1 semester of accelerated Latin,,,4,4,611,1
+115,6,LANGUAGE,2 semesters of Biblical Hebrew,,,8,8,611,1
 115,7,LITERATURE AND CULTURE,21 credits as follows:,,,,,611,2
 115,8,LITERATURE AND CULTURE,Intermediate/Advanced Literature and Culture,,,12,12,611,2
 115,9,LITERATURE AND CULTURE,Literature and Culture Electives,,,9,9,612,1
