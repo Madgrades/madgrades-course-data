@@ -263,18 +263,18 @@ program,name,kind,degree,qualifier,parent,option,school,page,found
 262,"Music, BS",major,BS,,,,College of Letters & Science,1170,true
 263,Music: Composition,option,BS,,Music,Composition,College of Letters & Science,1179,true
 264,Music: Performance,option,BS,,Music,Performance,College of Letters & Science,1180,true
-265,"Music: Education, BM",option,BM,,Music,Education,College of Letters & Science,1184,true
-266,"Music: Education: Choral/General, BM",option,BM,,Music,Education: Choral/General,College of Letters & Science,1190,true
-267,"Music: Education: Instrumental/General, BM",option,BM,,Music,Education: Instrumental/General,College of Letters & Science,1191,true
-268,"Music: Performance, BM",option,BM,,Music,Performance,College of Letters & Science,1192,true
-269,"Music: Performance: Brass, Percussion, Woodwinds, BM",option,BM,,Music,"Performance: Brass, Percussion, Woodwinds",College of Letters & Science,1200,true
-270,"Music: Performance: Composition, BM",option,BM,,Music,Performance: Composition,College of Letters & Science,1201,true
-271,"Music: Performance: Guitar, BM",option,BM,,Music,Performance: Guitar,College of Letters & Science,1202,true
-272,"Music: Performance: Jazz, BM",option,BM,,Music,Performance: Jazz,College of Letters & Science,1203,true
-273,"Music: Performance: Organ, BM",option,BM,,Music,Performance: Organ,College of Letters & Science,1204,true
-274,"Music: Performance: Piano, BM",option,BM,,Music,Performance: Piano,College of Letters & Science,1205,true
-275,"Music: Performance: Strings, BM",option,BM,,Music,Performance: Strings,College of Letters & Science,1206,true
-276,"Music: Performance: Voice, BM",option,BM,,Music,Performance: Voice,College of Letters & Science,1207,true
+265,"Music: Education, BM",major,BM,,Music,Education,College of Letters & Science,1184,true
+266,"Music: Education: Choral/General, BM",option,BM,,Music: Education,Choral/General,College of Letters & Science,1190,true
+267,"Music: Education: Instrumental/General, BM",option,BM,,Music: Education,Instrumental/General,College of Letters & Science,1191,true
+268,"Music: Performance, BM",major,BM,,Music,Performance,College of Letters & Science,1192,true
+269,"Music: Performance: Brass, Percussion, Woodwinds, BM",option,BM,,Music: Performance,"Brass, Percussion, Woodwinds",College of Letters & Science,1200,true
+270,"Music: Performance: Composition, BM",option,BM,,Music: Performance,Composition,College of Letters & Science,1201,true
+271,"Music: Performance: Guitar, BM",option,BM,,Music: Performance,Guitar,College of Letters & Science,1202,true
+272,"Music: Performance: Jazz, BM",option,BM,,Music: Performance,Jazz,College of Letters & Science,1203,true
+273,"Music: Performance: Organ, BM",option,BM,,Music: Performance,Organ,College of Letters & Science,1204,true
+274,"Music: Performance: Piano, BM",option,BM,,Music: Performance,Piano,College of Letters & Science,1205,true
+275,"Music: Performance: Strings, BM",option,BM,,Music: Performance,Strings,College of Letters & Science,1206,true
+276,"Music: Performance: Voice, BM",option,BM,,Music: Performance,Voice,College of Letters & Science,1207,true
 277,"Jewish Studies, BA",major,BA,,,,College of Letters & Science,1209,true
 278,"Jewish Studies, BS",major,BS,,,,College of Letters & Science,1213,true
 279,"Jewish Studies, Certificate",certificate,Certificate,,,,College of Letters & Science,1217,true

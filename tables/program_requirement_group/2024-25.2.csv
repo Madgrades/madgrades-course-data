@@ -227,11 +227,13 @@ guide-catalog:ay:2024-25:2,ay:2024-25,14,17,GENERAL PROGRAM REQUIREMENTS,Select 
 guide-catalog:ay:2024-25:2,ay:2024-25,14,18,GENERAL PROGRAM REQUIREMENTS,Select a minimum of 9 credits of coursework numbered 300 or above non-BSE engineering courses,,,9,9,123,2
 guide-catalog:ay:2024-25:2,ay:2024-25,14,19,TECHNICAL ELECTIVES,Select courses from one or more of the following four technical elective categories to bring the total number of credits in the General Program Area or in the selected specialization area to 43. See the BSE Undergraduate Student Handbook for a list of recommended technical electives for various areas of specialization.,,,,,123,2
 guide-catalog:ay:2024-25:2,ay:2024-25,14,20,A. INTRODUCTION TO ENGINEERING COURSES (FIRST-YEAR STUDENTS ONLY),,,,,,123,2
-guide-catalog:ay:2024-25:2,ay:2024-25,14,21,Part 1. Upper-Level Engineering Courses,Any Engineering course numbered 300 or above,,,,,123,2
-guide-catalog:ay:2024-25:2,ay:2024-25,14,22,Part 2. Upper-Level Science Courses,"Advanced biological, natural, and physical science courses (i.e., courses with a B, N, or P designation)",,,,,123,2
-guide-catalog:ay:2024-25:2,ay:2024-25,14,23,CAPSTONE,,,,,,124,1
-guide-catalog:ay:2024-25:2,ay:2024-25,14,24,CAPSTONE,Fundamentals of Engineering Exam,,,,,124,1
-guide-catalog:ay:2024-25:2,ay:2024-25,14,25,CAPSTONE,Grades for BSE 509 will not be posted until proof of examination is presented.,,,,,124,1
+guide-catalog:ay:2024-25:2,ay:2024-25,14,21,TECHNICAL ELECTIVES: B. INDEPENDENT STUDY/INSTRUCTION COURSES,"CALS or CoE courses with a 001, 299, 399, or 699 course number. No more than 3 credits of coursework in this category can be used to meet technical elective requirements.",,,,,123,2
+guide-catalog:ay:2024-25:2,ay:2024-25,14,22,Part 1. Upper-Level Engineering Courses,Any Engineering course numbered 300 or above,,,,,123,2
+guide-catalog:ay:2024-25:2,ay:2024-25,14,23,Part 2. Upper-Level Science Courses,"Advanced biological, natural, and physical science courses (i.e., courses with a B, N, or P designation)",,,,,123,2
+guide-catalog:ay:2024-25:2,ay:2024-25,14,24,"TECHNICAL ELECTIVES: D. LOWER-LEVEL SCIENCE AND ENGINEERING COURSES, BREADTH COURSES","Elementary and intermediate biological, natural and physical science courses except elementary and intermediate math courses; College of Engineering courses numbered 100 through 299; College of Agricultural and Life Sciences courses, Institute of Environmental Studies courses, and/or School of Business courses. Independent study/instruction courses cannot be counted in this category. No more than 12 credits of coursework in this category can be used to meet technical elective requirements.",,,,,124,1
+guide-catalog:ay:2024-25:2,ay:2024-25,14,25,CAPSTONE,,,,,,124,1
+guide-catalog:ay:2024-25:2,ay:2024-25,14,26,CAPSTONE,Fundamentals of Engineering Exam,,,,,124,1
+guide-catalog:ay:2024-25:2,ay:2024-25,14,27,CAPSTONE,Grades for BSE 509 will not be posted until proof of examination is presented.,,,,,124,1
 guide-catalog:ay:2024-25:2,ay:2024-25,15,1,REQUIREMENTS,Major Requirements,,,,,127,1
 guide-catalog:ay:2024-25:2,ay:2024-25,15,2,REQUIREMENTS,Common Requirements,,,53,53,127,1
 guide-catalog:ay:2024-25:2,ay:2024-25,15,3,REQUIREMENTS,Specialization Technical Electives,,,43,43,127,1
@@ -539,31 +541,31 @@ guide-catalog:ay:2024-25:2,ay:2024-25,33,11,Biology,Option 2,,,,,205,1
 guide-catalog:ay:2024-25:2,ay:2024-25,33,12,Social Science,Complete the following courses:,all,,,,205,1
 guide-catalog:ay:2024-25:2,ay:2024-25,33,13,MAJOR CORE,Complete the following courses:,all,,,,205,1
 guide-catalog:ay:2024-25:2,ay:2024-25,33,14,MAJOR BREADTH,"Complete one course from each of four thematic areas (organisms, land, ecosystems, people) for a total of at least 12 credits. Courses cannot double count within the major.",,,,,205,1
-guide-catalog:ay:2024-25:2,ay:2024-25,33,15,Organisms,"Growth, Development, Metabolism",,,,,205,1
-guide-catalog:ay:2024-25:2,ay:2024-25,33,16,Organisms,Evolution Breeding,,,,,205,1
-guide-catalog:ay:2024-25:2,ay:2024-25,33,17,Organisms,Applied Science,,,,,205,1
-guide-catalog:ay:2024-25:2,ay:2024-25,33,18,Land,Production Systems,,,,,205,2
-guide-catalog:ay:2024-25:2,ay:2024-25,33,19,Land,Soil Water Management,,,,,205,2
-guide-catalog:ay:2024-25:2,ay:2024-25,33,20,Land,Geospatial Information Systems,,,,,205,2
-guide-catalog:ay:2024-25:2,ay:2024-25,33,21,Ecosystems,Patterns,,,,,205,2
-guide-catalog:ay:2024-25:2,ay:2024-25,33,22,Ecosystems,Processes,,,,,205,2
-guide-catalog:ay:2024-25:2,ay:2024-25,33,23,Ecosystems,Landscape Interactions,,,,,205,2
-guide-catalog:ay:2024-25:2,ay:2024-25,33,24,People,Food Health,,,,,205,2
-guide-catalog:ay:2024-25:2,ay:2024-25,33,25,People,Labor Justice,,,,,206,1
-guide-catalog:ay:2024-25:2,ay:2024-25,33,26,People,Community Values,,,,,206,1
+guide-catalog:ay:2024-25:2,ay:2024-25,33,15,MAJOR BREADTH: Organisms,"Growth, Development, Metabolism",,,,,205,1
+guide-catalog:ay:2024-25:2,ay:2024-25,33,16,MAJOR BREADTH: Organisms,Evolution Breeding,,,,,205,1
+guide-catalog:ay:2024-25:2,ay:2024-25,33,17,MAJOR BREADTH: Organisms,Applied Science,,,,,205,1
+guide-catalog:ay:2024-25:2,ay:2024-25,33,18,MAJOR BREADTH: Land,Production Systems,,,,,205,2
+guide-catalog:ay:2024-25:2,ay:2024-25,33,19,MAJOR BREADTH: Land,Soil Water Management,,,,,205,2
+guide-catalog:ay:2024-25:2,ay:2024-25,33,20,MAJOR BREADTH: Land,Geospatial Information Systems,,,,,205,2
+guide-catalog:ay:2024-25:2,ay:2024-25,33,21,MAJOR BREADTH: Ecosystems,Patterns,,,,,205,2
+guide-catalog:ay:2024-25:2,ay:2024-25,33,22,MAJOR BREADTH: Ecosystems,Processes,,,,,205,2
+guide-catalog:ay:2024-25:2,ay:2024-25,33,23,MAJOR BREADTH: Ecosystems,Landscape Interactions,,,,,205,2
+guide-catalog:ay:2024-25:2,ay:2024-25,33,24,MAJOR BREADTH: People,Food Health,,,,,205,2
+guide-catalog:ay:2024-25:2,ay:2024-25,33,25,MAJOR BREADTH: People,Labor Justice,,,,,206,1
+guide-catalog:ay:2024-25:2,ay:2024-25,33,26,MAJOR BREADTH: People,Community Values,,,,,206,1
 guide-catalog:ay:2024-25:2,ay:2024-25,33,27,MAJOR DEPTH,"Complete 12 credits in one of the four thematic areas (organisms, land, ecosystems, people). See list below. Courses cannot double count within the major.",,,,,206,1
-guide-catalog:ay:2024-25:2,ay:2024-25,33,28,Organisms,"Growth, Development, Metabolism",,,,,206,1
-guide-catalog:ay:2024-25:2,ay:2024-25,33,29,Organisms,Evolution Breeding,,,,,206,1
-guide-catalog:ay:2024-25:2,ay:2024-25,33,30,Organisms,Applied Science,,,,,206,1
-guide-catalog:ay:2024-25:2,ay:2024-25,33,31,Land,Production Systems,,,,,206,2
-guide-catalog:ay:2024-25:2,ay:2024-25,33,32,Land,Soil Water Management,,,,,206,2
-guide-catalog:ay:2024-25:2,ay:2024-25,33,33,Land,Geospatial Information Systems,,,,,206,2
-guide-catalog:ay:2024-25:2,ay:2024-25,33,34,Ecosystems,Patterns,,,,,206,2
-guide-catalog:ay:2024-25:2,ay:2024-25,33,35,Ecosystems,Processes,,,,,206,2
-guide-catalog:ay:2024-25:2,ay:2024-25,33,36,Ecosystems,Landscape Interactions,,,,,206,2
-guide-catalog:ay:2024-25:2,ay:2024-25,33,37,People,Food Health,,,,,207,1
-guide-catalog:ay:2024-25:2,ay:2024-25,33,38,People,Labor Justice,,,,,207,1
-guide-catalog:ay:2024-25:2,ay:2024-25,33,39,People,Community Values,,,,,207,1
+guide-catalog:ay:2024-25:2,ay:2024-25,33,28,MAJOR DEPTH: Organisms,"Growth, Development, Metabolism",,,,,206,1
+guide-catalog:ay:2024-25:2,ay:2024-25,33,29,MAJOR DEPTH: Organisms,Evolution Breeding,,,,,206,1
+guide-catalog:ay:2024-25:2,ay:2024-25,33,30,MAJOR DEPTH: Organisms,Applied Science,,,,,206,1
+guide-catalog:ay:2024-25:2,ay:2024-25,33,31,MAJOR DEPTH: Land,Production Systems,,,,,206,2
+guide-catalog:ay:2024-25:2,ay:2024-25,33,32,MAJOR DEPTH: Land,Soil Water Management,,,,,206,2
+guide-catalog:ay:2024-25:2,ay:2024-25,33,33,MAJOR DEPTH: Land,Geospatial Information Systems,,,,,206,2
+guide-catalog:ay:2024-25:2,ay:2024-25,33,34,MAJOR DEPTH: Ecosystems,Patterns,,,,,206,2
+guide-catalog:ay:2024-25:2,ay:2024-25,33,35,MAJOR DEPTH: Ecosystems,Processes,,,,,206,2
+guide-catalog:ay:2024-25:2,ay:2024-25,33,36,MAJOR DEPTH: Ecosystems,Landscape Interactions,,,,,206,2
+guide-catalog:ay:2024-25:2,ay:2024-25,33,37,MAJOR DEPTH: People,Food Health,,,,,207,1
+guide-catalog:ay:2024-25:2,ay:2024-25,33,38,MAJOR DEPTH: People,Labor Justice,,,,,207,1
+guide-catalog:ay:2024-25:2,ay:2024-25,33,39,MAJOR DEPTH: People,Community Values,,,,,207,1
 guide-catalog:ay:2024-25:2,ay:2024-25,33,40,AGROECOLOGY CAPSTONE,Complete the following course:,all,,,,207,1
 guide-catalog:ay:2024-25:2,ay:2024-25,34,1,MAJOR REQUIREMENTS,Mathematics and Statistics,,,,,210,2
 guide-catalog:ay:2024-25:2,ay:2024-25,34,2,MAJOR REQUIREMENTS,Complete one of the following (or may be satisfied by placement exam):,courses,1,5,6,210,2
@@ -869,6 +871,7 @@ guide-catalog:ay:2024-25:2,ay:2024-25,43,40,PROFESSIONAL BREADTH,Physics,,,,,277
 guide-catalog:ay:2024-25:2,ay:2024-25,43,41,PROFESSIONAL BREADTH,The following courses may also be used:,,,,,277,1
 guide-catalog:ay:2024-25:2,ay:2024-25,43,42,COMMUNICATION SKILLS,,,,,,277,2
 guide-catalog:ay:2024-25:2,ay:2024-25,43,43,COMMUNICATION SKILLS,For Part A of the General Education Communication Requirement (3,,,,,277,2
+guide-catalog:ay:2024-25:2,ay:2024-25,43,44,FREE ELECTIVES,Students fulfilling their course requirements with fewer than 132 credits must take additional free-elective credits to comply with the 132-credit minimum graduation requirement.,,,,,278,1
 guide-catalog:ay:2024-25:2,ay:2024-25,44,1,REQUIREMENTS,"• Students must successfully complete at least 15 credits, including 9 credits in courses numbered 300 or higher. • Students must complete certificate courses with a GPA of 2.000 or higher.",,,,,281,2
 guide-catalog:ay:2024-25:2,ay:2024-25,44,2,REQUIRED COURSEWORK,Studio Requirement,,,3,3,281,2
 guide-catalog:ay:2024-25:2,ay:2024-25,44,3,REQUIRED COURSEWORK,Architectural History Course,,,3,4,282,1
@@ -1004,6 +1007,7 @@ guide-catalog:ay:2024-25:2,ay:2024-25,49,22,Water,,,,,,302,1
 guide-catalog:ay:2024-25:2,ay:2024-25,49,23,Infrastructure,,,,,,302,2
 guide-catalog:ay:2024-25:2,ay:2024-25,49,24,Infrastructure,Only certain G L E 401 topics count as design courses. Please consult with your academic advisor for details.,,,,,302,2
 guide-catalog:ay:2024-25:2,ay:2024-25,49,25,COMMUNICATION SKILLS,,all,,,,302,2
+guide-catalog:ay:2024-25:2,ay:2024-25,49,26,LIBERAL STUDIES (16 CREDITS),Students must complete the 16 credits of College of Engineering Liberal Studies Requirements.,,,,,303,1
 guide-catalog:ay:2024-25:2,ay:2024-25,50,1,SUMMARY OF REQUIREMENTS,Mathematics,,,19,19,308,1
 guide-catalog:ay:2024-25:2,ay:2024-25,50,2,SUMMARY OF REQUIREMENTS,Science,,,20,21,308,1
 guide-catalog:ay:2024-25:2,ay:2024-25,50,3,SUMMARY OF REQUIREMENTS,Computer Engineering Core,,,33,33,308,1
@@ -1769,6 +1773,7 @@ guide-catalog:ay:2024-25:2,ay:2024-25,110,7,Group 4—Broader Psycho/Socio/Econo
 guide-catalog:ay:2024-25:2,ay:2024-25,110,8,Group 5—Ethnography–Internship Prep,,,,,,580,2
 guide-catalog:ay:2024-25:2,ay:2024-25,110,9,Group 6—Fieldwork/Internship/Research Seminar,"The primary internship course administered by our program is LEGAL ST/ SOC 694 The course requires a concurrent internship. To be eligible for the course, students complete a pre-internship placement process the semester prior to the internship. The pre-internship process begins with a required orientation.",,,,,581,1
 guide-catalog:ay:2024-25:2,ay:2024-25,110,10,Race and Justice Studies,"At least one course in the certificate must have substantial content dealing with race and justice studies. For this requirement, a course can count both for purposes of meeting a Group requirement and the Race and Justice Studies requirement. The following courses fulfill the Race and Justice Studies requirement.",,,,,581,1
+guide-catalog:ay:2024-25:2,ay:2024-25,110,11,Electives,Students can take additional courses from any category as needed to meet the 14 credit minimum.,,,,,581,2
 guide-catalog:ay:2024-25:2,ay:2024-25,111,1,REQUIREMENTS FOR THE MAJOR,11 total courses in the following categories and a minimum of 33 credits.,,,,,584,1
 guide-catalog:ay:2024-25:2,ay:2024-25,111,2,THEME: LEGAL INSTITUTIONS,Two courses required from:,,,,,584,1
 guide-catalog:ay:2024-25:2,ay:2024-25,111,3,THEME: LEGAL INSTITUTIONS,Theme Group 1: Legal Institutions,,,,,584,1
@@ -2068,15 +2073,17 @@ guide-catalog:ay:2024-25:2,ay:2024-25,149,2,REQUIREMENTS FOR THE CERTIFICATE,Fou
 guide-catalog:ay:2024-25:2,ay:2024-25,149,3,REQUIREMENTS FOR THE CERTIFICATE,Second Language Acquisition and Teaching Courses,,,,,740,1
 guide-catalog:ay:2024-25:2,ay:2024-25,149,4,REQUIREMENTS FOR THE CERTIFICATE,Students must take 3 credits of TESOL Workshops.,credits,3,3,3,740,1
 guide-catalog:ay:2024-25:2,ay:2024-25,150,1,INTRODUCTORY COURSE (PREREQUISITE),,,,,,751,2
-guide-catalog:ay:2024-25:2,ay:2024-25,150,2,REQUIRED COURSES IN FRENCH/ FRANCOPHONE LITERATURE AND CULTURE,,,,,,751,2
-guide-catalog:ay:2024-25:2,ay:2024-25,150,3,FRENCH/FRANCOPHONE LITERATURE AND/ OR CULTURE COURSE NUMBERED 400 OR ABOVE,Complete One course from:,courses,1,,,751,2
-guide-catalog:ay:2024-25:2,ay:2024-25,150,4,ADDITIONAL FRENCH/FRANCOPHONE LITERATURE AND/OR CULTURE COURSE,Complete One course from:,courses,1,,,752,1
-guide-catalog:ay:2024-25:2,ay:2024-25,150,5,LANGUAGE COURSE NUMBERED 300 OR ABOVE,Complete One course from:,courses,1,,,753,1
+guide-catalog:ay:2024-25:2,ay:2024-25,150,2,TOTAL CREDITS,"To complete the French major, 24 credits are needed beyond the introductory course (prerequisite). Please note that only one course taught in English may count towards the French Major.",,,,,751,2
+guide-catalog:ay:2024-25:2,ay:2024-25,150,3,REQUIRED COURSES IN FRENCH/ FRANCOPHONE LITERATURE AND CULTURE,,,,,,751,2
+guide-catalog:ay:2024-25:2,ay:2024-25,150,4,FRENCH/FRANCOPHONE LITERATURE AND/ OR CULTURE COURSE NUMBERED 400 OR ABOVE,Complete One course from:,courses,1,,,751,2
+guide-catalog:ay:2024-25:2,ay:2024-25,150,5,ADDITIONAL FRENCH/FRANCOPHONE LITERATURE AND/OR CULTURE COURSE,Complete One course from:,courses,1,,,752,1
+guide-catalog:ay:2024-25:2,ay:2024-25,150,6,LANGUAGE COURSE NUMBERED 300 OR ABOVE,Complete One course from:,courses,1,,,753,1
 guide-catalog:ay:2024-25:2,ay:2024-25,151,1,INTRODUCTORY COURSE (PREREQUISITE),,,,,,756,1
-guide-catalog:ay:2024-25:2,ay:2024-25,151,2,REQUIRED COURSES IN FRENCH/ FRANCOPHONE LITERATURE AND CULTURE,,,,,,756,2
-guide-catalog:ay:2024-25:2,ay:2024-25,151,3,FRENCH/FRANCOPHONE LITERATURE AND/ OR CULTURE COURSE NUMBERED 400 OR ABOVE,Complete One course from:,courses,1,,,756,2
-guide-catalog:ay:2024-25:2,ay:2024-25,151,4,ADDITIONAL FRENCH/FRANCOPHONE LITERATURE AND/OR CULTURE COURSE,Complete One course from:,courses,1,,,757,1
-guide-catalog:ay:2024-25:2,ay:2024-25,151,5,LANGUAGE COURSE NUMBERED 300 OR ABOVE,Complete One course from:,courses,1,,,757,2
+guide-catalog:ay:2024-25:2,ay:2024-25,151,2,TOTAL CREDITS,"To complete the French major, 24 credits are needed beyond the introductory course (prerequisite). Please note that only one course taught in English may count towards the French Major.",,,,,756,1
+guide-catalog:ay:2024-25:2,ay:2024-25,151,3,REQUIRED COURSES IN FRENCH/ FRANCOPHONE LITERATURE AND CULTURE,,,,,,756,2
+guide-catalog:ay:2024-25:2,ay:2024-25,151,4,FRENCH/FRANCOPHONE LITERATURE AND/ OR CULTURE COURSE NUMBERED 400 OR ABOVE,Complete One course from:,courses,1,,,756,2
+guide-catalog:ay:2024-25:2,ay:2024-25,151,5,ADDITIONAL FRENCH/FRANCOPHONE LITERATURE AND/OR CULTURE COURSE,Complete One course from:,courses,1,,,757,1
+guide-catalog:ay:2024-25:2,ay:2024-25,151,6,LANGUAGE COURSE NUMBERED 300 OR ABOVE,Complete One course from:,courses,1,,,757,2
 guide-catalog:ay:2024-25:2,ay:2024-25,152,1,REQUIREMENTS,The undergraduate certificate in French requires 15 credits of French coursework (or 5 courses). Retroactive credits may not be applied toward the certificate.,,,,,760,1
 guide-catalog:ay:2024-25:2,ay:2024-25,152,2,CERTIFICATE REQUIREMENTS,Core Courses,,,6,6,760,1
 guide-catalog:ay:2024-25:2,ay:2024-25,152,3,CERTIFICATE REQUIREMENTS,Advanced Language Course,,,3,3,760,1
@@ -2352,30 +2359,31 @@ guide-catalog:ay:2024-25:2,ay:2024-25,194,4,"Fourth, Third, and Second Unit Cour
 guide-catalog:ay:2024-25:2,ay:2024-25,194,5,"Fourth, Third, and Second Unit Courses",Second unit courses:,,,,,924,1
 guide-catalog:ay:2024-25:2,ay:2024-25,194,6,EUROPEAN AREA STUDIES REQUIREMENT,"Complete seven courses and 21 credits, with courses being taken in at least two subjects, and distributed in one of two ways: 1. Option 1: Seven courses on Europe as a whole: focusing on topics such as the European Union, European history, or European literature. 2. Option 2: Seven courses distributed across three or more regional/national areas. (Students may use Europe as a whole courses in partial fulfillment of this option combined with courses on two other regional/national areas).",,,,,924,1
 guide-catalog:ay:2024-25:2,ay:2024-25,194,7,Option 1: Europe as a Whole Europe as a Whole,Complete seven courses from at least two subjects:,,,21,21,924,1
-guide-catalog:ay:2024-25:2,ay:2024-25,194,8,Ancient Europe,Ancient Europe,,,,,926,1
-guide-catalog:ay:2024-25:2,ay:2024-25,194,9,Balkans,Balkans,,,,,927,1
-guide-catalog:ay:2024-25:2,ay:2024-25,194,10,Belgium,Used for Brussels Study Abroad courses Belgium,,,,,927,1
-guide-catalog:ay:2024-25:2,ay:2024-25,194,11,Central Europe,Also used for Central European Study Abroad Central Europe courses,,,,,927,1
-guide-catalog:ay:2024-25:2,ay:2024-25,194,12,Denmark,Denmark,,,,,927,1
-guide-catalog:ay:2024-25:2,ay:2024-25,194,13,Eastern Europe,Eastern Europe,,,,,927,1
-guide-catalog:ay:2024-25:2,ay:2024-25,194,14,Europe as a Whole,Europe as a Whole,,,,,927,2
-guide-catalog:ay:2024-25:2,ay:2024-25,194,15,Europe as a Whole,Please see Option 1's Europe as a Whole course list for courses approved for this category.,,,,,927,2
-guide-catalog:ay:2024-25:2,ay:2024-25,194,16,Finland,Finland,,,,,927,2
-guide-catalog:ay:2024-25:2,ay:2024-25,194,17,France,France,,,,,927,2
-guide-catalog:ay:2024-25:2,ay:2024-25,194,18,Germany,Germany,,,,,928,2
-guide-catalog:ay:2024-25:2,ay:2024-25,194,19,Iceland,Iceland,,,,,929,1
-guide-catalog:ay:2024-25:2,ay:2024-25,194,20,Ireland,Ireland,,,,,929,1
-guide-catalog:ay:2024-25:2,ay:2024-25,194,21,Italy,Italy,,,,,929,1
-guide-catalog:ay:2024-25:2,ay:2024-25,194,22,Netherlands,Netherlands,,,,,929,2
-guide-catalog:ay:2024-25:2,ay:2024-25,194,23,Norway,Norway,,,,,930,1
-guide-catalog:ay:2024-25:2,ay:2024-25,194,24,Poland,Poland,,,,,930,1
-guide-catalog:ay:2024-25:2,ay:2024-25,194,25,Portugal,Portugal,,,,,930,1
-guide-catalog:ay:2024-25:2,ay:2024-25,194,26,Scandinavia,Scandinavia,,,,,930,1
-guide-catalog:ay:2024-25:2,ay:2024-25,194,27,Spain,Spain,,,,,931,1
-guide-catalog:ay:2024-25:2,ay:2024-25,194,28,Sweden,Sweden,,,,,931,1
-guide-catalog:ay:2024-25:2,ay:2024-25,194,29,Switzerland,Switzerland,,,,,931,1
-guide-catalog:ay:2024-25:2,ay:2024-25,194,30,Turkey,Turkey,,,,,931,1
-guide-catalog:ay:2024-25:2,ay:2024-25,194,31,United Kingdom,United Kingdom,,,,,931,1
+guide-catalog:ay:2024-25:2,ay:2024-25,194,8,Option 2: Three Regions/Countries,Complete seven courses from at least two subjects and from at least three regions/countries,,,,,926,1
+guide-catalog:ay:2024-25:2,ay:2024-25,194,9,Ancient Europe,Ancient Europe,,,,,926,1
+guide-catalog:ay:2024-25:2,ay:2024-25,194,10,Balkans,Balkans,,,,,927,1
+guide-catalog:ay:2024-25:2,ay:2024-25,194,11,Belgium,Used for Brussels Study Abroad courses Belgium,,,,,927,1
+guide-catalog:ay:2024-25:2,ay:2024-25,194,12,Central Europe,Also used for Central European Study Abroad Central Europe courses,,,,,927,1
+guide-catalog:ay:2024-25:2,ay:2024-25,194,13,Denmark,Denmark,,,,,927,1
+guide-catalog:ay:2024-25:2,ay:2024-25,194,14,Eastern Europe,Eastern Europe,,,,,927,1
+guide-catalog:ay:2024-25:2,ay:2024-25,194,15,Europe as a Whole,Europe as a Whole,,,,,927,2
+guide-catalog:ay:2024-25:2,ay:2024-25,194,16,Europe as a Whole,Please see Option 1's Europe as a Whole course list for courses approved for this category.,,,,,927,2
+guide-catalog:ay:2024-25:2,ay:2024-25,194,17,Finland,Finland,,,,,927,2
+guide-catalog:ay:2024-25:2,ay:2024-25,194,18,France,France,,,,,927,2
+guide-catalog:ay:2024-25:2,ay:2024-25,194,19,Germany,Germany,,,,,928,2
+guide-catalog:ay:2024-25:2,ay:2024-25,194,20,Iceland,Iceland,,,,,929,1
+guide-catalog:ay:2024-25:2,ay:2024-25,194,21,Ireland,Ireland,,,,,929,1
+guide-catalog:ay:2024-25:2,ay:2024-25,194,22,Italy,Italy,,,,,929,1
+guide-catalog:ay:2024-25:2,ay:2024-25,194,23,Netherlands,Netherlands,,,,,929,2
+guide-catalog:ay:2024-25:2,ay:2024-25,194,24,Norway,Norway,,,,,930,1
+guide-catalog:ay:2024-25:2,ay:2024-25,194,25,Poland,Poland,,,,,930,1
+guide-catalog:ay:2024-25:2,ay:2024-25,194,26,Portugal,Portugal,,,,,930,1
+guide-catalog:ay:2024-25:2,ay:2024-25,194,27,Scandinavia,Scandinavia,,,,,930,1
+guide-catalog:ay:2024-25:2,ay:2024-25,194,28,Spain,Spain,,,,,931,1
+guide-catalog:ay:2024-25:2,ay:2024-25,194,29,Sweden,Sweden,,,,,931,1
+guide-catalog:ay:2024-25:2,ay:2024-25,194,30,Switzerland,Switzerland,,,,,931,1
+guide-catalog:ay:2024-25:2,ay:2024-25,194,31,Turkey,Turkey,,,,,931,1
+guide-catalog:ay:2024-25:2,ay:2024-25,194,32,United Kingdom,United Kingdom,,,,,931,1
 guide-catalog:ay:2024-25:2,ay:2024-25,195,1,INTRODUCTORY REQUIREMENTS,,,,,,934,2
 guide-catalog:ay:2024-25:2,ay:2024-25,195,2,INTRODUCTORY REQUIREMENTS,Introductory Economics (complete one of the following):,courses,1,4,8,934,2
 guide-catalog:ay:2024-25:2,ay:2024-25,195,3,INTRODUCTORY REQUIREMENTS,Foreign Language (Complete one):,courses,1,3,4,934,2
@@ -2461,6 +2469,7 @@ guide-catalog:ay:2024-25:2,ay:2024-25,209,2,CORE COURSE,Complete one of the foll
 guide-catalog:ay:2024-25:2,ay:2024-25,209,3,HEALTH AND ILLNESS IN SOCIAL CONTEXT,Complete two courses with a specific focus on health and illness in social context:,,,,,1037,1
 guide-catalog:ay:2024-25:2,ay:2024-25,209,4,CULTURAL COMPETENCY,"Complete one course aimed at understanding the social, cultural, and linguistic needs of patients:",courses,1,,,1037,2
 guide-catalog:ay:2024-25:2,ay:2024-25,209,5,CAPSTONE,Complete one of the following health-focused service learning course:,courses,1,,,1038,1
+guide-catalog:ay:2024-25:2,ay:2024-25,209,6,ELECTIVE (IF NEEDED),Complete additional coursework to reach 15 credits from any of the courses listed above or ENGL/HIST SCI/MED HIST 599 Directed Study in Health and the Humanities,,,,,1038,1
 guide-catalog:ay:2024-25:2,ay:2024-25,210,1,REQUIREMENTS,"The certificate in Integrated Liberal Studies consists of two Core ILS courses, one additional ILS course, another non-ILS course from an approved list, and the ILS Capstone Integration Seminar. A total of 15 credits are required, of which 6 are in Core ILS courses, 3 in Integrative Breadth, 3 in Integrative Diversity, and 3 in the Capstone Integration Seminar.",,,,,1040,1
 guide-catalog:ay:2024-25:2,ay:2024-25,210,2,CORE ILS COURSES,Complete any two of the following core ILS courses:,courses,2,6,6,1040,1
 guide-catalog:ay:2024-25:2,ay:2024-25,210,3,INTEGRATIVE BREADTH,"Excluding any ILS courses used towards the required Core ILS courses above, complete one additional ILS course from the following:",,,3,3,1040,1
@@ -3123,6 +3132,7 @@ guide-catalog:ay:2024-25:2,ay:2024-25,252,16,REQUIREMENTS FOR BOTH MUSIC EDUCATI
 guide-catalog:ay:2024-25:2,ay:2024-25,252,17,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Foundations of the Profession (complete one):,courses,1,3,3,1242,2
 guide-catalog:ay:2024-25:2,ay:2024-25,252,18,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Special Education,,,3,3,1242,2
 guide-catalog:ay:2024-25:2,ay:2024-25,252,19,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Literacy,,,3,3,1242,2
+guide-catalog:ay:2024-25:2,ay:2024-25,252,20,ELECTIVES FOR THE DEGREE TO REACH 120 CREDITS,"In addition to the requirements for the program, students need to earn additional free elective credit to total 120 credits to graduate.",,,,,1242,2
 guide-catalog:ay:2024-25:2,ay:2024-25,253,1,REQUIREMENTS,Students in the Choral/General option must complete the following:,,,,,1246,1
 guide-catalog:ay:2024-25:2,ay:2024-25,253,2,REQUIREMENTS,Applied Study,,,,,1246,1
 guide-catalog:ay:2024-25:2,ay:2024-25,253,3,REQUIREMENTS,Elementary/Intermediate (complete 8 credits):,credits,8,8,8,1246,1
@@ -3362,8 +3372,9 @@ guide-catalog:ay:2024-25:2,ay:2024-25,276,3,Economics,,,,,,1327,1
 guide-catalog:ay:2024-25:2,ay:2024-25,276,4,Philosophy,,,,,,1327,1
 guide-catalog:ay:2024-25:2,ay:2024-25,276,5,Political Science: Political Theory,,,,,,1327,1
 guide-catalog:ay:2024-25:2,ay:2024-25,276,6,Political Science: Institutions and Political Economy,,,,,,1327,2
-guide-catalog:ay:2024-25:2,ay:2024-25,276,7,CAPSTONE SEMINAR,,,,,,1327,2
-guide-catalog:ay:2024-25:2,ay:2024-25,276,8,CAPSTONE SEMINAR,Courses taken Pass/Fail do not count,,,,,1327,2
+guide-catalog:ay:2024-25:2,ay:2024-25,276,7,ELECTIVE DEPTH COURSE,Take one (1) additional course (3 credits) from the list of courses above in either Economics (p. 1327) or Philosophy (p. 1327).,,,,,1327,2
+guide-catalog:ay:2024-25:2,ay:2024-25,276,8,CAPSTONE SEMINAR,,,,,,1327,2
+guide-catalog:ay:2024-25:2,ay:2024-25,276,9,CAPSTONE SEMINAR,Courses taken Pass/Fail do not count,,,,,1327,2
 guide-catalog:ay:2024-25:2,ay:2024-25,277,1,REQUIREMENTS FOR THE MAJOR,30 credits are required in the following areas:,,,,,1329,2
 guide-catalog:ay:2024-25:2,ay:2024-25,277,2,DISTRIBUTION,Three courses and three areas required:,,,9,12,1330,1
 guide-catalog:ay:2024-25:2,ay:2024-25,277,3,DISTRIBUTION,International Relations,,,,,1330,1
@@ -3371,6 +3382,7 @@ guide-catalog:ay:2024-25:2,ay:2024-25,277,4,DISTRIBUTION,American Government,,,,
 guide-catalog:ay:2024-25:2,ay:2024-25,277,5,DISTRIBUTION,Political Theory,,,,,1330,2
 guide-catalog:ay:2024-25:2,ay:2024-25,277,6,DISTRIBUTION,Comparative Politics,,,,,1330,2
 guide-catalog:ay:2024-25:2,ay:2024-25,277,7,RESEARCH METHODS,Complete one course from:,courses,1,3,4,1331,2
+guide-catalog:ay:2024-25:2,ay:2024-25,277,8,ELECTIVES,Additional POLI SCI courses to attain 30 credits in the major.,,,,,1331,2
 guide-catalog:ay:2024-25:2,ay:2024-25,278,1,REQUIREMENTS FOR THE MAJOR,30 credits are required in the following areas:,,,,,1336,1
 guide-catalog:ay:2024-25:2,ay:2024-25,278,2,DISTRIBUTION,Three courses and three areas required:,,,9,12,1336,1
 guide-catalog:ay:2024-25:2,ay:2024-25,278,3,DISTRIBUTION,International Relations,,,,,1336,1
@@ -3378,6 +3390,7 @@ guide-catalog:ay:2024-25:2,ay:2024-25,278,4,DISTRIBUTION,American Government,,,,
 guide-catalog:ay:2024-25:2,ay:2024-25,278,5,DISTRIBUTION,Political Theory,,,,,1336,2
 guide-catalog:ay:2024-25:2,ay:2024-25,278,6,DISTRIBUTION,Comparative Politics,,,,,1337,1
 guide-catalog:ay:2024-25:2,ay:2024-25,278,7,RESEARCH METHODS,Complete one course from:,courses,1,3,4,1337,2
+guide-catalog:ay:2024-25:2,ay:2024-25,278,8,ELECTIVES,Additional POLI SCI courses to attain 30 credits in the major.,,,,,1337,2
 guide-catalog:ay:2024-25:2,ay:2024-25,279,1,REQUIREMENTS,Only 4 credits of Introductory requirement coursework will count in the certificate. Students must take at least one 3 credit Reading and Writing in Political Science course. Students may take more than one Reading and Writing in Political Science course to meet the certificate requirements; additional Reading and Writing in Political Science courses after the first count toward the required Intermediate and Advanced level Elective courses.,,,,,1341,1
 guide-catalog:ay:2024-25:2,ay:2024-25,279,2,REQUIREMENTS,Introductory Course (complete one),courses,1,3,4,1341,1
 guide-catalog:ay:2024-25:2,ay:2024-25,279,3,REQUIREMENTS,Reading and Writing in Political Science (complete one),courses,1,3,4,1341,1
@@ -3396,6 +3409,7 @@ guide-catalog:ay:2024-25:2,ay:2024-25,280,10,Developmental,,,,,,1345,1
 guide-catalog:ay:2024-25:2,ay:2024-25,280,11,Social and Personality,,,,,,1345,1
 guide-catalog:ay:2024-25:2,ay:2024-25,280,12,DEPTH,"Depth courses allow students to engage in depth with material in specific content areas in psychology. Depth courses include both a lecture component and a required discussion/lab section for all students, and they help students develop a deeper understanding of particular areas of psychology. Two courses are required:",courses,2,,,1345,2
 guide-catalog:ay:2024-25:2,ay:2024-25,280,13,CAPSTONE,Capstone courses allow students to explore current research in psychology in a seminar setting. One course is required:,courses,1,,,1345,2
+guide-catalog:ay:2024-25:2,ay:2024-25,280,14,ELECTIVES,"In addition to completion of the courses required above, students must complete at least 3 additional credits in PSYCH in courses numbered 300 and above. Students may complete any additional PSYCH course(s), including courses from: the Breadth, Depth, or Capstone areas, or directed/independent study and mentored research.",,,,,1345,2
 guide-catalog:ay:2024-25:2,ay:2024-25,281,1,REQUIREMENTS FOR THE MAJOR,"The major requires the completion of the six categories below (Foundation, Biology, Breadth, Depth, Capstone and Electives) and a minimum of 30 credits in PSYCH coursework.",,,,,1349,1
 guide-catalog:ay:2024-25:2,ay:2024-25,281,2,FOUNDATION,Introductory Psychology—one course:,courses,1,3,4,1349,1
 guide-catalog:ay:2024-25:2,ay:2024-25,281,3,FOUNDATION,Statistics—one course:,courses,1,3,3,1349,1
@@ -3409,6 +3423,7 @@ guide-catalog:ay:2024-25:2,ay:2024-25,281,10,Developmental,,,,,,1349,2
 guide-catalog:ay:2024-25:2,ay:2024-25,281,11,Social and Personality,,,,,,1349,2
 guide-catalog:ay:2024-25:2,ay:2024-25,281,12,DEPTH,"Depth courses allow students to engage in depth with material in specific content areas in psychology. Depth courses include both a lecture component and a required discussion/lab section for all students, and they help students develop a deeper understanding of particular areas of psychology. Two courses are required:",courses,2,,,1350,1
 guide-catalog:ay:2024-25:2,ay:2024-25,281,13,CAPSTONE,Capstone courses allow students to explore current research in psychology in a seminar setting. One course is required:,courses,1,,,1350,1
+guide-catalog:ay:2024-25:2,ay:2024-25,281,14,ELECTIVES,"In addition to completion of the courses required above, students must complete at least 3 additional credits in PSYCH in courses numbered 300 and above. Students may complete any additional PSYCH course(s), including courses from: the Breadth, Depth, or Capstone areas, or directed/independent study and mentored research.",,,,,1350,1
 guide-catalog:ay:2024-25:2,ay:2024-25,282,1,REQUIREMENTS FOR THE MAJOR,"Students must complete 30 credits in Religious Studies course work, to include:",,,,,1354,2
 guide-catalog:ay:2024-25:2,ay:2024-25,282,2,REQUIREMENTS FOR THE MAJOR,Gateway (Complete one course:),courses,1,3,3,1354,2
 guide-catalog:ay:2024-25:2,ay:2024-25,282,3,REQUIREMENTS FOR THE MAJOR,Middle Sequence,,,15,15,1354,2
@@ -3541,6 +3556,7 @@ guide-catalog:ay:2024-25:2,ay:2024-25,293,10,Social Psychology,,,,,,1409,1
 guide-catalog:ay:2024-25:2,ay:2024-25,293,11,Social Organization,,,,,,1409,1
 guide-catalog:ay:2024-25:2,ay:2024-25,293,12,Demography and Ecology,,,,,,1409,2
 guide-catalog:ay:2024-25:2,ay:2024-25,293,13,Community and Environmental Sociology,,,,,,1409,2
+guide-catalog:ay:2024-25:2,ay:2024-25,293,14,ELECTIVES,"Additional SOC courses to achieve the required 30 credits for the major. A maximum one introductory course (SOC 181, SOC/C&E SOC 210, SOC/C&E SOC 211) may count toward the 30 required for the major.",,,,,1409,2
 guide-catalog:ay:2024-25:2,ay:2024-25,294,1,REQUIREMENTS,"• at least 36 credits of coursework in the SOC subject, and",,,,,1413,1
 guide-catalog:ay:2024-25:2,ay:2024-25,294,2,ADDITIONAL CAR REQUIREMENTS,Additional Statistics,,,,,1413,1
 guide-catalog:ay:2024-25:2,ay:2024-25,294,3,ADDITIONAL CAR REQUIREMENTS,Complete two courses:,courses,2,,,1413,1
@@ -3561,6 +3577,7 @@ guide-catalog:ay:2024-25:2,ay:2024-25,295,10,Social Psychology,,,,,,1416,1
 guide-catalog:ay:2024-25:2,ay:2024-25,295,11,Social Organization,,,,,,1416,1
 guide-catalog:ay:2024-25:2,ay:2024-25,295,12,Demography and Ecology,,,,,,1416,1
 guide-catalog:ay:2024-25:2,ay:2024-25,295,13,Community and Environmental Sociology,,,,,,1416,2
+guide-catalog:ay:2024-25:2,ay:2024-25,295,14,ELECTIVES,"Additional SOC courses to achieve the required 30 credits for the major. A maximum one introductory course (SOC 181, SOC/C&E SOC 210, SOC/C&E SOC 211) may count toward the 30 required for the major.",,,,,1416,2
 guide-catalog:ay:2024-25:2,ay:2024-25,296,1,REQUIREMENTS,"• at least 36 credits of coursework in the SOC subject, and",,,,,1419,2
 guide-catalog:ay:2024-25:2,ay:2024-25,296,2,ADDITIONAL CAR REQUIREMENTS,Additional Statistics,,,,,1419,2
 guide-catalog:ay:2024-25:2,ay:2024-25,296,3,ADDITIONAL CAR REQUIREMENTS,Complete two courses:,courses,2,,,1419,2
@@ -3801,57 +3818,57 @@ guide-catalog:ay:2024-25:2,ay:2024-25,318,13,BUSINESS: INTERNATIONAL BUSINESS MA
 guide-catalog:ay:2024-25:2,ay:2024-25,318,14,BUSINESS: INTERNATIONAL BUSINESS MAJOR REQUIREMENTS,Semester Abroad,,,,,1504,1
 guide-catalog:ay:2024-25:2,ay:2024-25,318,15,BUSINESS: INTERNATIONAL BUSINESS MAJOR REQUIREMENTS,Complete a semester abroad on an approved program within the region of emphasis selected (found below),,,,,1504,1
 guide-catalog:ay:2024-25:2,ay:2024-25,318,16,REGIONS OF EMPHASIS,Students must take 9 credits of language or area studies courses applicable to the region of emphasis. It is recommended to take at least one 3 credit language course applicable to your study abroad destination (unless the official language of that nation is English). Students must also choose a study abroad program that aligns with their region of emphasis.,,,,,1504,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,17,Language Courses,Arabic,,,,,1504,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,18,Language Courses,Hausa,,,,,1504,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,19,Language Courses,Swahili,,,,,1504,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,20,Language Courses,Wolof,,,,,1504,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,21,Language Courses,Zulu,,,,,1504,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,22,Area Studies Courses,,,,,,1504,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,23,Language Courses,Chinese,,,,,1505,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,24,Language Courses,Japanese,,,,,1505,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,25,Language Courses,Korean,,,,,1506,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,26,Area Studies Courses,,,,,,1506,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,27,Language Courses,Spanish,,,,,1506,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,28,Language Courses,Portuguese,,,,,1507,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,29,Language Courses,Quechua,,,,,1507,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,30,Language Courses,Yucatec Maya,,,,,1508,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,31,Area Studies Courses,,,,,,1508,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,32,Language Courses,Arabic,,,,,1508,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,33,Language Courses,Hebrew,,,,,1509,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,34,Language Courses,Turkish,,,,,1509,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,35,Language Courses,Persian,,,,,1509,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,36,Area Studies Courses,,,,,,1509,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,37,Language Courses,Czech,,,,,1509,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,38,Language Courses,Kazakh,,,,,1509,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,39,Language Courses,Polish,,,,,1509,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,40,Language Courses,Russian,,,,,1509,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,41,Language Courses,Serbo-Croatian,,,,,1510,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,42,Area Studies Courses,,,,,,1510,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,43,Language Courses,Hindi,,,,,1511,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,44,Language Courses,Persian,,,,,1511,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,45,Language Courses,Tibetan,,,,,1511,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,46,Language Courses,Urdu,,,,,1511,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,47,Area Studies Courses,,,,,,1511,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,48,Language Courses,Filipino (Tagalong),,,,,1511,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,49,Language Courses,Hmong,,,,,1511,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,50,Language Courses,Indonesian,,,,,1512,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,51,Language Courses,Khmer,,,,,1512,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,52,Language Courses,Thai,,,,,1512,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,53,Language Courses,Vietnamese,,,,,1512,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,54,Area Studies Courses,,,,,,1512,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,55,Language Courses,Czech,,,,,1512,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,56,Language Courses,Danish,,,,,1512,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,57,Language Courses,Dutch,,,,,1513,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,58,Language Courses,Finnish,,,,,1513,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,59,Language Courses,French,,,,,1513,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,60,Language Courses,German,,,,,1513,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,61,Language Courses,Italian,,,,,1513,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,62,Language Courses,Norwegian,,,,,1514,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,63,Language Courses,Polish,,,,,1514,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,64,Language Courses,Portuguese,,,,,1514,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,65,Language Courses,Spanish,,,,,1514,2
-guide-catalog:ay:2024-25:2,ay:2024-25,318,66,Language Courses,Swedish,,,,,1515,1
-guide-catalog:ay:2024-25:2,ay:2024-25,318,67,Area Studies Courses,,,,,,1515,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,17,AFRICA: Language Courses,Arabic,,,,,1504,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,18,AFRICA: Language Courses,Hausa,,,,,1504,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,19,AFRICA: Language Courses,Swahili,,,,,1504,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,20,AFRICA: Language Courses,Wolof,,,,,1504,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,21,AFRICA: Language Courses,Zulu,,,,,1504,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,22,AFRICA: Area Studies Courses,,,,,,1504,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,23,EAST ASIA: Language Courses,Chinese,,,,,1505,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,24,EAST ASIA: Language Courses,Japanese,,,,,1505,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,25,EAST ASIA: Language Courses,Korean,,,,,1506,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,26,EAST ASIA: Area Studies Courses,,,,,,1506,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,27,LATIN AMERICA AND THE CARIBBEAN: Language Courses,Spanish,,,,,1506,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,28,LATIN AMERICA AND THE CARIBBEAN: Language Courses,Portuguese,,,,,1507,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,29,LATIN AMERICA AND THE CARIBBEAN: Language Courses,Quechua,,,,,1507,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,30,LATIN AMERICA AND THE CARIBBEAN: Language Courses,Yucatec Maya,,,,,1508,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,31,LATIN AMERICA AND THE CARIBBEAN: Area Studies Courses,,,,,,1508,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,32,MIDDLE EAST: Language Courses,Arabic,,,,,1508,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,33,MIDDLE EAST: Language Courses,Hebrew,,,,,1509,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,34,MIDDLE EAST: Language Courses,Turkish,,,,,1509,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,35,MIDDLE EAST: Language Courses,Persian,,,,,1509,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,36,MIDDLE EAST: Area Studies Courses,,,,,,1509,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,37,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Language Courses",Czech,,,,,1509,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,38,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Language Courses",Kazakh,,,,,1509,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,39,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Language Courses",Polish,,,,,1509,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,40,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Language Courses",Russian,,,,,1509,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,41,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Language Courses",Serbo-Croatian,,,,,1510,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,42,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Area Studies Courses",,,,,,1510,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,43,SOUTH ASIA: Language Courses,Hindi,,,,,1511,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,44,SOUTH ASIA: Language Courses,Persian,,,,,1511,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,45,SOUTH ASIA: Language Courses,Tibetan,,,,,1511,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,46,SOUTH ASIA: Language Courses,Urdu,,,,,1511,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,47,SOUTH ASIA: Area Studies Courses,,,,,,1511,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,48,SOUTHEAST ASIA & OCEANIA: Language Courses,Filipino (Tagalong),,,,,1511,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,49,SOUTHEAST ASIA & OCEANIA: Language Courses,Hmong,,,,,1511,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,50,SOUTHEAST ASIA & OCEANIA: Language Courses,Indonesian,,,,,1512,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,51,SOUTHEAST ASIA & OCEANIA: Language Courses,Khmer,,,,,1512,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,52,SOUTHEAST ASIA & OCEANIA: Language Courses,Thai,,,,,1512,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,53,SOUTHEAST ASIA & OCEANIA: Language Courses,Vietnamese,,,,,1512,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,54,SOUTHEAST ASIA & OCEANIA: Area Studies Courses,,,,,,1512,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,55,WESTERN EUROPE: Language Courses,Czech,,,,,1512,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,56,WESTERN EUROPE: Language Courses,Danish,,,,,1512,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,57,WESTERN EUROPE: Language Courses,Dutch,,,,,1513,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,58,WESTERN EUROPE: Language Courses,Finnish,,,,,1513,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,59,WESTERN EUROPE: Language Courses,French,,,,,1513,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,60,WESTERN EUROPE: Language Courses,German,,,,,1513,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,61,WESTERN EUROPE: Language Courses,Italian,,,,,1513,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,62,WESTERN EUROPE: Language Courses,Norwegian,,,,,1514,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,63,WESTERN EUROPE: Language Courses,Polish,,,,,1514,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,64,WESTERN EUROPE: Language Courses,Portuguese,,,,,1514,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,65,WESTERN EUROPE: Language Courses,Spanish,,,,,1514,2
+guide-catalog:ay:2024-25:2,ay:2024-25,318,66,WESTERN EUROPE: Language Courses,Swedish,,,,,1515,1
+guide-catalog:ay:2024-25:2,ay:2024-25,318,67,WESTERN EUROPE: Area Studies Courses,,,,,,1515,2
 guide-catalog:ay:2024-25:2,ay:2024-25,319,1,PRE-BUSINESS REQUIREMENTS,Communication Part A,,,,,1519,2
 guide-catalog:ay:2024-25:2,ay:2024-25,319,2,PRE-BUSINESS REQUIREMENTS,"Complete one course designated Communication Part A, preferably:",,,0,3,1519,2
 guide-catalog:ay:2024-25:2,ay:2024-25,319,3,PRE-BUSINESS REQUIREMENTS,Completion of Communication Part A based on UW Placement Test,,,,,1519,2
@@ -4108,6 +4125,8 @@ guide-catalog:ay:2024-25:2,ay:2024-25,343,12,3D Studio,Select one of the followi
 guide-catalog:ay:2024-25:2,ay:2024-25,343,13,4D Studio,Select one of the following:,courses,1,,,1625,2
 guide-catalog:ay:2024-25:2,ay:2024-25,343,14,Graphics,Select one of the following:,courses,1,,,1625,2
 guide-catalog:ay:2024-25:2,ay:2024-25,343,15,ART COLLOQUIUM,Complete the following:,all,,,,1625,2
+guide-catalog:ay:2024-25:2,ay:2024-25,343,16,ADVANCED STUDIO REQUIREMENT,"Complete a 500-level or 600-level Art studio course in two disciplines. ART 508, ART 608, and ART 699 will not fulfill this requirement.",,,,,1625,2
+guide-catalog:ay:2024-25:2,ay:2024-25,343,17,ELECTIVE STUDIO COURSES,Select elective studio courses to reach the minimum of 72 credits.,,,,,1626,1
 guide-catalog:ay:2024-25:2,ay:2024-25,344,1,AESTHETICS REQUIREMENTS - GRAPHIC DESIGN OPTION,"The BFA Graphic Design option program requires a total of 18 aesthetics credits, including four required courses. The remaining credits will be met by selecting from a list of aesthetics electives. Additional aesthetics courses may be approved by the art department advisor.",,,,,1629,1
 guide-catalog:ay:2024-25:2,ay:2024-25,344,2,REQUIRED AESTHETICS COURSES,,all,,,,1629,2
 guide-catalog:ay:2024-25:2,ay:2024-25,344,3,REQUIRED AESTHETICS COURSES,Select one additional courses from the following:,courses,1,4,4,1629,2
@@ -4123,6 +4142,8 @@ guide-catalog:ay:2024-25:2,ay:2024-25,344,12,3D Studio,Select one of the followi
 guide-catalog:ay:2024-25:2,ay:2024-25,344,13,4D Studio,Select one of the following:,courses,1,,,1632,2
 guide-catalog:ay:2024-25:2,ay:2024-25,344,14,VISITING ARTIST LECTURE SERIES - GRAPHIC DESIGN OPTION,Complete the following:,all,,,,1633,1
 guide-catalog:ay:2024-25:2,ay:2024-25,344,15,ADDITIONAL STUDIOS - GRAPHIC DESIGN OPTION,"Complete at least 20 studio credits of graphic design coursework, to include at least one 500 or 600 level course, from the following list:",credits,20,,,1633,1
+guide-catalog:ay:2024-25:2,ay:2024-25,344,16,ADVANCED LEVEL COURSE IN A SECOND DISCIPLINE,"BFA-Art Graphic Design option students must plan for and complete an advanced-level (500-600) studio course in a secondary discipline of their choice. Common selections are in digital media, drawing/painting, video, glass, printmaking, and photography.",,,,,1633,1
+guide-catalog:ay:2024-25:2,ay:2024-25,344,17,ELECTIVE STUDIO COURSES,Select additional elective studio courses to reach the minimum of 72 credits.,,,,,1633,1
 guide-catalog:ay:2024-25:2,ay:2024-25,345,1,AESTHETICS REQUIREMENTS,,,,,,1637,1
 guide-catalog:ay:2024-25:2,ay:2024-25,345,2,AESTHETICS REQUIREMENTS,Select two additional courses from the following:,,,8,8,1637,1
 guide-catalog:ay:2024-25:2,ay:2024-25,345,3,AESTHETICS REQUIREMENTS,"If taken prior to summer, 2018, ART 438 may count toward either the aesthetics or studio requirements, but not both. Effective summer, 2018, it may only count toward the aesthetics requirement. This course is designed for students pursuing graphic design.",,,,,1637,1
@@ -4134,6 +4155,8 @@ guide-catalog:ay:2024-25:2,ay:2024-25,345,8,3D Studio,Select one of the followin
 guide-catalog:ay:2024-25:2,ay:2024-25,345,9,4D Studio,Select one of the following:,courses,1,,,1637,2
 guide-catalog:ay:2024-25:2,ay:2024-25,345,10,Graphics,Select one of the following:,courses,1,,,1638,1
 guide-catalog:ay:2024-25:2,ay:2024-25,345,11,ART COLLOQUIUM,Complete the following:,all,,,,1638,1
+guide-catalog:ay:2024-25:2,ay:2024-25,345,12,ADVANCED STUDIO REQUIREMENT,"Complete a 500-level or 600-level art studio course in at least one discipline. ART 508, ART 608, and ART 699 will not fulfill this requirement.",,,,,1638,1
+guide-catalog:ay:2024-25:2,ay:2024-25,345,13,ELECTIVE STUDIO COURSES,Select elective studio courses to reach the minimum of 45 credits.,,,,,1638,1
 guide-catalog:ay:2024-25:2,ay:2024-25,346,1,AESTHETICS REQUIREMENTS - GRAPHIC DESIGN OPTION,,,,,,1641,2
 guide-catalog:ay:2024-25:2,ay:2024-25,346,2,AESTHETICS REQUIREMENTS - GRAPHIC DESIGN OPTION,Select one additional courses from the following:,courses,1,4,4,1641,2
 guide-catalog:ay:2024-25:2,ay:2024-25,346,3,MAJOR REQUIREMENTS - GRAPHIC DESIGN OPTION,"Complete a minimum of 45 studio credits, including the specific coursework below. No more than 58 studio credits will be counted toward the minimum 120 credits required for the BS degree. Thus, if a student wishes to graduate with the minimum of 120 credits, 62 of these credits must be ""non-studio"" coursework. Major residency requirement: Students completing the BS degree must complete at least 24 credits of major studio coursework in residence on the UW–Madison campus. All graphic design coursework must be completed in residence. Art and BFA degree students have priority access to studio courses. Note: Some courses are offered for 3 or 4 credits; it is preferred that the course be taken for 4 credits.",,,,,1641,2
@@ -4145,6 +4168,7 @@ guide-catalog:ay:2024-25:2,ay:2024-25,346,8,3D Studio,Select one of the followin
 guide-catalog:ay:2024-25:2,ay:2024-25,346,9,4D Studio,Select one of the following:,courses,1,,,1642,2
 guide-catalog:ay:2024-25:2,ay:2024-25,346,10,VISITING ARTIST LECTURE SERIES - GRAPHIC DESIGN OPTION,Complete the following:,all,,,,1642,2
 guide-catalog:ay:2024-25:2,ay:2024-25,346,11,ADDITIONAL STUDIOS - GRAPHIC DESIGN OPTION,"Complete 12 Graphic Design elective credits from the following list, to include at least one 500 or 600 level course.",credits,12,,,1642,2
+guide-catalog:ay:2024-25:2,ay:2024-25,346,12,ELECTIVE STUDIO COURSES,Select additional elective studio courses to reach the minimum of 45 credits.,,,,,1642,2
 guide-catalog:ay:2024-25:2,ay:2024-25,347,1,REQUIREMENTS,The Graphic Design Certificate requires a minimum of 18 credits as distributed below. At least 12 credits must be completed in residence in the Art Department. Study abroad credits do not count toward the residency requirement.,,,,,1644,2
 guide-catalog:ay:2024-25:2,ay:2024-25,347,2,REQUIREMENTS,"To declare the certificate, complete either course with a grade of B or better",,,,,1644,2
 guide-catalog:ay:2024-25:2,ay:2024-25,347,3,REQUIREMENTS,"After certificate declaration, complete both courses",,,,,1644,2
@@ -4167,19 +4191,20 @@ guide-catalog:ay:2024-25:2,ay:2024-25,349,11,Electives,Courses are lab or field 
 guide-catalog:ay:2024-25:2,ay:2024-25,349,12,Electives,Area 2: Cell and Molecular Biology,,,,,1649,2
 guide-catalog:ay:2024-25:2,ay:2024-25,349,13,Electives,Area 3: Physiology,,,,,1649,2
 guide-catalog:ay:2024-25:2,ay:2024-25,349,14,Electives,Courses are lab or field courses.,,,,,1649,2
-guide-catalog:ay:2024-25:2,ay:2024-25,350,1,MINOR REQUIREMENTS,"Complete at least 22 credits, including the following:",,,,,1650,1
-guide-catalog:ay:2024-25:2,ay:2024-25,350,2,MINOR REQUIREMENTS,Introductory Chemistry,,,,,1650,1
-guide-catalog:ay:2024-25:2,ay:2024-25,350,3,MINOR REQUIREMENTS,Select one of the following:,courses,1,5,9,1650,1
-guide-catalog:ay:2024-25:2,ay:2024-25,350,4,MINOR REQUIREMENTS,Analytical Chemistry,,,,,1650,1
-guide-catalog:ay:2024-25:2,ay:2024-25,350,5,MINOR REQUIREMENTS,Select one of the following:,courses,1,4,5,1650,1
-guide-catalog:ay:2024-25:2,ay:2024-25,350,6,MINOR REQUIREMENTS,Organic Chemistry,,,,,1650,1
-guide-catalog:ay:2024-25:2,ay:2024-25,350,7,MINOR REQUIREMENTS,Select one of the following options:,,,7,8,1650,1
-guide-catalog:ay:2024-25:2,ay:2024-25,350,8,MINOR REQUIREMENTS,Option 1:,,,,,1650,1
-guide-catalog:ay:2024-25:2,ay:2024-25,350,9,MINOR REQUIREMENTS,Option 2:,,,,,1650,2
-guide-catalog:ay:2024-25:2,ay:2024-25,350,10,MINOR REQUIREMENTS,Inorganic Chemistry,,,4,4,1650,2
-guide-catalog:ay:2024-25:2,ay:2024-25,350,11,MINOR REQUIREMENTS,Physical Chemistry,,,3,3,1650,2
-guide-catalog:ay:2024-25:2,ay:2024-25,350,12,MINOR REQUIREMENTS,Electives,,,,,1650,2
-guide-catalog:ay:2024-25:2,ay:2024-25,350,13,MINOR REQUIREMENTS,Complete Chemistry electives to total 22 credits,,,,,1650,2
+guide-catalog:ay:2024-25:2,ay:2024-25,350,1,PREREQUISITE COURSEWORK,Students must complete prerequisite coursework (p. 1650) before enrolling in some of the required courses for minor.,,,,,1650,1
+guide-catalog:ay:2024-25:2,ay:2024-25,350,2,MINOR REQUIREMENTS,"Complete at least 22 credits, including the following:",,,,,1650,1
+guide-catalog:ay:2024-25:2,ay:2024-25,350,3,MINOR REQUIREMENTS,Introductory Chemistry,,,,,1650,1
+guide-catalog:ay:2024-25:2,ay:2024-25,350,4,MINOR REQUIREMENTS,Select one of the following:,courses,1,5,9,1650,1
+guide-catalog:ay:2024-25:2,ay:2024-25,350,5,MINOR REQUIREMENTS,Analytical Chemistry,,,,,1650,1
+guide-catalog:ay:2024-25:2,ay:2024-25,350,6,MINOR REQUIREMENTS,Select one of the following:,courses,1,4,5,1650,1
+guide-catalog:ay:2024-25:2,ay:2024-25,350,7,MINOR REQUIREMENTS,Organic Chemistry,,,,,1650,1
+guide-catalog:ay:2024-25:2,ay:2024-25,350,8,MINOR REQUIREMENTS,Select one of the following options:,,,7,8,1650,1
+guide-catalog:ay:2024-25:2,ay:2024-25,350,9,MINOR REQUIREMENTS,Option 1:,,,,,1650,1
+guide-catalog:ay:2024-25:2,ay:2024-25,350,10,MINOR REQUIREMENTS,Option 2:,,,,,1650,2
+guide-catalog:ay:2024-25:2,ay:2024-25,350,11,MINOR REQUIREMENTS,Inorganic Chemistry,,,4,4,1650,2
+guide-catalog:ay:2024-25:2,ay:2024-25,350,12,MINOR REQUIREMENTS,Physical Chemistry,,,3,3,1650,2
+guide-catalog:ay:2024-25:2,ay:2024-25,350,13,MINOR REQUIREMENTS,Electives,,,,,1650,2
+guide-catalog:ay:2024-25:2,ay:2024-25,350,14,MINOR REQUIREMENTS,Complete Chemistry electives to total 22 credits,,,,,1650,2
 guide-catalog:ay:2024-25:2,ay:2024-25,351,1,MAJOR REQUIREMENTS,"Complete all the courses listed below. At least 15 credits of upper-level major coursework (courses number 300–699) must be taken in residence on the UW–Madison campus for graduation. Students must complete the three ""gateway"" courses—CS&D 201, CS&D 202, and CS&D 240—to be eligible for admission. Prospective applicants typically begin taking the three-course “gateway” sequence as sophomores. A grade point average of 3.0 or better must also be earned across these three courses the first time these courses are attempted.",,,,,1653,1
 guide-catalog:ay:2024-25:2,ay:2024-25,351,2,DISCIPLINE-RELATED COURSEWORK,Required Course,all,,,,1653,2
 guide-catalog:ay:2024-25:2,ay:2024-25,351,3,DISCIPLINE-RELATED COURSEWORK,Select a statistics course; the following are recommended:,,,3,4,1653,2
@@ -4228,30 +4253,31 @@ guide-catalog:ay:2024-25:2,ay:2024-25,357,7,PROFESSIONAL SEQUENCE,"May be taken 
 guide-catalog:ay:2024-25:2,ay:2024-25,358,1,REQUIREMENTS,"Complete the following course work in addition to the degree requirements of Elementary Education. Certification in English as a Second Language, Kindergarten through Grade 12 requires the completion of the Elementary Education degree program. The four requirements listed here will also fulfill the 6 credits of electives required for Elementary Education.",,,,,1672,2
 guide-catalog:ay:2024-25:2,ay:2024-25,358,2,REQUIREMENTS,"Complete 3 credits of Elementary Education K-9 program electives, excluding these three required courses.",,,3,3,1672,2
 guide-catalog:ay:2024-25:2,ay:2024-25,359,1,REQUIREMENTS,"The English Language Arts minor requires the completion of 24 credits to include the requirements of each group of courses. A minimum cumulative grade point average of 2.75 is required, based on all UW–Madison coursework included in the minor.",,,,,1673,1
-guide-catalog:ay:2024-25:2,ay:2024-25,359,2,INTERNATIONAL LITERATURE,Select one course from the following:,,,,,1673,1
-guide-catalog:ay:2024-25:2,ay:2024-25,359,3,International Literature Courses,African Cultural Studies,,,,,1673,1
-guide-catalog:ay:2024-25:2,ay:2024-25,359,4,International Literature Courses,Folklore,,,,,1673,2
-guide-catalog:ay:2024-25:2,ay:2024-25,359,5,International Literature Courses,"Any Literature in Translation course with the ""L"" breadth code",,,,,1673,2
-guide-catalog:ay:2024-25:2,ay:2024-25,359,6,AMERICAN SOCIAL LITERATURE,Select one course from the following:,,,,,1673,2
-guide-catalog:ay:2024-25:2,ay:2024-25,359,7,American Social Literature Courses,African American Studies,,,,,1673,2
-guide-catalog:ay:2024-25:2,ay:2024-25,359,8,American Social Literature Courses,American Indian Studies,,,,,1673,2
-guide-catalog:ay:2024-25:2,ay:2024-25,359,9,American Social Literature Courses,English,,,,,1673,2
-guide-catalog:ay:2024-25:2,ay:2024-25,359,10,MASS COMMUNICATION,Select one course from the following:,,,,,1674,1
-guide-catalog:ay:2024-25:2,ay:2024-25,359,11,Mass Communication Courses,African American Studies,,,,,1674,1
-guide-catalog:ay:2024-25:2,ay:2024-25,359,12,Mass Communication Courses,American Indian Studies,,,,,1674,1
-guide-catalog:ay:2024-25:2,ay:2024-25,359,13,Mass Communication Courses,Asian American Studies,,,,,1674,1
-guide-catalog:ay:2024-25:2,ay:2024-25,359,14,Mass Communication Courses,Chican@ and Latin@ Studies,,,,,1674,1
-guide-catalog:ay:2024-25:2,ay:2024-25,359,15,Mass Communication Courses,Communication Arts,,,,,1674,1
-guide-catalog:ay:2024-25:2,ay:2024-25,359,16,Mass Communication Courses,History,,,,,1674,1
-guide-catalog:ay:2024-25:2,ay:2024-25,359,17,Mass Communication Courses,Journalism,,,,,1674,1
-guide-catalog:ay:2024-25:2,ay:2024-25,359,18,Mass Communication Courses,Life Sciences Communication,,,,,1674,1
-guide-catalog:ay:2024-25:2,ay:2024-25,359,19,SPEECH COMMUNICATION,Select one course from the following:,,,,,1674,1
-guide-catalog:ay:2024-25:2,ay:2024-25,359,20,Speech Communication Courses,Communication Arts,,,,,1674,2
-guide-catalog:ay:2024-25:2,ay:2024-25,359,21,Speech Communication Courses,Theatre,,,,,1674,2
-guide-catalog:ay:2024-25:2,ay:2024-25,359,22,ENGLISH COMPOSITION,Select one course from the following:,,,,,1674,2
-guide-catalog:ay:2024-25:2,ay:2024-25,359,23,English Composition Courses,,,,,,1674,2
-guide-catalog:ay:2024-25:2,ay:2024-25,359,24,ELECTIVES,Select any course from the areas above (excluding introductory literature) or from the following options to reach the minimum of 24 credits:,,,,,1674,2
-guide-catalog:ay:2024-25:2,ay:2024-25,359,25,Elective Courses,,,,,,1674,2
+guide-catalog:ay:2024-25:2,ay:2024-25,359,2,INTRODUCTORY LITERATURE,"Complete two introductory literature courses. Courses with a Literature breadth designation from many departments—e.g., Comparative Literature, Classics, African Languages and Literature, English, or Theatre —may be selected to meet this requirement.",,,,,1673,1
+guide-catalog:ay:2024-25:2,ay:2024-25,359,3,INTERNATIONAL LITERATURE,Select one course from the following:,,,,,1673,1
+guide-catalog:ay:2024-25:2,ay:2024-25,359,4,International Literature Courses,African Cultural Studies,,,,,1673,1
+guide-catalog:ay:2024-25:2,ay:2024-25,359,5,International Literature Courses,Folklore,,,,,1673,2
+guide-catalog:ay:2024-25:2,ay:2024-25,359,6,International Literature Courses,"Any Literature in Translation course with the ""L"" breadth code",,,,,1673,2
+guide-catalog:ay:2024-25:2,ay:2024-25,359,7,AMERICAN SOCIAL LITERATURE,Select one course from the following:,,,,,1673,2
+guide-catalog:ay:2024-25:2,ay:2024-25,359,8,American Social Literature Courses,African American Studies,,,,,1673,2
+guide-catalog:ay:2024-25:2,ay:2024-25,359,9,American Social Literature Courses,American Indian Studies,,,,,1673,2
+guide-catalog:ay:2024-25:2,ay:2024-25,359,10,American Social Literature Courses,English,,,,,1673,2
+guide-catalog:ay:2024-25:2,ay:2024-25,359,11,MASS COMMUNICATION,Select one course from the following:,,,,,1674,1
+guide-catalog:ay:2024-25:2,ay:2024-25,359,12,Mass Communication Courses,African American Studies,,,,,1674,1
+guide-catalog:ay:2024-25:2,ay:2024-25,359,13,Mass Communication Courses,American Indian Studies,,,,,1674,1
+guide-catalog:ay:2024-25:2,ay:2024-25,359,14,Mass Communication Courses,Asian American Studies,,,,,1674,1
+guide-catalog:ay:2024-25:2,ay:2024-25,359,15,Mass Communication Courses,Chican@ and Latin@ Studies,,,,,1674,1
+guide-catalog:ay:2024-25:2,ay:2024-25,359,16,Mass Communication Courses,Communication Arts,,,,,1674,1
+guide-catalog:ay:2024-25:2,ay:2024-25,359,17,Mass Communication Courses,History,,,,,1674,1
+guide-catalog:ay:2024-25:2,ay:2024-25,359,18,Mass Communication Courses,Journalism,,,,,1674,1
+guide-catalog:ay:2024-25:2,ay:2024-25,359,19,Mass Communication Courses,Life Sciences Communication,,,,,1674,1
+guide-catalog:ay:2024-25:2,ay:2024-25,359,20,SPEECH COMMUNICATION,Select one course from the following:,,,,,1674,1
+guide-catalog:ay:2024-25:2,ay:2024-25,359,21,Speech Communication Courses,Communication Arts,,,,,1674,2
+guide-catalog:ay:2024-25:2,ay:2024-25,359,22,Speech Communication Courses,Theatre,,,,,1674,2
+guide-catalog:ay:2024-25:2,ay:2024-25,359,23,ENGLISH COMPOSITION,Select one course from the following:,,,,,1674,2
+guide-catalog:ay:2024-25:2,ay:2024-25,359,24,English Composition Courses,,,,,,1674,2
+guide-catalog:ay:2024-25:2,ay:2024-25,359,25,ELECTIVES,Select any course from the areas above (excluding introductory literature) or from the following options to reach the minimum of 24 credits:,,,,,1674,2
+guide-catalog:ay:2024-25:2,ay:2024-25,359,26,Elective Courses,,,,,,1674,2
 guide-catalog:ay:2024-25:2,ay:2024-25,360,1,REQUIREMENTS,"The English minor requires the completion of 24–30 credits to include the coursework listed below. A minimum cumulative grade point average of 2.75 is required, based on all UW–Madison coursework included in the minor. Note: Six credits of introductory literature must be completed prior to enrolling in coursework required for the English minor. Courses with a Literature breadth designation from many subjects—e.g., Comparative Literature, Classical & Ancient Near Eastern Studies, African Cultural Studies, or Theatre and Drama—may be selected to meet this requirement. Students are encouraged to explore these options, although introductory English department coursework may also be used in this capacity.",,,,,1675,1
 guide-catalog:ay:2024-25:2,ay:2024-25,360,2,REQUIREMENTS,Required Courses,,,,,1675,1
 guide-catalog:ay:2024-25:2,ay:2024-25,360,3,REQUIREMENTS,Complete the following:,all,,,,1675,1
@@ -4298,6 +4324,7 @@ guide-catalog:ay:2024-25:2,ay:2024-25,363,12,ANCIENT/MEDIEVAL HISTORY,Complete o
 guide-catalog:ay:2024-25:2,ay:2024-25,363,13,Ancient/Medieval History Course Options,,,,,,1683,1
 guide-catalog:ay:2024-25:2,ay:2024-25,363,14,HISTORICAL RESEARCH,Select one course. This course may also be counted toward the fulfillment of the other distribution requirements above. HISTORY 201 is specifically designed to be a research methods course and is strongly recommended. Multiple topics will be offered every fall and spring under this number.,,,,,1683,2
 guide-catalog:ay:2024-25:2,ay:2024-25,363,15,Historical Research Course Options,,,,,,1683,2
+guide-catalog:ay:2024-25:2,ay:2024-25,363,16,ELECTIVES,"Complete additional coursework, if necessary, to reach the minimum of 24 credits. It is recommended that students completing the history minor take a one-year continuous course in American history (e.g., HISTORY 101 Amer Hist to the Civil War Era, the Origin & Growth of the U S and HISTORY 102 American History, Civil War Era to the Present).",,,,,1683,2
 guide-catalog:ay:2024-25:2,ay:2024-25,364,1,SCIENCE COMPONENT,"Complete the following requirements: • At least 18 credits from the courses listed below. Additional courses can be considered; please consult with an advisor in the School of Education Student Services office, 139 Education Building. • One course in each of three of the four science areas of biology, chemistry, physics, and earth and space science from the approved list, below. Integrated Liberal Studies 153 does not count in any of the areas, but can count toward the 18 credit total. • At least 6 credits of coursework from the courses listed below that are not marked with an asterisk (*). Courses with the asterisk are considered to be introductory level courses.",,,,,1684,2
 guide-catalog:ay:2024-25:2,ay:2024-25,364,2,Biology course options,Biochemistry,,,,,1684,2
 guide-catalog:ay:2024-25:2,ay:2024-25,364,3,Biology course options,All courses numbered 500 and above,,,,,1684,2
@@ -4353,6 +4380,7 @@ guide-catalog:ay:2024-25:2,ay:2024-25,368,7,Political Theory,,,,,,1688,2
 guide-catalog:ay:2024-25:2,ay:2024-25,368,8,American Government,,,,,,1688,2
 guide-catalog:ay:2024-25:2,ay:2024-25,368,9,Comparative Politics,,,,,,1689,1
 guide-catalog:ay:2024-25:2,ay:2024-25,368,10,International Relations,,,,,,1689,2
+guide-catalog:ay:2024-25:2,ay:2024-25,368,11,ELECTIVES,"Complete additional coursework, if necessary, to reach the minimum of 24 credits.",,,,,1690,1
 guide-catalog:ay:2024-25:2,ay:2024-25,369,1,REQUIRED COURSES,,all,,,,1690,2
 guide-catalog:ay:2024-25:2,ay:2024-25,369,2,ELECTIVES,"The 6 credits of electives can be taken concurrently with required certificate classes. Students can choose to concentrate their electives on the following themes, but are not required to do so. In selecting courses we will encourage students to consider courses both relevant to the areas of interest, but also issues raised in the certificate’s required courses. Course selection can be guided in consultation with the certificate advisor.",,,,,1690,2
 guide-catalog:ay:2024-25:2,ay:2024-25,369,3,FOCUS ON SCHOOL OF EDUCATION- ORIENTED TOPICS,,,,,,1690,2
@@ -4418,6 +4446,7 @@ guide-catalog:ay:2024-25:2,ay:2024-25,372,55,Global Comparative or Non-Western C
 guide-catalog:ay:2024-25:2,ay:2024-25,372,56,Global Comparative or Non-Western Cultures,"Latin American, Caribbean, and Iberian Studies",,,,,1702,1
 guide-catalog:ay:2024-25:2,ay:2024-25,372,57,Global Comparative or Non-Western Cultures,Political Science,,,,,1702,1
 guide-catalog:ay:2024-25:2,ay:2024-25,372,58,Global Comparative or Non-Western Cultures,Sociology,,,,,1702,1
+guide-catalog:ay:2024-25:2,ay:2024-25,372,59,ELECTIVES,"Choose additional electives to reach the minimum of 24 credits. Electives must be chosen from the courses listed above or from the departments of Economics, Geography, History, Political Science, Psychology and Sociology.",,,,,1702,1
 guide-catalog:ay:2024-25:2,ay:2024-25,373,1,REQUIREMENTS,"Complete a minimum of 24 credits. A minimum cumulative grade point average of 2.75 is required, based on all sociology minor coursework taken on the UW–Madison campus.",,,,,1702,2
 guide-catalog:ay:2024-25:2,ay:2024-25,373,2,Introduction,Select one of the following:,courses,1,,,1702,2
 guide-catalog:ay:2024-25:2,ay:2024-25,373,3,Research Methods and Statistics,Research Methods,,,,,1703,1
@@ -4438,6 +4467,7 @@ guide-catalog:ay:2024-25:2,ay:2024-25,373,17,Social Organization,"This course, t
 guide-catalog:ay:2024-25:2,ay:2024-25,373,18,Demography and Ecology,,,,,,1704,1
 guide-catalog:ay:2024-25:2,ay:2024-25,373,19,Demography and Ecology,"This course, taken abroad, could be a UW–Madison sociology course in the designated area although it is not a direct equivalent to a departmental offering.",,,,,1704,1
 guide-catalog:ay:2024-25:2,ay:2024-25,373,20,Community and Environmental Sociology,,,,,,1704,1
+guide-catalog:ay:2024-25:2,ay:2024-25,373,21,ELECTIVES,"Additional coursework, if needed, to reach the minimum of 24 credits.",,,,,1704,2
 guide-catalog:ay:2024-25:2,ay:2024-25,374,1,REQUIREMENTS,The Certificate in Dance Education requires the following course distribution for a minimum of 14 credits.,,,,,1705,2
 guide-catalog:ay:2024-25:2,ay:2024-25,375,1,REQUIREMENTS,The Dance Studies Certificate requires the following course distribution for a minimum of 14 credits. At least 7 credits must be completed in residence. Completion of the certificate requires a minimum GPA of 2.0 in certificate coursework.,,,,,1706,1
 guide-catalog:ay:2024-25:2,ay:2024-25,375,2,FOUNDATIONAL COURSE,All students are required to complete the following:,all,,,,1706,1
@@ -4473,8 +4503,9 @@ guide-catalog:ay:2024-25:2,ay:2024-25,378,3,BALLET TECHNIQUE,Select 2 credits fr
 guide-catalog:ay:2024-25:2,ay:2024-25,378,4,ADDITIONAL TECHNIQUES,Select 2 credits from the following. Students may also select from Additional Techniques workshops listed under DANCE 110 Workshop in Dance Activity or DANCE 560 Current Topics in Dance: Workshop .,,,,,1721,2
 guide-catalog:ay:2024-25:2,ay:2024-25,378,5,ADDITIONAL REQUIRED COURSES,,all,,,,1721,2
 guide-catalog:ay:2024-25:2,ay:2024-25,379,1,REQUIREMENTS,The Introductory Studies in Dance/Movement Therapy certificate requires a minimum of 19 credits.,,,,,1722,2
-guide-catalog:ay:2024-25:2,ay:2024-25,379,2,BODY STUDIES,Select 2 courses from the following:,courses,2,,,1722,2
-guide-catalog:ay:2024-25:2,ay:2024-25,379,3,REQUIRED DANCE DEPARTMENT COURSEWORK,All students are required to complete the following:,all,,,,1722,2
+guide-catalog:ay:2024-25:2,ay:2024-25,379,2,SUPPORTIVE DISCIPLINARY COURSEWORK,"Choose a course (3-credit minimum) from the following departments: Counseling Psychology, Educational Psychology, Psychology, Rehabilitation Psychology and Special Education.",,,,,1722,2
+guide-catalog:ay:2024-25:2,ay:2024-25,379,3,BODY STUDIES,Select 2 courses from the following:,courses,2,,,1722,2
+guide-catalog:ay:2024-25:2,ay:2024-25,379,4,REQUIRED DANCE DEPARTMENT COURSEWORK,All students are required to complete the following:,all,,,,1722,2
 guide-catalog:ay:2024-25:2,ay:2024-25,380,1,REQUIREMENTS,The Pilates certificate requires a minimum of 20 credits.,,,,,1723,1
 guide-catalog:ay:2024-25:2,ay:2024-25,382,1,MAJOR REQUIREMENTS,"The Education Studies major requires 30 credits, to include core courses (9 credits), depth requirements (12 credits) and breadth requirements (9 credits). Students will select either a U.S. concentration or Global Concentration to fulfill the depth requirement of the major.",,,,,1731,1
 guide-catalog:ay:2024-25:2,ay:2024-25,382,2,"CORE COURSES, 9 CREDITS",Complete the following:,all,,,,1731,1
@@ -4523,18 +4554,16 @@ guide-catalog:ay:2024-25:2,ay:2024-25,391,6,"MAJOR ELECTIVES, 9 CREDITS","Health
 guide-catalog:ay:2024-25:2,ay:2024-25,391,7,"MAJOR ELECTIVES, 9 CREDITS",Social Determinants of Health,,,,,1756,1
 guide-catalog:ay:2024-25:2,ay:2024-25,391,8,"MAJOR ELECTIVES, 9 CREDITS",Health Sciences,,,,,1756,2
 guide-catalog:ay:2024-25:2,ay:2024-25,392,1,SCIENCE CORE,Select one of the following:,courses,1,5,10,1762,1
-guide-catalog:ay:2024-25:2,ay:2024-25,392,2,SCIENCE CORE,Select one of the following:,,,5,5,1762,1
-guide-catalog:ay:2024-25:2,ay:2024-25,392,3,SCIENCE CORE,AP or IB Biology score of 4 or above,,,,,1762,1
-guide-catalog:ay:2024-25:2,ay:2024-25,392,4,SCIENCE CORE,Select one of the following:,courses,1,4,5,1762,1
-guide-catalog:ay:2024-25:2,ay:2024-25,392,5,SCIENCE CORE,,,,,,1762,1
-guide-catalog:ay:2024-25:2,ay:2024-25,392,6,SCIENCE CORE,Complete one option:,,,0,10,1762,1
-guide-catalog:ay:2024-25:2,ay:2024-25,392,7,SCIENCE CORE,Placement into MATH 221,,,,,1762,1
-guide-catalog:ay:2024-25:2,ay:2024-25,392,8,SCIENCE CORE,Select one of the following:,courses,1,3,3,1762,1
-guide-catalog:ay:2024-25:2,ay:2024-25,392,9,SCIENCE CORE,,,,,,1762,1
-guide-catalog:ay:2024-25:2,ay:2024-25,392,10,KINESIOLOGY CORE,,,,,,1762,1
-guide-catalog:ay:2024-25:2,ay:2024-25,392,11,KINESIOLOGY CORE,Select one of the following:,courses,1,3,3,1762,2
-guide-catalog:ay:2024-25:2,ay:2024-25,392,12,KINESIOLOGY CORE,"Students may exempt from KINES 116 First Aid and Basic Life Support by completing American Red Cross First Aid AND either American Red Cross Basic Life Support or American Red Cross CPR/AED for Professional Rescuers. If a student wishes to request that a different course (or courses) be considered, contact the Department of Kinesiology undergraduate office PRIOR to enrolling. Criminal background investigations may be conducted for some students, based on the site of the practicum assignment. The cooperating agency to which the student has been assigned will determine if a background check is necessary.",,,,,1762,2
-guide-catalog:ay:2024-25:2,ay:2024-25,392,13,ADVANCED COURSEWORK IN KINESIOLOGY,Select a minimum of 11 credits from the following:,credits,11,,,1762,2
+guide-catalog:ay:2024-25:2,ay:2024-25,392,2,SCIENCE CORE,Select one of the following: AP or IB Biology score of 4 or above,,,5,5,1762,1
+guide-catalog:ay:2024-25:2,ay:2024-25,392,3,SCIENCE CORE,Select one of the following:,courses,1,4,5,1762,1
+guide-catalog:ay:2024-25:2,ay:2024-25,392,4,SCIENCE CORE,,,,,,1762,1
+guide-catalog:ay:2024-25:2,ay:2024-25,392,5,SCIENCE CORE,Complete one option: Placement into MATH 221,,,0,10,1762,1
+guide-catalog:ay:2024-25:2,ay:2024-25,392,6,SCIENCE CORE,Select one of the following:,courses,1,3,3,1762,1
+guide-catalog:ay:2024-25:2,ay:2024-25,392,7,SCIENCE CORE,,,,,,1762,1
+guide-catalog:ay:2024-25:2,ay:2024-25,392,8,KINESIOLOGY CORE,,,,,,1762,1
+guide-catalog:ay:2024-25:2,ay:2024-25,392,9,KINESIOLOGY CORE,Select one of the following:,courses,1,3,3,1762,2
+guide-catalog:ay:2024-25:2,ay:2024-25,392,10,KINESIOLOGY CORE,"Students may exempt from KINES 116 First Aid and Basic Life Support by completing American Red Cross First Aid AND either American Red Cross Basic Life Support or American Red Cross CPR/AED for Professional Rescuers. If a student wishes to request that a different course (or courses) be considered, contact the Department of Kinesiology undergraduate office PRIOR to enrolling. Criminal background investigations may be conducted for some students, based on the site of the practicum assignment. The cooperating agency to which the student has been assigned will determine if a background check is necessary.",,,,,1762,2
+guide-catalog:ay:2024-25:2,ay:2024-25,392,11,ADVANCED COURSEWORK IN KINESIOLOGY,Select a minimum of 11 credits from the following:,credits,11,,,1762,2
 guide-catalog:ay:2024-25:2,ay:2024-25,393,1,Select at least 11 credits from the following:,,credits,11,,,1767,1
 guide-catalog:ay:2024-25:2,ay:2024-25,393,2,Select one of the following:,,courses,1,,,1767,2
 guide-catalog:ay:2024-25:2,ay:2024-25,394,1,SCIENCE AND KINESIOLOGY CORE COURSES,,,,,,1770,1
@@ -4555,7 +4584,8 @@ guide-catalog:ay:2024-25:2,ay:2024-25,397,4,PROFESSIONAL SEQUENCE,Semester 2 (Sp
 guide-catalog:ay:2024-25:2,ay:2024-25,397,5,PROFESSIONAL SEQUENCE,Semester 3 (Fall),,,,,1780,2
 guide-catalog:ay:2024-25:2,ay:2024-25,397,6,PROFESSIONAL SEQUENCE,Semester 4 (Spring),,,,,1781,1
 guide-catalog:ay:2024-25:2,ay:2024-25,398,1,DIDACTIC CORE,Complete the following 21 credits:,all,,,,1787,2
-guide-catalog:ay:2024-25:2,ay:2024-25,398,2,REHABILITATION PSYCHOLOGY AND SPECIAL EDUCATION ELECTIVES,Complete 12 credits from the following:,credits,12,,,1787,2
+guide-catalog:ay:2024-25:2,ay:2024-25,398,2,SUPERVISED FIELD EXPERIENCE,Complete 6 credits of RP & SE 630 Internship in Rehabilitation or Special Education; once in conjunction with RP & SE 501 Rehabilitation- Counseling Psychology: Applications. The remaining 3 credits may be completed in another semester or during the summer.,,,,,1787,2
+guide-catalog:ay:2024-25:2,ay:2024-25,398,3,REHABILITATION PSYCHOLOGY AND SPECIAL EDUCATION ELECTIVES,Complete 12 credits from the following:,credits,12,,,1787,2
 guide-catalog:ay:2024-25:2,ay:2024-25,400,1,PREREQUISITE FOR PROGRAM ADMISSION,,,,,,1798,1
 guide-catalog:ay:2024-25:2,ay:2024-25,400,2,EARLY CHILDHOOD SPECIAL EDUCATION PROFESSIONAL SEQUENCE,"Students complete a four-semester sequence of professional courses after admission to the program. Although some requirements may be completed prior to program admission, the remaining professional methods courses and clinical (field) experiences must be followed sequentially and taken in consecutive semesters unless a modification is approved. Class schedules for the professional sequence courses are determined in advance.",,,,,1798,1
 guide-catalog:ay:2024-25:2,ay:2024-25,400,3,EARLY CHILDHOOD SPECIAL EDUCATION PROFESSIONAL SEQUENCE,Semester 1,,,,,1798,1
@@ -4593,6 +4623,7 @@ guide-catalog:ay:2024-25:2,ay:2024-25,403,11,Special Education Professional Sequ
 guide-catalog:ay:2024-25:2,ay:2024-25,404,1,MAJOR REQUIREMENTS,"Complete a minimum of 43 credits. At least 15 credits of upper-level major coursework (courses designated intermediate or advanced, and/ or courses numbered 300 or above) must be taken in residence with a minimum 2.5 grade point average.",,,,,1807,1
 guide-catalog:ay:2024-25:2,ay:2024-25,404,2,MAJOR REQUIREMENTS,Choose one of the following:,courses,1,3,3,1807,1
 guide-catalog:ay:2024-25:2,ay:2024-25,404,3,MAJOR REQUIREMENTS,Required Electives - Complete a minimum of 9 credits; 6 credits must be at the 300 level or above. Practicum courses do not count as elective credit. The 4-credit option of ENGL/THEATRE 120 Introduction to Theatre and Dramatic Literature satisfies the General Education Communication Part B requirement. Or approved substitute. Also meets ethnic studies requirement.,,,9,9,1807,2
+guide-catalog:ay:2024-25:2,ay:2024-25,404,4,Electives,"Select any Theatre and Drama department courses to total 43 credits. Majors are urged to consult the department academic advisor in selecting courses, especially when building an emphasis in any one area.",,,,,1807,2
 guide-catalog:ay:2024-25:2,ay:2024-25,405,1,REQUIREMENTS,Complete a minimum of 45 credits to include the following:,,,,,1811,2
 guide-catalog:ay:2024-25:2,ay:2024-25,405,2,REQUIREMENTS,Core,,,,,1811,2
 guide-catalog:ay:2024-25:2,ay:2024-25,405,3,REQUIREMENTS,Choose four of the following:,courses,4,12,12,1811,2

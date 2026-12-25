@@ -229,10 +229,11 @@ guide-catalog:ay:2022-23:1,ay:2022-23,14,17,GENERAL PROGRAM REQUIREMENTS,Select 
 guide-catalog:ay:2022-23:1,ay:2022-23,14,18,GENERAL PROGRAM REQUIREMENTS,Select a minimum of 9 credits of 300 level or above non- BSE engineering courses,,,9,9,121,1
 guide-catalog:ay:2022-23:1,ay:2022-23,14,19,TECHNICAL ELECTIVES,Select courses from one or more of the following four technical elective categories to bring the total number of credits in the General Program Area or in the selected specialization area to 43. See the BSE Undergraduate Student Handbook for a list of recommended technical electives for various areas of specialization.,,,,,121,1
 guide-catalog:ay:2022-23:1,ay:2022-23,14,20,A. INTRODUCTION TO ENGINEERING COURSES (FRESHMEN ONLY),,,,,,121,2
-guide-catalog:ay:2022-23:1,ay:2022-23,14,21,Part 1. Upper-Level Engineering Courses,Any Engineering course numbered 300 or above,,,,,121,2
-guide-catalog:ay:2022-23:1,ay:2022-23,14,22,Part 2. Upper-Level Science Courses,"Advanced biological, natural, and physical science courses (i.e., courses with a B, N, or P designation)",,,,,121,2
-guide-catalog:ay:2022-23:1,ay:2022-23,14,23,CAPSTONE,,,,,,122,1
-guide-catalog:ay:2022-23:1,ay:2022-23,14,24,CAPSTONE,Fundamentals of Engineering Exam,,,,,122,1
+guide-catalog:ay:2022-23:1,ay:2022-23,14,21,TECHNICAL ELECTIVES: B. INDEPENDENT STUDY/INSTRUCTION COURSES,"CALS or CoE courses with a 001, 299, 399, or 699 course number. No more than 3 credits of coursework in this category can be used to meet technical elective requirements.",,,,,121,2
+guide-catalog:ay:2022-23:1,ay:2022-23,14,22,Part 1. Upper-Level Engineering Courses,Any Engineering course numbered 300 or above,,,,,121,2
+guide-catalog:ay:2022-23:1,ay:2022-23,14,23,Part 2. Upper-Level Science Courses,"Advanced biological, natural, and physical science courses (i.e., courses with a B, N, or P designation)",,,,,121,2
+guide-catalog:ay:2022-23:1,ay:2022-23,14,24,CAPSTONE,,,,,,122,1
+guide-catalog:ay:2022-23:1,ay:2022-23,14,25,CAPSTONE,Fundamentals of Engineering Exam,,,,,122,1
 guide-catalog:ay:2022-23:1,ay:2022-23,15,1,REQUIREMENTS,Major Requirements,,,,,124,2
 guide-catalog:ay:2022-23:1,ay:2022-23,15,2,REQUIREMENTS,Common Requirements,,,53,53,124,2
 guide-catalog:ay:2022-23:1,ay:2022-23,15,3,REQUIREMENTS,Specialization & Technical Electives,,,43,43,124,2
@@ -632,19 +633,21 @@ guide-catalog:ay:2022-23:1,ay:2022-23,35,6,BIOLOGY,Complete one of the following
 guide-catalog:ay:2022-23:1,ay:2022-23,35,7,PHYSICS,Complete one of the following:,courses,1,4,5,216,1
 guide-catalog:ay:2022-23:1,ay:2022-23,35,8,MAJOR FOUNDATION,Complete one of the following:,courses,1,3,4,216,1
 guide-catalog:ay:2022-23:1,ay:2022-23,35,9,MAJOR CORE,Complete at least one course and 3 credits from each of these following areas:,,,,,216,2
-guide-catalog:ay:2022-23:1,ay:2022-23,35,10,Ecology,,,,,,216,2
-guide-catalog:ay:2022-23:1,ay:2022-23,35,11,Physical Environment,,,,,,217,1
-guide-catalog:ay:2022-23:1,ay:2022-23,35,12,Geospatial Sciences,,,,,,217,2
-guide-catalog:ay:2022-23:1,ay:2022-23,35,13,Environmental Policy & Social Perspectives,,,,,,217,2
+guide-catalog:ay:2022-23:1,ay:2022-23,35,10,MAJOR CORE: Ecology,,,,,,216,2
+guide-catalog:ay:2022-23:1,ay:2022-23,35,11,MAJOR CORE: Physical Environment,,,,,,217,1
+guide-catalog:ay:2022-23:1,ay:2022-23,35,12,MAJOR CORE: Geospatial Sciences,,,,,,217,2
+guide-catalog:ay:2022-23:1,ay:2022-23,35,13,MAJOR CORE: Environmental Policy & Social Perspectives,,,,,,217,2
 guide-catalog:ay:2022-23:1,ay:2022-23,35,14,MAJOR ELECTIVES,"There are two ways to complete this requirement, either by distributing 12 credits across at least three categories, or by",,,,,218,1
-guide-catalog:ay:2022-23:1,ay:2022-23,35,15,Ecology,,,,,,218,1
-guide-catalog:ay:2022-23:1,ay:2022-23,35,16,Physical Environment,,,,,,218,2
-guide-catalog:ay:2022-23:1,ay:2022-23,35,17,Geospatial Sciences,,,,,,219,1
-guide-catalog:ay:2022-23:1,ay:2022-23,35,18,Ecology,,,,,,219,1
-guide-catalog:ay:2022-23:1,ay:2022-23,35,19,Physical Environment,,,,,,219,2
-guide-catalog:ay:2022-23:1,ay:2022-23,35,20,Geospatial Sciences,,,,,,220,1
-guide-catalog:ay:2022-23:1,ay:2022-23,35,21,Environmental Policy & Social Perspectives,,,,,,220,2
-guide-catalog:ay:2022-23:1,ay:2022-23,35,22,CAPSTONE,,,,,,220,2
+guide-catalog:ay:2022-23:1,ay:2022-23,35,15,MAJOR ELECTIVES: DISTRIBUTED ELECTIVES,"Students choosing the Distributed Electives path must complete a total of 12 credits of Environmental Sciences Electives from the categories below, including at least one course from each category.",,,,,218,1
+guide-catalog:ay:2022-23:1,ay:2022-23,35,16,MAJOR ELECTIVES: Ecology,,,,,,218,1
+guide-catalog:ay:2022-23:1,ay:2022-23,35,17,MAJOR ELECTIVES: Physical Environment,,,,,,218,2
+guide-catalog:ay:2022-23:1,ay:2022-23,35,18,MAJOR ELECTIVES: Geospatial Sciences,,,,,,219,1
+guide-catalog:ay:2022-23:1,ay:2022-23,35,19,MAJOR ELECTIVES: FOCUSED ELECTIVES,Students choosing the Focused Electives path must complete a total of 12 credits of Environmental Sciences Electives from one of the following categories.,,,,,219,1
+guide-catalog:ay:2022-23:1,ay:2022-23,35,20,MAJOR ELECTIVES: Ecology,,,,,,219,1
+guide-catalog:ay:2022-23:1,ay:2022-23,35,21,MAJOR ELECTIVES: Physical Environment,,,,,,219,2
+guide-catalog:ay:2022-23:1,ay:2022-23,35,22,MAJOR ELECTIVES: Geospatial Sciences,,,,,,220,1
+guide-catalog:ay:2022-23:1,ay:2022-23,35,23,MAJOR ELECTIVES: Environmental Policy & Social Perspectives,,,,,,220,2
+guide-catalog:ay:2022-23:1,ay:2022-23,35,24,CAPSTONE,,,,,,220,2
 guide-catalog:ay:2022-23:1,ay:2022-23,36,1,MAJOR REQUIREMENTS,A minimum of 15 credits must be completed in the major that are not used elsewhere.,,,,,224,1
 guide-catalog:ay:2022-23:1,ay:2022-23,36,2,MAJOR REQUIREMENTS,Mathematics and Statistics,,,,,224,1
 guide-catalog:ay:2022-23:1,ay:2022-23,36,3,MAJOR REQUIREMENTS,Select one of the following courses:,courses,1,3,5,224,1
@@ -795,6 +798,7 @@ guide-catalog:ay:2022-23:1,ay:2022-23,39,39,PROFESSIONAL BREADTH,Math,,,,,255,2
 guide-catalog:ay:2022-23:1,ay:2022-23,39,40,PROFESSIONAL BREADTH,Physics,,,,,255,2
 guide-catalog:ay:2022-23:1,ay:2022-23,39,41,PROFESSIONAL BREADTH,The following courses may also be used:,,,,,255,2
 guide-catalog:ay:2022-23:1,ay:2022-23,39,42,COMMUNICATION SKILLS,,,,,,256,1
+guide-catalog:ay:2022-23:1,ay:2022-23,39,43,FREE ELECTIVES,Students fulﬁlling their course requirements with fewer than 132 credits must take additional free-elective credits to comply with the 132-credit minimum graduation requirement.,,,,,256,2
 guide-catalog:ay:2022-23:1,ay:2022-23,40,1,SUMMARY OF REQUIREMENTS,Introduction to Engineering,,,3,3,261,1
 guide-catalog:ay:2022-23:1,ay:2022-23,40,2,SUMMARY OF REQUIREMENTS,Mathematics and Statistics,,,19,19,261,1
 guide-catalog:ay:2022-23:1,ay:2022-23,40,3,SUMMARY OF REQUIREMENTS,Basic Science,,,16,16,261,1
@@ -920,6 +924,7 @@ guide-catalog:ay:2022-23:1,ay:2022-23,44,22,Water,,,,,,277,2
 guide-catalog:ay:2022-23:1,ay:2022-23,44,23,Infrastructure,,,,,,278,1
 guide-catalog:ay:2022-23:1,ay:2022-23,44,24,Infrastructure,Only certain G L E 401 topics count as design courses.,,,,,278,1
 guide-catalog:ay:2022-23:1,ay:2022-23,44,25,COMMUNICATION SKILLS,,all,,,,278,1
+guide-catalog:ay:2022-23:1,ay:2022-23,44,26,LIBERAL STUDIES (16 CREDITS),Students must complete the 16 credits of College of Engineering Liberal Studies Requirements.,,,,,278,2
 guide-catalog:ay:2022-23:1,ay:2022-23,45,1,SUMMARY OF REQUIREMENTS,Mathematics,,,19,19,282,2
 guide-catalog:ay:2022-23:1,ay:2022-23,45,2,SUMMARY OF REQUIREMENTS,Science,,,20,21,282,2
 guide-catalog:ay:2022-23:1,ay:2022-23,45,3,SUMMARY OF REQUIREMENTS,Computer Engineering Core,,,34,34,282,2
@@ -1532,20 +1537,22 @@ guide-catalog:ay:2022-23:1,ay:2022-23,97,6,BIOLOGY,Complete one of the following
 guide-catalog:ay:2022-23:1,ay:2022-23,97,7,PHYSICS,Complete one of the following:,courses,1,4,5,523,2
 guide-catalog:ay:2022-23:1,ay:2022-23,97,8,MAJOR FOUNDATION,Complete one of the following:,courses,1,3,5,523,2
 guide-catalog:ay:2022-23:1,ay:2022-23,97,9,MAJOR CORE,Complete at least one course and 3 credits from each of these following areas:,,,,,523,2
-guide-catalog:ay:2022-23:1,ay:2022-23,97,10,Ecology,,,,,,524,1
-guide-catalog:ay:2022-23:1,ay:2022-23,97,11,Physical Environment,,,,,,524,1
-guide-catalog:ay:2022-23:1,ay:2022-23,97,12,Geospatial Sciences,,,,,,524,2
-guide-catalog:ay:2022-23:1,ay:2022-23,97,13,Environmental Policy & Social Perspectives,,,,,,525,1
+guide-catalog:ay:2022-23:1,ay:2022-23,97,10,MAJOR CORE: Ecology,,,,,,524,1
+guide-catalog:ay:2022-23:1,ay:2022-23,97,11,MAJOR CORE: Physical Environment,,,,,,524,1
+guide-catalog:ay:2022-23:1,ay:2022-23,97,12,MAJOR CORE: Geospatial Sciences,,,,,,524,2
+guide-catalog:ay:2022-23:1,ay:2022-23,97,13,MAJOR CORE: Environmental Policy & Social Perspectives,,,,,,525,1
 guide-catalog:ay:2022-23:1,ay:2022-23,97,14,MAJOR ELECTIVES,"There are two ways to complete this requirement, either by distributing 12 credits across at least three categories, or by concentrating those credits",,,,,525,2
-guide-catalog:ay:2022-23:1,ay:2022-23,97,15,Ecology,,,,,,525,2
-guide-catalog:ay:2022-23:1,ay:2022-23,97,16,Physical Environment,,,,,,526,1
-guide-catalog:ay:2022-23:1,ay:2022-23,97,17,Geospatial Sciences,,,,,,526,2
-guide-catalog:ay:2022-23:1,ay:2022-23,97,18,Ecology,,,,,,526,2
-guide-catalog:ay:2022-23:1,ay:2022-23,97,19,Physical Environment,,,,,,527,1
-guide-catalog:ay:2022-23:1,ay:2022-23,97,20,Geospatial Sciences,,,,,,527,2
-guide-catalog:ay:2022-23:1,ay:2022-23,97,21,Environmental Policy & Social Perspectives,,,,,,527,2
-guide-catalog:ay:2022-23:1,ay:2022-23,97,22,CAPSTONE,,,,,,528,1
-guide-catalog:ay:2022-23:1,ay:2022-23,97,23,CAPSTONE,Students may speak with their environmental science advisor about,,,,,528,2
+guide-catalog:ay:2022-23:1,ay:2022-23,97,15,MAJOR ELECTIVES: DISTRIBUTED Electives,"Students choosing the Distributed Electives path must complete a total of 12 credits of Environmental Sciences Electives from the categories below, including at least one course from each category.",,,,,525,2
+guide-catalog:ay:2022-23:1,ay:2022-23,97,16,MAJOR ELECTIVES: Ecology,,,,,,525,2
+guide-catalog:ay:2022-23:1,ay:2022-23,97,17,MAJOR ELECTIVES: Physical Environment,,,,,,526,1
+guide-catalog:ay:2022-23:1,ay:2022-23,97,18,MAJOR ELECTIVES: Geospatial Sciences,,,,,,526,2
+guide-catalog:ay:2022-23:1,ay:2022-23,97,19,MAJOR ELECTIVES: FOCUSED Electives,Students choosing the Focused Electives path must complete a total of 12 credits of Environmental Sciences Electives from one of the following categories.,,,,,526,2
+guide-catalog:ay:2022-23:1,ay:2022-23,97,20,MAJOR ELECTIVES: Ecology,,,,,,526,2
+guide-catalog:ay:2022-23:1,ay:2022-23,97,21,MAJOR ELECTIVES: Physical Environment,,,,,,527,1
+guide-catalog:ay:2022-23:1,ay:2022-23,97,22,MAJOR ELECTIVES: Geospatial Sciences,,,,,,527,2
+guide-catalog:ay:2022-23:1,ay:2022-23,97,23,MAJOR ELECTIVES: Environmental Policy & Social Perspectives,,,,,,527,2
+guide-catalog:ay:2022-23:1,ay:2022-23,97,24,CAPSTONE,,,,,,528,1
+guide-catalog:ay:2022-23:1,ay:2022-23,97,25,CAPSTONE,Students may speak with their environmental science advisor about,,,,,528,2
 guide-catalog:ay:2022-23:1,ay:2022-23,98,1,REQUIREMENTS FOR THE MAJOR,Students majoring in Environmental Sciences must complete a minimum of 59 credits (detailed below),,,,,531,2
 guide-catalog:ay:2022-23:1,ay:2022-23,98,2,MATHEMATICS AND STATISTICS,Complete one of the following:,courses,1,5,10,531,2
 guide-catalog:ay:2022-23:1,ay:2022-23,98,3,MATHEMATICS AND STATISTICS,Complete one of the following:,courses,1,3,4,531,2
@@ -1555,20 +1562,22 @@ guide-catalog:ay:2022-23:1,ay:2022-23,98,6,BIOLOGY,Complete one of the following
 guide-catalog:ay:2022-23:1,ay:2022-23,98,7,PHYSICS,Complete one of the following:,courses,1,4,5,532,1
 guide-catalog:ay:2022-23:1,ay:2022-23,98,8,MAJOR FOUNDATION,Complete one of the following:,courses,1,3,5,532,1
 guide-catalog:ay:2022-23:1,ay:2022-23,98,9,MAJOR CORE,Complete at least one course and 3 credits from each of these following areas:,,,,,532,1
-guide-catalog:ay:2022-23:1,ay:2022-23,98,10,Ecology,,,,,,532,1
-guide-catalog:ay:2022-23:1,ay:2022-23,98,11,Physical Environment,,,,,,532,2
-guide-catalog:ay:2022-23:1,ay:2022-23,98,12,Geospatial Sciences,,,,,,533,1
-guide-catalog:ay:2022-23:1,ay:2022-23,98,13,Environmental Policy & Social Perspectives,,,,,,533,1
+guide-catalog:ay:2022-23:1,ay:2022-23,98,10,MAJOR CORE: Ecology,,,,,,532,1
+guide-catalog:ay:2022-23:1,ay:2022-23,98,11,MAJOR CORE: Physical Environment,,,,,,532,2
+guide-catalog:ay:2022-23:1,ay:2022-23,98,12,MAJOR CORE: Geospatial Sciences,,,,,,533,1
+guide-catalog:ay:2022-23:1,ay:2022-23,98,13,MAJOR CORE: Environmental Policy & Social Perspectives,,,,,,533,1
 guide-catalog:ay:2022-23:1,ay:2022-23,98,14,MAJOR ELECTIVES,"There are two ways to complete this requirement, either by distributing 12 credits across at least three categories, or by concentrating those credits",,,,,533,2
-guide-catalog:ay:2022-23:1,ay:2022-23,98,15,Ecology,,,,,,533,2
-guide-catalog:ay:2022-23:1,ay:2022-23,98,16,Physical Environment,,,,,,534,1
-guide-catalog:ay:2022-23:1,ay:2022-23,98,17,Geospatial Sciences,,,,,,534,2
-guide-catalog:ay:2022-23:1,ay:2022-23,98,18,Ecology,,,,,,535,1
-guide-catalog:ay:2022-23:1,ay:2022-23,98,19,Physical Environment,,,,,,535,1
-guide-catalog:ay:2022-23:1,ay:2022-23,98,20,Geospatial Sciences,,,,,,535,2
-guide-catalog:ay:2022-23:1,ay:2022-23,98,21,Environmental Policy & Social Perspectives,,,,,,536,1
-guide-catalog:ay:2022-23:1,ay:2022-23,98,22,CAPSTONE,,,,,,536,2
-guide-catalog:ay:2022-23:1,ay:2022-23,98,23,CAPSTONE,Students may speak with their environmental science advisor about,,,,,536,2
+guide-catalog:ay:2022-23:1,ay:2022-23,98,15,MAJOR ELECTIVES: DISTRIBUTED Electives,"Students choosing the Distributed Electives path must complete a total of 12 credits of Environmental Sciences Electives from the categories below, including at least one course from each category.",,,,,533,2
+guide-catalog:ay:2022-23:1,ay:2022-23,98,16,MAJOR ELECTIVES: Ecology,,,,,,533,2
+guide-catalog:ay:2022-23:1,ay:2022-23,98,17,MAJOR ELECTIVES: Physical Environment,,,,,,534,1
+guide-catalog:ay:2022-23:1,ay:2022-23,98,18,MAJOR ELECTIVES: Geospatial Sciences,,,,,,534,2
+guide-catalog:ay:2022-23:1,ay:2022-23,98,19,MAJOR ELECTIVES: FOCUSED Electives,Students choosing the Focused Electives path must complete a total of 12 credits of Environmental Sciences Electives from one of the following categories.,,,,,534,2
+guide-catalog:ay:2022-23:1,ay:2022-23,98,20,MAJOR ELECTIVES: Ecology,,,,,,535,1
+guide-catalog:ay:2022-23:1,ay:2022-23,98,21,MAJOR ELECTIVES: Physical Environment,,,,,,535,1
+guide-catalog:ay:2022-23:1,ay:2022-23,98,22,MAJOR ELECTIVES: Geospatial Sciences,,,,,,535,2
+guide-catalog:ay:2022-23:1,ay:2022-23,98,23,MAJOR ELECTIVES: Environmental Policy & Social Perspectives,,,,,,536,1
+guide-catalog:ay:2022-23:1,ay:2022-23,98,24,CAPSTONE,,,,,,536,2
+guide-catalog:ay:2022-23:1,ay:2022-23,98,25,CAPSTONE,Students may speak with their environmental science advisor about,,,,,536,2
 guide-catalog:ay:2022-23:1,ay:2022-23,99,1,REQUIREMENTS FOR THE CERTIFICATE,Complete the following lecture courses (in sequence):,all,,,,539,1
 guide-catalog:ay:2022-23:1,ay:2022-23,99,2,REQUIREMENTS FOR THE CERTIFICATE,Complete two of the following lab courses (in any order):,courses,2,4,4,539,2
 guide-catalog:ay:2022-23:1,ay:2022-23,100,1,"MATH, CHEMISTRY, AND PHYSICS",Statistics/Mathematics (One course from the following):,courses,1,3,3,542,2
@@ -1958,15 +1967,17 @@ guide-catalog:ay:2022-23:1,ay:2022-23,142,3,REQUIREMENTS FOR THE CERTIFICATE,Sec
 guide-catalog:ay:2022-23:1,ay:2022-23,142,4,REQUIREMENTS FOR THE CERTIFICATE,"Students must take 3 credits of TESOL Workshops during the same semester. Each spring, three of the six 1-credit workshops are offered in alternate years:",,,3,3,719,1
 guide-catalog:ay:2022-23:1,ay:2022-23,142,5,REQUIREMENTS FOR THE CERTIFICATE,Social Perspectives on English Courses (choose one of the following three courses):,courses,1,3,3,719,1
 guide-catalog:ay:2022-23:1,ay:2022-23,143,1,INTRODUCTORY (PREREQUISITE) COURSES,,all,,,,729,2
-guide-catalog:ay:2022-23:1,ay:2022-23,143,2,REQUIRED FRENCH/FRANCOPHONE LITERATURE AND CULTURE,,all,,,,729,2
-guide-catalog:ay:2022-23:1,ay:2022-23,143,3,Complete One course from:,,courses,1,,,729,2
-guide-catalog:ay:2022-23:1,ay:2022-23,143,4,Complete One course from:,,courses,1,,,730,1
-guide-catalog:ay:2022-23:1,ay:2022-23,143,5,Complete One course from:,,courses,1,,,730,2
+guide-catalog:ay:2022-23:1,ay:2022-23,143,2,TOTAL CREDITS,"To complete the French major, 24 credits are needed beyond the introductory (prerequisite) course.",,,,,729,2
+guide-catalog:ay:2022-23:1,ay:2022-23,143,3,REQUIRED FRENCH/FRANCOPHONE LITERATURE AND CULTURE,,all,,,,729,2
+guide-catalog:ay:2022-23:1,ay:2022-23,143,4,AT LEAST ONE FRENCH/FRANCOPHONE LITERATURE AND/OR CULTURE COURSE AT THE 400 LEVEL OR HIGHER: Complete One course from:,,courses,1,,,729,2
+guide-catalog:ay:2022-23:1,ay:2022-23,143,5,ADDITIONAL FRENCH/FRANCOPHONE LITERATURE AND/OR CULTURE: Complete One course from:,,courses,1,,,730,1
+guide-catalog:ay:2022-23:1,ay:2022-23,143,6,LANGUAGE COURSE NUMBERED 300 OR ABOVE: Complete One course from:,,courses,1,,,730,2
 guide-catalog:ay:2022-23:1,ay:2022-23,144,1,INTRODUCTORY (PREREQUISITE) COURSES,,all,,,,734,1
-guide-catalog:ay:2022-23:1,ay:2022-23,144,2,REQUIRED FRENCH/FRANCOPHONE LITERATURE AND CULTURE,,all,,,,734,1
-guide-catalog:ay:2022-23:1,ay:2022-23,144,3,Complete One course from:,,courses,1,,,734,2
-guide-catalog:ay:2022-23:1,ay:2022-23,144,4,Complete One course from:,,courses,1,,,734,2
-guide-catalog:ay:2022-23:1,ay:2022-23,144,5,Complete One course from:,,courses,1,,,735,2
+guide-catalog:ay:2022-23:1,ay:2022-23,144,2,TOTAL CREDITS,"To complete the French major, 24 credits are needed beyond the introductory (prerequisite) course.",,,,,734,1
+guide-catalog:ay:2022-23:1,ay:2022-23,144,3,REQUIRED FRENCH/FRANCOPHONE LITERATURE AND CULTURE,,all,,,,734,1
+guide-catalog:ay:2022-23:1,ay:2022-23,144,4,AT LEAST ONE FRENCH/FRANCOPHONE LITERATURE AND/OR CULTURE COURSE AT THE 400 LEVEL OR HIGHER: Complete One course from:,,courses,1,,,734,2
+guide-catalog:ay:2022-23:1,ay:2022-23,144,5,ADDITIONAL FRENCH/FRANCOPHONE LITERATURE AND/OR CULTURE: Complete One course from:,,courses,1,,,734,2
+guide-catalog:ay:2022-23:1,ay:2022-23,144,6,LANGUAGE COURSE NUMBERED 300 OR ABOVE: Complete One course from:,,courses,1,,,735,2
 guide-catalog:ay:2022-23:1,ay:2022-23,145,1,CERTIFICATE REQUIREMENTS,Core Courses,,,6,6,738,1
 guide-catalog:ay:2022-23:1,ay:2022-23,145,2,CERTIFICATE REQUIREMENTS,Advanced Language Course,,,3,3,738,1
 guide-catalog:ay:2022-23:1,ay:2022-23,145,3,CERTIFICATE REQUIREMENTS,Electives:,,,6,6,738,1
@@ -2162,25 +2173,29 @@ guide-catalog:ay:2022-23:1,ay:2022-23,176,6,LANGUAGES,Swedish:,,,,,839,2
 guide-catalog:ay:2022-23:1,ay:2022-23,176,7,"LANGUAGE, CULTURE, AND HISTORY COURSES",,,,,,840,1
 guide-catalog:ay:2022-23:1,ay:2022-23,176,8,LITERATURE,,,,,,840,2
 guide-catalog:ay:2022-23:1,ay:2022-23,177,1,REQUIREMENTS FOR THE MAJOR,"Students may use courses from History and History of Science to meet the requirements of the History major. A minimum of 30 credits in the major is required, including:",,,,,843,2
-guide-catalog:ay:2022-23:1,ay:2022-23,177,2,CHRONOLOGICAL BREADTH COURSES,,,,,,843,2
-guide-catalog:ay:2022-23:1,ay:2022-23,177,3,GEOGRAPHIC BREADTH: EUROPEAN HISTORY COURSES,,,,,,844,2
-guide-catalog:ay:2022-23:1,ay:2022-23,177,4,GEOGRAPHIC BREADTH: AFRICAN HISTORY COURSES,,,,,,845,2
-guide-catalog:ay:2022-23:1,ay:2022-23,177,5,GEOGRAPHIC BREADTH: CENTRAL OR EAST ASIAN HISTORY COURSES,,,,,,845,2
-guide-catalog:ay:2022-23:1,ay:2022-23,177,6,GEOGRAPHIC BREADTH: SOUTH OR SOUTHEAST ASIAN HISTORY COURSES,,,,,,846,1
-guide-catalog:ay:2022-23:1,ay:2022-23,177,7,GEOGRAPHIC BREADTH: LATIN AMERICAN HISTORY COURSES,,,,,,846,1
-guide-catalog:ay:2022-23:1,ay:2022-23,177,8,GEOGRAPHIC BREADTH: MIDDLE EASTERN HISTORY COURSES,,,,,,846,2
-guide-catalog:ay:2022-23:1,ay:2022-23,177,9,GEOGRAPHIC BREADTH: TRANSNATIONAL HISTORY COURSES,,,,,,846,2
-guide-catalog:ay:2022-23:1,ay:2022-23,177,10,GEOGRAPHIC BREADTH: U.S. HISTORY COURSES,,,,,,847,2
+guide-catalog:ay:2022-23:1,ay:2022-23,177,2,CHRONOLOGICAL BREADTH:,History majors must complete at least one course that deals with the history of Europe and/or the Mediterranean before C.E. 1500 or with the history of Africa or Asia before these areas fell heavily under European influence.,,,,,843,2
+guide-catalog:ay:2022-23:1,ay:2022-23,177,3,CHRONOLOGICAL BREADTH COURSES,,,,,,843,2
+guide-catalog:ay:2022-23:1,ay:2022-23,177,4,GEOGRAPHIC BREADTH:,"At minimum, history majors must complete one course from four of the eight geographic breadth categories.",,,,,844,2
+guide-catalog:ay:2022-23:1,ay:2022-23,177,5,GEOGRAPHIC BREADTH: EUROPEAN HISTORY COURSES,,,,,,844,2
+guide-catalog:ay:2022-23:1,ay:2022-23,177,6,GEOGRAPHIC BREADTH: AFRICAN HISTORY COURSES,,,,,,845,2
+guide-catalog:ay:2022-23:1,ay:2022-23,177,7,GEOGRAPHIC BREADTH: CENTRAL OR EAST ASIAN HISTORY COURSES,,,,,,845,2
+guide-catalog:ay:2022-23:1,ay:2022-23,177,8,GEOGRAPHIC BREADTH: SOUTH OR SOUTHEAST ASIAN HISTORY COURSES,,,,,,846,1
+guide-catalog:ay:2022-23:1,ay:2022-23,177,9,GEOGRAPHIC BREADTH: LATIN AMERICAN HISTORY COURSES,,,,,,846,1
+guide-catalog:ay:2022-23:1,ay:2022-23,177,10,GEOGRAPHIC BREADTH: MIDDLE EASTERN HISTORY COURSES,,,,,,846,2
+guide-catalog:ay:2022-23:1,ay:2022-23,177,11,GEOGRAPHIC BREADTH: TRANSNATIONAL HISTORY COURSES,,,,,,846,2
+guide-catalog:ay:2022-23:1,ay:2022-23,177,12,GEOGRAPHIC BREADTH: U.S. HISTORY COURSES,,,,,,847,2
 guide-catalog:ay:2022-23:1,ay:2022-23,178,1,REQUIREMENTS FOR THE MAJOR,"Students may use courses from History and History of Science to meet the requirements of the History major. A minimum of 30 credits in the major is required, including:",,,,,856,1
-guide-catalog:ay:2022-23:1,ay:2022-23,178,2,CHRONOLOGICAL BREADTH COURSES,,,,,,856,1
-guide-catalog:ay:2022-23:1,ay:2022-23,178,3,GEOGRAPHIC BREADTH: EUROPEAN HISTORY COURSES,,,,,,856,2
-guide-catalog:ay:2022-23:1,ay:2022-23,178,4,GEOGRAPHIC BREADTH: AFRICAN HISTORY COURSES,,,,,,858,1
-guide-catalog:ay:2022-23:1,ay:2022-23,178,5,GEOGRAPHIC BREADTH: CENTRAL OR EAST ASIAN HISTORY COURSES,,,,,,858,1
-guide-catalog:ay:2022-23:1,ay:2022-23,178,6,GEOGRAPHIC BREADTH: SOUTH OR SOUTHEAST ASIAN HISTORY COURSES,,,,,,858,2
-guide-catalog:ay:2022-23:1,ay:2022-23,178,7,GEOGRAPHIC BREADTH: LATIN AMERICAN HISTORY COURSES,,,,,,858,2
-guide-catalog:ay:2022-23:1,ay:2022-23,178,8,GEOGRAPHIC BREADTH: MIDDLE EASTERN HISTORY COURSES,,,,,,859,1
-guide-catalog:ay:2022-23:1,ay:2022-23,178,9,GEOGRAPHIC BREADTH: TRANSNATIONAL HISTORY COURSES,,,,,,859,1
-guide-catalog:ay:2022-23:1,ay:2022-23,178,10,GEOGRAPHIC BREADTH: U.S. HISTORY COURSES,,,,,,860,1
+guide-catalog:ay:2022-23:1,ay:2022-23,178,2,CHRONOLOGICAL BREADTH:,History majors must complete at least one course that deals with the history of Europe and/or the Mediterranean before C.E. 1500 or with the history of Africa or Asia before these areas fell heavily under European influence.,,,,,856,1
+guide-catalog:ay:2022-23:1,ay:2022-23,178,3,CHRONOLOGICAL BREADTH COURSES,,,,,,856,1
+guide-catalog:ay:2022-23:1,ay:2022-23,178,4,GEOGRAPHIC BREADTH:,"At minimum, history majors must complete one course from four of the eight geographic breadth categories.",,,,,856,2
+guide-catalog:ay:2022-23:1,ay:2022-23,178,5,GEOGRAPHIC BREADTH: EUROPEAN HISTORY COURSES,,,,,,856,2
+guide-catalog:ay:2022-23:1,ay:2022-23,178,6,GEOGRAPHIC BREADTH: AFRICAN HISTORY COURSES,,,,,,858,1
+guide-catalog:ay:2022-23:1,ay:2022-23,178,7,GEOGRAPHIC BREADTH: CENTRAL OR EAST ASIAN HISTORY COURSES,,,,,,858,1
+guide-catalog:ay:2022-23:1,ay:2022-23,178,8,GEOGRAPHIC BREADTH: SOUTH OR SOUTHEAST ASIAN HISTORY COURSES,,,,,,858,2
+guide-catalog:ay:2022-23:1,ay:2022-23,178,9,GEOGRAPHIC BREADTH: LATIN AMERICAN HISTORY COURSES,,,,,,858,2
+guide-catalog:ay:2022-23:1,ay:2022-23,178,10,GEOGRAPHIC BREADTH: MIDDLE EASTERN HISTORY COURSES,,,,,,859,1
+guide-catalog:ay:2022-23:1,ay:2022-23,178,11,GEOGRAPHIC BREADTH: TRANSNATIONAL HISTORY COURSES,,,,,,859,1
+guide-catalog:ay:2022-23:1,ay:2022-23,178,12,GEOGRAPHIC BREADTH: U.S. HISTORY COURSES,,,,,,860,1
 guide-catalog:ay:2022-23:1,ay:2022-23,179,1,CERTIFICATE REQUIREMENTS,"Students may use courses from HISTORY and HIST SCI to meet the requirements of the History certiﬁcate. The certiﬁcate requires 15 total credits/5 courses, including:",,,,,867,2
 guide-catalog:ay:2022-23:1,ay:2022-23,179,2,CERTIFICATE REQUIREMENTS,History Research and Writing Course (complete one):,,,3,3,867,2
 guide-catalog:ay:2022-23:1,ay:2022-23,179,3,CERTIFICATE REQUIREMENTS,(HISTORY 201 or HIST SCI 211 should be completed before the Capstone),,,,,867,2
@@ -2231,30 +2246,31 @@ guide-catalog:ay:2022-23:1,ay:2022-23,185,4,"Fourth, Third, and Second Unit Cour
 guide-catalog:ay:2022-23:1,ay:2022-23,185,5,"Fourth, Third, and Second Unit Courses",Second unit courses:,,,,,890,2
 guide-catalog:ay:2022-23:1,ay:2022-23,185,6,EUROPEAN AREA STUDIES REQUIREMENT,"Complete seven courses and 21 credits, with courses being taken in at least two subjects, and distributed in one of two ways: 1. Option 1: Seven courses on Europe as a whole: focusing on topics such as the European Union, European history, or European literature. 2. Option 2: Seven courses distributed across three or more regional/national areas. (Students may use Europe as a whole courses in partial fulﬁllment of this option combined with courses on two other regional/national areas).",,,,,890,2
 guide-catalog:ay:2022-23:1,ay:2022-23,185,7,Option 1: Europe as a Whole Europe as a Whole,Complete seven courses from at least two subjects:,,,21,21,891,1
-guide-catalog:ay:2022-23:1,ay:2022-23,185,8,Ancient Europe,Ancient Europe,,,,,893,1
-guide-catalog:ay:2022-23:1,ay:2022-23,185,9,Balkans,Balkans,,,,,894,1
-guide-catalog:ay:2022-23:1,ay:2022-23,185,10,Belgium,Used for Brussels Study Abroad courses Belgium,,,,,894,1
-guide-catalog:ay:2022-23:1,ay:2022-23,185,11,Central Europe,Also used for Central European Study Abroad courses Central Europe,,,,,894,1
-guide-catalog:ay:2022-23:1,ay:2022-23,185,12,Denmark,Denmark,,,,,894,1
-guide-catalog:ay:2022-23:1,ay:2022-23,185,13,Eastern Europe,Eastern Europe,,,,,894,1
-guide-catalog:ay:2022-23:1,ay:2022-23,185,14,Europe as a Whole,Europe as a Whole,,,,,894,2
-guide-catalog:ay:2022-23:1,ay:2022-23,185,15,Europe as a Whole,Please see Option 1's Europe as a Whole course list for courses approved for this category.,,,,,894,2
-guide-catalog:ay:2022-23:1,ay:2022-23,185,16,Finland,Finland,,,,,894,2
-guide-catalog:ay:2022-23:1,ay:2022-23,185,17,France,France,,,,,895,1
-guide-catalog:ay:2022-23:1,ay:2022-23,185,18,Germany,Germany,,,,,895,2
-guide-catalog:ay:2022-23:1,ay:2022-23,185,19,Iceland,Iceland,,,,,896,1
-guide-catalog:ay:2022-23:1,ay:2022-23,185,20,Ireland,Ireland,,,,,896,2
-guide-catalog:ay:2022-23:1,ay:2022-23,185,21,Italy,Italy,,,,,896,2
-guide-catalog:ay:2022-23:1,ay:2022-23,185,22,Netherlands,Netherlands,,,,,897,1
-guide-catalog:ay:2022-23:1,ay:2022-23,185,23,Norway,Norway,,,,,897,1
-guide-catalog:ay:2022-23:1,ay:2022-23,185,24,Poland,Poland,,,,,897,1
-guide-catalog:ay:2022-23:1,ay:2022-23,185,25,Portugal,Portugal,,,,,897,2
-guide-catalog:ay:2022-23:1,ay:2022-23,185,26,Scandinavia,Scandinavia,,,,,897,2
-guide-catalog:ay:2022-23:1,ay:2022-23,185,27,Spain,Spain,,,,,898,2
-guide-catalog:ay:2022-23:1,ay:2022-23,185,28,Sweden,Sweden,,,,,898,2
-guide-catalog:ay:2022-23:1,ay:2022-23,185,29,Switzerland,Switzerland,,,,,898,2
-guide-catalog:ay:2022-23:1,ay:2022-23,185,30,Turkey,Turkey,,,,,898,2
-guide-catalog:ay:2022-23:1,ay:2022-23,185,31,United Kingdom,United Kingdom,,,,,899,1
+guide-catalog:ay:2022-23:1,ay:2022-23,185,8,Option 2: Three Regions/Countries,Complete seven courses from at least two subjects and from at least three regions/countries,,,,,893,1
+guide-catalog:ay:2022-23:1,ay:2022-23,185,9,Ancient Europe,Ancient Europe,,,,,893,1
+guide-catalog:ay:2022-23:1,ay:2022-23,185,10,Balkans,Balkans,,,,,894,1
+guide-catalog:ay:2022-23:1,ay:2022-23,185,11,Belgium,Used for Brussels Study Abroad courses Belgium,,,,,894,1
+guide-catalog:ay:2022-23:1,ay:2022-23,185,12,Central Europe,Also used for Central European Study Abroad courses Central Europe,,,,,894,1
+guide-catalog:ay:2022-23:1,ay:2022-23,185,13,Denmark,Denmark,,,,,894,1
+guide-catalog:ay:2022-23:1,ay:2022-23,185,14,Eastern Europe,Eastern Europe,,,,,894,1
+guide-catalog:ay:2022-23:1,ay:2022-23,185,15,Europe as a Whole,Europe as a Whole,,,,,894,2
+guide-catalog:ay:2022-23:1,ay:2022-23,185,16,Europe as a Whole,Please see Option 1's Europe as a Whole course list for courses approved for this category.,,,,,894,2
+guide-catalog:ay:2022-23:1,ay:2022-23,185,17,Finland,Finland,,,,,894,2
+guide-catalog:ay:2022-23:1,ay:2022-23,185,18,France,France,,,,,895,1
+guide-catalog:ay:2022-23:1,ay:2022-23,185,19,Germany,Germany,,,,,895,2
+guide-catalog:ay:2022-23:1,ay:2022-23,185,20,Iceland,Iceland,,,,,896,1
+guide-catalog:ay:2022-23:1,ay:2022-23,185,21,Ireland,Ireland,,,,,896,2
+guide-catalog:ay:2022-23:1,ay:2022-23,185,22,Italy,Italy,,,,,896,2
+guide-catalog:ay:2022-23:1,ay:2022-23,185,23,Netherlands,Netherlands,,,,,897,1
+guide-catalog:ay:2022-23:1,ay:2022-23,185,24,Norway,Norway,,,,,897,1
+guide-catalog:ay:2022-23:1,ay:2022-23,185,25,Poland,Poland,,,,,897,1
+guide-catalog:ay:2022-23:1,ay:2022-23,185,26,Portugal,Portugal,,,,,897,2
+guide-catalog:ay:2022-23:1,ay:2022-23,185,27,Scandinavia,Scandinavia,,,,,897,2
+guide-catalog:ay:2022-23:1,ay:2022-23,185,28,Spain,Spain,,,,,898,2
+guide-catalog:ay:2022-23:1,ay:2022-23,185,29,Sweden,Sweden,,,,,898,2
+guide-catalog:ay:2022-23:1,ay:2022-23,185,30,Switzerland,Switzerland,,,,,898,2
+guide-catalog:ay:2022-23:1,ay:2022-23,185,31,Turkey,Turkey,,,,,898,2
+guide-catalog:ay:2022-23:1,ay:2022-23,185,32,United Kingdom,United Kingdom,,,,,899,1
 guide-catalog:ay:2022-23:1,ay:2022-23,186,1,INTRODUCTORY REQUIREMENTS,,,,,,902,1
 guide-catalog:ay:2022-23:1,ay:2022-23,186,2,INTRODUCTORY REQUIREMENTS,Introductory Economics (complete one of the following):,courses,1,4,8,902,1
 guide-catalog:ay:2022-23:1,ay:2022-23,186,3,INTRODUCTORY REQUIREMENTS,Foreign Language (Complete one):,courses,1,3,4,902,1
@@ -2991,50 +3007,50 @@ guide-catalog:ay:2022-23:1,ay:2022-23,242,20,PERFORMANCE STUDY: PRINCIPAL INSTRU
 guide-catalog:ay:2022-23:1,ay:2022-23,242,21,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT BAND OR ORCHESTRAL,Enrollment in a course from List A or List B is required each semester of enrollment in performance study.,,,,,1207,2
 guide-catalog:ay:2022-23:1,ay:2022-23,242,22,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT BAND OR ORCHESTRAL,LIST A (6 credits required),,,6,6,1207,2
 guide-catalog:ay:2022-23:1,ay:2022-23,242,23,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT BAND OR ORCHESTRAL,LIST B (2 credits required),,,2,2,1207,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,24,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Performance Study,,,,,1207,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,25,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"FIRST AND SECOND YEARS: 200-level performance study in piano or guitar, 4 semesters, 2 credits each semester",,,8,8,1207,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,26,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"THIRD AND FOURTH YEARS: 400-level performance study in piano or guitar, 3 semesters, 2 credits each semester",,,6,6,1208,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,27,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,ADDITIONAL PERFORMANCE STUDY: BAND OR ORCHESTRA INSTRUMENT,,,8,8,1208,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,28,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"Additional study on a Band or Orchestra instrument is required: 200-level study, 4 semesters, 2 credits each semester",,,,,1208,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,29,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Performing Organizations and Ensembles,,,,,1208,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,30,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Enrollment in an organization or ensemble is required each semester of enrollment in performance study.,,,,,1208,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,31,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,LIST A (6 credits required),,,6,6,1208,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,32,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,LIST B (2 credits required),,,2,2,1208,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,33,MUSIC CORE,Music Theory,,,,,1208,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,34,MUSIC CORE,Amer-European Music History,,,,,1208,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,35,MUSIC CORE,Select one of the following courses:,courses,1,3,3,1208,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,36,MUSIC CORE,Global Music Cultures,,,5,5,1208,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,37,MUSIC CORE,5 credits from any of the following courses:,credits,5,,,1208,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,38,MUSIC CORE,Piano,,,0,2,1208,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,39,MUSIC CORE,Complete the following course or pass a proﬁciency exam,,,,,1208,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,40,MUSIC CORE,Jazz,,,2,2,1208,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,41,MUSIC CORE,Select either of the following courses (both offered in fall semesters):,,,,,1208,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,42,MUSIC CORE,Conducting,,,4,4,1208,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,43,MUSIC CORE,Instrumental Fundamentals,,,7,7,1208,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,44,MUSIC CORE,One semester selected from the following courses (woodwinds):,,,,,1208,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,45,MUSIC CORE,One semester selected from one of the following courses (brass):,,,,,1208,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,46,MUSIC CORE,One semester of the following course:,,,,,1208,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,47,MUSIC CORE,One semester selected from the following courses (strings),,,,,1209,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,48,MUSIC CORE,"Remaining 3 credits from the following courses, as advised:",,,,,1209,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,49,MUSIC CORE,Voice Fundamentals,,,1,1,1209,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,50,MUSIC CORE,Dance,,,,,1209,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,51,MUSIC CORE,Select a Dance course that pairs movement and music.,,,1,1,1209,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,52,PROFESSIONAL EDUCATION REQUIREMENTS,Educational Foundations,,,,,1209,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,53,PROFESSIONAL EDUCATION REQUIREMENTS,Human Development,,,3,3,1209,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,54,PROFESSIONAL EDUCATION REQUIREMENTS,Select one of the following courses:,courses,1,,,1209,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,55,PROFESSIONAL EDUCATION REQUIREMENTS,Learning,,,3,3,1209,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,56,PROFESSIONAL EDUCATION REQUIREMENTS,Foundations of the Profession,,,3,3,1209,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,57,PROFESSIONAL EDUCATION REQUIREMENTS,Select one of the following courses:,courses,1,,,1209,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,58,PROFESSIONAL EDUCATION REQUIREMENTS,"Literacy, including Reading",,,3,3,1209,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,59,PROFESSIONAL EDUCATION REQUIREMENTS,Special Education,,,3,3,1209,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,60,PROFESSIONAL EDUCATION REQUIREMENTS,Music Education Courses,,,,,1209,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,61,PROFESSIONAL EDUCATION REQUIREMENTS,Music Education Professional Sequence,,,,,1209,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,62,PROFESSIONAL EDUCATION REQUIREMENTS,Student Teaching,,,,,1209,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,63,PROFESSIONAL EDUCATION REQUIREMENTS,Multicultural Education and Human Relations,,,,,1209,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,64,PROFESSIONAL EDUCATION REQUIREMENTS,required for certiﬁcation: must complete before student teaching,,,,,1209,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,65,PROFESSIONAL EDUCATION REQUIREMENTS,50 hours ﬁeld experience: fulﬁlled in conjunction with with CURRIC/RP & SE 506 and MUSIC/CURRIC 337,,,,,1209,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,66,PROFESSIONAL EDUCATION REQUIREMENTS,Conflict resolution workshop: fulﬁlled in conjunction with MUSIC/CURRIC 300,,,,,1209,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,67,PROFESSIONAL EDUCATION REQUIREMENTS,American Indian Studies and Education (Wis. Act 31): there are a variety of ways to earn certiﬁcation. Consult with advisor and music education faculty.,,,,,1209,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,24,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Performance Study,,,,,1207,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,25,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"FIRST AND SECOND YEARS: 200-level performance study in piano or guitar, 4 semesters, 2 credits each semester",,,8,8,1207,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,26,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"THIRD AND FOURTH YEARS: 400-level performance study in piano or guitar, 3 semesters, 2 credits each semester",,,6,6,1208,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,27,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,ADDITIONAL PERFORMANCE STUDY: BAND OR ORCHESTRA INSTRUMENT,,,8,8,1208,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,28,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"Additional study on a Band or Orchestra instrument is required: 200-level study, 4 semesters, 2 credits each semester",,,,,1208,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,29,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Performing Organizations and Ensembles,,,,,1208,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,30,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Enrollment in an organization or ensemble is required each semester of enrollment in performance study.,,,,,1208,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,31,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,LIST A (6 credits required),,,6,6,1208,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,32,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,LIST B (2 credits required),,,2,2,1208,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,33,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Music Theory,,,,,1208,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,34,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Amer-European Music History,,,,,1208,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,35,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Select one of the following courses:,courses,1,3,3,1208,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,36,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Global Music Cultures,,,5,5,1208,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,37,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,5 credits from any of the following courses:,credits,5,,,1208,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,38,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Piano,,,0,2,1208,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,39,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Complete the following course or pass a proﬁciency exam,,,,,1208,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,40,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Jazz,,,2,2,1208,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,41,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Select either of the following courses (both offered in fall semesters):,,,,,1208,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,42,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Conducting,,,4,4,1208,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,43,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Instrumental Fundamentals,,,7,7,1208,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,44,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,One semester selected from the following courses (woodwinds):,,,,,1208,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,45,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,One semester selected from one of the following courses (brass):,,,,,1208,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,46,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,One semester of the following course:,,,,,1208,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,47,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,One semester selected from the following courses (strings),,,,,1209,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,48,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,"Remaining 3 credits from the following courses, as advised:",,,,,1209,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,49,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Voice Fundamentals,,,1,1,1209,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,50,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Dance,,,,,1209,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,51,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: MUSIC CORE,Select a Dance course that pairs movement and music.,,,1,1,1209,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,52,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Educational Foundations,,,,,1209,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,53,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Human Development,,,3,3,1209,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,54,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Select one of the following courses:,courses,1,,,1209,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,55,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Learning,,,3,3,1209,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,56,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Foundations of the Profession,,,3,3,1209,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,57,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Select one of the following courses:,courses,1,,,1209,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,58,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,"Literacy, including Reading",,,3,3,1209,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,59,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Special Education,,,3,3,1209,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,60,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Music Education Courses,,,,,1209,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,61,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Music Education Professional Sequence,,,,,1209,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,62,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Student Teaching,,,,,1209,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,63,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Multicultural Education and Human Relations,,,,,1209,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,64,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,required for certiﬁcation: must complete before student teaching,,,,,1209,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,65,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,50 hours ﬁeld experience: fulﬁlled in conjunction with with CURRIC/RP & SE 506 and MUSIC/CURRIC 337,,,,,1209,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,66,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Conflict resolution workshop: fulﬁlled in conjunction with MUSIC/CURRIC 300,,,,,1209,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,67,REQUIREMENTS: GENERAL AND INSTRUMENTAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,American Indian Studies and Education (Wis. Act 31): there are a variety of ways to earn certiﬁcation. Consult with advisor and music education faculty.,,,,,1209,2
 guide-catalog:ay:2022-23:1,ay:2022-23,242,68,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT VOICE,Peformance Study,,,,,1209,2
 guide-catalog:ay:2022-23:1,ay:2022-23,242,69,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT VOICE,"FIRST AND SECOND YEARS: 200-level performance study, 4 semesters, 2 credits per semester",,,8,8,1209,2
 guide-catalog:ay:2022-23:1,ay:2022-23,242,70,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT VOICE,"THIRD AND FOURTH YEARS: 400-level performance study, 3 semesters, 2 credits each semester",,,6,6,1209,2
@@ -3044,45 +3060,45 @@ guide-catalog:ay:2022-23:1,ay:2022-23,242,73,PERFORMANCE STUDY: PRINCIPAL INSTRU
 guide-catalog:ay:2022-23:1,ay:2022-23,242,74,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT VOICE,LIST B (2 credits required):,,,2,2,1209,2
 guide-catalog:ay:2022-23:1,ay:2022-23,242,75,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT VOICE,Piano,,,0,8,1209,2
 guide-catalog:ay:2022-23:1,ay:2022-23,242,76,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT VOICE,Complete the following course or pass proﬁciency exam:,,,,,1209,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,77,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Performance Study,,,,,1210,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,78,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"FIRST AND SECOND YEARS: 200-level study on the principal instrument, 4 semesters, 2 credits each semester",,,8,8,1210,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,79,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"THIRD AND FOURTH YEARS: 400-level study on principal instrument, 3 semesters, 2 credits each semester",,,6,6,1210,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,80,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Additional Performance Study: Voice,,,,,1210,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,81,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"FIRST AND SECOND YEARS: 200-level performance study in voice, 4 semesters, 2 credits each semester",,,8,8,1210,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,82,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"THIRD AND FOURTH YEARS: 400-level performance study in voice, 2 semesters, 2 credits each semester",,,4,4,1210,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,83,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Performing Organizations and Ensembles,,,,,1210,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,84,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Enrollment in a choir or ensemble from List A or List B is required each semester enrolled in performance study.,,,,,1210,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,85,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,List A (6 credits required):,,,6,6,1210,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,86,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,List B (2 credits required):,,,2,2,1210,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,87,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Piano,,,0,0,1210,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,88,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,For students with principal instrument as guitar:,,,,,1210,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,89,PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Complete the following course or pass proﬁciency exam:,,,,,1210,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,90,MUSIC CORE,Music Theory,,,,,1210,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,91,MUSIC CORE,Amer-European Music History,,,,,1210,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,92,MUSIC CORE,Select one of the following courses:,courses,1,3,3,1210,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,93,MUSIC CORE,Global Music Cultures,,,,,1210,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,94,MUSIC CORE,Select 5 credits from the following:,credits,5,,,1210,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,95,MUSIC CORE,Jazz,,,2,2,1210,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,96,MUSIC CORE,Select either of the following courses (both offered in fall semesters):,,,,,1210,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,97,MUSIC CORE,Conducting,,,,,1210,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,98,MUSIC CORE,Diction,,,,,1210,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,99,MUSIC CORE,Dance,,,,,1210,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,100,MUSIC CORE,Select a Dance course that pairs movement with music,,,1,1,1210,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,101,PROFESSIONAL EDUCATION REQUIREMENTS,Educational Foundations,,,,,1210,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,102,PROFESSIONAL EDUCATION REQUIREMENTS,Human Development,,,3,3,1210,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,103,PROFESSIONAL EDUCATION REQUIREMENTS,Select one of the following courses:,courses,1,,,1210,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,104,PROFESSIONAL EDUCATION REQUIREMENTS,Learning,,,,,1210,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,105,PROFESSIONAL EDUCATION REQUIREMENTS,Foundations of the Profession,,,3,3,1210,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,106,PROFESSIONAL EDUCATION REQUIREMENTS,Select one of the following courses:,courses,1,,,1210,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,107,PROFESSIONAL EDUCATION REQUIREMENTS,"Literacy, including Reading",,,,,1210,2
-guide-catalog:ay:2022-23:1,ay:2022-23,242,108,PROFESSIONAL EDUCATION REQUIREMENTS,Special Education,,,,,1211,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,109,PROFESSIONAL EDUCATION REQUIREMENTS,Music Education Courses,,,,,1211,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,110,PROFESSIONAL EDUCATION REQUIREMENTS,Music Education Professional Sequence,,,,,1211,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,111,PROFESSIONAL EDUCATION REQUIREMENTS,Student Teaching,,,,,1211,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,112,PROFESSIONAL EDUCATION REQUIREMENTS,Multicultural Education and Human Relations,,,,,1211,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,113,PROFESSIONAL EDUCATION REQUIREMENTS,50 hours ﬁeld experience fulﬁlled in conjunction with CURRIC/RP & SE 506 and MUSIC/CURRIC 337.,,,,,1211,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,114,PROFESSIONAL EDUCATION REQUIREMENTS,Conflict resolution workshop fulﬁlled in conjunction with MUSIC/CURRIC 300.,,,,,1211,1
-guide-catalog:ay:2022-23:1,ay:2022-23,242,115,PROFESSIONAL EDUCATION REQUIREMENTS,American Indian Studies and Education (Wis. Act 31): There are a variety of ways to earn certiﬁcation. Consult with advisor and music education facuity.,,,,,1211,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,77,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Performance Study,,,,,1210,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,78,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"FIRST AND SECOND YEARS: 200-level study on the principal instrument, 4 semesters, 2 credits each semester",,,8,8,1210,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,79,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"THIRD AND FOURTH YEARS: 400-level study on principal instrument, 3 semesters, 2 credits each semester",,,6,6,1210,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,80,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Additional Performance Study: Voice,,,,,1210,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,81,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"FIRST AND SECOND YEARS: 200-level performance study in voice, 4 semesters, 2 credits each semester",,,8,8,1210,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,82,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,"THIRD AND FOURTH YEARS: 400-level performance study in voice, 2 semesters, 2 credits each semester",,,4,4,1210,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,83,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Performing Organizations and Ensembles,,,,,1210,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,84,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Enrollment in a choir or ensemble from List A or List B is required each semester enrolled in performance study.,,,,,1210,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,85,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,List A (6 credits required):,,,6,6,1210,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,86,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,List B (2 credits required):,,,2,2,1210,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,87,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Piano,,,0,0,1210,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,88,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,For students with principal instrument as guitar:,,,,,1210,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,89,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PERFORMANCE STUDY: PRINCIPAL INSTRUMENT PIANO OR GUITAR,Complete the following course or pass proﬁciency exam:,,,,,1210,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,90,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: MUSIC CORE,Music Theory,,,,,1210,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,91,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: MUSIC CORE,Amer-European Music History,,,,,1210,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,92,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: MUSIC CORE,Select one of the following courses:,courses,1,3,3,1210,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,93,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: MUSIC CORE,Global Music Cultures,,,,,1210,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,94,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: MUSIC CORE,Select 5 credits from the following:,credits,5,,,1210,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,95,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: MUSIC CORE,Jazz,,,2,2,1210,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,96,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: MUSIC CORE,Select either of the following courses (both offered in fall semesters):,,,,,1210,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,97,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: MUSIC CORE,Conducting,,,,,1210,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,98,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: MUSIC CORE,Diction,,,,,1210,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,99,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: MUSIC CORE,Dance,,,,,1210,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,100,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: MUSIC CORE,Select a Dance course that pairs movement with music,,,1,1,1210,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,101,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Educational Foundations,,,,,1210,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,102,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Human Development,,,3,3,1210,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,103,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Select one of the following courses:,courses,1,,,1210,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,104,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Learning,,,,,1210,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,105,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Foundations of the Profession,,,3,3,1210,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,106,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Select one of the following courses:,courses,1,,,1210,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,107,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,"Literacy, including Reading",,,,,1210,2
+guide-catalog:ay:2022-23:1,ay:2022-23,242,108,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Special Education,,,,,1211,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,109,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Music Education Courses,,,,,1211,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,110,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Music Education Professional Sequence,,,,,1211,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,111,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Student Teaching,,,,,1211,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,112,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Multicultural Education and Human Relations,,,,,1211,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,113,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,50 hours ﬁeld experience fulﬁlled in conjunction with CURRIC/RP & SE 506 and MUSIC/CURRIC 337.,,,,,1211,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,114,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,Conflict resolution workshop fulﬁlled in conjunction with MUSIC/CURRIC 300.,,,,,1211,1
+guide-catalog:ay:2022-23:1,ay:2022-23,242,115,REQUIREMENTS: GENERAL AND CHORAL CERTIFICATION: PROFESSIONAL EDUCATION REQUIREMENTS,American Indian Studies and Education (Wis. Act 31): There are a variety of ways to earn certiﬁcation. Consult with advisor and music education facuity.,,,,,1211,1
 guide-catalog:ay:2022-23:1,ay:2022-23,243,1,TO DECLARE AN OPTION IN THE PROGRAM,• Minimum 3.000 in all MUSIC courses,,,,,1218,1
 guide-catalog:ay:2022-23:1,ay:2022-23,243,2,REQUIREMENTS FOR ALL MUSIC PERFORMANCE PROGRAM OPTIONS,All students in the Bachelor of Music: Performance program must complete the following requirements:,,,,,1218,2
 guide-catalog:ay:2022-23:1,ay:2022-23,243,3,REQUIREMENTS FOR ALL MUSIC PERFORMANCE PROGRAM OPTIONS,Music History,,,,,1218,2
@@ -3297,8 +3313,9 @@ guide-catalog:ay:2022-23:1,ay:2022-23,263,3,Economics,,,,,,1291,1
 guide-catalog:ay:2022-23:1,ay:2022-23,263,4,Philosophy,,,,,,1291,1
 guide-catalog:ay:2022-23:1,ay:2022-23,263,5,Political Science: Political Theory,,,,,,1291,1
 guide-catalog:ay:2022-23:1,ay:2022-23,263,6,Political Science: Institutions and Political Economy,,,,,,1291,2
-guide-catalog:ay:2022-23:1,ay:2022-23,263,7,CAPSTONE SEMINAR,,,,,,1291,2
-guide-catalog:ay:2022-23:1,ay:2022-23,263,8,CAPSTONE SEMINAR,Courses taken Pass/Fail do not count,,,,,1291,2
+guide-catalog:ay:2022-23:1,ay:2022-23,263,7,ELECTIVE DEPTH COURSE,Take one (1) additional course (3 credits) from the list of courses above in either Economics (p. 1291) or Philosophy (p. 1291).,,,,,1291,2
+guide-catalog:ay:2022-23:1,ay:2022-23,263,8,CAPSTONE SEMINAR,,,,,,1291,2
+guide-catalog:ay:2022-23:1,ay:2022-23,263,9,CAPSTONE SEMINAR,Courses taken Pass/Fail do not count,,,,,1291,2
 guide-catalog:ay:2022-23:1,ay:2022-23,264,1,REQUIREMENTS FOR THE MAJOR,30 credits are required in the following areas:,,,,,1293,2
 guide-catalog:ay:2022-23:1,ay:2022-23,264,2,DISTRIBUTION,Three courses and three areas required:,,,9,12,1293,2
 guide-catalog:ay:2022-23:1,ay:2022-23,264,3,DISTRIBUTION,International Relations,,,,,1293,2
@@ -3306,6 +3323,7 @@ guide-catalog:ay:2022-23:1,ay:2022-23,264,4,DISTRIBUTION,American Government,,,,
 guide-catalog:ay:2022-23:1,ay:2022-23,264,5,DISTRIBUTION,Political Theory,,,,,1294,2
 guide-catalog:ay:2022-23:1,ay:2022-23,264,6,DISTRIBUTION,Comparative Politics,,,,,1294,2
 guide-catalog:ay:2022-23:1,ay:2022-23,264,7,RESEARCH METHODS,Complete one course from:,courses,1,3,4,1295,2
+guide-catalog:ay:2022-23:1,ay:2022-23,264,8,ELECTIVES,Additional POLI SCI courses to attain 30 credits in the major.,,,,,1295,2
 guide-catalog:ay:2022-23:1,ay:2022-23,265,1,REQUIREMENTS FOR THE MAJOR,30 credits are required in the following areas:,,,,,1299,2
 guide-catalog:ay:2022-23:1,ay:2022-23,265,2,DISTRIBUTION,Three courses and three areas required:,,,9,12,1299,2
 guide-catalog:ay:2022-23:1,ay:2022-23,265,3,DISTRIBUTION,International Relations,,,,,1299,2
@@ -3313,6 +3331,7 @@ guide-catalog:ay:2022-23:1,ay:2022-23,265,4,DISTRIBUTION,American Government,,,,
 guide-catalog:ay:2022-23:1,ay:2022-23,265,5,DISTRIBUTION,Political Theory,,,,,1300,2
 guide-catalog:ay:2022-23:1,ay:2022-23,265,6,DISTRIBUTION,Comparative Politics,,,,,1300,2
 guide-catalog:ay:2022-23:1,ay:2022-23,265,7,RESEARCH METHODS,Complete one course from:,courses,1,3,4,1301,2
+guide-catalog:ay:2022-23:1,ay:2022-23,265,8,ELECTIVES,Additional POLI SCI courses to attain 30 credits in the major.,,,,,1301,2
 guide-catalog:ay:2022-23:1,ay:2022-23,266,1,REQUIREMENTS FOR THE CERTIFICATE,Only 4 credits of Introductory requirement coursework will count in the certiﬁcate. Students must take at least one 3 credit Reading and Writing in Political Science course. Students may take more than one Reading and Writing in Political Science course to meet the certiﬁcate requirements; additional Reading and Writing in Political Science courses after the ﬁrst count toward the required Intermediate and Advanced level Elective courses.,,,,,1305,1
 guide-catalog:ay:2022-23:1,ay:2022-23,266,2,REQUIREMENTS FOR THE CERTIFICATE,Introductory Course (complete one),courses,1,3,4,1305,1
 guide-catalog:ay:2022-23:1,ay:2022-23,266,3,REQUIREMENTS FOR THE CERTIFICATE,Reading and Writing in Political Science (complete one),courses,1,3,4,1305,1
@@ -3331,6 +3350,7 @@ guide-catalog:ay:2022-23:1,ay:2022-23,267,10,Developmental,,,,,,1308,2
 guide-catalog:ay:2022-23:1,ay:2022-23,267,11,Social and Personality,,,,,,1308,2
 guide-catalog:ay:2022-23:1,ay:2022-23,267,12,DEPTH,"Depth courses allow students to engage in depth with material in speciﬁc content areas in psychology. Depth courses include both a lecture component and a required discussion/lab section for all students, and they help students develop a deeper understanding of particular areas of psychology. Two courses are required:",courses,2,,,1308,2
 guide-catalog:ay:2022-23:1,ay:2022-23,267,13,CAPSTONE,Capstone courses allow students to explore current research in psychology in a seminar setting. One course is required:,courses,1,,,1309,1
+guide-catalog:ay:2022-23:1,ay:2022-23,267,14,ELECTIVES,"In addition to completion of the courses required above, students must complete at least 3 additional credits in PSYCH at the 300-level and above. Students may complete any additional PSYCH course(s), including courses from: the Breadth, Depth, or Capstone areas, or directed/independent study and mentored research.",,,,,1309,1
 guide-catalog:ay:2022-23:1,ay:2022-23,268,1,REQUIREMENTS FOR THE MAJOR,"The major requires the completion of the six categories below (Foundation, Biology, Breadth, Depth, Capstone and Electives) and a minimum of 30 credits in PSYCH.",,,,,1312,2
 guide-catalog:ay:2022-23:1,ay:2022-23,268,2,FOUNDATION,Introductory Psychology—one course:,courses,1,3,4,1312,2
 guide-catalog:ay:2022-23:1,ay:2022-23,268,3,FOUNDATION,Statistics—one course:,courses,1,3,3,1312,2
@@ -3344,6 +3364,7 @@ guide-catalog:ay:2022-23:1,ay:2022-23,268,10,Developmental,,,,,,1313,1
 guide-catalog:ay:2022-23:1,ay:2022-23,268,11,Social and Personality,,,,,,1313,1
 guide-catalog:ay:2022-23:1,ay:2022-23,268,12,DEPTH,"Depth courses allow students to engage in depth with material in speciﬁc content areas in psychology. Depth courses include both a lecture component and a required discussion/lab section for all students, and they help students develop a deeper understanding of particular areas of psychology. Two courses are required:",courses,2,,,1313,1
 guide-catalog:ay:2022-23:1,ay:2022-23,268,13,CAPSTONE,Capstone courses allow students to explore current research in psychology in a seminar setting. One course is required:,courses,1,,,1313,2
+guide-catalog:ay:2022-23:1,ay:2022-23,268,14,ELECTIVES,"In addition to completion of the courses required above, students must complete at least 3 additional credits in PSYCH at the 300-level and above. Students may complete any additional PSYCH course(s), including courses from: the Breadth, Depth, or Capstone areas, or directed/independent study and mentored research.",,,,,1313,2
 guide-catalog:ay:2022-23:1,ay:2022-23,269,1,REQUIREMENTS FOR THE MAJOR,"Students must complete 30 credits in Religious Studies course work, to include:",,,,,1317,2
 guide-catalog:ay:2022-23:1,ay:2022-23,269,2,REQUIREMENTS FOR THE MAJOR,Gateway (Complete one course:),courses,1,3,3,1317,2
 guide-catalog:ay:2022-23:1,ay:2022-23,269,3,REQUIREMENTS FOR THE MAJOR,Middle Sequence,,,9,9,1317,2
@@ -3471,7 +3492,8 @@ guide-catalog:ay:2022-23:1,ay:2022-23,279,10,Social Psychology,,,,,,1368,1
 guide-catalog:ay:2022-23:1,ay:2022-23,279,11,Social Organization,,,,,,1368,2
 guide-catalog:ay:2022-23:1,ay:2022-23,279,12,Demography and Ecology,,,,,,1368,2
 guide-catalog:ay:2022-23:1,ay:2022-23,279,13,Community and Environmental Sociology,,,,,,1369,1
-guide-catalog:ay:2022-23:1,ay:2022-23,279,14,"PREREQUISITES, L&S BREADTH, AND COURSE LEVELS",,,,,,1371,1
+guide-catalog:ay:2022-23:1,ay:2022-23,279,14,ELECTIVES,"Additional SOC courses to achieve the required 30 credits for the major. A maximum one introductory course (SOC 181, SOC/C&E SOC 210, SOC/ C&E SOC 211) may count toward the 30 required for the major.",,,,,1369,1
+guide-catalog:ay:2022-23:1,ay:2022-23,279,15,"PREREQUISITES, L&S BREADTH, AND COURSE LEVELS",,,,,,1371,1
 guide-catalog:ay:2022-23:1,ay:2022-23,280,1,REQUIREMENTS,"36 credits in SOC courses to include Foundation (Core) requirements for the general Sociology major (above), plus these CAR-speciﬁc",,,,,1372,1
 guide-catalog:ay:2022-23:1,ay:2022-23,280,2,CAR REQUIREMENTS,Two Additional Statistics courses are required,courses,2,,,1372,2
 guide-catalog:ay:2022-23:1,ay:2022-23,280,3,CAR REQUIREMENTS,Data Management,,,,,1372,2
@@ -3490,7 +3512,8 @@ guide-catalog:ay:2022-23:1,ay:2022-23,281,10,Social Psychology,,,,,,1375,1
 guide-catalog:ay:2022-23:1,ay:2022-23,281,11,Social Organization,,,,,,1375,2
 guide-catalog:ay:2022-23:1,ay:2022-23,281,12,Demography and Ecology,,,,,,1375,2
 guide-catalog:ay:2022-23:1,ay:2022-23,281,13,Community and Environmental Sociology,,,,,,1376,1
-guide-catalog:ay:2022-23:1,ay:2022-23,281,14,"PREREQUISITES, L&S BREADTH, AND COURSE LEVELS",,,,,,1378,1
+guide-catalog:ay:2022-23:1,ay:2022-23,281,14,ELECTIVES,"Additional SOC courses to achieve the required 30 credits for the major. A maximum one introductory course (SOC 181, SOC/C&E SOC 210, SOC/ C&E SOC 211) may count toward the 30 required for the major.",,,,,1376,1
+guide-catalog:ay:2022-23:1,ay:2022-23,281,15,"PREREQUISITES, L&S BREADTH, AND COURSE LEVELS",,,,,,1378,1
 guide-catalog:ay:2022-23:1,ay:2022-23,282,1,REQUIREMENTS,"36 credits in SOC courses to include Foundation (Core) requirements for the general Sociology major (above), plus these CAR-speciﬁc",,,,,1379,1
 guide-catalog:ay:2022-23:1,ay:2022-23,282,2,CAR REQUIREMENTS,Two Additional Statistics courses are required,courses,2,,,1379,2
 guide-catalog:ay:2022-23:1,ay:2022-23,282,3,CAR REQUIREMENTS,Data Management,,,,,1379,2
@@ -3673,57 +3696,57 @@ guide-catalog:ay:2022-23:1,ay:2022-23,302,14,INTERNATIONAL BUSINESS MAJOR REQUIR
 guide-catalog:ay:2022-23:1,ay:2022-23,302,15,INTERNATIONAL BUSINESS MAJOR REQUIREMENTS,Semester Abroad,,,,,1459,1
 guide-catalog:ay:2022-23:1,ay:2022-23,302,16,INTERNATIONAL BUSINESS MAJOR REQUIREMENTS,Complete a semester abroad on an approved program within the region of emphasis selected (found below),,,,,1459,1
 guide-catalog:ay:2022-23:1,ay:2022-23,302,17,REGIONS OF EMPHASIS,Students must take 9 credits of language or area studies courses applicable to the region of emphasis. It is recommended to take at least one 3 credit language course applicable to your study abroad destination (unless the ofﬁcial language of that nation is English). Students must also choose a study abroad program that aligns with their region of emphasis.,,,,,1459,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,18,Language Courses,Arabic,,,,,1459,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,19,Language Courses,Hausa,,,,,1459,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,20,Language Courses,Swahili,,,,,1459,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,21,Language Courses,Wolof,,,,,1459,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,22,Language Courses,Zulu,,,,,1459,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,23,Area Studies Courses,,,,,,1459,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,24,Language Courses,Chinese,,,,,1460,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,25,Language Courses,Japanese,,,,,1460,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,26,Language Courses,Korean,,,,,1460,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,27,Area Studies Courses,,,,,,1460,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,28,Language Courses,Spanish,,,,,1461,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,29,Language Courses,Portuguese,,,,,1462,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,30,Language Courses,Quechua,,,,,1462,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,31,Language Courses,Yucatec Maya,,,,,1462,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,32,Area Studies Courses,,,,,,1462,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,33,Language Courses,Arabic,,,,,1463,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,34,Language Courses,Hebrew,,,,,1463,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,35,Language Courses,Turkish,,,,,1463,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,36,Language Courses,Persian,,,,,1463,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,37,Area Studies Courses,,,,,,1464,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,38,Language Courses,Czech,,,,,1464,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,39,Language Courses,Kazakh,,,,,1464,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,40,Language Courses,Polish,,,,,1464,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,41,Language Courses,Russian,,,,,1464,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,42,Language Courses,Serbo-Croatian,,,,,1464,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,43,Area Studies Courses,,,,,,1465,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,44,Language Courses,Hindi,,,,,1465,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,45,Language Courses,Persian,,,,,1466,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,46,Language Courses,Tibetan,,,,,1466,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,47,Language Courses,Urdu,,,,,1466,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,48,Area Studies Courses,,,,,,1466,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,49,Language Courses,Filipino (Tagalong),,,,,1466,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,50,Language Courses,Hmong,,,,,1466,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,51,Language Courses,Indonesian,,,,,1466,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,52,Language Courses,Khmer,,,,,1466,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,53,Language Courses,Thai,,,,,1466,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,54,Language Courses,Vietnamese,,,,,1467,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,55,Area Studies Courses,,,,,,1467,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,56,Language Courses,Czech,,,,,1467,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,57,Language Courses,Danish,,,,,1467,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,58,Language Courses,Dutch,,,,,1467,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,59,Language Courses,Finnish,,,,,1467,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,60,Language Courses,French,,,,,1467,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,61,Language Courses,German,,,,,1468,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,62,Language Courses,Italian,,,,,1468,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,63,Language Courses,Norwegian,,,,,1469,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,64,Language Courses,Polish,,,,,1469,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,65,Language Courses,Portuguese,,,,,1469,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,66,Language Courses,Spanish,,,,,1469,2
-guide-catalog:ay:2022-23:1,ay:2022-23,302,67,Language Courses,Swedish,,,,,1470,1
-guide-catalog:ay:2022-23:1,ay:2022-23,302,68,Area Studies Courses,,,,,,1470,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,18,AFRICA: Language Courses,Arabic,,,,,1459,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,19,AFRICA: Language Courses,Hausa,,,,,1459,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,20,AFRICA: Language Courses,Swahili,,,,,1459,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,21,AFRICA: Language Courses,Wolof,,,,,1459,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,22,AFRICA: Language Courses,Zulu,,,,,1459,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,23,AFRICA: Area Studies Courses,,,,,,1459,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,24,EAST ASIA: Language Courses,Chinese,,,,,1460,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,25,EAST ASIA: Language Courses,Japanese,,,,,1460,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,26,EAST ASIA: Language Courses,Korean,,,,,1460,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,27,EAST ASIA: Area Studies Courses,,,,,,1460,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,28,LATIN AMERICA AND THE CARIBBEAN: Language Courses,Spanish,,,,,1461,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,29,LATIN AMERICA AND THE CARIBBEAN: Language Courses,Portuguese,,,,,1462,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,30,LATIN AMERICA AND THE CARIBBEAN: Language Courses,Quechua,,,,,1462,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,31,LATIN AMERICA AND THE CARIBBEAN: Language Courses,Yucatec Maya,,,,,1462,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,32,LATIN AMERICA AND THE CARIBBEAN: Area Studies Courses,,,,,,1462,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,33,MIDDLE EAST: Language Courses,Arabic,,,,,1463,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,34,MIDDLE EAST: Language Courses,Hebrew,,,,,1463,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,35,MIDDLE EAST: Language Courses,Turkish,,,,,1463,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,36,MIDDLE EAST: Language Courses,Persian,,,,,1463,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,37,MIDDLE EAST: Area Studies Courses,,,,,,1464,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,38,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Language Courses",Czech,,,,,1464,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,39,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Language Courses",Kazakh,,,,,1464,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,40,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Language Courses",Polish,,,,,1464,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,41,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Language Courses",Russian,,,,,1464,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,42,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Language Courses",Serbo-Croatian,,,,,1464,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,43,"RUSSIA, EASTERN EUROPE & CENTRAL ASIA: Area Studies Courses",,,,,,1465,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,44,SOUTH ASIA: Language Courses,Hindi,,,,,1465,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,45,SOUTH ASIA: Language Courses,Persian,,,,,1466,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,46,SOUTH ASIA: Language Courses,Tibetan,,,,,1466,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,47,SOUTH ASIA: Language Courses,Urdu,,,,,1466,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,48,SOUTH ASIA: Area Studies Courses,,,,,,1466,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,49,SOUTHEAST ASIA & OCEANIA: Language Courses,Filipino (Tagalong),,,,,1466,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,50,SOUTHEAST ASIA & OCEANIA: Language Courses,Hmong,,,,,1466,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,51,SOUTHEAST ASIA & OCEANIA: Language Courses,Indonesian,,,,,1466,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,52,SOUTHEAST ASIA & OCEANIA: Language Courses,Khmer,,,,,1466,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,53,SOUTHEAST ASIA & OCEANIA: Language Courses,Thai,,,,,1466,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,54,SOUTHEAST ASIA & OCEANIA: Language Courses,Vietnamese,,,,,1467,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,55,SOUTHEAST ASIA & OCEANIA: Area Studies Courses,,,,,,1467,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,56,WESTERN EUROPE: Language Courses,Czech,,,,,1467,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,57,WESTERN EUROPE: Language Courses,Danish,,,,,1467,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,58,WESTERN EUROPE: Language Courses,Dutch,,,,,1467,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,59,WESTERN EUROPE: Language Courses,Finnish,,,,,1467,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,60,WESTERN EUROPE: Language Courses,French,,,,,1467,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,61,WESTERN EUROPE: Language Courses,German,,,,,1468,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,62,WESTERN EUROPE: Language Courses,Italian,,,,,1468,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,63,WESTERN EUROPE: Language Courses,Norwegian,,,,,1469,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,64,WESTERN EUROPE: Language Courses,Polish,,,,,1469,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,65,WESTERN EUROPE: Language Courses,Portuguese,,,,,1469,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,66,WESTERN EUROPE: Language Courses,Spanish,,,,,1469,2
+guide-catalog:ay:2022-23:1,ay:2022-23,302,67,WESTERN EUROPE: Language Courses,Swedish,,,,,1470,1
+guide-catalog:ay:2022-23:1,ay:2022-23,302,68,WESTERN EUROPE: Area Studies Courses,,,,,,1470,1
 guide-catalog:ay:2022-23:1,ay:2022-23,303,1,SCHOOL OF BUSINESS REQUIREMENTS,School of Business BBA Requirements,,,,,1476,1
 guide-catalog:ay:2022-23:1,ay:2022-23,303,2,SCHOOL OF BUSINESS REQUIREMENTS,Complete requirements: (p. 1437),,,,,1476,1
 guide-catalog:ay:2022-23:1,ay:2022-23,303,3,SCHOOL OF BUSINESS REQUIREMENTS,Pre-Business,,,,,1476,1
@@ -3902,6 +3925,8 @@ guide-catalog:ay:2022-23:1,ay:2022-23,323,8,3D Studio,Select one of the followin
 guide-catalog:ay:2022-23:1,ay:2022-23,323,9,4D Studio,Select one of the following:,courses,1,,,1564,2
 guide-catalog:ay:2022-23:1,ay:2022-23,323,10,Graphics,Select one of the following:,courses,1,,,1565,1
 guide-catalog:ay:2022-23:1,ay:2022-23,323,11,Art Colloquium,Complete the following:,all,,,,1565,1
+guide-catalog:ay:2022-23:1,ay:2022-23,323,12,REQUIRED STUDIO BREADTH COURSES: Advanced Studio Requirement,"Complete a 500-level or 600-level art studio course in at least one discipline. ART 508, ART 608, and ART 699 will not fulﬁll this requirement.",,,,,1565,1
+guide-catalog:ay:2022-23:1,ay:2022-23,323,13,ELECTIVE STUDIO COURSES,Select elective studio courses to reach the minimum of 45 credits.,,,,,1565,1
 guide-catalog:ay:2022-23:1,ay:2022-23,324,1,AESTHETICS REQUIREMENTS - GRAPHIC DESIGN OPTION,,,,,,1568,1
 guide-catalog:ay:2022-23:1,ay:2022-23,324,2,AESTHETICS REQUIREMENTS - GRAPHIC DESIGN OPTION,Select one additional courses from the following:,courses,1,4,4,1568,1
 guide-catalog:ay:2022-23:1,ay:2022-23,324,3,MAJOR REQUIREMENTS - GRAPHIC DESIGN OPTION,"Complete a minimum of 45 studio credits, including the speciﬁc coursework below. No more than 58 studio credits will be counted toward the minimum 120 credits required for the B.S. degree. Thus, if a student wishes to graduate with the minimum of 120 credits, 62 of these credits must be ""non-studio"" coursework. Major residency requirement: Students completing the B.S. degree must complete at least 24 credits of major studio coursework in residence on the UW–Madison campus. All graphic design coursework must be completed in residence. Art and BFA degree students have priority access to studio courses. Note: Some courses are offered for 3 or 4 credits; it is preferred that the course be taken for 4 credits.",,,,,1568,1
@@ -3913,6 +3938,7 @@ guide-catalog:ay:2022-23:1,ay:2022-23,324,8,3D Studio,Select one of the followin
 guide-catalog:ay:2022-23:1,ay:2022-23,324,9,4D Studio,Select one of the following:,courses,1,,,1568,2
 guide-catalog:ay:2022-23:1,ay:2022-23,324,10,VISITING ARTIST LECTURE SERIES - GRAPHIC DESIGN OPTION,Complete the following:,all,,,,1568,2
 guide-catalog:ay:2022-23:1,ay:2022-23,324,11,ADDITIONAL STUDIOS - GRAPHIC DESIGN OPTION,"Complete 12 Graphic Design elective credits from the following list, to include at least one 500 or 600 level course.",credits,12,,,1568,2
+guide-catalog:ay:2022-23:1,ay:2022-23,324,12,ELECTIVE STUDIO COURSES,Select additional elective studio courses to reach the minimum of 45 credits.,,,,,1569,1
 guide-catalog:ay:2022-23:1,ay:2022-23,325,1,CRITERIA FOR ADMISSION,"• Cumulative grade point average of at least a 2.5 based on UW–Madison campus coursework, as modiﬁed by the Last 60 Credits Rule (detailed below).",,,,,1571,2
 guide-catalog:ay:2022-23:1,ay:2022-23,325,2,CRITERIA FOR ADMISSION,One course from each of the following. See Requirements section for course options:,,,,,1571,2
 guide-catalog:ay:2022-23:1,ay:2022-23,325,3,CRITERIA FOR ADMISSION,2D Studio,,,,,1571,2
@@ -3934,6 +3960,8 @@ guide-catalog:ay:2022-23:1,ay:2022-23,325,18,3D Studio,Select one of the followi
 guide-catalog:ay:2022-23:1,ay:2022-23,325,19,4D Studio,Select one of the following:,courses,1,,,1576,2
 guide-catalog:ay:2022-23:1,ay:2022-23,325,20,Graphics,Select one of the following:,courses,1,,,1576,2
 guide-catalog:ay:2022-23:1,ay:2022-23,325,21,Art Colloquium,Complete the following:,all,,,,1576,2
+guide-catalog:ay:2022-23:1,ay:2022-23,325,22,REQUIRED STUDIO BREADTH COURSES: Advanced Studio Requirement,"Complete a 500-level or 600-level Art studio course in two disciplines. ART 508, ART 608, and ART 699 will not fulﬁll this requirement.",,,,,1576,2
+guide-catalog:ay:2022-23:1,ay:2022-23,325,23,ELECTIVE STUDIO COURSES,Select elective studio courses to reach the minimum of 72 credits.,,,,,1577,1
 guide-catalog:ay:2022-23:1,ay:2022-23,326,1,AESTHETICS REQUIREMENTS - GRAPHIC DESIGN OPTION,"The BFA Graphic Design option program requires a total of 18 aesthetics credits, including four required courses. The remaining credits will be met by selecting from a list of aesthetics electives. Additional aesthetics courses may be approved by the art department advisor.",,,,,1579,2
 guide-catalog:ay:2022-23:1,ay:2022-23,326,2,REQUIRED AESTHETICS COURSES,,all,,,,1579,2
 guide-catalog:ay:2022-23:1,ay:2022-23,326,3,REQUIRED AESTHETICS COURSES,Select one additional courses from the following:,courses,1,4,4,1579,2
@@ -3949,6 +3977,8 @@ guide-catalog:ay:2022-23:1,ay:2022-23,326,12,3D Studio,Select one of the followi
 guide-catalog:ay:2022-23:1,ay:2022-23,326,13,4D Studio,Select one of the following:,courses,1,,,1583,1
 guide-catalog:ay:2022-23:1,ay:2022-23,326,14,Visiting Artist Lecture Series _ Graphic Design Option,Complete the following:,all,,,,1583,1
 guide-catalog:ay:2022-23:1,ay:2022-23,326,15,Additional Studios - Graphic Design Option,"Complete at least 20 studio credits of graphic design coursework, to include at least one 500 or 600 level course, from the following list:",credits,20,,,1583,1
+guide-catalog:ay:2022-23:1,ay:2022-23,326,16,ADVANCED LEVEL COURSE IN A SECOND DISCIPLINE,"BFA-Art Graphic Design option students must plan for and complete an advanced-level (500-600) studio course in a secondary discipline of their choice. Common selections are in digital media, drawing/painting, video, glass, printmaking, and photography.",,,,,1583,1
+guide-catalog:ay:2022-23:1,ay:2022-23,326,17,ELECTIVE STUDIO COURSES,Select additional elective studio courses to reach the minimum of 72 credits.,,,,,1583,1
 guide-catalog:ay:2022-23:1,ay:2022-23,327,1,REQUIREMENTS,The Graphic Design Certiﬁcate requires a minimum of 18 credits as distributed below. At least 12 credits must be completed in residence in the Art Department. Study abroad credits do not count toward the residency requirement.,,,,,1585,1
 guide-catalog:ay:2022-23:1,ay:2022-23,327,2,REQUIREMENTS,"To declare the certiﬁcate, complete either course with a grade of B or better",,,,,1585,1
 guide-catalog:ay:2022-23:1,ay:2022-23,327,3,REQUIREMENTS,"After certiﬁcate declaration, complete both courses",,,,,1585,1
@@ -4026,14 +4056,15 @@ guide-catalog:ay:2022-23:1,ay:2022-23,335,7,REQUIREMENTS,"Select one of the foll
 guide-catalog:ay:2022-23:1,ay:2022-23,335,8,REQUIREMENTS,Economics Elective,,,,,1609,2
 guide-catalog:ay:2022-23:1,ay:2022-23,335,9,REQUIREMENTS,Select one of the following (330 or 464 are preferred):,courses,1,3,4,1609,2
 guide-catalog:ay:2022-23:1,ay:2022-23,335,10,REQUIREMENTS,"If needed, additional Economics coursework to reach the minimim of 24 credits.",,,,,1609,2
-guide-catalog:ay:2022-23:1,ay:2022-23,337,1,Environmental Education courses,,,,,,1618,2
-guide-catalog:ay:2022-23:1,ay:2022-23,337,2,Mathematics for Elementary Teachers,Complete one of the following:,courses,1,,,1619,1
-guide-catalog:ay:2022-23:1,ay:2022-23,337,3,Professional Sequence,Admitted students complete a four-semester sequence of professional courses beginning in the fall semester after program admission. Each semester of the sequence must be followed sequentially and taken in consecutive semesters.,,,,,1619,1
-guide-catalog:ay:2022-23:1,ay:2022-23,337,4,Professional Sequence,Semester 1,,,,,1619,1
-guide-catalog:ay:2022-23:1,ay:2022-23,337,5,Professional Sequence,Semester 2,,,,,1619,1
-guide-catalog:ay:2022-23:1,ay:2022-23,337,6,Professional Sequence,Semester 3,,,,,1619,2
-guide-catalog:ay:2022-23:1,ay:2022-23,337,7,Professional Sequence,Semester 4,,,,,1619,2
-guide-catalog:ay:2022-23:1,ay:2022-23,337,8,Related Courses,,,,,,1619,2
+guide-catalog:ay:2022-23:1,ay:2022-23,337,1,Environmental Education Requirement,"Select one Environmental Studies course or from the following list. If appropriate, this course may also be applied toward the liberal studies requirements.",,,,,1618,2
+guide-catalog:ay:2022-23:1,ay:2022-23,337,2,Environmental Education courses,,,,,,1618,2
+guide-catalog:ay:2022-23:1,ay:2022-23,337,3,Mathematics for Elementary Teachers,Complete one of the following:,courses,1,,,1619,1
+guide-catalog:ay:2022-23:1,ay:2022-23,337,4,Professional Sequence,Admitted students complete a four-semester sequence of professional courses beginning in the fall semester after program admission. Each semester of the sequence must be followed sequentially and taken in consecutive semesters.,,,,,1619,1
+guide-catalog:ay:2022-23:1,ay:2022-23,337,5,Professional Sequence,Semester 1,,,,,1619,1
+guide-catalog:ay:2022-23:1,ay:2022-23,337,6,Professional Sequence,Semester 2,,,,,1619,1
+guide-catalog:ay:2022-23:1,ay:2022-23,337,7,Professional Sequence,Semester 3,,,,,1619,2
+guide-catalog:ay:2022-23:1,ay:2022-23,337,8,Professional Sequence,Semester 4,,,,,1619,2
+guide-catalog:ay:2022-23:1,ay:2022-23,337,9,Related Courses,,,,,,1619,2
 guide-catalog:ay:2022-23:1,ay:2022-23,338,1,REQUIREMENTS,The core program in Elementary Education requires 60 credits of professional coursework in addition to other degree requirements. Students are certiﬁed to teach kindergarten through grade 9 (K-9) and can also teach at the 4K level.,,,,,1620,1
 guide-catalog:ay:2022-23:1,ay:2022-23,338,2,PROFESSIONAL SEQUENCE,Semester 1,,,,,1620,2
 guide-catalog:ay:2022-23:1,ay:2022-23,338,3,PROFESSIONAL SEQUENCE,Required Program Elective 1,,,3,3,1620,2
@@ -4049,73 +4080,80 @@ guide-catalog:ay:2022-23:1,ay:2022-23,339,3,PROFESSIONAL SEQUENCE,Semester 1 (Fa
 guide-catalog:ay:2022-23:1,ay:2022-23,339,4,PROFESSIONAL SEQUENCE,Semester 2 (Spring),,,,,1625,1
 guide-catalog:ay:2022-23:1,ay:2022-23,339,5,PROFESSIONAL SEQUENCE,Semester 3 (Fall),,,,,1625,1
 guide-catalog:ay:2022-23:1,ay:2022-23,339,6,PROFESSIONAL SEQUENCE,Semester 4 (Spring),,,,,1625,2
-guide-catalog:ay:2022-23:1,ay:2022-23,340,1,Environmental Education courses,,,,,,1626,2
-guide-catalog:ay:2022-23:1,ay:2022-23,340,2,Mathematics for Elementary Teachers,Complete One Group,,,,,1627,1
-guide-catalog:ay:2022-23:1,ay:2022-23,340,3,Mathematics for Elementary Teachers,Group A,,,,,1627,1
-guide-catalog:ay:2022-23:1,ay:2022-23,340,4,Mathematics for Elementary Teachers,Group B,,,,,1627,1
-guide-catalog:ay:2022-23:1,ay:2022-23,340,5,Education Coursework,Child and Adolescent Development,,,3,6,1627,1
-guide-catalog:ay:2022-23:1,ay:2022-23,340,6,Education Coursework,Select one option:,courses,1,,,1627,1
-guide-catalog:ay:2022-23:1,ay:2022-23,340,7,Education Coursework,Foundations of the Profession,,,6,6,1627,1
-guide-catalog:ay:2022-23:1,ay:2022-23,340,8,Education Coursework,Select 6 credits of coursework numbered below 600 from the Educational Policy Studies department.,,,,,1627,1
-guide-catalog:ay:2022-23:1,ay:2022-23,340,9,Education Coursework,Recommended courses include:,,,,,1627,1
-guide-catalog:ay:2022-23:1,ay:2022-23,340,10,Education Coursework,"With permission, PSYCH 460 Child Development (formerly 560) may",,,,,1627,2
-guide-catalog:ay:2022-23:1,ay:2022-23,340,11,• Biology (p. 1588) • Chemistry (p. 1590) • Earth Science (p. 1608) • Economics (p. 1609) • English (p. 1635) • English Language Arts (p. 1633) • Geography (p. 1649) • History (p. 1664) • Mathematics (p. 1706) • Mathematics and Science Dual (p. 1703) • Mathematics Specialized (p. 1705) • Physics (p. 1706) • Political Science (p. 1707) • Psychology (p. 1724) • Science Specialized (p. 1724) • Social Studies (p. 1725) • Sociology (p. 1734) Professional Sequence,"Admitted students complete a four-semester sequence of professional courses. Effective fall, 2018, admitted students will begin the four- semester professional sequence in the fall after admission instead of the spring semester. Professional sequence coursework listed here may be reordered slightly as part of this transition. Each semester of the sequence must be followed sequentially and taken in consecutive semesters.",,,,,1627,2
-guide-catalog:ay:2022-23:1,ay:2022-23,340,12,• Biology (p. 1588) • Chemistry (p. 1590) • Earth Science (p. 1608) • Economics (p. 1609) • English (p. 1635) • English Language Arts (p. 1633) • Geography (p. 1649) • History (p. 1664) • Mathematics (p. 1706) • Mathematics and Science Dual (p. 1703) • Mathematics Specialized (p. 1705) • Physics (p. 1706) • Political Science (p. 1707) • Psychology (p. 1724) • Science Specialized (p. 1724) • Social Studies (p. 1725) • Sociology (p. 1734) Professional Sequence,Semester 1,,,,,1627,2
-guide-catalog:ay:2022-23:1,ay:2022-23,340,13,• Biology (p. 1588) • Chemistry (p. 1590) • Earth Science (p. 1608) • Economics (p. 1609) • English (p. 1635) • English Language Arts (p. 1633) • Geography (p. 1649) • History (p. 1664) • Mathematics (p. 1706) • Mathematics and Science Dual (p. 1703) • Mathematics Specialized (p. 1705) • Physics (p. 1706) • Political Science (p. 1707) • Psychology (p. 1724) • Science Specialized (p. 1724) • Social Studies (p. 1725) • Sociology (p. 1734) Professional Sequence,Semester 2,,,,,1627,2
-guide-catalog:ay:2022-23:1,ay:2022-23,340,14,• Biology (p. 1588) • Chemistry (p. 1590) • Earth Science (p. 1608) • Economics (p. 1609) • English (p. 1635) • English Language Arts (p. 1633) • Geography (p. 1649) • History (p. 1664) • Mathematics (p. 1706) • Mathematics and Science Dual (p. 1703) • Mathematics Specialized (p. 1705) • Physics (p. 1706) • Political Science (p. 1707) • Psychology (p. 1724) • Science Specialized (p. 1724) • Social Studies (p. 1725) • Sociology (p. 1734) Professional Sequence,Semester 3,,,,,1628,1
-guide-catalog:ay:2022-23:1,ay:2022-23,340,15,• Biology (p. 1588) • Chemistry (p. 1590) • Earth Science (p. 1608) • Economics (p. 1609) • English (p. 1635) • English Language Arts (p. 1633) • Geography (p. 1649) • History (p. 1664) • Mathematics (p. 1706) • Mathematics and Science Dual (p. 1703) • Mathematics Specialized (p. 1705) • Physics (p. 1706) • Political Science (p. 1707) • Psychology (p. 1724) • Science Specialized (p. 1724) • Social Studies (p. 1725) • Sociology (p. 1734) Professional Sequence,Semester 4,,,,,1628,1
-guide-catalog:ay:2022-23:1,ay:2022-23,341,1,Environmental Education courses,,,,,,1628,2
-guide-catalog:ay:2022-23:1,ay:2022-23,341,2,Mathematics for Elementary Teachers,Complete One Group,,,,,1629,1
-guide-catalog:ay:2022-23:1,ay:2022-23,341,3,Mathematics for Elementary Teachers,Group A,,,,,1629,1
-guide-catalog:ay:2022-23:1,ay:2022-23,341,4,Mathematics for Elementary Teachers,Group B,,,,,1629,1
-guide-catalog:ay:2022-23:1,ay:2022-23,341,5,Educational Arts or Educational Technology courses,,,,,,1629,2
-guide-catalog:ay:2022-23:1,ay:2022-23,341,6,Professional Sequence,Semester 1,,,,,1629,2
-guide-catalog:ay:2022-23:1,ay:2022-23,341,7,Professional Sequence,Semester 2,,,,,1630,1
-guide-catalog:ay:2022-23:1,ay:2022-23,341,8,Professional Sequence,Semester 3,,,,,1630,1
-guide-catalog:ay:2022-23:1,ay:2022-23,341,9,Professional Sequence,Semester 4,,,,,1630,1
+guide-catalog:ay:2022-23:1,ay:2022-23,340,1,Environmental Education Requirement,"Select one Environmental Studies course or from the following list. If appropriate, this course may also be applied toward the liberal studies requirements.",,,,,1626,2
+guide-catalog:ay:2022-23:1,ay:2022-23,340,2,Environmental Education courses,,,,,,1626,2
+guide-catalog:ay:2022-23:1,ay:2022-23,340,3,Fine Arts,Select 6 credits of ﬁne arts coursework. These credits may also be applied toward the liberal studies requirement. See a list of ﬁne arts courses under liberal studies (p. 1529).,,,,,1627,1
+guide-catalog:ay:2022-23:1,ay:2022-23,340,4,Mathematics for Elementary Teachers,Complete One Group,,,,,1627,1
+guide-catalog:ay:2022-23:1,ay:2022-23,340,5,Mathematics for Elementary Teachers,Group A,,,,,1627,1
+guide-catalog:ay:2022-23:1,ay:2022-23,340,6,Mathematics for Elementary Teachers,Group B,,,,,1627,1
+guide-catalog:ay:2022-23:1,ay:2022-23,340,7,Education Coursework,Child and Adolescent Development,,,3,6,1627,1
+guide-catalog:ay:2022-23:1,ay:2022-23,340,8,Education Coursework,Select one option:,courses,1,,,1627,1
+guide-catalog:ay:2022-23:1,ay:2022-23,340,9,Education Coursework,Foundations of the Profession,,,6,6,1627,1
+guide-catalog:ay:2022-23:1,ay:2022-23,340,10,Education Coursework,Select 6 credits of coursework numbered below 600 from the Educational Policy Studies department.,,,,,1627,1
+guide-catalog:ay:2022-23:1,ay:2022-23,340,11,Education Coursework,Recommended courses include:,,,,,1627,1
+guide-catalog:ay:2022-23:1,ay:2022-23,340,12,Education Coursework,"With permission, PSYCH 460 Child Development (formerly 560) may",,,,,1627,2
+guide-catalog:ay:2022-23:1,ay:2022-23,340,13,Minor Requirement: Elementary Education,"Elementary Education majors choosing the Content Focus option are required to complete a minor area of study that will lead to Wisconsin licensing in English Language Arts, Mathematics, Science or Social Studies. Students can select from the minors listed below or complete the equivalent Letters & Science major in the subject area. For more details about the requirements of each minor, choose from the links below.",,,,,1627,2
+guide-catalog:ay:2022-23:1,ay:2022-23,340,14,• Biology (p. 1588) • Chemistry (p. 1590) • Earth Science (p. 1608) • Economics (p. 1609) • English (p. 1635) • English Language Arts (p. 1633) • Geography (p. 1649) • History (p. 1664) • Mathematics (p. 1706) • Mathematics and Science Dual (p. 1703) • Mathematics Specialized (p. 1705) • Physics (p. 1706) • Political Science (p. 1707) • Psychology (p. 1724) • Science Specialized (p. 1724) • Social Studies (p. 1725) • Sociology (p. 1734) Professional Sequence,"Admitted students complete a four-semester sequence of professional courses. Effective fall, 2018, admitted students will begin the four- semester professional sequence in the fall after admission instead of the spring semester. Professional sequence coursework listed here may be reordered slightly as part of this transition. Each semester of the sequence must be followed sequentially and taken in consecutive semesters.",,,,,1627,2
+guide-catalog:ay:2022-23:1,ay:2022-23,340,15,• Biology (p. 1588) • Chemistry (p. 1590) • Earth Science (p. 1608) • Economics (p. 1609) • English (p. 1635) • English Language Arts (p. 1633) • Geography (p. 1649) • History (p. 1664) • Mathematics (p. 1706) • Mathematics and Science Dual (p. 1703) • Mathematics Specialized (p. 1705) • Physics (p. 1706) • Political Science (p. 1707) • Psychology (p. 1724) • Science Specialized (p. 1724) • Social Studies (p. 1725) • Sociology (p. 1734) Professional Sequence,Semester 1,,,,,1627,2
+guide-catalog:ay:2022-23:1,ay:2022-23,340,16,• Biology (p. 1588) • Chemistry (p. 1590) • Earth Science (p. 1608) • Economics (p. 1609) • English (p. 1635) • English Language Arts (p. 1633) • Geography (p. 1649) • History (p. 1664) • Mathematics (p. 1706) • Mathematics and Science Dual (p. 1703) • Mathematics Specialized (p. 1705) • Physics (p. 1706) • Political Science (p. 1707) • Psychology (p. 1724) • Science Specialized (p. 1724) • Social Studies (p. 1725) • Sociology (p. 1734) Professional Sequence,Semester 2,,,,,1627,2
+guide-catalog:ay:2022-23:1,ay:2022-23,340,17,• Biology (p. 1588) • Chemistry (p. 1590) • Earth Science (p. 1608) • Economics (p. 1609) • English (p. 1635) • English Language Arts (p. 1633) • Geography (p. 1649) • History (p. 1664) • Mathematics (p. 1706) • Mathematics and Science Dual (p. 1703) • Mathematics Specialized (p. 1705) • Physics (p. 1706) • Political Science (p. 1707) • Psychology (p. 1724) • Science Specialized (p. 1724) • Social Studies (p. 1725) • Sociology (p. 1734) Professional Sequence,Semester 3,,,,,1628,1
+guide-catalog:ay:2022-23:1,ay:2022-23,340,18,• Biology (p. 1588) • Chemistry (p. 1590) • Earth Science (p. 1608) • Economics (p. 1609) • English (p. 1635) • English Language Arts (p. 1633) • Geography (p. 1649) • History (p. 1664) • Mathematics (p. 1706) • Mathematics and Science Dual (p. 1703) • Mathematics Specialized (p. 1705) • Physics (p. 1706) • Political Science (p. 1707) • Psychology (p. 1724) • Science Specialized (p. 1724) • Social Studies (p. 1725) • Sociology (p. 1734) Professional Sequence,Semester 4,,,,,1628,1
+guide-catalog:ay:2022-23:1,ay:2022-23,341,1,Environmental Education Requirement,"Select one Environmental Studies course or from the following list. If appropriate, this course may also be applied toward the liberal studies requirements.",,,,,1628,2
+guide-catalog:ay:2022-23:1,ay:2022-23,341,2,Environmental Education courses,,,,,,1628,2
+guide-catalog:ay:2022-23:1,ay:2022-23,341,3,Mathematics for Elementary Teachers,Complete One Group,,,,,1629,1
+guide-catalog:ay:2022-23:1,ay:2022-23,341,4,Mathematics for Elementary Teachers,Group A,,,,,1629,1
+guide-catalog:ay:2022-23:1,ay:2022-23,341,5,Mathematics for Elementary Teachers,Group B,,,,,1629,1
+guide-catalog:ay:2022-23:1,ay:2022-23,341,6,Educational Arts or Educational Technology,Select one of the following. Additional courses can be considered; consult with an advisor in Education Academic Services.,,,,,1629,2
+guide-catalog:ay:2022-23:1,ay:2022-23,341,7,Educational Arts or Educational Technology courses,,,,,,1629,2
+guide-catalog:ay:2022-23:1,ay:2022-23,341,8,Professional Sequence,Semester 1,,,,,1629,2
+guide-catalog:ay:2022-23:1,ay:2022-23,341,9,Professional Sequence,Semester 2,,,,,1630,1
+guide-catalog:ay:2022-23:1,ay:2022-23,341,10,Professional Sequence,Semester 3,,,,,1630,1
+guide-catalog:ay:2022-23:1,ay:2022-23,341,11,Professional Sequence,Semester 4,,,,,1630,1
 guide-catalog:ay:2022-23:1,ay:2022-23,342,1,RP & SE 300 Individuals with Disabilities—Admission Prerequisite,,,,,,1630,2
-guide-catalog:ay:2022-23:1,ay:2022-23,342,2,Environmental Education courses,,,,,,1631,1
-guide-catalog:ay:2022-23:1,ay:2022-23,342,3,Mathematics for Elementary Teachers,Complete One Group,,,,,1631,1
-guide-catalog:ay:2022-23:1,ay:2022-23,342,4,Mathematics for Elementary Teachers,Group A,,,,,1631,1
-guide-catalog:ay:2022-23:1,ay:2022-23,342,5,Mathematics for Elementary Teachers,Group B,,,,,1631,1
-guide-catalog:ay:2022-23:1,ay:2022-23,342,6,Education Coursework,Child and Adolescent Development,,,3,6,1631,2
-guide-catalog:ay:2022-23:1,ay:2022-23,342,7,Education Coursework,Select one:,courses,1,,,1631,2
-guide-catalog:ay:2022-23:1,ay:2022-23,342,8,Education Coursework,Learning,,,,,1631,2
-guide-catalog:ay:2022-23:1,ay:2022-23,342,9,Education Coursework,Foundations of the Profession,,,3,3,1631,2
-guide-catalog:ay:2022-23:1,ay:2022-23,342,10,Education Coursework,Select one:,courses,1,,,1631,2
-guide-catalog:ay:2022-23:1,ay:2022-23,342,11,Education Coursework,"With permission, PSYCH 460 Child Development (formerly 560) may",,,,,1631,2
-guide-catalog:ay:2022-23:1,ay:2022-23,342,12,Professional Sequence,Admitted students complete a four-semester sequence of professional courses beginning in the fall semester after program admission. Each semester of the sequence must be followed sequentially and taken in consecutive semesters.,,,,,1631,2
-guide-catalog:ay:2022-23:1,ay:2022-23,342,13,Professional Sequence,Semester 1,,,,,1631,2
-guide-catalog:ay:2022-23:1,ay:2022-23,342,14,Professional Sequence,Semester 2,,,,,1631,2
-guide-catalog:ay:2022-23:1,ay:2022-23,342,15,Professional Sequence,Semester 3,,,,,1632,1
-guide-catalog:ay:2022-23:1,ay:2022-23,342,16,Professional Sequence,Semester 4,,,,,1632,1
+guide-catalog:ay:2022-23:1,ay:2022-23,342,2,Environmental Education Requirement,"Select one Environmental Studies course or from the following list. If appropriate, this course may also be applied toward the liberal studies requirements.",,,,,1631,1
+guide-catalog:ay:2022-23:1,ay:2022-23,342,3,Environmental Education courses,,,,,,1631,1
+guide-catalog:ay:2022-23:1,ay:2022-23,342,4,Mathematics for Elementary Teachers,Complete One Group,,,,,1631,1
+guide-catalog:ay:2022-23:1,ay:2022-23,342,5,Mathematics for Elementary Teachers,Group A,,,,,1631,1
+guide-catalog:ay:2022-23:1,ay:2022-23,342,6,Mathematics for Elementary Teachers,Group B,,,,,1631,1
+guide-catalog:ay:2022-23:1,ay:2022-23,342,7,Education Coursework,Child and Adolescent Development,,,3,6,1631,2
+guide-catalog:ay:2022-23:1,ay:2022-23,342,8,Education Coursework,Select one:,courses,1,,,1631,2
+guide-catalog:ay:2022-23:1,ay:2022-23,342,9,Education Coursework,Learning,,,,,1631,2
+guide-catalog:ay:2022-23:1,ay:2022-23,342,10,Education Coursework,Foundations of the Profession,,,3,3,1631,2
+guide-catalog:ay:2022-23:1,ay:2022-23,342,11,Education Coursework,Select one:,courses,1,,,1631,2
+guide-catalog:ay:2022-23:1,ay:2022-23,342,12,Education Coursework,"With permission, PSYCH 460 Child Development (formerly 560) may",,,,,1631,2
+guide-catalog:ay:2022-23:1,ay:2022-23,342,13,Professional Sequence,Admitted students complete a four-semester sequence of professional courses beginning in the fall semester after program admission. Each semester of the sequence must be followed sequentially and taken in consecutive semesters.,,,,,1631,2
+guide-catalog:ay:2022-23:1,ay:2022-23,342,14,Professional Sequence,Semester 1,,,,,1631,2
+guide-catalog:ay:2022-23:1,ay:2022-23,342,15,Professional Sequence,Semester 2,,,,,1631,2
+guide-catalog:ay:2022-23:1,ay:2022-23,342,16,Professional Sequence,Semester 3,,,,,1632,1
+guide-catalog:ay:2022-23:1,ay:2022-23,342,17,Professional Sequence,Semester 4,,,,,1632,1
 guide-catalog:ay:2022-23:1,ay:2022-23,343,1,REQUIREMENTS,"Complete the following course work in addition to the degree requirements of Elementary Education. Certiﬁcation in English as a Second Language, Kindergarten through Grade 12 requires the completion of the Elementary Education degree program. The four requirements listed here will also fulﬁll the 6 credits of electives required for Elementary Education.",,,,,1633,1
 guide-catalog:ay:2022-23:1,ay:2022-23,343,2,REQUIREMENTS,"Complete 3 credits of Elementary Education K-9 program electives, excluding these three required courses.",,,3,3,1633,1
 guide-catalog:ay:2022-23:1,ay:2022-23,344,1,REQUIREMENTS,"The English Language Arts minor requires the completion of 24 credits to include the requirements of each group of courses. A minimum cumulative grade point average of 2.75 is required, based on all UW– Madison coursework included in the minor.",,,,,1633,2
-guide-catalog:ay:2022-23:1,ay:2022-23,344,2,INTERNATIONAL LITERATURE,Select one course from the following:,,,,,1633,2
-guide-catalog:ay:2022-23:1,ay:2022-23,344,3,International Literature Courses,African Languages and Literature,,,,,1633,2
-guide-catalog:ay:2022-23:1,ay:2022-23,344,4,International Literature Courses,Folklore,,,,,1633,2
-guide-catalog:ay:2022-23:1,ay:2022-23,344,5,International Literature Courses,"Any Literature in Translation course with the ""L"" breadth code",,,,,1634,1
-guide-catalog:ay:2022-23:1,ay:2022-23,344,6,AMERICAN SOCIAL LITERATURE,Select one course from the following:,,,,,1634,1
-guide-catalog:ay:2022-23:1,ay:2022-23,344,7,American Social Literature courses,Afro-American Studies,,,,,1634,1
-guide-catalog:ay:2022-23:1,ay:2022-23,344,8,American Social Literature courses,American Indian Studies,,,,,1634,1
-guide-catalog:ay:2022-23:1,ay:2022-23,344,9,American Social Literature courses,English,,,,,1634,1
-guide-catalog:ay:2022-23:1,ay:2022-23,344,10,MASS COMMUNICATION,Select one course from the following:,,,,,1634,1
-guide-catalog:ay:2022-23:1,ay:2022-23,344,11,Mass Communication courses,Afro-American Studies,,,,,1634,1
-guide-catalog:ay:2022-23:1,ay:2022-23,344,12,Mass Communication courses,American Indian Studies,,,,,1634,2
-guide-catalog:ay:2022-23:1,ay:2022-23,344,13,Mass Communication courses,Asian American Studies,,,,,1634,2
-guide-catalog:ay:2022-23:1,ay:2022-23,344,14,Mass Communication courses,Chican@ and Latin@ Studies,,,,,1634,2
-guide-catalog:ay:2022-23:1,ay:2022-23,344,15,Mass Communication courses,Communication Arts,,,,,1634,2
-guide-catalog:ay:2022-23:1,ay:2022-23,344,16,Mass Communication courses,History,,,,,1634,2
-guide-catalog:ay:2022-23:1,ay:2022-23,344,17,Mass Communication courses,Journalism,,,,,1634,2
-guide-catalog:ay:2022-23:1,ay:2022-23,344,18,Mass Communication courses,Life Sciences Communication,,,,,1634,2
-guide-catalog:ay:2022-23:1,ay:2022-23,344,19,SPEECH COMMUNICATION,Select one course from the following:,,,,,1634,2
-guide-catalog:ay:2022-23:1,ay:2022-23,344,20,Speech Communication courses,Communication Arts,,,,,1634,2
-guide-catalog:ay:2022-23:1,ay:2022-23,344,21,Speech Communication courses,Theatre,,,,,1634,2
-guide-catalog:ay:2022-23:1,ay:2022-23,344,22,ENGLISH COMPOSITION,Select one course from the following:,,,,,1634,2
-guide-catalog:ay:2022-23:1,ay:2022-23,344,23,English Composition courses,,,,,,1635,1
-guide-catalog:ay:2022-23:1,ay:2022-23,344,24,ELECTIVES,Select any course from the areas above (excluding introductory literature) or from the following options to reach the minimum of 24 credits:,,,,,1635,1
-guide-catalog:ay:2022-23:1,ay:2022-23,344,25,Additional elective courses,,,,,,1635,1
+guide-catalog:ay:2022-23:1,ay:2022-23,344,2,INTRODUCTORY LITERATURE,"Complete two introductory literature courses. Courses with a Literature breadth designation from many departments—e.g., Comparative Literature, Classics, African Languages and Literature, English, or Theatre —may be selected to meet this requirement.",,,,,1633,2
+guide-catalog:ay:2022-23:1,ay:2022-23,344,3,INTERNATIONAL LITERATURE,Select one course from the following:,,,,,1633,2
+guide-catalog:ay:2022-23:1,ay:2022-23,344,4,International Literature Courses,African Languages and Literature,,,,,1633,2
+guide-catalog:ay:2022-23:1,ay:2022-23,344,5,International Literature Courses,Folklore,,,,,1633,2
+guide-catalog:ay:2022-23:1,ay:2022-23,344,6,International Literature Courses,"Any Literature in Translation course with the ""L"" breadth code",,,,,1634,1
+guide-catalog:ay:2022-23:1,ay:2022-23,344,7,AMERICAN SOCIAL LITERATURE,Select one course from the following:,,,,,1634,1
+guide-catalog:ay:2022-23:1,ay:2022-23,344,8,American Social Literature courses,Afro-American Studies,,,,,1634,1
+guide-catalog:ay:2022-23:1,ay:2022-23,344,9,American Social Literature courses,American Indian Studies,,,,,1634,1
+guide-catalog:ay:2022-23:1,ay:2022-23,344,10,American Social Literature courses,English,,,,,1634,1
+guide-catalog:ay:2022-23:1,ay:2022-23,344,11,MASS COMMUNICATION,Select one course from the following:,,,,,1634,1
+guide-catalog:ay:2022-23:1,ay:2022-23,344,12,Mass Communication courses,Afro-American Studies,,,,,1634,1
+guide-catalog:ay:2022-23:1,ay:2022-23,344,13,Mass Communication courses,American Indian Studies,,,,,1634,2
+guide-catalog:ay:2022-23:1,ay:2022-23,344,14,Mass Communication courses,Asian American Studies,,,,,1634,2
+guide-catalog:ay:2022-23:1,ay:2022-23,344,15,Mass Communication courses,Chican@ and Latin@ Studies,,,,,1634,2
+guide-catalog:ay:2022-23:1,ay:2022-23,344,16,Mass Communication courses,Communication Arts,,,,,1634,2
+guide-catalog:ay:2022-23:1,ay:2022-23,344,17,Mass Communication courses,History,,,,,1634,2
+guide-catalog:ay:2022-23:1,ay:2022-23,344,18,Mass Communication courses,Journalism,,,,,1634,2
+guide-catalog:ay:2022-23:1,ay:2022-23,344,19,Mass Communication courses,Life Sciences Communication,,,,,1634,2
+guide-catalog:ay:2022-23:1,ay:2022-23,344,20,SPEECH COMMUNICATION,Select one course from the following:,,,,,1634,2
+guide-catalog:ay:2022-23:1,ay:2022-23,344,21,Speech Communication courses,Communication Arts,,,,,1634,2
+guide-catalog:ay:2022-23:1,ay:2022-23,344,22,Speech Communication courses,Theatre,,,,,1634,2
+guide-catalog:ay:2022-23:1,ay:2022-23,344,23,ENGLISH COMPOSITION,Select one course from the following:,,,,,1634,2
+guide-catalog:ay:2022-23:1,ay:2022-23,344,24,English Composition courses,,,,,,1635,1
+guide-catalog:ay:2022-23:1,ay:2022-23,344,25,ELECTIVES,Select any course from the areas above (excluding introductory literature) or from the following options to reach the minimum of 24 credits:,,,,,1635,1
+guide-catalog:ay:2022-23:1,ay:2022-23,344,26,Additional elective courses,,,,,,1635,1
 guide-catalog:ay:2022-23:1,ay:2022-23,345,1,REQUIREMENTS,"The English minor requires the completion of 24–30 credits to include the coursework listed below. A minimum cumulative grade point average of 2.75 is required, based on all UW–Madison coursework included in the minor.",,,,,1635,2
 guide-catalog:ay:2022-23:1,ay:2022-23,345,2,REQUIREMENTS,Required Courses,,,,,1635,2
 guide-catalog:ay:2022-23:1,ay:2022-23,345,3,REQUIREMENTS,Complete the following:,all,,,,1635,2
@@ -4203,6 +4241,7 @@ guide-catalog:ay:2022-23:1,ay:2022-23,352,12,ANCIENT/MEDIEVAL HISTORY,Complete o
 guide-catalog:ay:2022-23:1,ay:2022-23,352,13,Ancient/Medieval History course options,,,,,,1668,1
 guide-catalog:ay:2022-23:1,ay:2022-23,352,14,HISTORICAL RESEARCH,Select one course. This course may also be counted toward the fulﬁllment of the other distribution requirements above. HISTORY 201 is speciﬁcally designed to be a research methods course and is strongly recommended. Multiple topics will be offered every fall and spring under this number.,,,,,1668,2
 guide-catalog:ay:2022-23:1,ay:2022-23,352,15,Historical Research course options,,,,,,1668,2
+guide-catalog:ay:2022-23:1,ay:2022-23,352,16,ELECTIVES,"Complete additional coursework, if necessary, to reach the minimum of 24 credits. It is recommended that students completing the history minor take a one-year continuous course in American history (e.g., HISTORY 101 Amer Hist to the Civil War Era, the Origin & Growth of the U S and HISTORY 102 American History, Civil War Era to the Present).",,,,,1668,2
 guide-catalog:ay:2022-23:1,ay:2022-23,353,1,MAJOR REQUIREMENTS,Complete a minimum of 36 credits. Students must complete at least 15 credits of upper-level major coursework (numbered 300–699) in residence on the UW–Madison campus. Directed study coursework may not be applied to the major requirements.,,,,,1672,2
 guide-catalog:ay:2022-23:1,ay:2022-23,353,2,MAJOR REQUIREMENTS,"Complete 16 credits of Elementary and Intermediate Italian, or demonstrate proﬁciency at the equivalent levels:",credits,16,,,1672,2
 guide-catalog:ay:2022-23:1,ay:2022-23,353,3,MAJOR REQUIREMENTS,Select 20 hours beyond ITALIAN 204 to include:,,,,,1672,2
@@ -4244,18 +4283,19 @@ guide-catalog:ay:2022-23:1,ay:2022-23,356,1,MAJOR REQUIREMENTS,"Complete a minim
 guide-catalog:ay:2022-23:1,ay:2022-23,356,2,REQUIRED COURSES,"Complete the following, 22 credits.",all,,,,1696,1
 guide-catalog:ay:2022-23:1,ay:2022-23,356,3,READING COURSES,Select two Latin reading courses numbered 500 or above. Most courses require completion of LATIN 302 or consent of instructor. Suggested courses include:,,,,,1696,1
 guide-catalog:ay:2022-23:1,ay:2022-23,356,4,THE CLASSICAL WORLD,Complete the following Classics courses:,all,,,,1696,1
-guide-catalog:ay:2022-23:1,ay:2022-23,356,5,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,"Complete all of the courses listed below. Required courses must be taken during the semester listed. Other courses may be taken at any time, including summer, but a suggested course sequence is provided.",,,,,1697,1
-guide-catalog:ay:2022-23:1,ay:2022-23,356,6,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Semester 1,,,,,1697,1
-guide-catalog:ay:2022-23:1,ay:2022-23,356,7,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Required Courses,,,,,1697,1
-guide-catalog:ay:2022-23:1,ay:2022-23,356,8,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Other Courses,,,,,1697,1
-guide-catalog:ay:2022-23:1,ay:2022-23,356,9,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Semester 2,,,,,1697,1
-guide-catalog:ay:2022-23:1,ay:2022-23,356,10,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Required Courses,,,,,1697,1
-guide-catalog:ay:2022-23:1,ay:2022-23,356,11,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Other Courses,,,,,1697,1
-guide-catalog:ay:2022-23:1,ay:2022-23,356,12,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Semester 3,,,,,1697,1
-guide-catalog:ay:2022-23:1,ay:2022-23,356,13,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Required Courses,,,,,1697,1
-guide-catalog:ay:2022-23:1,ay:2022-23,356,14,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Other Courses,,,,,1697,1
-guide-catalog:ay:2022-23:1,ay:2022-23,356,15,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Semester 4,,,,,1697,1
-guide-catalog:ay:2022-23:1,ay:2022-23,356,16,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Required Courses,all,,,,1697,1
+guide-catalog:ay:2022-23:1,ay:2022-23,356,5,ELECTIVES,Complete additional upper-level Latin coursework to reach the minimum of 40 credits.,,,,,1696,1
+guide-catalog:ay:2022-23:1,ay:2022-23,356,6,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,"Complete all of the courses listed below. Required courses must be taken during the semester listed. Other courses may be taken at any time, including summer, but a suggested course sequence is provided.",,,,,1697,1
+guide-catalog:ay:2022-23:1,ay:2022-23,356,7,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Semester 1,,,,,1697,1
+guide-catalog:ay:2022-23:1,ay:2022-23,356,8,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Required Courses,,,,,1697,1
+guide-catalog:ay:2022-23:1,ay:2022-23,356,9,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Other Courses,,,,,1697,1
+guide-catalog:ay:2022-23:1,ay:2022-23,356,10,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Semester 2,,,,,1697,1
+guide-catalog:ay:2022-23:1,ay:2022-23,356,11,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Required Courses,,,,,1697,1
+guide-catalog:ay:2022-23:1,ay:2022-23,356,12,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Other Courses,,,,,1697,1
+guide-catalog:ay:2022-23:1,ay:2022-23,356,13,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Semester 3,,,,,1697,1
+guide-catalog:ay:2022-23:1,ay:2022-23,356,14,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Required Courses,,,,,1697,1
+guide-catalog:ay:2022-23:1,ay:2022-23,356,15,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Other Courses,,,,,1697,1
+guide-catalog:ay:2022-23:1,ay:2022-23,356,16,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Semester 4,,,,,1697,1
+guide-catalog:ay:2022-23:1,ay:2022-23,356,17,PROFESSIONAL SEQUENCE COURSE REQUIREMENTS,Required Courses,all,,,,1697,1
 guide-catalog:ay:2022-23:1,ay:2022-23,357,1,MATHEMATICS COMPONENT,Complete the following courses. Students completing this minor will take MATH 135 instead of MATH 132 in the Elementary Education sequence.,all,,,,1704,1
 guide-catalog:ay:2022-23:1,ay:2022-23,357,2,SCIENCE COMPONENT,"Complete the following requirements: • At least 18 credits from the courses listed below. Additional courses can be considered; please consult with an advisor in the School of Education Student Services ofﬁce, 139 Education Building. • One course in each of three of the four science areas of biology, chemistry, physics, and earth and space science from the approved list, below. Integrated Liberal Studies 153 does not count in any of the areas, but can count toward the 18 credit total. • At least 6 credits of coursework from the courses listed below that are not marked with an asterisk (*). Courses with the asterisk are considered to be introductory level courses.",,,,,1704,2
 guide-catalog:ay:2022-23:1,ay:2022-23,357,3,Biology course options,Biochemistry,,,,,1704,2
@@ -4459,7 +4499,8 @@ guide-catalog:ay:2022-23:1,ay:2022-23,374,3,BALLET TECHNIQUE,Select 2 credits fr
 guide-catalog:ay:2022-23:1,ay:2022-23,374,4,ADDITIONAL TECHNIQUES,Select 2 credits from the following. Students may also select from Additional Techniques workshops listed under DANCE 110 Workshop in Dance Activity or DANCE 560 Current Topics in Dance: Workshop .,,,,,1763,1
 guide-catalog:ay:2022-23:1,ay:2022-23,374,5,ADDITIONAL REQUIRED COURSES,,all,,,,1763,1
 guide-catalog:ay:2022-23:1,ay:2022-23,375,1,CERTIFICATE COURSE REQUIREMENTS,The DMT certiﬁcate requires a minimum of 19 credits.,,,,,1764,1
-guide-catalog:ay:2022-23:1,ay:2022-23,375,2,DANCE DEPARTMENT COURSEWORK,,,,,,1764,1
+guide-catalog:ay:2022-23:1,ay:2022-23,375,2,SUPPORTIVE DISCIPLINARY COURSEWORK,"Choose a course (3-credit minimum) from the following departments: Counseling Psychology, Educational Psychology, Psychology, Rehabilitation Psychology and Special Education.",,,,,1764,1
+guide-catalog:ay:2022-23:1,ay:2022-23,375,3,DANCE DEPARTMENT COURSEWORK,,,,,,1764,1
 guide-catalog:ay:2022-23:1,ay:2022-23,376,1,CERTIFICATE COURSE REQUIREMENTS,"The Pilates certiﬁcate requires a minimum of 20 credits. Collette Stewart is the advisor for the Pilates certiﬁcate, stewart1@wisc.edu; interested students should contact her for an advising appointment.",,,,,1764,2
 guide-catalog:ay:2022-23:1,ay:2022-23,378,1,MAJOR REQUIREMENTS,"The Education Studies major requires 30 credits, to include core courses (9 credits), depth requirements (12 credits) and breadth requirements (9 credits). Students will select either a U.S. concentration or Global Concentration to fulﬁll the depth requirement of the major.",,,,,1772,1
 guide-catalog:ay:2022-23:1,ay:2022-23,378,2,"CORE COURSES, 9 CREDITS",Complete the following:,all,,,,1772,1
@@ -4513,17 +4554,15 @@ guide-catalog:ay:2022-23:1,ay:2022-23,387,8,ELIGIBILITY REQUIREMENTS:,Physics Co
 guide-catalog:ay:2022-23:1,ay:2022-23,387,9,ELIGIBILITY REQUIREMENTS:,Complete one of the following Physics courses:,courses,1,,,1791,2
 guide-catalog:ay:2022-23:1,ay:2022-23,387,10,ELIGIBILITY REQUIREMENTS:,Kinesiology Course,,,,,1791,2
 guide-catalog:ay:2022-23:1,ay:2022-23,387,11,SCIENCE CORE,Select one of the following:,courses,1,5,10,1793,1
-guide-catalog:ay:2022-23:1,ay:2022-23,387,12,SCIENCE CORE,Select one of the following:,,,4,10,1793,1
-guide-catalog:ay:2022-23:1,ay:2022-23,387,13,SCIENCE CORE,AP or IB Biology score of 4 or above,,,,,1793,1
-guide-catalog:ay:2022-23:1,ay:2022-23,387,14,SCIENCE CORE,Select one of the following:,courses,1,4,5,1793,1
-guide-catalog:ay:2022-23:1,ay:2022-23,387,15,SCIENCE CORE,,,,,,1793,2
-guide-catalog:ay:2022-23:1,ay:2022-23,387,16,SCIENCE CORE,Select one of the following:,,,0,5,1793,2
-guide-catalog:ay:2022-23:1,ay:2022-23,387,17,SCIENCE CORE,Placement into Calculus,,,,,1793,2
-guide-catalog:ay:2022-23:1,ay:2022-23,387,18,SCIENCE CORE,Select one of the following:,courses,1,3,3,1793,2
-guide-catalog:ay:2022-23:1,ay:2022-23,387,19,SCIENCE CORE,,,,,,1793,2
-guide-catalog:ay:2022-23:1,ay:2022-23,387,20,KINESIOLOGY CORE,,,,,,1793,2
-guide-catalog:ay:2022-23:1,ay:2022-23,387,21,KINESIOLOGY CORE,Select one of the following:,courses,1,3,3,1793,2
-guide-catalog:ay:2022-23:1,ay:2022-23,387,22,ADVANCED COURSEWORK IN KINESIOLOGY,Select a minimum of 11 credits from the following:,credits,11,,,1794,1
+guide-catalog:ay:2022-23:1,ay:2022-23,387,12,SCIENCE CORE,Select one of the following: AP or IB Biology score of 4 or above,,,4,10,1793,1
+guide-catalog:ay:2022-23:1,ay:2022-23,387,13,SCIENCE CORE,Select one of the following:,courses,1,4,5,1793,1
+guide-catalog:ay:2022-23:1,ay:2022-23,387,14,SCIENCE CORE,,,,,,1793,2
+guide-catalog:ay:2022-23:1,ay:2022-23,387,15,SCIENCE CORE,Select one of the following: Placement into Calculus,,,0,5,1793,2
+guide-catalog:ay:2022-23:1,ay:2022-23,387,16,SCIENCE CORE,Select one of the following:,courses,1,3,3,1793,2
+guide-catalog:ay:2022-23:1,ay:2022-23,387,17,SCIENCE CORE,,,,,,1793,2
+guide-catalog:ay:2022-23:1,ay:2022-23,387,18,KINESIOLOGY CORE,,,,,,1793,2
+guide-catalog:ay:2022-23:1,ay:2022-23,387,19,KINESIOLOGY CORE,Select one of the following:,courses,1,3,3,1793,2
+guide-catalog:ay:2022-23:1,ay:2022-23,387,20,ADVANCED COURSEWORK IN KINESIOLOGY,Select a minimum of 11 credits from the following:,credits,11,,,1794,1
 guide-catalog:ay:2022-23:1,ay:2022-23,388,1,Select at least 11 credits from the following:,,credits,11,,,1797,1
 guide-catalog:ay:2022-23:1,ay:2022-23,388,2,Select one of the following:,,courses,1,,,1797,2
 guide-catalog:ay:2022-23:1,ay:2022-23,389,1,SCIENCE AND KINESIOLOGY CORE COURSES,,,,,,1800,1
@@ -4539,7 +4578,8 @@ guide-catalog:ay:2022-23:1,ay:2022-23,391,1,REQUIREMENTS,Complete a minimum of 1
 guide-catalog:ay:2022-23:1,ay:2022-23,391,2,REQUIREMENTS,"Required courses, 6 credits",,,,,1808,2
 guide-catalog:ay:2022-23:1,ay:2022-23,391,3,REQUIREMENTS,"Specialization courses, 6 credits",,,,,1808,2
 guide-catalog:ay:2022-23:1,ay:2022-23,392,1,DIDACTIC CORE,Complete the following 21 credits:,all,,,,1811,1
-guide-catalog:ay:2022-23:1,ay:2022-23,392,2,REHABILITATION PSYCHOLOGY AND SPECIAL EDUCATION ELECTIVES,Complete 12 credits from the following:,credits,12,,,1811,1
+guide-catalog:ay:2022-23:1,ay:2022-23,392,2,SUPERVISED FIELD EXPERIENCE,Complete 6 credits of RP & SE 630 Internship in Rehabilitation or Special Education; once in conjunction with RP & SE 501 Rehabilitation- Counseling Psychology: Applications. The remaining 3 credits may be completed in another semester or during the summer.,,,,,1811,1
+guide-catalog:ay:2022-23:1,ay:2022-23,392,3,REHABILITATION PSYCHOLOGY AND SPECIAL EDUCATION ELECTIVES,Complete 12 credits from the following:,credits,12,,,1811,1
 guide-catalog:ay:2022-23:1,ay:2022-23,394,1,PREREQUISITE FOR PROGRAM ADMISSION,,,,,,1823,1
 guide-catalog:ay:2022-23:1,ay:2022-23,394,2,EARLY CHILDHOOD SPECIAL EDUCATION PROFESSIONAL SEQUENCE,"Students complete a four-semester sequence of professional courses after admission to the program. Although some requirements may be completed prior to program admission, the remaining professional methods courses and clinical (ﬁeld) experiences must be followed sequentially and taken in consecutive semesters unless a modiﬁcation is approved. Class schedules for the professional sequence courses are determined in advance.",,,,,1823,2
 guide-catalog:ay:2022-23:1,ay:2022-23,394,3,EARLY CHILDHOOD SPECIAL EDUCATION PROFESSIONAL SEQUENCE,Semester 1,,,,,1823,2
@@ -4561,21 +4601,22 @@ guide-catalog:ay:2022-23:1,ay:2022-23,396,4,PROFESSIONAL SEQUENCE,Semester 2 (Sp
 guide-catalog:ay:2022-23:1,ay:2022-23,396,5,PROFESSIONAL SEQUENCE,Semester 3 (Fall),,,,,1826,2
 guide-catalog:ay:2022-23:1,ay:2022-23,396,6,PROFESSIONAL SEQUENCE,Semester 4 (Spring),,,,,1826,2
 guide-catalog:ay:2022-23:1,ay:2022-23,397,1,RP & SE 300 Individuals with Disabilities—Admission Prerequisite,,,,,,1827,2
-guide-catalog:ay:2022-23:1,ay:2022-23,397,2,Environmental Education courses,,,,,,1827,2
-guide-catalog:ay:2022-23:1,ay:2022-23,397,3,Mathematics for Elementary Teachers,Complete One Group,,,,,1828,1
-guide-catalog:ay:2022-23:1,ay:2022-23,397,4,Mathematics for Elementary Teachers,Group A,,,,,1828,1
-guide-catalog:ay:2022-23:1,ay:2022-23,397,5,Mathematics for Elementary Teachers,Group B,,,,,1828,1
-guide-catalog:ay:2022-23:1,ay:2022-23,397,6,Education Coursework,Child and Adolescent Development,,,3,6,1828,2
-guide-catalog:ay:2022-23:1,ay:2022-23,397,7,Education Coursework,Select one:,courses,1,,,1828,2
-guide-catalog:ay:2022-23:1,ay:2022-23,397,8,Education Coursework,Learning,,,,,1828,2
-guide-catalog:ay:2022-23:1,ay:2022-23,397,9,Education Coursework,Foundations of the Profession,,,3,3,1828,2
-guide-catalog:ay:2022-23:1,ay:2022-23,397,10,Education Coursework,Select one:,courses,1,,,1828,2
-guide-catalog:ay:2022-23:1,ay:2022-23,397,11,Education Coursework,"With permission, PSYCH 460 Child Development (formerly 560) may",,,,,1828,2
-guide-catalog:ay:2022-23:1,ay:2022-23,397,12,Professional Sequence,Admitted students complete a four-semester sequence of professional courses beginning in the fall semester after program admission. Each semester of the sequence must be followed sequentially and taken in consecutive semesters.,,,,,1828,2
-guide-catalog:ay:2022-23:1,ay:2022-23,397,13,Professional Sequence,Semester 1,,,,,1828,2
-guide-catalog:ay:2022-23:1,ay:2022-23,397,14,Professional Sequence,Semester 2,,,,,1828,2
-guide-catalog:ay:2022-23:1,ay:2022-23,397,15,Professional Sequence,Semester 3,,,,,1828,2
-guide-catalog:ay:2022-23:1,ay:2022-23,397,16,Professional Sequence,Semester 4,,,,,1829,1
+guide-catalog:ay:2022-23:1,ay:2022-23,397,2,Environmental Education Requirement,"Select one Environmental Studies course or from the following list. If appropriate, this course may also be applied toward the liberal studies requirements.",,,,,1827,2
+guide-catalog:ay:2022-23:1,ay:2022-23,397,3,Environmental Education courses,,,,,,1827,2
+guide-catalog:ay:2022-23:1,ay:2022-23,397,4,Mathematics for Elementary Teachers,Complete One Group,,,,,1828,1
+guide-catalog:ay:2022-23:1,ay:2022-23,397,5,Mathematics for Elementary Teachers,Group A,,,,,1828,1
+guide-catalog:ay:2022-23:1,ay:2022-23,397,6,Mathematics for Elementary Teachers,Group B,,,,,1828,1
+guide-catalog:ay:2022-23:1,ay:2022-23,397,7,Education Coursework,Child and Adolescent Development,,,3,6,1828,2
+guide-catalog:ay:2022-23:1,ay:2022-23,397,8,Education Coursework,Select one:,courses,1,,,1828,2
+guide-catalog:ay:2022-23:1,ay:2022-23,397,9,Education Coursework,Learning,,,,,1828,2
+guide-catalog:ay:2022-23:1,ay:2022-23,397,10,Education Coursework,Foundations of the Profession,,,3,3,1828,2
+guide-catalog:ay:2022-23:1,ay:2022-23,397,11,Education Coursework,Select one:,courses,1,,,1828,2
+guide-catalog:ay:2022-23:1,ay:2022-23,397,12,Education Coursework,"With permission, PSYCH 460 Child Development (formerly 560) may",,,,,1828,2
+guide-catalog:ay:2022-23:1,ay:2022-23,397,13,Professional Sequence,Admitted students complete a four-semester sequence of professional courses beginning in the fall semester after program admission. Each semester of the sequence must be followed sequentially and taken in consecutive semesters.,,,,,1828,2
+guide-catalog:ay:2022-23:1,ay:2022-23,397,14,Professional Sequence,Semester 1,,,,,1828,2
+guide-catalog:ay:2022-23:1,ay:2022-23,397,15,Professional Sequence,Semester 2,,,,,1828,2
+guide-catalog:ay:2022-23:1,ay:2022-23,397,16,Professional Sequence,Semester 3,,,,,1828,2
+guide-catalog:ay:2022-23:1,ay:2022-23,397,17,Professional Sequence,Semester 4,,,,,1829,1
 guide-catalog:ay:2022-23:1,ay:2022-23,398,1,Individuals with Disabilities,,,,,,1829,1
 guide-catalog:ay:2022-23:1,ay:2022-23,398,2,Development (Minimum of 3 credits),Select one of the following options:,,,,,1829,2
 guide-catalog:ay:2022-23:1,ay:2022-23,398,3,Development (Minimum of 3 credits),Option 1,,,3,3,1829,2
@@ -4590,6 +4631,7 @@ guide-catalog:ay:2022-23:1,ay:2022-23,398,11,SPECIAL EDUCATION PROFESSIONAL SEQU
 guide-catalog:ay:2022-23:1,ay:2022-23,399,1,MAJOR REQUIREMENTS,"Complete a minimum of 43 credits. At least 15 credits of upper-level major coursework (courses designated intermediate or advanced, and/ or courses at the 300 level or above) must be taken in residence with a minimum 2.5 grade point average.",,,,,1833,2
 guide-catalog:ay:2022-23:1,ay:2022-23,399,2,MAJOR REQUIREMENTS,Choose one of the following:,courses,1,3,3,1833,2
 guide-catalog:ay:2022-23:1,ay:2022-23,399,3,MAJOR REQUIREMENTS,Required Electives - Complete a minimum of 9 credits; 6 credits must be at the 300 level or above. Practicum courses do not count as elective credit.,,,9,9,1833,2
+guide-catalog:ay:2022-23:1,ay:2022-23,399,4,Electives,"Select any Theatre and Drama department courses to total 43 credits. Majors are urged to consult the department academic advisor in selecting courses, especially when building an emphasis in any one area.",,,,,1833,2
 guide-catalog:ay:2022-23:1,ay:2022-23,400,1,REQUIREMENTS,Complete a minimum of 45 credits to include the following:,,,,,1836,2
 guide-catalog:ay:2022-23:1,ay:2022-23,400,2,REQUIREMENTS,Required Courses,all,,,,1836,2
 guide-catalog:ay:2022-23:1,ay:2022-23,400,3,REQUIREMENTS,Choose four of the following:,courses,4,12,12,1836,2
