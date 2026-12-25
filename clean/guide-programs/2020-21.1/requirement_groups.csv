@@ -1659,24 +1659,24 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 103,4,REQUIREMENTS,At least 9 credits of advanced courses:,,,9,9,568,1
 104,1,REQUIREMENTS FOR THE MAJOR,"Students typically earn 32–34 credits from these three areas to complete the major requirements; 18 credits are required in the Literature and Culture, and Seminar categories. The requirements for the major are:",,,,,572,1
 104,2,LANGUAGE,Complete one of the following language tracks:,,,,,572,1
-104,3,LANGUAGE,4 semesters of Greek,,,,,572,1
-104,4,LANGUAGE,4 semesters of Latin (LATIN 391 may be substituted for LATIN 103 & LATIN 104),,,,,572,1
+104,3,LANGUAGE,4 semesters of Greek,,,14,14,572,1
+104,4,LANGUAGE,4 semesters of Latin (LATIN 391 may be substituted for LATIN 103 & LATIN 104),,,16,16,572,1
 104,5,LANGUAGE,4 semesters of Hebrew-Bible,,,,,572,1
-104,6,LANGUAGE,"2 semesters of Greek, 2 semesters of Latin (LATIN 391 may be substituted for LATIN 103 & LATIN 104)",,,,,572,1
-104,7,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Greek",,,,,572,1
-104,8,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Latin (LATIN 391 may be substituted for LATIN 103 & LATIN 104)",,,,,572,1
+104,6,LANGUAGE,"2 semesters of Greek, 2 semesters of Latin (LATIN 391 may be substituted for LATIN 103 & LATIN 104)",,,16,16,572,1
+104,7,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Greek",,,16,16,572,1
+104,8,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Latin (LATIN 391 may be substituted for LATIN 103 & LATIN 104)",,,16,16,572,1
 104,9,LITERATURE AND CULTURE,15 credits as follows:,,,,,572,2
 104,10,LITERATURE AND CULTURE,"CLASSICS courses numbered 300 and above, select from:",,,9,9,572,2
 104,11,LITERATURE AND CULTURE,"Electives, select from those listed above or from the following:",,,6,6,573,1
 104,12,SEMINAR,,all,,,,573,2
 105,1,REQUIREMENTS FOR THE MAJOR,"Students typically earn 32–34 credits from these three areas to complete the major requirements; 18 credits are required in the Literature and Culture, and Seminar categories. The requirements for the major are:",,,,,577,1
 105,2,LANGUAGE,Complete one of the following language tracks:,,,,,577,1
-105,3,LANGUAGE,4 semesters of Greek,,,,,577,1
-105,4,LANGUAGE,4 semesters of Latin (LATIN 391 may be substituted for LATIN 103 & LATIN 104),,,,,577,1
+105,3,LANGUAGE,4 semesters of Greek,,,14,14,577,1
+105,4,LANGUAGE,4 semesters of Latin (LATIN 391 may be substituted for LATIN 103 & LATIN 104),,,16,16,577,1
 105,5,LANGUAGE,4 semesters of Hebrew-Bible,,,,,577,2
-105,6,LANGUAGE,"2 semesters of Greek, 2 semesters of Latin (LATIN 391 may be substituted for LATIN 103 & LATIN 104)",,,,,577,2
-105,7,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Greek",,,,,577,2
-105,8,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Latin (LATIN 391 may be substituted for LATIN 103 & LATIN 104)",,,,,577,2
+105,6,LANGUAGE,"2 semesters of Greek, 2 semesters of Latin (LATIN 391 may be substituted for LATIN 103 & LATIN 104)",,,16,16,577,2
+105,7,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Greek",,,16,16,577,2
+105,8,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Latin (LATIN 391 may be substituted for LATIN 103 & LATIN 104)",,,16,16,577,2
 105,9,LITERATURE AND CULTURE,15 credits as follows:,,,,,577,2
 105,10,LITERATURE AND CULTURE,"CLASSICS courses numbered 300 and above, select from:",,,9,9,577,2
 105,11,LITERATURE AND CULTURE,"Electives, select from those listed above or from the following:",,,6,6,578,1
@@ -2257,7 +2257,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 195,6,Economics,,,,,,964,2
 195,7,Geography,,,,,,964,2
 195,8,History,,,,,,965,1
-195,9,History,,,,,,965,1
+195,9,History,Gender & Women's Studies,,,,,965,1
 195,10,Political Science,,,,,,965,1
 195,11,Sociology,,,,,,965,2
 195,12,LITERATURE AND THE ARTS (GROUP 3),Complete at least one course from any of these areas:,,,,,965,2
@@ -2266,7 +2266,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 195,15,Comparative Literature,,,,,,965,2
 195,16,English,,,,,,965,2
 195,17,Folklore,,,,,,965,2
-195,18,Folklore,,,,,,965,2
+195,18,Folklore,"German, Nordic and Slavic",,,,,965,2
 195,19,Jewish Studies,,,,,,966,1
 195,20,Literature in Translation,,,,,,966,1
 195,21,Scandinavian Studies,,,,,,966,2

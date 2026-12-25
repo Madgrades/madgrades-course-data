@@ -852,73 +852,74 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 31,43,COMMUNICATION SKILLS,,,,,,215,2
 31,44,COMMUNICATION SKILLS,"For Part A of the General Education Communication Requirement (2 cr) students must select one course with an ""a"" designation in ""g"" of the ""geBLC"" information in the Course Guide. Some students will be exempt from this requirement based on their placement test scores or advanced placement in English. CBE 424 Operations and Process Laboratory satisﬁes Part B of the General Education Communication Skills Requirement.",,,,,215,2
 32,1,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,"General Education: • Breadth—Humanities/Literature/Arts: 6 credits • Breadth—Natural Science: 4 to 6 credits, consisting of one 4- or 5-credit course with a laboratory component; or two courses providing a total of 6 credits • Breadth—Social Studies: 3 credits • Communication Part A & Part B * • Ethnic Studies * • Quantitative Reasoning Part A & Part B *",,,,,220,1
-32,2,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Introduction to Engineering,,,3,3,220,1
-32,3,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Mathematics and Statistics,,,19,19,220,1
-32,4,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Basic Science,,,16,16,220,1
-32,5,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Engineering Mechanics,,,10,10,220,1
-32,6,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Civil Engineering Mechanics,,,6,6,220,1
-32,7,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Civil Engineering Tools,,,6,6,220,1
-32,8,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Civil Engineering Breadth,,,21,21,220,1
-32,9,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Civil Engineering Design,,,10,10,220,1
-32,10,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Civil Engineering Electives,,,12,12,220,1
-32,11,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Communications,,,8,8,220,1
-32,12,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Liberal Studies,,,16,16,220,1
-32,13,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Free Electives,,,1,1,220,1
-32,14,INTRODUCTION TO ENGINEERING,,all,,,,220,1
-32,15,MATHEMATICS AND STATISTICS REQUIREMENT,,all,,,,220,1
-32,16,MATHEMATICS AND STATISTICS REQUIREMENT,One of the following courses:,courses,1,3,3,220,1
-32,17,MATHEMATICS AND STATISTICS REQUIREMENT,One of the following advanced mathematics courses:,courses,1,3,3,220,2
-32,18,BASIC SCIENCE REQUIREMENT,One of the following:,courses,1,5,5,220,2
+32,2,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Summary of Requirements,,,,,220,1
+32,3,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Introduction to Engineering,,,3,3,220,1
+32,4,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Mathematics and Statistics,,,19,19,220,1
+32,5,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Basic Science,,,16,16,220,1
+32,6,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Engineering Mechanics,,,10,10,220,1
+32,7,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Civil Engineering Mechanics,,,6,6,220,1
+32,8,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Civil Engineering Tools,,,6,6,220,1
+32,9,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Civil Engineering Breadth,,,21,21,220,1
+32,10,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Civil Engineering Design,,,10,10,220,1
+32,11,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Civil Engineering Electives,,,12,12,220,1
+32,12,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Communications,,,8,8,220,1
+32,13,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Liberal Studies,,,16,16,220,1
+32,14,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,Free Electives,,,1,1,220,1
+32,15,INTRODUCTION TO ENGINEERING,,all,,,,220,1
+32,16,MATHEMATICS AND STATISTICS REQUIREMENT,,all,,,,220,1
+32,17,MATHEMATICS AND STATISTICS REQUIREMENT,One of the following courses:,courses,1,3,3,220,1
+32,18,MATHEMATICS AND STATISTICS REQUIREMENT,One of the following advanced mathematics courses:,courses,1,3,3,220,2
 32,19,BASIC SCIENCE REQUIREMENT,One of the following:,courses,1,5,5,220,2
-32,20,BASIC SCIENCE REQUIREMENT,One of the following:,courses,1,3,3,220,2
+32,20,BASIC SCIENCE REQUIREMENT,One of the following:,courses,1,5,5,220,2
 32,21,BASIC SCIENCE REQUIREMENT,One of the following:,courses,1,3,3,220,2
-32,22,ENGINEERING MECHANICS REQUIREMENT,,all,,,,220,2
-32,23,CIVIL ENGINEERING MECHANICS REQUIREMENT,,all,,,,220,2
-32,24,CIVIL ENGINEERING TOOLS REQUIREMENT,,all,,,,220,2
-32,25,CIVIL ENGINEERING TOOLS REQUIREMENT,CIV ENGR XXX: Engineering Spatial Measurements,,,2,2,221,1
-32,26,CIVIL ENGINEERING TOOLS REQUIREMENT,CIV ENGR XXX: Problem Solving Using Computer Tools,,,2,2,221,1
-32,27,CIVIL ENGINEERING BREADTH REQUIREMENT,,all,,,,221,1
-32,28,CIVIL ENGINEERING DESIGN REQUIREMENT,,,,,,221,1
-32,29,CIVIL ENGINEERING DESIGN REQUIREMENT,"Every student must take at least one class in at least two of the following CEE disciplines, for a total of 6 credits. One of the two classes MUST be completed BEFORE taking CIV ENGR 578 Senior Capstone Design.",,,6,6,221,1
-32,30,CIVIL ENGINEERING DESIGN REQUIREMENT,Water Resources,,,,,221,1
-32,31,CIVIL ENGINEERING DESIGN REQUIREMENT,Environmental,,,,,221,1
-32,32,CIVIL ENGINEERING DESIGN REQUIREMENT,Structural,,,,,221,1
-32,33,CIVIL ENGINEERING DESIGN REQUIREMENT,Geological,,,,,221,1
-32,34,CIVIL ENGINEERING DESIGN REQUIREMENT,Transportation,,,,,221,1
-32,35,CIVIL ENGINEERING DESIGN REQUIREMENT,"Note: If a student takes three or more courses from the above list, two of those courses will count toward this civil engineering design requirement and the other classes will count towards the electives requirement (see section below).",,,,,221,2
-32,36,COMMUNICATIONS,Communications A (choose one),courses,1,3,3,221,2
-32,37,COMMUNICATIONS,Speech-Related Course (choose one),courses,1,2,2,221,2
-32,38,COMMUNICATIONS,Writing-Related Courses (choose one),courses,1,3,3,221,2
-32,39,LIBERAL STUDIES REQUIREMENTS,College of Engineering Liberal Studies Requirements,,,,,222,1
-32,40,LIBERAL STUDIES REQUIREMENTS,Complete Requirements (p. 200),,,16,16,222,1
-32,41,LIBERAL STUDIES REQUIREMENTS,Requirements speciﬁc to Civil Engineering:,,,,,222,1
-32,42,LIBERAL STUDIES REQUIREMENTS,An economics course must be selected from the following list:,,,,,222,1
-32,43,LIBERAL STUDIES REQUIREMENTS,"A minimum of three credits of environmental studies course that meets the breadth designations of humanities, literature, and/or social science. Courses that also carry breadth designations of Biological Sciences, Natural Sciences, or Physical Sciences will not count towards this requirement.",,,,,222,1
-32,44,ENVIRONMENTAL ENGINEERING OPTION: CIVIL ENGINEERING DESIGN REQUIREMENT,,,,,,222,1
-32,45,ENVIRONMENTAL ENGINEERING OPTION: CIVIL ENGINEERING DESIGN REQUIREMENT,"Every student must take at least one class in at least two of the following CEE disciplines, for a total of 6 credits. One of the two classes MUST be completed BEFORE taking CIV ENGR 578 Senior Capstone Design.",,,6,6,222,1
-32,46,ENVIRONMENTAL ENGINEERING OPTION: CIVIL ENGINEERING DESIGN REQUIREMENT,Water Resources,,,,,222,1
-32,47,ENVIRONMENTAL ENGINEERING OPTION: CIVIL ENGINEERING DESIGN REQUIREMENT,Environmental,,,,,222,2
-32,48,ENVIRONMENTAL ENGINEERING OPTION: CIVIL ENGINEERING DESIGN REQUIREMENT,Structural,,,,,222,2
-32,49,ENVIRONMENTAL ENGINEERING OPTION: CIVIL ENGINEERING DESIGN REQUIREMENT,Geological,,,,,222,2
-32,50,ENVIRONMENTAL ENGINEERING OPTION: CIVIL ENGINEERING DESIGN REQUIREMENT,Transportation,,,,,222,2
-32,51,ENVIRONMENTAL ENGINEERING OPTION: CIVIL ENGINEERING DESIGN REQUIREMENT,"Note: If a student takes three or more courses from the above list, two of those courses will count toward this civil engineering design requirement and the other classes will count towards the electives requirement (see section below).",,,,,222,2
-32,52,ENVIRONMENTAL ENGINEERING OPTION: ENGINEERING ELECTIVES REQUIREMENT,"1. Students must take at least 3 credits of coursework from an ABET- accredited degree-granting program outside of the Bachelor of Science in Civil Engineering program. InterEGR and EPD courses do not qualify for meeting this requirement; any courses cross- listed with Civil Engineering (CEE) do not qualify for meeting this requirement. 2. Select at least one of the following: CIV ENGR 322 Environmental Engineering Processes or CIV ENGR 410 Hydraulic Engineering. 3. Students must take at least 6 credits of coursework that meets at least one of the following: a. Any course offered by an engineering department, including but not limited to CEE b. Any Intermediate or Advanced level course with a breadth designation of Biological Sciences, Physical Sciences, and/or Natural Sciences. These courses cannot also carry a breadth designation of Social Sciences, Humanities, or Literature. c. Any of the following business courses: ACCT I S 300 Accounting Principles, FINANCE/ECON 300 Introduction to Finance, GEN BUS 301 Business Law, M H R 300 Managing Organizations, REAL EST/A A E/ECON/URB R PL 306 The Real Estate Process. Total Credits: 12 Up to three credits of CIV ENGR 1 Cooperative Education Program may be used towards Item 2 or 3. Up to six credits of research work (CIV ENGR 299 Independent Study, CIV ENGR 489 Honors in Research and/or CIV ENGR 699 Independent Study) may be used towards Item 2 or 3.",,,,,222,2
-32,53,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Courses selected to meet the design and electives requirement on the preceding page must also be selected in a manner that meets this requirement. At least one CEE course must be selected from at least three of the specialty groups in the table below.,,,,,223,1
-32,54,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Water Resources,,,,,223,1
-32,55,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Environmental Fluid Mechanics,,,,,223,1
-32,56,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Environmental Chemistry & Biotechnology,,,,,223,1
-32,57,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Water & Wastewater Treatment,,,,,223,1
-32,58,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Geoenvironmental and Hazardous Wastes,,,,,223,1
-32,59,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Occupational & Public Health,,,,,223,1
-32,60,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Air Pollution Control,,,,,223,1
-32,61,CONSTRUCTION ENGINEERING AND MANAGEMENT OPTION,Civil & Environmental Engineering Courses,,,21,21,223,2
-32,62,CONSTRUCTION ENGINEERING AND MANAGEMENT OPTION,Business Courses,,,6,6,223,2
-32,63,REQUIREMENTS,,,,,,223,2
-32,64,REQUIREMENTS,Select one of the following:,courses,1,3,3,223,2
-32,65,REQUIREMENTS,,,,,,223,2
-32,66,REQUIREMENTS,Students must take two 1-credit co-ops or internships. A summer internship equals one-credit; a co-op equals one- credit.,,,2,2,224,1
-32,67,REQUIREMENTS,Select one of the following:,courses,1,,,224,1
-32,68,REQUIREMENTS,Select two of the following:,courses,2,6,6,224,1
+32,22,BASIC SCIENCE REQUIREMENT,One of the following:,courses,1,3,3,220,2
+32,23,ENGINEERING MECHANICS REQUIREMENT,,all,,,,220,2
+32,24,CIVIL ENGINEERING MECHANICS REQUIREMENT,,all,,,,220,2
+32,25,CIVIL ENGINEERING TOOLS REQUIREMENT,,all,,,,220,2
+32,26,CIVIL ENGINEERING TOOLS REQUIREMENT,CIV ENGR XXX: Engineering Spatial Measurements,,,2,2,221,1
+32,27,CIVIL ENGINEERING TOOLS REQUIREMENT,CIV ENGR XXX: Problem Solving Using Computer Tools,,,2,2,221,1
+32,28,CIVIL ENGINEERING BREADTH REQUIREMENT,,all,,,,221,1
+32,29,CIVIL ENGINEERING DESIGN REQUIREMENT,,,,,,221,1
+32,30,CIVIL ENGINEERING DESIGN REQUIREMENT,"Every student must take at least one class in at least two of the following CEE disciplines, for a total of 6 credits. One of the two classes MUST be completed BEFORE taking CIV ENGR 578 Senior Capstone Design.",,,6,6,221,1
+32,31,CIVIL ENGINEERING DESIGN REQUIREMENT,Water Resources,,,,,221,1
+32,32,CIVIL ENGINEERING DESIGN REQUIREMENT,Environmental,,,,,221,1
+32,33,CIVIL ENGINEERING DESIGN REQUIREMENT,Structural,,,,,221,1
+32,34,CIVIL ENGINEERING DESIGN REQUIREMENT,Geological,,,,,221,1
+32,35,CIVIL ENGINEERING DESIGN REQUIREMENT,Transportation,,,,,221,1
+32,36,CIVIL ENGINEERING DESIGN REQUIREMENT,"Note: If a student takes three or more courses from the above list, two of those courses will count toward this civil engineering design requirement and the other classes will count towards the electives requirement (see section below).",,,,,221,2
+32,37,COMMUNICATIONS,Communications A (choose one),courses,1,3,3,221,2
+32,38,COMMUNICATIONS,Speech-Related Course (choose one),courses,1,2,2,221,2
+32,39,COMMUNICATIONS,Writing-Related Courses (choose one),courses,1,3,3,221,2
+32,40,LIBERAL STUDIES REQUIREMENTS,College of Engineering Liberal Studies Requirements,,,,,222,1
+32,41,LIBERAL STUDIES REQUIREMENTS,Complete Requirements (p. 200),,,16,16,222,1
+32,42,LIBERAL STUDIES REQUIREMENTS,Requirements speciﬁc to Civil Engineering:,,,,,222,1
+32,43,LIBERAL STUDIES REQUIREMENTS,An economics course must be selected from the following list:,,,,,222,1
+32,44,LIBERAL STUDIES REQUIREMENTS,"A minimum of three credits of environmental studies course that meets the breadth designations of humanities, literature, and/or social science. Courses that also carry breadth designations of Biological Sciences, Natural Sciences, or Physical Sciences will not count towards this requirement.",,,,,222,1
+32,45,ENVIRONMENTAL ENGINEERING OPTION: CIVIL ENGINEERING DESIGN REQUIREMENT,,,,,,222,1
+32,46,ENVIRONMENTAL ENGINEERING OPTION: CIVIL ENGINEERING DESIGN REQUIREMENT,"Every student must take at least one class in at least two of the following CEE disciplines, for a total of 6 credits. One of the two classes MUST be completed BEFORE taking CIV ENGR 578 Senior Capstone Design.",,,6,6,222,1
+32,47,ENVIRONMENTAL ENGINEERING OPTION: CIVIL ENGINEERING DESIGN REQUIREMENT,Water Resources,,,,,222,1
+32,48,ENVIRONMENTAL ENGINEERING OPTION: CIVIL ENGINEERING DESIGN REQUIREMENT,Environmental,,,,,222,2
+32,49,ENVIRONMENTAL ENGINEERING OPTION: CIVIL ENGINEERING DESIGN REQUIREMENT,Structural,,,,,222,2
+32,50,ENVIRONMENTAL ENGINEERING OPTION: CIVIL ENGINEERING DESIGN REQUIREMENT,Geological,,,,,222,2
+32,51,ENVIRONMENTAL ENGINEERING OPTION: CIVIL ENGINEERING DESIGN REQUIREMENT,Transportation,,,,,222,2
+32,52,ENVIRONMENTAL ENGINEERING OPTION: CIVIL ENGINEERING DESIGN REQUIREMENT,"Note: If a student takes three or more courses from the above list, two of those courses will count toward this civil engineering design requirement and the other classes will count towards the electives requirement (see section below).",,,,,222,2
+32,53,ENVIRONMENTAL ENGINEERING OPTION: ENGINEERING ELECTIVES REQUIREMENT,"1. Students must take at least 3 credits of coursework from an ABET- accredited degree-granting program outside of the Bachelor of Science in Civil Engineering program. InterEGR and EPD courses do not qualify for meeting this requirement; any courses cross- listed with Civil Engineering (CEE) do not qualify for meeting this requirement. 2. Select at least one of the following: CIV ENGR 322 Environmental Engineering Processes or CIV ENGR 410 Hydraulic Engineering. 3. Students must take at least 6 credits of coursework that meets at least one of the following: a. Any course offered by an engineering department, including but not limited to CEE b. Any Intermediate or Advanced level course with a breadth designation of Biological Sciences, Physical Sciences, and/or Natural Sciences. These courses cannot also carry a breadth designation of Social Sciences, Humanities, or Literature. c. Any of the following business courses: ACCT I S 300 Accounting Principles, FINANCE/ECON 300 Introduction to Finance, GEN BUS 301 Business Law, M H R 300 Managing Organizations, REAL EST/A A E/ECON/URB R PL 306 The Real Estate Process. Total Credits: 12 Up to three credits of CIV ENGR 1 Cooperative Education Program may be used towards Item 2 or 3. Up to six credits of research work (CIV ENGR 299 Independent Study, CIV ENGR 489 Honors in Research and/or CIV ENGR 699 Independent Study) may be used towards Item 2 or 3.",,,,,222,2
+32,54,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Courses selected to meet the design and electives requirement on the preceding page must also be selected in a manner that meets this requirement. At least one CEE course must be selected from at least three of the specialty groups in the table below.,,,,,223,1
+32,55,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Water Resources,,,,,223,1
+32,56,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Environmental Fluid Mechanics,,,,,223,1
+32,57,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Environmental Chemistry & Biotechnology,,,,,223,1
+32,58,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Water & Wastewater Treatment,,,,,223,1
+32,59,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Geoenvironmental and Hazardous Wastes,,,,,223,1
+32,60,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Occupational & Public Health,,,,,223,1
+32,61,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Air Pollution Control,,,,,223,1
+32,62,CONSTRUCTION ENGINEERING AND MANAGEMENT OPTION,Civil & Environmental Engineering Courses,,,21,21,223,2
+32,63,CONSTRUCTION ENGINEERING AND MANAGEMENT OPTION,Business Courses,,,6,6,223,2
+32,64,REQUIREMENTS,,,,,,223,2
+32,65,REQUIREMENTS,Select one of the following:,courses,1,3,3,223,2
+32,66,REQUIREMENTS,,,,,,223,2
+32,67,REQUIREMENTS,Students must take two 1-credit co-ops or internships. A summer internship equals one-credit; a co-op equals one- credit.,,,2,2,224,1
+32,68,REQUIREMENTS,Select one of the following:,courses,1,,,224,1
+32,69,REQUIREMENTS,Select two of the following:,courses,2,6,6,224,1
 33,1,UNIVERSITY GENERAL EDUCATION REQUIREMENTS,"General Education: • Breadth—Humanities/Literature/Arts: 6 credits • Breadth—Natural Science: 4 to 6 credits, consisting of one 4- or 5-credit course with a laboratory component; or two courses providing a total of 6 credits • Breadth—Social Studies: 3 credits • Communication Part A & Part B * • Ethnic Studies * • Quantitative Reasoning Part A & Part B * Students must complete the College of Engineering Liberal Studies Requirements (p. 200).",,,,,227,1
 33,2,SUMMARY OF REQUIREMENTS,Mathematics,,,13,13,227,1
 33,3,SUMMARY OF REQUIREMENTS,Engineering Principles and Professional Issues,,,11,14,227,1
@@ -1831,21 +1832,21 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 89,5,REQUIREMENTS,A maximum of 3 credits earned through a directed study course (CHICLA 699) can count toward the certiﬁcate.,,,,,499,2
 90,1,REQUIREMENTS FOR THE MAJOR,"Students typically earn 32–34 credits from these three areas to complete the major requirements; 18 credits are required in the Literature and Culture, and Seminar categories. The requirements for the major are:",,,,,502,2
 90,2,LANGUAGE,Complete one of the following language tracks:,,,,,502,2
-90,3,LANGUAGE,4 semesters of Greek,,,,,502,2
-90,4,LANGUAGE,4 semesters of Latin,,,,,502,2
-90,5,LANGUAGE,"2 semesters of Greek, 2 semesters of Latin",,,,,502,2
-90,6,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Greek",,,,,502,2
-90,7,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Latin",,,,,502,2
+90,3,LANGUAGE,4 semesters of Greek,,,14,14,502,2
+90,4,LANGUAGE,4 semesters of Latin,,,16,16,502,2
+90,5,LANGUAGE,"2 semesters of Greek, 2 semesters of Latin",,,16,16,502,2
+90,6,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Greek",,,16,16,502,2
+90,7,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Latin",,,16,16,502,2
 90,8,LANGUAGE,Students who place into higher than the ﬁrst-semester language course may be eligible to earn retroactive language credits (p. 289).,,,,,502,2
 90,9,LITERATURE AND CULTURE,"15 credits, of which 9 credits must be numbered 300 and higher:",,,15,15,502,2
 90,10,SEMINAR,,all,,,,504,1
 91,1,REQUIREMENTS FOR THE MAJOR,"Students typically earn 32–34 credits from these three areas to complete the major requirements; 18 credits are required in the Literature and Culture, and Seminar categories. The requirements for the major are:",,,,,507,1
 91,2,LANGUAGE,Complete one of the following language tracks:,,,,,507,1
-91,3,LANGUAGE,4 semesters of Greek,,,,,507,1
-91,4,LANGUAGE,4 semesters of Latin,,,,,507,1
-91,5,LANGUAGE,"2 semesters of Greek, 2 semesters of Latin",,,,,507,1
-91,6,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Greek",,,,,507,1
-91,7,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Latin",,,,,507,1
+91,3,LANGUAGE,4 semesters of Greek,,,14,14,507,1
+91,4,LANGUAGE,4 semesters of Latin,,,16,16,507,1
+91,5,LANGUAGE,"2 semesters of Greek, 2 semesters of Latin",,,16,16,507,1
+91,6,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Greek",,,16,16,507,1
+91,7,LANGUAGE,"2 semesters of Hebrew–Bible, 2 semesters of Latin",,,16,16,507,1
 91,8,LANGUAGE,Students who place into higher than the ﬁrst-semester language course may be eligible to earn retroactive language credits (p. 289).,,,,,507,1
 91,9,LITERATURE AND CULTURE,"15 credits, of which 9 credits must be numbered 300 and higher:",,,15,15,507,1
 91,10,SEMINAR,,all,,,,508,2
