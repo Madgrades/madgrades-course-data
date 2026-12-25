@@ -862,17 +862,17 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 11,16,4,1,BIOCORE 381 & BIOCORE 383,"Evolution, Ecology, and Genetics and Cellular Biology",6,6,84,1
 11,16,5,1,GENETICS 466,Principles of Genetics,3,3,84,1
 11,16,6,1,GENETICS 468,General Genetics 2,3,3,84,1
-11,18,1,1,AGRONOMY/HORT 338,Plant Breeding and Biotechnology,3,3,84,1
-11,18,2,1,AGRONOMY/BOTANY/HORT 339,Plant Biotechnology: Principles and Techniques I,4,4,84,1
-11,18,3,1,AGRONOMY/BOTANY/HORT 340,Plant Cell Culture and Genetic Engineering,4,4,84,1
-11,18,4,1,BIOCHEM 501,Introduction to Biochemistry,3,3,84,1
-11,18,5,1,BIOCHEM 507,General Biochemistry I,3,3,84,1
-11,18,6,1,BIOCHEM 508,General Biochemistry II,3,4,84,1
-11,18,7,1,BIOCHEM 570,Computational Modeling of Biological Systems,3,3,84,1
-11,18,8,1,BIOCHEM/BOTANY 621,Plant Biochemistry,3,3,84,2
-11,18,9,1,BOTANY/ENTOM/PL PATH 505,Plant-Microbe Interactions: Molecular and Ecological Aspects,3,3,84,2
-11,18,10,1,GENETICS 466,Principles of Genetics,3,3,84,2
-11,18,11,1,GENETICS 467,General Genetics 1,3,3,84,2
+11,19,1,1,AGRONOMY/HORT 338,Plant Breeding and Biotechnology,3,3,84,1
+11,19,2,1,AGRONOMY/BOTANY/HORT 339,Plant Biotechnology: Principles and Techniques I,4,4,84,1
+11,19,3,1,AGRONOMY/BOTANY/HORT 340,Plant Cell Culture and Genetic Engineering,4,4,84,1
+11,19,4,1,BIOCHEM 501,Introduction to Biochemistry,3,3,84,1
+11,19,5,1,BIOCHEM 507,General Biochemistry I,3,3,84,1
+11,19,6,1,BIOCHEM 508,General Biochemistry II,3,4,84,1
+11,19,7,1,BIOCHEM 570,Computational Modeling of Biological Systems,3,3,84,1
+11,19,8,1,BIOCHEM/BOTANY 621,Plant Biochemistry,3,3,84,2
+11,19,9,1,BOTANY/ENTOM/PL PATH 505,Plant-Microbe Interactions: Molecular and Ecological Aspects,3,3,84,2
+11,19,10,1,GENETICS 466,Principles of Genetics,3,3,84,2
+11,19,11,1,GENETICS 467,General Genetics 1,3,3,84,2
 11,20,1,1,BIOCORE 486,Principles of Physiology Laboratory,2,2,84,2
 11,20,2,1,BOTANY 300,Plant Anatomy,4,4,84,2
 11,20,3,1,BOTANY 305,Plant Morphology and Evolution,4,4,84,2
@@ -4855,120 +4855,120 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 67,6,1,1,ANTHRO 370,Field Course in Archaeology,3,6,386,2
 67,7,1,1,ANTHRO 352,Ancient Technology and Invention,,,386,2
 67,7,2,1,ANTHRO 490,Undergraduate Seminar,,,386,2
-68,2,1,1,ART HIST 104,The Art of Diversity: Race and Representation in the Art and Visual Culture of the United States,,,389,2
-68,2,2,1,ART HIST 201,History of Western Art I: From Pyramids to Cathedrals,,,389,2
-68,2,3,1,ART HIST 202,History of Western Art II: From Renaissance to Contemporary,,,389,2
-68,2,4,1,ART HIST 203,Survey of Asian Art,,,390,1
-68,2,5,1,ART HIST 205,Global Arts,,,390,1
-68,2,6,1,ART HIST 210,A History of the World in 20 Buildings,,,390,1
-68,2,7,1,ART HIST 227,The Ends of Modernism,,,390,1
-68,2,8,1,ART HIST/AFROAMER 241,Introduction to African Art and Architecture,,,390,1
-68,2,9,1,ART HIST/ANTHRO/DS/HISTORY/LAND ARC 264,Dimensions of Material Culture,,,390,1
-68,3,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,390,1
-68,3,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,390,1
-68,3,3,1,ART HIST 302,Greek Sculpture,,,390,1
-68,3,4,1,ART HIST 303,Topics in Art History,,,390,1
-68,3,5,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,390,1
-68,3,6,1,ART HIST 305,History of Islamic Art and Architecture,,,390,1
-68,3,7,1,ART HIST 307,Early Chinese Art: From Antiquity to the Tenth Century,,,390,1
-68,3,8,1,ART HIST 308,Later Chinese Art: From the Tenth Century to the Present,,,390,1
-68,3,9,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,390,1
-68,3,10,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,390,1
-68,3,11,1,ART HIST 320,Italian Renaissance Art,,,390,1
-68,3,12,1,ART HIST 321,Italian Art: 1250-1400,,,390,1
-68,3,13,1,ART HIST 322,"Italian Art from Donatello to Leonardo da Vinci, 1400-1500",,,390,1
-68,3,14,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,390,1
-68,3,15,1,ART HIST 331,"Angels, Demons, and Nudes: Early Netherlandish Painting from Bosch to Bruegel",,,390,1
-68,3,16,1,ART HIST 332,Northern Painting and Graphics from Bosch and Holbein to Bruegel,,,390,1
-68,3,17,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,390,1
-68,3,18,1,ART HIST 336,Study Abroad in Renaissance/ Baroque/Northern Art,,,390,1
-68,3,19,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,390,1
-68,3,20,1,ART HIST 338,Study Abroad in African/Asian Art,,,390,1
-68,3,21,1,ART HIST 341,Italian Baroque Art,,,390,1
-68,3,22,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,390,1
-68,3,23,1,ART HIST 350,19th Century Painting in Europe,,,390,1
-68,3,24,1,ART HIST 351,20th Century Art in Europe,,,390,1
-68,3,25,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,390,2
-68,3,26,1,ART HIST 355,History of Photography,,,390,2
-68,3,27,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,390,2
-68,3,28,1,ART HIST/AMER IND 359,American Indian Art History: Contemporary Issues,,,390,2
-68,3,29,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,390,2
-68,3,30,1,ART HIST/DS 363,American Decorative Arts and Interiors: 1620-1840,,,390,2
-68,3,31,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,390,2
-68,3,32,1,ART HIST 365,The Concept of Contemporary Art,,,390,2
-68,3,33,1,ART HIST 368,American Architecture: The 19th Century,,,390,2
-68,3,34,1,ART HIST 371,Chinese Painting,,,390,2
-68,3,35,1,ART HIST 372,Arts of Japan,,,390,2
-68,3,36,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,390,2
-68,3,37,1,ART HIST 375,Later Japanese Painting and Woodblock Prints,,,390,2
-68,3,38,1,ART HIST/ASIAN 379,Cities of Asia,,,390,2
-68,4,1,1,ART HIST 403,Topics in Art History,,,390,2
-68,4,2,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,390,2
-68,4,3,1,ART HIST 407,Topics in Nineteenth Century Art,,,390,2
-68,4,4,1,ART HIST 408,Topics in Twentieth-Century Art,,,390,2
-68,4,5,1,ART HIST 409,Topics in Contemporary Art,,,390,2
-68,4,6,1,ART HIST 411,Topics in Asian Art,,,390,2
-68,4,7,1,ART HIST 412,Topics in African and African Diaspora Art History,,,390,2
-68,4,8,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,390,2
-68,4,9,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,390,2
-68,4,10,1,ART HIST 420,Topics in Italian Renaissance Art,,,390,2
-68,4,11,1,ART HIST 425,Race and Gender in Italian Early Modern Art,,,390,2
-68,4,12,1,ART HIST/ASIAN 428,Visual Cultures of India,,,390,2
-68,4,13,1,ART HIST 430,Topics in Visual Culture,,,390,2
-68,4,14,1,ART HIST 431,Topics in Theory,,,390,2
-68,4,15,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,390,2
-68,4,16,1,ART HIST 436,Study Abroad in Renaissance/ Baroque/Northern Art,,,390,2
-68,4,17,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,390,2
-68,4,18,1,ART HIST 438,Study Abroad in African/Asian Art,,,390,2
-68,4,19,1,ART HIST 440,Art and Power in the Arab World,,,390,2
-68,4,20,1,ART HIST 449,Topics in Architectural History,,,391,1
-68,4,21,1,ART HIST 454,"Art in Germany, 1900-1945",,,391,1
-68,4,22,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,391,1
-68,4,23,1,ART HIST 463,Topics in American Material Culture,,,391,1
-68,4,24,1,ART HIST/DS/HISTORY 464,Dimensions of Material Culture,,,391,1
-68,4,25,1,ART HIST 468,Frank Lloyd Wright,,,391,1
-68,4,26,1,ART HIST 469,Interdisciplinary Studies in the Arts,,,391,1
-68,4,27,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,391,1
-68,4,28,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,391,1
-68,4,29,1,ART HIST 479,Art and History in Africa,,,391,1
-68,4,30,1,ART HIST 601,Introduction to Museum Studies I,,,391,1
-68,4,31,1,ART HIST 602,Introduction to Museum Studies II,,,391,1
-68,4,32,1,ART HIST 603,Curatorial Studies Colloquium,,,391,1
-68,5,1,1,ART HIST 500,Proseminar: Special Topics in Art History,,,391,1
-68,5,2,1,ART HIST 505,Proseminar in Ancient Art,,,391,1
-68,5,3,1,ART HIST 506,Curatorial Studies Exhibition Practice,,,391,1
-68,5,4,1,ART HIST 515,Proseminar in Medieval Art,,,391,1
-68,5,5,1,ART HIST 525,Proseminar in Italian Renaissance Art,,,391,1
-68,5,6,1,ART HIST 535,Proseminar in Northern European Painting,,,391,1
-68,5,7,1,ART HIST 555,Proseminar in 19th Century European Art,,,391,1
-68,5,8,1,ART HIST 556,Proseminar in 20th Century European Art,,,391,1
-68,5,9,1,ART HIST 563,Proseminar in Material Culture,,,391,1
-68,5,10,1,ART HIST 565,Proseminar in American Art,,,391,1
-68,5,11,1,ART HIST 567,Proseminar in American Architecture,,,391,1
-68,5,12,1,ART HIST 569,Interdisciplinary Studies in the Arts,,,391,1
-68,5,13,1,ART HIST 575,Proseminar in Japanese Art,,,391,1
-68,5,14,1,ART HIST 576,Proseminar in Chinese Art,,,391,1
-68,5,15,1,ART HIST 579,Proseminar in African Art,,,391,1
-68,8,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,391,1
-68,8,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,391,1
-68,8,3,1,ART HIST 302,Greek Sculpture,,,391,2
-68,8,4,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,391,2
-68,8,5,1,ART HIST 305,History of Islamic Art and Architecture,,,391,2
-68,8,6,1,ART HIST 307,Early Chinese Art: From Antiquity to the Tenth Century,,,391,2
-68,8,7,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,391,2
-68,8,8,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,391,2
-68,8,9,1,ART HIST 321,Italian Art: 1250-1400,,,391,2
-68,8,10,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,391,2
-68,8,11,1,ART HIST 371,Chinese Painting,,,391,2
-68,8,12,1,ART HIST 372,Arts of Japan,,,391,2
-68,8,13,1,ART HIST/ASIAN 379,Cities of Asia,,,391,2
-68,8,14,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,391,2
-68,8,15,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,391,2
-68,8,16,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,391,2
-68,8,17,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,391,2
-68,8,18,1,ART HIST 440,Art and Power in the Arab World,,,391,2
-68,8,19,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,391,2
-68,8,20,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,391,2
+68,3,1,1,ART HIST 104,The Art of Diversity: Race and Representation in the Art and Visual Culture of the United States,,,389,2
+68,3,2,1,ART HIST 201,History of Western Art I: From Pyramids to Cathedrals,,,389,2
+68,3,3,1,ART HIST 202,History of Western Art II: From Renaissance to Contemporary,,,389,2
+68,3,4,1,ART HIST 203,Survey of Asian Art,,,390,1
+68,3,5,1,ART HIST 205,Global Arts,,,390,1
+68,3,6,1,ART HIST 210,A History of the World in 20 Buildings,,,390,1
+68,3,7,1,ART HIST 227,The Ends of Modernism,,,390,1
+68,3,8,1,ART HIST/AFROAMER 241,Introduction to African Art and Architecture,,,390,1
+68,3,9,1,ART HIST/ANTHRO/DS/HISTORY/LAND ARC 264,Dimensions of Material Culture,,,390,1
+68,4,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,390,1
+68,4,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,390,1
+68,4,3,1,ART HIST 302,Greek Sculpture,,,390,1
+68,4,4,1,ART HIST 303,Topics in Art History,,,390,1
+68,4,5,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,390,1
+68,4,6,1,ART HIST 305,History of Islamic Art and Architecture,,,390,1
+68,4,7,1,ART HIST 307,Early Chinese Art: From Antiquity to the Tenth Century,,,390,1
+68,4,8,1,ART HIST 308,Later Chinese Art: From the Tenth Century to the Present,,,390,1
+68,4,9,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,390,1
+68,4,10,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,390,1
+68,4,11,1,ART HIST 320,Italian Renaissance Art,,,390,1
+68,4,12,1,ART HIST 321,Italian Art: 1250-1400,,,390,1
+68,4,13,1,ART HIST 322,"Italian Art from Donatello to Leonardo da Vinci, 1400-1500",,,390,1
+68,4,14,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,390,1
+68,4,15,1,ART HIST 331,"Angels, Demons, and Nudes: Early Netherlandish Painting from Bosch to Bruegel",,,390,1
+68,4,16,1,ART HIST 332,Northern Painting and Graphics from Bosch and Holbein to Bruegel,,,390,1
+68,4,17,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,390,1
+68,4,18,1,ART HIST 336,Study Abroad in Renaissance/ Baroque/Northern Art,,,390,1
+68,4,19,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,390,1
+68,4,20,1,ART HIST 338,Study Abroad in African/Asian Art,,,390,1
+68,4,21,1,ART HIST 341,Italian Baroque Art,,,390,1
+68,4,22,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,390,1
+68,4,23,1,ART HIST 350,19th Century Painting in Europe,,,390,1
+68,4,24,1,ART HIST 351,20th Century Art in Europe,,,390,1
+68,4,25,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,390,2
+68,4,26,1,ART HIST 355,History of Photography,,,390,2
+68,4,27,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,390,2
+68,4,28,1,ART HIST/AMER IND 359,American Indian Art History: Contemporary Issues,,,390,2
+68,4,29,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,390,2
+68,4,30,1,ART HIST/DS 363,American Decorative Arts and Interiors: 1620-1840,,,390,2
+68,4,31,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,390,2
+68,4,32,1,ART HIST 365,The Concept of Contemporary Art,,,390,2
+68,4,33,1,ART HIST 368,American Architecture: The 19th Century,,,390,2
+68,4,34,1,ART HIST 371,Chinese Painting,,,390,2
+68,4,35,1,ART HIST 372,Arts of Japan,,,390,2
+68,4,36,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,390,2
+68,4,37,1,ART HIST 375,Later Japanese Painting and Woodblock Prints,,,390,2
+68,4,38,1,ART HIST/ASIAN 379,Cities of Asia,,,390,2
+68,5,1,1,ART HIST 403,Topics in Art History,,,390,2
+68,5,2,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,390,2
+68,5,3,1,ART HIST 407,Topics in Nineteenth Century Art,,,390,2
+68,5,4,1,ART HIST 408,Topics in Twentieth-Century Art,,,390,2
+68,5,5,1,ART HIST 409,Topics in Contemporary Art,,,390,2
+68,5,6,1,ART HIST 411,Topics in Asian Art,,,390,2
+68,5,7,1,ART HIST 412,Topics in African and African Diaspora Art History,,,390,2
+68,5,8,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,390,2
+68,5,9,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,390,2
+68,5,10,1,ART HIST 420,Topics in Italian Renaissance Art,,,390,2
+68,5,11,1,ART HIST 425,Race and Gender in Italian Early Modern Art,,,390,2
+68,5,12,1,ART HIST/ASIAN 428,Visual Cultures of India,,,390,2
+68,5,13,1,ART HIST 430,Topics in Visual Culture,,,390,2
+68,5,14,1,ART HIST 431,Topics in Theory,,,390,2
+68,5,15,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,390,2
+68,5,16,1,ART HIST 436,Study Abroad in Renaissance/ Baroque/Northern Art,,,390,2
+68,5,17,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,390,2
+68,5,18,1,ART HIST 438,Study Abroad in African/Asian Art,,,390,2
+68,5,19,1,ART HIST 440,Art and Power in the Arab World,,,390,2
+68,5,20,1,ART HIST 449,Topics in Architectural History,,,391,1
+68,5,21,1,ART HIST 454,"Art in Germany, 1900-1945",,,391,1
+68,5,22,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,391,1
+68,5,23,1,ART HIST 463,Topics in American Material Culture,,,391,1
+68,5,24,1,ART HIST/DS/HISTORY 464,Dimensions of Material Culture,,,391,1
+68,5,25,1,ART HIST 468,Frank Lloyd Wright,,,391,1
+68,5,26,1,ART HIST 469,Interdisciplinary Studies in the Arts,,,391,1
+68,5,27,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,391,1
+68,5,28,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,391,1
+68,5,29,1,ART HIST 479,Art and History in Africa,,,391,1
+68,5,30,1,ART HIST 601,Introduction to Museum Studies I,,,391,1
+68,5,31,1,ART HIST 602,Introduction to Museum Studies II,,,391,1
+68,5,32,1,ART HIST 603,Curatorial Studies Colloquium,,,391,1
+68,6,1,1,ART HIST 500,Proseminar: Special Topics in Art History,,,391,1
+68,6,2,1,ART HIST 505,Proseminar in Ancient Art,,,391,1
+68,6,3,1,ART HIST 506,Curatorial Studies Exhibition Practice,,,391,1
+68,6,4,1,ART HIST 515,Proseminar in Medieval Art,,,391,1
+68,6,5,1,ART HIST 525,Proseminar in Italian Renaissance Art,,,391,1
+68,6,6,1,ART HIST 535,Proseminar in Northern European Painting,,,391,1
+68,6,7,1,ART HIST 555,Proseminar in 19th Century European Art,,,391,1
+68,6,8,1,ART HIST 556,Proseminar in 20th Century European Art,,,391,1
+68,6,9,1,ART HIST 563,Proseminar in Material Culture,,,391,1
+68,6,10,1,ART HIST 565,Proseminar in American Art,,,391,1
+68,6,11,1,ART HIST 567,Proseminar in American Architecture,,,391,1
+68,6,12,1,ART HIST 569,Interdisciplinary Studies in the Arts,,,391,1
+68,6,13,1,ART HIST 575,Proseminar in Japanese Art,,,391,1
+68,6,14,1,ART HIST 576,Proseminar in Chinese Art,,,391,1
+68,6,15,1,ART HIST 579,Proseminar in African Art,,,391,1
+68,9,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,391,1
+68,9,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,391,1
+68,9,3,1,ART HIST 302,Greek Sculpture,,,391,2
+68,9,4,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,391,2
+68,9,5,1,ART HIST 305,History of Islamic Art and Architecture,,,391,2
+68,9,6,1,ART HIST 307,Early Chinese Art: From Antiquity to the Tenth Century,,,391,2
+68,9,7,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,391,2
+68,9,8,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,391,2
+68,9,9,1,ART HIST 321,Italian Art: 1250-1400,,,391,2
+68,9,10,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,391,2
+68,9,11,1,ART HIST 371,Chinese Painting,,,391,2
+68,9,12,1,ART HIST 372,Arts of Japan,,,391,2
+68,9,13,1,ART HIST/ASIAN 379,Cities of Asia,,,391,2
+68,9,14,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,391,2
+68,9,15,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,391,2
+68,9,16,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,391,2
+68,9,17,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,391,2
+68,9,18,1,ART HIST 440,Art and Power in the Arab World,,,391,2
+68,9,19,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,391,2
+68,9,20,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,391,2
 68,10,1,1,ART HIST 305,History of Islamic Art and Architecture,,,391,2
 68,10,2,1,ART HIST 308,Later Chinese Art: From the Tenth Century to the Present,,,391,2
 68,10,3,1,ART HIST 320,Italian Renaissance Art,,,391,2
@@ -5117,120 +5117,120 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 68,19,14,1,ART HIST 603,Curatorial Studies Colloquium,,,394,1
 68,19,15,1,ART HIST/ASIAN 621,"Mapping, Making, and Representing Colonial Spaces",,,394,1
 68,19,16,1,ART HIST/HISTORY/JOURN/L I S 650,History of Books and Print Culture in Europe and North America,,,394,1
-69,2,1,1,ART HIST 104,The Art of Diversity: Race and Representation in the Art and Visual Culture of the United States,,,398,1
-69,2,2,1,ART HIST 201,History of Western Art I: From Pyramids to Cathedrals,,,398,1
-69,2,3,1,ART HIST 202,History of Western Art II: From Renaissance to Contemporary,,,398,1
-69,2,4,1,ART HIST 203,Survey of Asian Art,,,398,1
-69,2,5,1,ART HIST 205,Global Arts,,,398,1
-69,2,6,1,ART HIST 210,A History of the World in 20 Buildings,,,398,1
-69,2,7,1,ART HIST 227,The Ends of Modernism,,,398,1
-69,2,8,1,ART HIST/AFROAMER 241,Introduction to African Art and Architecture,,,398,1
-69,2,9,1,ART HIST/ANTHRO/DS/HISTORY/LAND ARC 264,Dimensions of Material Culture,,,398,1
-69,3,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,398,1
-69,3,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,398,1
-69,3,3,1,ART HIST 302,Greek Sculpture,,,398,1
-69,3,4,1,ART HIST 303,Topics in Art History,,,398,1
-69,3,5,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,398,1
-69,3,6,1,ART HIST 305,History of Islamic Art and Architecture,,,398,1
-69,3,7,1,ART HIST 307,Early Chinese Art: From Antiquity to the Tenth Century,,,398,1
-69,3,8,1,ART HIST 308,Later Chinese Art: From the Tenth Century to the Present,,,398,1
-69,3,9,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,398,1
-69,3,10,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,398,1
-69,3,11,1,ART HIST 320,Italian Renaissance Art,,,398,1
-69,3,12,1,ART HIST 321,Italian Art: 1250-1400,,,398,1
-69,3,13,1,ART HIST 322,"Italian Art from Donatello to Leonardo da Vinci, 1400-1500",,,398,2
-69,3,14,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,398,2
-69,3,15,1,ART HIST 331,"Angels, Demons, and Nudes: Early Netherlandish Painting from Bosch to Bruegel",,,398,2
-69,3,16,1,ART HIST 332,Northern Painting and Graphics from Bosch and Holbein to Bruegel,,,398,2
-69,3,17,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,398,2
-69,3,18,1,ART HIST 336,Study Abroad in Renaissance/ Baroque/Northern Art,,,398,2
-69,3,19,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,398,2
-69,3,20,1,ART HIST 338,Study Abroad in African/Asian Art,,,398,2
-69,3,21,1,ART HIST 341,Italian Baroque Art,,,398,2
-69,3,22,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,398,2
-69,3,23,1,ART HIST 350,19th Century Painting in Europe,,,398,2
-69,3,24,1,ART HIST 351,20th Century Art in Europe,,,398,2
-69,3,25,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,398,2
-69,3,26,1,ART HIST 355,History of Photography,,,398,2
-69,3,27,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,398,2
-69,3,28,1,ART HIST/AMER IND 359,American Indian Art History: Contemporary Issues,,,398,2
-69,3,29,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,398,2
-69,3,30,1,ART HIST/DS 363,American Decorative Arts and Interiors: 1620-1840,,,398,2
-69,3,31,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,398,2
-69,3,32,1,ART HIST 365,The Concept of Contemporary Art,,,398,2
-69,3,33,1,ART HIST 368,American Architecture: The 19th Century,,,398,2
-69,3,34,1,ART HIST 371,Chinese Painting,,,398,2
-69,3,35,1,ART HIST 372,Arts of Japan,,,398,2
-69,3,36,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,398,2
-69,3,37,1,ART HIST 375,Later Japanese Painting and Woodblock Prints,,,398,2
-69,3,38,1,ART HIST/ASIAN 379,Cities of Asia,,,398,2
-69,4,1,1,ART HIST 403,Topics in Art History,,,398,2
-69,4,2,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,398,2
-69,4,3,1,ART HIST 407,Topics in Nineteenth Century Art,,,398,2
-69,4,4,1,ART HIST 408,Topics in Twentieth-Century Art,,,398,2
-69,4,5,1,ART HIST 409,Topics in Contemporary Art,,,398,2
-69,4,6,1,ART HIST 411,Topics in Asian Art,,,398,2
-69,4,7,1,ART HIST 412,Topics in African and African Diaspora Art History,,,399,1
-69,4,8,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,399,1
-69,4,9,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,399,1
-69,4,10,1,ART HIST 420,Topics in Italian Renaissance Art,,,399,1
-69,4,11,1,ART HIST 425,Race and Gender in Italian Early Modern Art,,,399,1
-69,4,12,1,ART HIST/ASIAN 428,Visual Cultures of India,,,399,1
-69,4,13,1,ART HIST 430,Topics in Visual Culture,,,399,1
-69,4,14,1,ART HIST 431,Topics in Theory,,,399,1
-69,4,15,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,399,1
-69,4,16,1,ART HIST 436,Study Abroad in Renaissance/ Baroque/Northern Art,,,399,1
-69,4,17,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,399,1
-69,4,18,1,ART HIST 438,Study Abroad in African/Asian Art,,,399,1
-69,4,19,1,ART HIST 440,Art and Power in the Arab World,,,399,1
-69,4,20,1,ART HIST 449,Topics in Architectural History,,,399,1
-69,4,21,1,ART HIST 454,"Art in Germany, 1900-1945",,,399,1
-69,4,22,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,399,1
-69,4,23,1,ART HIST 463,Topics in American Material Culture,,,399,1
-69,4,24,1,ART HIST/DS/HISTORY 464,Dimensions of Material Culture,,,399,1
-69,4,25,1,ART HIST 468,Frank Lloyd Wright,,,399,1
-69,4,26,1,ART HIST 469,Interdisciplinary Studies in the Arts,,,399,1
-69,4,27,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,399,1
-69,4,28,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,399,1
-69,4,29,1,ART HIST 479,Art and History in Africa,,,399,1
-69,4,30,1,ART HIST 601,Introduction to Museum Studies I,,,399,1
-69,4,31,1,ART HIST 602,Introduction to Museum Studies II,,,399,1
-69,4,32,1,ART HIST 603,Curatorial Studies Colloquium,,,399,1
-69,5,1,1,ART HIST 500,Proseminar: Special Topics in Art History,,,399,1
-69,5,2,1,ART HIST 505,Proseminar in Ancient Art,,,399,1
-69,5,3,1,ART HIST 506,Curatorial Studies Exhibition Practice,,,399,1
-69,5,4,1,ART HIST 515,Proseminar in Medieval Art,,,399,1
-69,5,5,1,ART HIST 525,Proseminar in Italian Renaissance Art,,,399,1
-69,5,6,1,ART HIST 535,Proseminar in Northern European Painting,,,399,1
-69,5,7,1,ART HIST 555,Proseminar in 19th Century European Art,,,399,1
-69,5,8,1,ART HIST 556,Proseminar in 20th Century European Art,,,399,1
-69,5,9,1,ART HIST 563,Proseminar in Material Culture,,,399,1
-69,5,10,1,ART HIST 565,Proseminar in American Art,,,399,2
-69,5,11,1,ART HIST 567,Proseminar in American Architecture,,,399,2
-69,5,12,1,ART HIST 569,Interdisciplinary Studies in the Arts,,,399,2
-69,5,13,1,ART HIST 575,Proseminar in Japanese Art,,,399,2
-69,5,14,1,ART HIST 576,Proseminar in Chinese Art,,,399,2
-69,5,15,1,ART HIST 579,Proseminar in African Art,,,399,2
-69,8,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,399,2
-69,8,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,399,2
-69,8,3,1,ART HIST 302,Greek Sculpture,,,399,2
-69,8,4,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,399,2
-69,8,5,1,ART HIST 305,History of Islamic Art and Architecture,,,399,2
-69,8,6,1,ART HIST 307,Early Chinese Art: From Antiquity to the Tenth Century,,,399,2
-69,8,7,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,399,2
-69,8,8,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,399,2
-69,8,9,1,ART HIST 321,Italian Art: 1250-1400,,,399,2
-69,8,10,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,399,2
-69,8,11,1,ART HIST 371,Chinese Painting,,,399,2
-69,8,12,1,ART HIST 372,Arts of Japan,,,399,2
-69,8,13,1,ART HIST/ASIAN 379,Cities of Asia,,,399,2
-69,8,14,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,399,2
-69,8,15,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,399,2
-69,8,16,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,399,2
-69,8,17,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,399,2
-69,8,18,1,ART HIST 440,Art and Power in the Arab World,,,399,2
-69,8,19,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,399,2
-69,8,20,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,399,2
+69,3,1,1,ART HIST 104,The Art of Diversity: Race and Representation in the Art and Visual Culture of the United States,,,398,1
+69,3,2,1,ART HIST 201,History of Western Art I: From Pyramids to Cathedrals,,,398,1
+69,3,3,1,ART HIST 202,History of Western Art II: From Renaissance to Contemporary,,,398,1
+69,3,4,1,ART HIST 203,Survey of Asian Art,,,398,1
+69,3,5,1,ART HIST 205,Global Arts,,,398,1
+69,3,6,1,ART HIST 210,A History of the World in 20 Buildings,,,398,1
+69,3,7,1,ART HIST 227,The Ends of Modernism,,,398,1
+69,3,8,1,ART HIST/AFROAMER 241,Introduction to African Art and Architecture,,,398,1
+69,3,9,1,ART HIST/ANTHRO/DS/HISTORY/LAND ARC 264,Dimensions of Material Culture,,,398,1
+69,4,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,398,1
+69,4,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,398,1
+69,4,3,1,ART HIST 302,Greek Sculpture,,,398,1
+69,4,4,1,ART HIST 303,Topics in Art History,,,398,1
+69,4,5,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,398,1
+69,4,6,1,ART HIST 305,History of Islamic Art and Architecture,,,398,1
+69,4,7,1,ART HIST 307,Early Chinese Art: From Antiquity to the Tenth Century,,,398,1
+69,4,8,1,ART HIST 308,Later Chinese Art: From the Tenth Century to the Present,,,398,1
+69,4,9,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,398,1
+69,4,10,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,398,1
+69,4,11,1,ART HIST 320,Italian Renaissance Art,,,398,1
+69,4,12,1,ART HIST 321,Italian Art: 1250-1400,,,398,1
+69,4,13,1,ART HIST 322,"Italian Art from Donatello to Leonardo da Vinci, 1400-1500",,,398,2
+69,4,14,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,398,2
+69,4,15,1,ART HIST 331,"Angels, Demons, and Nudes: Early Netherlandish Painting from Bosch to Bruegel",,,398,2
+69,4,16,1,ART HIST 332,Northern Painting and Graphics from Bosch and Holbein to Bruegel,,,398,2
+69,4,17,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,398,2
+69,4,18,1,ART HIST 336,Study Abroad in Renaissance/ Baroque/Northern Art,,,398,2
+69,4,19,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,398,2
+69,4,20,1,ART HIST 338,Study Abroad in African/Asian Art,,,398,2
+69,4,21,1,ART HIST 341,Italian Baroque Art,,,398,2
+69,4,22,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,398,2
+69,4,23,1,ART HIST 350,19th Century Painting in Europe,,,398,2
+69,4,24,1,ART HIST 351,20th Century Art in Europe,,,398,2
+69,4,25,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,398,2
+69,4,26,1,ART HIST 355,History of Photography,,,398,2
+69,4,27,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,398,2
+69,4,28,1,ART HIST/AMER IND 359,American Indian Art History: Contemporary Issues,,,398,2
+69,4,29,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,398,2
+69,4,30,1,ART HIST/DS 363,American Decorative Arts and Interiors: 1620-1840,,,398,2
+69,4,31,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,398,2
+69,4,32,1,ART HIST 365,The Concept of Contemporary Art,,,398,2
+69,4,33,1,ART HIST 368,American Architecture: The 19th Century,,,398,2
+69,4,34,1,ART HIST 371,Chinese Painting,,,398,2
+69,4,35,1,ART HIST 372,Arts of Japan,,,398,2
+69,4,36,1,ART HIST/RELIG ST 373,Great Cities of Islam,,,398,2
+69,4,37,1,ART HIST 375,Later Japanese Painting and Woodblock Prints,,,398,2
+69,4,38,1,ART HIST/ASIAN 379,Cities of Asia,,,398,2
+69,5,1,1,ART HIST 403,Topics in Art History,,,398,2
+69,5,2,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,398,2
+69,5,3,1,ART HIST 407,Topics in Nineteenth Century Art,,,398,2
+69,5,4,1,ART HIST 408,Topics in Twentieth-Century Art,,,398,2
+69,5,5,1,ART HIST 409,Topics in Contemporary Art,,,398,2
+69,5,6,1,ART HIST 411,Topics in Asian Art,,,398,2
+69,5,7,1,ART HIST 412,Topics in African and African Diaspora Art History,,,399,1
+69,5,8,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,399,1
+69,5,9,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,399,1
+69,5,10,1,ART HIST 420,Topics in Italian Renaissance Art,,,399,1
+69,5,11,1,ART HIST 425,Race and Gender in Italian Early Modern Art,,,399,1
+69,5,12,1,ART HIST/ASIAN 428,Visual Cultures of India,,,399,1
+69,5,13,1,ART HIST 430,Topics in Visual Culture,,,399,1
+69,5,14,1,ART HIST 431,Topics in Theory,,,399,1
+69,5,15,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,399,1
+69,5,16,1,ART HIST 436,Study Abroad in Renaissance/ Baroque/Northern Art,,,399,1
+69,5,17,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,399,1
+69,5,18,1,ART HIST 438,Study Abroad in African/Asian Art,,,399,1
+69,5,19,1,ART HIST 440,Art and Power in the Arab World,,,399,1
+69,5,20,1,ART HIST 449,Topics in Architectural History,,,399,1
+69,5,21,1,ART HIST 454,"Art in Germany, 1900-1945",,,399,1
+69,5,22,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,399,1
+69,5,23,1,ART HIST 463,Topics in American Material Culture,,,399,1
+69,5,24,1,ART HIST/DS/HISTORY 464,Dimensions of Material Culture,,,399,1
+69,5,25,1,ART HIST 468,Frank Lloyd Wright,,,399,1
+69,5,26,1,ART HIST 469,Interdisciplinary Studies in the Arts,,,399,1
+69,5,27,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,399,1
+69,5,28,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,399,1
+69,5,29,1,ART HIST 479,Art and History in Africa,,,399,1
+69,5,30,1,ART HIST 601,Introduction to Museum Studies I,,,399,1
+69,5,31,1,ART HIST 602,Introduction to Museum Studies II,,,399,1
+69,5,32,1,ART HIST 603,Curatorial Studies Colloquium,,,399,1
+69,6,1,1,ART HIST 500,Proseminar: Special Topics in Art History,,,399,1
+69,6,2,1,ART HIST 505,Proseminar in Ancient Art,,,399,1
+69,6,3,1,ART HIST 506,Curatorial Studies Exhibition Practice,,,399,1
+69,6,4,1,ART HIST 515,Proseminar in Medieval Art,,,399,1
+69,6,5,1,ART HIST 525,Proseminar in Italian Renaissance Art,,,399,1
+69,6,6,1,ART HIST 535,Proseminar in Northern European Painting,,,399,1
+69,6,7,1,ART HIST 555,Proseminar in 19th Century European Art,,,399,1
+69,6,8,1,ART HIST 556,Proseminar in 20th Century European Art,,,399,1
+69,6,9,1,ART HIST 563,Proseminar in Material Culture,,,399,1
+69,6,10,1,ART HIST 565,Proseminar in American Art,,,399,2
+69,6,11,1,ART HIST 567,Proseminar in American Architecture,,,399,2
+69,6,12,1,ART HIST 569,Interdisciplinary Studies in the Arts,,,399,2
+69,6,13,1,ART HIST 575,Proseminar in Japanese Art,,,399,2
+69,6,14,1,ART HIST 576,Proseminar in Chinese Art,,,399,2
+69,6,15,1,ART HIST 579,Proseminar in African Art,,,399,2
+69,9,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,399,2
+69,9,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,399,2
+69,9,3,1,ART HIST 302,Greek Sculpture,,,399,2
+69,9,4,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,399,2
+69,9,5,1,ART HIST 305,History of Islamic Art and Architecture,,,399,2
+69,9,6,1,ART HIST 307,Early Chinese Art: From Antiquity to the Tenth Century,,,399,2
+69,9,7,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,399,2
+69,9,8,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,399,2
+69,9,9,1,ART HIST 321,Italian Art: 1250-1400,,,399,2
+69,9,10,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,399,2
+69,9,11,1,ART HIST 371,Chinese Painting,,,399,2
+69,9,12,1,ART HIST 372,Arts of Japan,,,399,2
+69,9,13,1,ART HIST/ASIAN 379,Cities of Asia,,,399,2
+69,9,14,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,399,2
+69,9,15,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,399,2
+69,9,16,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,399,2
+69,9,17,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,399,2
+69,9,18,1,ART HIST 440,Art and Power in the Arab World,,,399,2
+69,9,19,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,399,2
+69,9,20,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,399,2
 69,10,1,1,ART HIST 305,History of Islamic Art and Architecture,,,400,1
 69,10,2,1,ART HIST 308,Later Chinese Art: From the Tenth Century to the Present,,,400,1
 69,10,3,1,ART HIST 320,Italian Renaissance Art,,,400,1
@@ -10908,9 +10908,9 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 143,2,15,5,LITTRANS 256,Lit in Translation: Images of the Individual in the Italian Renaissance,,,709,1
 143,2,15,6,LITTRANS 260,Italy and the Invention of America: from Columbus to World War II,,,709,2
 143,2,15,7,LITTRANS 410,In Translation: Special Topics in Italian Literature,,,709,2
-144,4,1,1,GEN&WS 101,"Gender, Women, and Cultural Representation",3,3,711,2
-144,4,1,2,GEN&WS 102,"Gender, Women, and Society in Global Perspective",,,711,2
-144,4,2,1,GEN&WS 103,"Gender, Women, Bodies, and Health",3,3,712,1
+144,5,1,1,GEN&WS 101,"Gender, Women, and Cultural Representation",3,3,711,2
+144,5,1,2,GEN&WS 102,"Gender, Women, and Society in Global Perspective",,,711,2
+144,5,2,1,GEN&WS 103,"Gender, Women, Bodies, and Health",3,3,712,1
 144,8,1,1,GEN&WS 530,Biology and Gender,3,3,712,1
 144,8,2,1,GEN&WS/HIST SCI/MED HIST 531,Women and Health in American History,3,3,712,1
 144,8,3,1,GEN&WS/HIST SCI/MED HIST 532,The History of the (American) Body,3,3,712,1
@@ -11104,9 +11104,9 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 144,17,1,1,GEN&WS 640,Capstone Seminar in Gender and Women's Studies,,,715,2
 144,17,2,1,GEN&WS 681 & GEN&WS 682,Senior Honors Thesis I and Senior Honors Thesis II,,,715,2
 144,17,3,1,GEN&WS 691 & GEN&WS 692,Senior Thesis I and Senior Thesis II,,,715,2
-145,4,1,1,GEN&WS 101,"Gender, Women, and Cultural Representation",3,3,719,2
-145,4,1,2,GEN&WS 102,"Gender, Women, and Society in Global Perspective",,,719,2
-145,4,2,1,GEN&WS 103,"Gender, Women, Bodies, and Health",3,3,719,2
+145,5,1,1,GEN&WS 101,"Gender, Women, and Cultural Representation",3,3,719,2
+145,5,1,2,GEN&WS 102,"Gender, Women, and Society in Global Perspective",,,719,2
+145,5,2,1,GEN&WS 103,"Gender, Women, Bodies, and Health",3,3,719,2
 145,8,1,1,GEN&WS 530,Biology and Gender,3,3,719,2
 145,8,2,1,GEN&WS/HIST SCI/MED HIST 531,Women and Health in American History,3,3,719,2
 145,8,3,1,GEN&WS/HIST SCI/MED HIST 532,The History of the (American) Body,3,3,719,2
@@ -11300,65 +11300,65 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 145,17,1,1,GEN&WS 640,Capstone Seminar in Gender and Women's Studies,,,723,1
 145,17,2,1,GEN&WS 681 & GEN&WS 682,Senior Honors Thesis I and Senior Honors Thesis II,,,723,1
 145,17,3,1,GEN&WS 691 & GEN&WS 692,Senior Thesis I and Senior Thesis II,,,723,1
-146,3,1,1,GEN&WS 101,"Gender, Women, and Cultural Representation",,,726,1
-146,3,2,1,GEN&WS/SOC 200,"Introduction to Lesbian, Gay, Bisexual, Transgender and Queer+ Studies",,,726,1
-146,3,3,1,GEN&WS/LITTRANS 205,Women in Russian Literature in Translation,,,726,1
-146,3,4,1,GEN&WS/AFROAMER 221,Introduction to Black Women's Studies,,,726,1
-146,3,5,1,GEN&WS/AFROAMER 222,Introduction to Black Women Writers,,,726,1
-146,3,6,1,GEN&WS 240,Feminist Approach to Research and Writing,,,726,1
-146,3,7,1,GEN&WS/ENGL 248,Women in Ethnic American Literature,,,726,1
-146,3,8,1,GEN&WS/ENGL 250,Women in Literature,,,726,1
-146,3,9,1,GEN&WS/LITTRANS 270,German Women Writers in Translation,,,726,2
-146,3,10,1,GEN&WS/RELIG ST 305,"Women, Gender and Religion",,,726,2
-146,3,11,1,GEN&WS 310,"Special Topics in Gender, Women and the Humanities",,,726,2
-146,3,12,1,GEN&WS/HISTORY 315,"Gender, Race and Colonialism",,,726,2
-146,3,13,1,GEN&WS 319,"Study Abroad Special Topic: Gender, Women and the Humanities",,,726,2
-146,3,14,1,GEN&WS/AFROAMER 324,Black Women in America: Reconstruction to the Present,,,726,2
-146,3,15,1,GEN&WS/AFROAMER 326,Race and Gender in Post-World War II U.S. Society,,,726,2
-146,3,16,1,GEN&WS 330,Topics in Gender/Class/Race/ Ethnicity (Humanities),,,726,2
-146,3,17,1,GEN&WS/CHICLA 332,Latinas: Self Identity and Social Change,,,726,2
-146,3,18,1,GEN&WS 340,Topics in LGBTQ Sexuality,,,726,2
-146,3,19,1,GEN&WS 342,Transgender Studies,,,726,2
-146,3,20,1,GEN&WS 343,Queer Bodies,,,726,2
-146,3,21,1,GEN&WS/HISTORY 346,Trans/Gender in Historical Perspective,,,726,2
-146,3,22,1,GEN&WS/ENGL 350,Special Topics in Gender & Literature,,,726,2
-146,3,23,1,GEN&WS/CLASSICS 351,Women and Gender in the Classical World,,,726,2
-146,3,24,1,GEN&WS/HISTORY 353,Women and Gender in the U.S. to 1870,,,726,2
-146,3,25,1,GEN&WS/CLASSICS 361,Sex and Power in Greece and Rome,,,726,2
-146,3,26,1,GEN&WS/AFROAMER 367,Art and Visual Culture: Women of the African Diaspora and Africa,,,726,2
-146,3,27,1,GEN&WS 370,Topics in Gender and Disability,,,726,2
-146,3,28,1,GEN&WS 371,Disability and Gender in Film,,,726,2
-146,3,29,1,GEN&WS 372,Visualizing Bodies,,,726,2
-146,3,30,1,GEN&WS 373,Gender & the Cultural Politics of Illness,,,726,2
-146,3,31,1,GEN&WS/ENGL 401,"Race, Sex, and Texts (How to do things with writing)",,,726,2
-146,3,32,1,GEN&WS 412,Contemporary Queer Art and Visual Culture,,,726,2
-146,3,33,1,GEN&WS 414,"Gender, Performance, and Sexuality",,,726,2
-146,3,34,1,GEN&WS/THEATRE 415,Introduction to Contemporary Feminist Theatre and Criticism,,,726,2
-146,3,35,1,GEN&WS/COM ARTS 418,"Gender, Sexuality, and the Media",,,726,2
-146,3,36,1,GEN&WS/FOLKLORE 428,Gender and Expressive Culture,,,726,2
-146,3,37,1,GEN&WS/AMER IND/ANTHRO/FOLKLORE 437,American Indian Women,,,726,2
-146,3,38,1,GEN&WS 441,Contemporary Feminist Theories,,,726,2
-146,3,39,1,GEN&WS 445,The Body in Theory,,,726,2
-146,3,40,1,GEN&WS 449,Special Topics in Feminist Theory,,,726,2
-146,3,41,1,GEN&WS/PORTUG 450,Brazillian Women Writers,,,727,1
-146,3,42,1,GEN&WS/PORTUG 460,Carmen Miranda,,,727,1
-146,3,43,1,GEN&WS/ASIAN AM/ENGL 463,Race and Sexuality in American Literature,,,727,1
-146,3,44,1,GEN&WS/ASIAN AM/ENGL 464,Asian American Women Writers,,,727,1
-146,3,45,1,GEN&WS/FOLKLORE 468,"Feminism, Folklore and Comparative Literature",,,727,1
-146,3,46,1,GEN&WS/HISTORY 519,"Sexuality, Modernity and Social Change",,,727,1
-146,3,47,1,GEN&WS/HIST SCI/MED HIST 532,The History of the (American) Body,,,727,1
-146,3,48,1,GEN&WS/ENGL 545,Feminist Theory and Women's Writing in English,,,727,1
-146,3,49,1,GEN&WS 547,Theorizing Intersectionality,,,727,1
-146,3,50,1,GEN&WS/AFROAMER 624,African American Women's Activism (19th & 20th Centuries),,,727,1
-146,3,51,1,GEN&WS/AFROAMER 625,"Gender, Race and the Civil Rights Movement",,,727,1
-146,3,52,1,GEN&WS/AFROAMER 677,Critical and Theoretical Perspectives in Black Women's Writings,,,727,1
-146,3,53,1,GEN&WS/AFROAMER 679,"Visual Culture, Gender and Critical Race Theory",,,727,1
-146,3,54,1,ENGL 443,Outstanding Figure(s) in Literature since 1800 (Virginia Woolf),,,727,1
-146,3,55,1,FOLKLORE/GEN&WS 468,"Feminism, Folklore and Comparative Literature",,,727,1
-146,3,56,1,HISTORY 275,Topics in LGBT History,,,727,1
-146,3,57,1,HISTORY 221,Explorations in American History (H) (Gender),,,727,1
-146,3,58,1,SCAND ST 420,The Woman in Scandinavian Literature,,,727,1
-146,3,59,1,CLASSICS 373,Topics in Classical Culture (Sex and Power),,,727,1
+146,4,1,1,GEN&WS 101,"Gender, Women, and Cultural Representation",,,726,1
+146,4,2,1,GEN&WS/SOC 200,"Introduction to Lesbian, Gay, Bisexual, Transgender and Queer+ Studies",,,726,1
+146,4,3,1,GEN&WS/LITTRANS 205,Women in Russian Literature in Translation,,,726,1
+146,4,4,1,GEN&WS/AFROAMER 221,Introduction to Black Women's Studies,,,726,1
+146,4,5,1,GEN&WS/AFROAMER 222,Introduction to Black Women Writers,,,726,1
+146,4,6,1,GEN&WS 240,Feminist Approach to Research and Writing,,,726,1
+146,4,7,1,GEN&WS/ENGL 248,Women in Ethnic American Literature,,,726,1
+146,4,8,1,GEN&WS/ENGL 250,Women in Literature,,,726,1
+146,4,9,1,GEN&WS/LITTRANS 270,German Women Writers in Translation,,,726,2
+146,4,10,1,GEN&WS/RELIG ST 305,"Women, Gender and Religion",,,726,2
+146,4,11,1,GEN&WS 310,"Special Topics in Gender, Women and the Humanities",,,726,2
+146,4,12,1,GEN&WS/HISTORY 315,"Gender, Race and Colonialism",,,726,2
+146,4,13,1,GEN&WS 319,"Study Abroad Special Topic: Gender, Women and the Humanities",,,726,2
+146,4,14,1,GEN&WS/AFROAMER 324,Black Women in America: Reconstruction to the Present,,,726,2
+146,4,15,1,GEN&WS/AFROAMER 326,Race and Gender in Post-World War II U.S. Society,,,726,2
+146,4,16,1,GEN&WS 330,Topics in Gender/Class/Race/ Ethnicity (Humanities),,,726,2
+146,4,17,1,GEN&WS/CHICLA 332,Latinas: Self Identity and Social Change,,,726,2
+146,4,18,1,GEN&WS 340,Topics in LGBTQ Sexuality,,,726,2
+146,4,19,1,GEN&WS 342,Transgender Studies,,,726,2
+146,4,20,1,GEN&WS 343,Queer Bodies,,,726,2
+146,4,21,1,GEN&WS/HISTORY 346,Trans/Gender in Historical Perspective,,,726,2
+146,4,22,1,GEN&WS/ENGL 350,Special Topics in Gender & Literature,,,726,2
+146,4,23,1,GEN&WS/CLASSICS 351,Women and Gender in the Classical World,,,726,2
+146,4,24,1,GEN&WS/HISTORY 353,Women and Gender in the U.S. to 1870,,,726,2
+146,4,25,1,GEN&WS/CLASSICS 361,Sex and Power in Greece and Rome,,,726,2
+146,4,26,1,GEN&WS/AFROAMER 367,Art and Visual Culture: Women of the African Diaspora and Africa,,,726,2
+146,4,27,1,GEN&WS 370,Topics in Gender and Disability,,,726,2
+146,4,28,1,GEN&WS 371,Disability and Gender in Film,,,726,2
+146,4,29,1,GEN&WS 372,Visualizing Bodies,,,726,2
+146,4,30,1,GEN&WS 373,Gender & the Cultural Politics of Illness,,,726,2
+146,4,31,1,GEN&WS/ENGL 401,"Race, Sex, and Texts (How to do things with writing)",,,726,2
+146,4,32,1,GEN&WS 412,Contemporary Queer Art and Visual Culture,,,726,2
+146,4,33,1,GEN&WS 414,"Gender, Performance, and Sexuality",,,726,2
+146,4,34,1,GEN&WS/THEATRE 415,Introduction to Contemporary Feminist Theatre and Criticism,,,726,2
+146,4,35,1,GEN&WS/COM ARTS 418,"Gender, Sexuality, and the Media",,,726,2
+146,4,36,1,GEN&WS/FOLKLORE 428,Gender and Expressive Culture,,,726,2
+146,4,37,1,GEN&WS/AMER IND/ANTHRO/FOLKLORE 437,American Indian Women,,,726,2
+146,4,38,1,GEN&WS 441,Contemporary Feminist Theories,,,726,2
+146,4,39,1,GEN&WS 445,The Body in Theory,,,726,2
+146,4,40,1,GEN&WS 449,Special Topics in Feminist Theory,,,726,2
+146,4,41,1,GEN&WS/PORTUG 450,Brazillian Women Writers,,,727,1
+146,4,42,1,GEN&WS/PORTUG 460,Carmen Miranda,,,727,1
+146,4,43,1,GEN&WS/ASIAN AM/ENGL 463,Race and Sexuality in American Literature,,,727,1
+146,4,44,1,GEN&WS/ASIAN AM/ENGL 464,Asian American Women Writers,,,727,1
+146,4,45,1,GEN&WS/FOLKLORE 468,"Feminism, Folklore and Comparative Literature",,,727,1
+146,4,46,1,GEN&WS/HISTORY 519,"Sexuality, Modernity and Social Change",,,727,1
+146,4,47,1,GEN&WS/HIST SCI/MED HIST 532,The History of the (American) Body,,,727,1
+146,4,48,1,GEN&WS/ENGL 545,Feminist Theory and Women's Writing in English,,,727,1
+146,4,49,1,GEN&WS 547,Theorizing Intersectionality,,,727,1
+146,4,50,1,GEN&WS/AFROAMER 624,African American Women's Activism (19th & 20th Centuries),,,727,1
+146,4,51,1,GEN&WS/AFROAMER 625,"Gender, Race and the Civil Rights Movement",,,727,1
+146,4,52,1,GEN&WS/AFROAMER 677,Critical and Theoretical Perspectives in Black Women's Writings,,,727,1
+146,4,53,1,GEN&WS/AFROAMER 679,"Visual Culture, Gender and Critical Race Theory",,,727,1
+146,4,54,1,ENGL 443,Outstanding Figure(s) in Literature since 1800 (Virginia Woolf),,,727,1
+146,4,55,1,FOLKLORE/GEN&WS 468,"Feminism, Folklore and Comparative Literature",,,727,1
+146,4,56,1,HISTORY 275,Topics in LGBT History,,,727,1
+146,4,57,1,HISTORY 221,Explorations in American History (H) (Gender),,,727,1
+146,4,58,1,SCAND ST 420,The Woman in Scandinavian Literature,,,727,1
+146,4,59,1,CLASSICS 373,Topics in Classical Culture (Sex and Power),,,727,1
 146,5,1,1,GEN&WS 102,"Gender, Women, and Society in Global Perspective",,,727,1
 146,5,2,1,GEN&WS/SOC 200,"Introduction to Lesbian, Gay, Bisexual, Transgender and Queer+ Studies",,,727,1
 146,5,3,1,GEN&WS/C&E SOC/SOC 215,Gender and Work in Rural America,,,727,1
@@ -12222,12 +12222,12 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 166,4,15,1,LITTRANS 329,The Vampire in Literature and Film,,,781,2
 166,4,16,1,POLI SCI 340,The European Union: Politics and Political Economy,,,781,2
 166,4,17,1,POLI SCI 659,Politics and Society: Contemporary Eastern Europe,,,781,2
-167,3,1,1,SLAVIC 275 & SLAVIC 276,Third Year Russian I and Third Year Russian II,,,784,2
-167,3,1,2,SLAVIC 279,Intensive Third Year Russian,,,784,2
-167,3,2,1,SLAVIC 315 & SLAVIC 316,Russian Language and Culture I and Russian Language and Culture II,,,785,1
-167,3,3,1,SLAVIC 321 & SLAVIC 322,Fourth Year Russian I and Fourth Year Russian II,,,785,1
-167,4,1,1,LITTRANS 233,Russian Life and Culture Through Literature and Art (to 1917),,,785,1
-167,4,1,2,LITTRANS 234,Soviet Life and Culture Through Literature and Art (from 1917),,,785,1
+167,4,1,1,SLAVIC 275 & SLAVIC 276,Third Year Russian I and Third Year Russian II,,,784,2
+167,4,1,2,SLAVIC 279,Intensive Third Year Russian,,,784,2
+167,4,2,1,SLAVIC 315 & SLAVIC 316,Russian Language and Culture I and Russian Language and Culture II,,,785,1
+167,4,3,1,SLAVIC 321 & SLAVIC 322,Fourth Year Russian I and Fourth Year Russian II,,,785,1
+167,5,1,1,LITTRANS 233,Russian Life and Culture Through Literature and Art (to 1917),,,785,1
+167,5,1,2,LITTRANS 234,Soviet Life and Culture Through Literature and Art (from 1917),,,785,1
 167,7,1,1,LITTRANS 203,Survey of 19th and 20th Century Russian Literature in Translation I,,,785,1
 167,7,2,1,LITTRANS 204,Survey of 19th and 20th Century Russian Literature in Translation II,,,785,1
 167,8,1,1,SLAVIC 405,Women in Russian Literature,,,785,1
@@ -12253,12 +12253,12 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 167,11,13,1,SLAVIC 433,History of Russian Culture,,,785,2
 167,11,14,1,SLAVIC 434,Contemporary Russian Culture,,,785,2
 167,11,15,1,THEATRE/SLAVIC 532,History of Russian Theatre,,,785,2
-168,3,1,1,SLAVIC 275 & SLAVIC 276,Third Year Russian I and Third Year Russian II,,,788,2
-168,3,1,2,SLAVIC 279,Intensive Third Year Russian,,,788,2
-168,3,2,1,SLAVIC 315 & SLAVIC 316,Russian Language and Culture I and Russian Language and Culture II,,,788,2
-168,3,3,1,SLAVIC 321 & SLAVIC 322,Fourth Year Russian I and Fourth Year Russian II,,,788,2
-168,4,1,1,LITTRANS 233,Russian Life and Culture Through Literature and Art (to 1917),,,789,1
-168,4,1,2,LITTRANS 234,Soviet Life and Culture Through Literature and Art (from 1917),,,789,1
+168,4,1,1,SLAVIC 275 & SLAVIC 276,Third Year Russian I and Third Year Russian II,,,788,2
+168,4,1,2,SLAVIC 279,Intensive Third Year Russian,,,788,2
+168,4,2,1,SLAVIC 315 & SLAVIC 316,Russian Language and Culture I and Russian Language and Culture II,,,788,2
+168,4,3,1,SLAVIC 321 & SLAVIC 322,Fourth Year Russian I and Fourth Year Russian II,,,788,2
+168,5,1,1,LITTRANS 233,Russian Life and Culture Through Literature and Art (to 1917),,,789,1
+168,5,1,2,LITTRANS 234,Soviet Life and Culture Through Literature and Art (from 1917),,,789,1
 168,7,1,1,LITTRANS 203,Survey of 19th and 20th Century Russian Literature in Translation I,,,789,1
 168,7,2,1,LITTRANS 204,Survey of 19th and 20th Century Russian Literature in Translation II,,,789,1
 168,8,1,1,SLAVIC 405,Women in Russian Literature,,,789,1
@@ -19461,14 +19461,14 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 194,6,26,1,HISTORY/HIST SCI/MED HIST/MEDIEVAL/S&A PHM 562,Byzantine Medicine and Pharmacy,,,960,1
 194,6,27,1,JEWISH/CLASSICS/LITTRANS/RELIG ST 227,Introduction to Biblical Literature (in English),,,960,1
 194,6,28,1,JEWISH/PHILOS/RELIG ST 435,Jewish Philosophy from Antiquity to the Seventeenth Century,,,960,1
-195,2,1,1,HISTORY/POLI SCI/GEOG/SLAVIC 253,Russia: An Interdisciplinary Survey,,,961,2
-195,2,2,1,HISTORY/POLI SCI/GEOG/SLAVIC 254,Eastern Europe: An Interdisciplinary Survey,,,961,2
-195,2,3,1,HISTORY/GNS 265,An Introduction to Central Asia: From the Silk Route to Afghanistan,,,961,2
-195,4,1,1,A A E/ENVIR ST 244,The Environment and the Global Economy,,,961,2
-195,4,2,1,A A E/INTL ST 373,"Globalization, Poverty and Development",,,961,2
-195,4,3,1,A A E/INTL ST 374,The Growth and Development of Nations in the Global Economy,,,961,2
-195,4,4,1,A A E/ECON 474,Economic Problems of Developing Areas,,,961,2
-195,5,1,1,ANTHRO 606,"Ethnicity, Nations, and Nationalism",,,961,2
+195,3,1,1,HISTORY/POLI SCI/GEOG/SLAVIC 253,Russia: An Interdisciplinary Survey,,,961,2
+195,3,2,1,HISTORY/POLI SCI/GEOG/SLAVIC 254,Eastern Europe: An Interdisciplinary Survey,,,961,2
+195,3,3,1,HISTORY/GNS 265,An Introduction to Central Asia: From the Silk Route to Afghanistan,,,961,2
+195,5,1,1,A A E/ENVIR ST 244,The Environment and the Global Economy,,,961,2
+195,5,2,1,A A E/INTL ST 373,"Globalization, Poverty and Development",,,961,2
+195,5,3,1,A A E/INTL ST 374,The Growth and Development of Nations in the Global Economy,,,961,2
+195,5,4,1,A A E/ECON 474,Economic Problems of Developing Areas,,,961,2
+195,6,1,1,ANTHRO 606,"Ethnicity, Nations, and Nationalism",,,961,2
 195,7,1,1,ECON 364,Survey of International Economics,,,961,2
 195,7,2,1,ECON 464,International Trade,,,961,2
 195,8,1,1,GEOG 318,Introduction to Geopolitics,,,961,2
@@ -20431,17 +20431,17 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 201,15,4,1,BIOCORE 381 & BIOCORE 383,"Evolution, Ecology, and Genetics and Cellular Biology",6,6,989,2
 201,15,5,1,GENETICS 466,Principles of Genetics,3,3,989,2
 201,15,6,1,GENETICS 468,General Genetics 2,3,3,989,2
-201,17,1,1,AGRONOMY/HORT 338,Plant Breeding and Biotechnology,3,3,989,2
-201,17,2,1,AGRONOMY/BOTANY/HORT 339,Plant Biotechnology: Principles and Techniques I,4,4,989,2
-201,17,3,1,AGRONOMY/BOTANY/HORT 340,Plant Cell Culture and Genetic Engineering,4,4,989,2
-201,17,4,1,BIOCHEM 501,Introduction to Biochemistry,3,3,989,2
-201,17,5,1,BIOCHEM 507,General Biochemistry I,3,3,989,2
-201,17,6,1,BIOCHEM 508,General Biochemistry II,3,4,989,2
-201,17,7,1,BIOCHEM/BOTANY 621,Plant Biochemistry,3,3,989,2
-201,17,8,1,BIOCHEM 570,Computational Modeling of Biological Systems,3,3,989,2
-201,17,9,1,BOTANY/ENTOM/PL PATH 505,Plant-Microbe Interactions: Molecular and Ecological Aspects,3,3,989,2
-201,17,10,1,GENETICS 466,Principles of Genetics,3,3,989,2
-201,17,11,1,GENETICS 467,General Genetics 1,3,3,989,2
+201,18,1,1,AGRONOMY/HORT 338,Plant Breeding and Biotechnology,3,3,989,2
+201,18,2,1,AGRONOMY/BOTANY/HORT 339,Plant Biotechnology: Principles and Techniques I,4,4,989,2
+201,18,3,1,AGRONOMY/BOTANY/HORT 340,Plant Cell Culture and Genetic Engineering,4,4,989,2
+201,18,4,1,BIOCHEM 501,Introduction to Biochemistry,3,3,989,2
+201,18,5,1,BIOCHEM 507,General Biochemistry I,3,3,989,2
+201,18,6,1,BIOCHEM 508,General Biochemistry II,3,4,989,2
+201,18,7,1,BIOCHEM/BOTANY 621,Plant Biochemistry,3,3,989,2
+201,18,8,1,BIOCHEM 570,Computational Modeling of Biological Systems,3,3,989,2
+201,18,9,1,BOTANY/ENTOM/PL PATH 505,Plant-Microbe Interactions: Molecular and Ecological Aspects,3,3,989,2
+201,18,10,1,GENETICS 466,Principles of Genetics,3,3,989,2
+201,18,11,1,GENETICS 467,General Genetics 1,3,3,989,2
 201,19,1,1,BIOCORE 486,Principles of Physiology Laboratory,2,2,989,2
 201,19,2,1,BOTANY 300,Plant Anatomy,4,4,989,2
 201,19,3,1,BOTANY 305,Plant Morphology and Evolution,4,4,989,2
@@ -21216,17 +21216,17 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 204,15,4,1,BIOCORE 381 & BIOCORE 383,"Evolution, Ecology, and Genetics and Cellular Biology",6,6,1007,2
 204,15,5,1,GENETICS 466,Principles of Genetics,3,3,1007,2
 204,15,6,1,GENETICS 468,General Genetics 2,3,3,1007,2
-204,17,1,1,AGRONOMY/HORT 338,Plant Breeding and Biotechnology,3,3,1008,1
-204,17,2,1,AGRONOMY/BOTANY/HORT 339,Plant Biotechnology: Principles and Techniques I,4,4,1008,1
-204,17,3,1,AGRONOMY/BOTANY/HORT 340,Plant Cell Culture and Genetic Engineering,4,4,1008,1
-204,17,4,1,BIOCHEM 501,Introduction to Biochemistry,3,3,1008,1
-204,17,5,1,BIOCHEM 507,General Biochemistry I,3,3,1008,1
-204,17,6,1,BIOCHEM 508,General Biochemistry II,3,4,1008,1
-204,17,7,1,BIOCHEM/BOTANY 621,Plant Biochemistry,3,3,1008,1
-204,17,8,1,BIOCHEM 570,Computational Modeling of Biological Systems,3,3,1008,1
-204,17,9,1,BOTANY/ENTOM/PL PATH 505,Plant-Microbe Interactions: Molecular and Ecological Aspects,3,3,1008,1
-204,17,10,1,GENETICS 466,Principles of Genetics,3,3,1008,1
-204,17,11,1,GENETICS 467,General Genetics 1,3,3,1008,1
+204,18,1,1,AGRONOMY/HORT 338,Plant Breeding and Biotechnology,3,3,1008,1
+204,18,2,1,AGRONOMY/BOTANY/HORT 339,Plant Biotechnology: Principles and Techniques I,4,4,1008,1
+204,18,3,1,AGRONOMY/BOTANY/HORT 340,Plant Cell Culture and Genetic Engineering,4,4,1008,1
+204,18,4,1,BIOCHEM 501,Introduction to Biochemistry,3,3,1008,1
+204,18,5,1,BIOCHEM 507,General Biochemistry I,3,3,1008,1
+204,18,6,1,BIOCHEM 508,General Biochemistry II,3,4,1008,1
+204,18,7,1,BIOCHEM/BOTANY 621,Plant Biochemistry,3,3,1008,1
+204,18,8,1,BIOCHEM 570,Computational Modeling of Biological Systems,3,3,1008,1
+204,18,9,1,BOTANY/ENTOM/PL PATH 505,Plant-Microbe Interactions: Molecular and Ecological Aspects,3,3,1008,1
+204,18,10,1,GENETICS 466,Principles of Genetics,3,3,1008,1
+204,18,11,1,GENETICS 467,General Genetics 1,3,3,1008,1
 204,19,1,1,BIOCORE 486,Principles of Physiology Laboratory,2,2,1008,1
 204,19,2,1,BOTANY 300,Plant Anatomy,4,4,1008,1
 204,19,3,1,BOTANY 305,Plant Morphology and Evolution,4,4,1008,1
@@ -25683,22 +25683,22 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 254,2,3,1,RELIG ST 103,Exploring Religion and Sexuality,,,1246,2
 254,2,4,1,RELIG ST/FOLKLORE 104,Sacred Places and Journeys,,,1246,2
 254,3,1,1,RELIG ST 600,Religion in Critical Perspective,3,3,1246,2
-255,2,1,1,JOURN 201,Introduction to Mass Communication,4,4,1250,1
-255,2,2,1,JOURN 202,Mass Communication Practices,6,6,1250,1
-255,2,3,1,JOURN 203,Information for Communication,2,2,1250,1
-255,9,1,1,JOURN 335,Principles and Practices of Reporting,4,4,1250,1
-255,10,1,1,JOURN 401,In-Depth Reporting,,,1250,1
-255,10,2,1,JOURN 404,Interpretation of Contemporary Affairs,,,1250,1
-255,10,3,1,JOURN 405,Creative Nonﬁction,,,1250,1
-255,10,4,1,JOURN 411,Multimedia Design,,,1250,1
-255,10,5,1,JOURN 417,Magazine Publishing,,,1250,1
-255,10,6,1,JOURN 420,Investigative Reporting,,,1250,1
-255,10,7,1,JOURN 425,Video Journalism,,,1250,1
-255,10,8,1,JOURN 426,Community-Based Reporting,,,1250,2
-255,10,9,1,JOURN 453,Strategic Media Relations,,,1250,2
-255,10,10,1,JOURN 455,Emerging Media and the News,,,1250,2
-255,10,11,1,JOURN 456,Long Form Video,,,1250,2
-255,10,12,1,JOURN 475,Special Topics in Advanced Concepts and Skills,,,1250,2
+255,3,1,1,JOURN 201,Introduction to Mass Communication,4,4,1250,1
+255,3,2,1,JOURN 202,Mass Communication Practices,6,6,1250,1
+255,3,3,1,JOURN 203,Information for Communication,2,2,1250,1
+255,11,1,1,JOURN 335,Principles and Practices of Reporting,4,4,1250,1
+255,12,1,1,JOURN 401,In-Depth Reporting,,,1250,1
+255,12,2,1,JOURN 404,Interpretation of Contemporary Affairs,,,1250,1
+255,12,3,1,JOURN 405,Creative Nonﬁction,,,1250,1
+255,12,4,1,JOURN 411,Multimedia Design,,,1250,1
+255,12,5,1,JOURN 417,Magazine Publishing,,,1250,1
+255,12,6,1,JOURN 420,Investigative Reporting,,,1250,1
+255,12,7,1,JOURN 425,Video Journalism,,,1250,1
+255,12,8,1,JOURN 426,Community-Based Reporting,,,1250,2
+255,12,9,1,JOURN 453,Strategic Media Relations,,,1250,2
+255,12,10,1,JOURN 455,Emerging Media and the News,,,1250,2
+255,12,11,1,JOURN 456,Long Form Video,,,1250,2
+255,12,12,1,JOURN 475,Special Topics in Advanced Concepts and Skills,,,1250,2
 255,14,1,1,JOURN 345,Principles and Practice of Strategic Communication,4,4,1250,2
 255,15,1,1,JOURN 411,Multimedia Design,,,1250,2
 255,15,2,1,JOURN 417,Magazine Publishing,,,1250,2
@@ -25733,22 +25733,22 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 255,19,4,1,JOURN 670,Community Service Learning: Technology for Social Change,,,1251,1
 255,19,5,1,JOURN/L I S 677,Concepts and Tools for Data Analysis and Visualization,,,1251,1
 255,19,6,1,JOURN 678,Legal & Ethical Dimensions of Emerging Media,,,1251,1
-256,2,1,1,JOURN 201,Introduction to Mass Communication,4,4,1254,1
-256,2,2,1,JOURN 202,Mass Communication Practices,6,6,1254,1
-256,2,3,1,JOURN 203,Information for Communication,2,2,1254,1
-256,9,1,1,JOURN 335,Principles and Practices of Reporting,4,4,1254,2
-256,10,1,1,JOURN 401,In-Depth Reporting,,,1254,2
-256,10,2,1,JOURN 404,Interpretation of Contemporary Affairs,,,1254,2
-256,10,3,1,JOURN 405,Creative Nonﬁction,,,1254,2
-256,10,4,1,JOURN 411,Multimedia Design,,,1254,2
-256,10,5,1,JOURN 417,Magazine Publishing,,,1254,2
-256,10,6,1,JOURN 420,Investigative Reporting,,,1254,2
-256,10,7,1,JOURN 425,Video Journalism,,,1254,2
-256,10,8,1,JOURN 426,Community-Based Reporting,,,1254,2
-256,10,9,1,JOURN 453,Strategic Media Relations,,,1254,2
-256,10,10,1,JOURN 455,Emerging Media and the News,,,1254,2
-256,10,11,1,JOURN 456,Long Form Video,,,1254,2
-256,10,12,1,JOURN 475,Special Topics in Advanced Concepts and Skills,,,1254,2
+256,3,1,1,JOURN 201,Introduction to Mass Communication,4,4,1254,1
+256,3,2,1,JOURN 202,Mass Communication Practices,6,6,1254,1
+256,3,3,1,JOURN 203,Information for Communication,2,2,1254,1
+256,11,1,1,JOURN 335,Principles and Practices of Reporting,4,4,1254,2
+256,12,1,1,JOURN 401,In-Depth Reporting,,,1254,2
+256,12,2,1,JOURN 404,Interpretation of Contemporary Affairs,,,1254,2
+256,12,3,1,JOURN 405,Creative Nonﬁction,,,1254,2
+256,12,4,1,JOURN 411,Multimedia Design,,,1254,2
+256,12,5,1,JOURN 417,Magazine Publishing,,,1254,2
+256,12,6,1,JOURN 420,Investigative Reporting,,,1254,2
+256,12,7,1,JOURN 425,Video Journalism,,,1254,2
+256,12,8,1,JOURN 426,Community-Based Reporting,,,1254,2
+256,12,9,1,JOURN 453,Strategic Media Relations,,,1254,2
+256,12,10,1,JOURN 455,Emerging Media and the News,,,1254,2
+256,12,11,1,JOURN 456,Long Form Video,,,1254,2
+256,12,12,1,JOURN 475,Special Topics in Advanced Concepts and Skills,,,1254,2
 256,14,1,1,JOURN 345,Principles and Practice of Strategic Communication,4,4,1254,2
 256,15,1,1,JOURN 411,Multimedia Design,,,1254,2
 256,15,2,1,JOURN 417,Magazine Publishing,,,1254,2

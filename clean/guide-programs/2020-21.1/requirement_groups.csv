@@ -189,8 +189,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 11,15,Introductory Biology,Total Credits,,,10,13,84,1
 11,16,Foundation Course (complete one of the following):,,courses,1,,,84,1
 11,17,INTERMEDIATE/ADVANCED COURSES,Minimum of 13 credits required and must include one approved lab course. Approved lab courses are indicated by footnote. A course taken to meet the Foundation requirement may not also count as an Intermediate/Advanced course. • Complete at least two credits from either category A or B. • Complete at least two credits from either category C or D. • Complete at least two credits from category E.,,,,,84,1
-11,18,A. Cellular and Subcellular Biology,,,,,,84,1
-11,19,INTERMEDIATE/ADVANCED COURSES,"AGRONOMY/BOTANY/HORT 339, AGRONOMY/BOTANY/HORT 340, BIOCORE 486, BOTANY 300, BOTANY 305, BOTANY 330, BOTANY/PL PATH 332, BOTANY/F&W ECOL 402, BOTANY 500, ENTOM/ZOOLOGY 302, PL PATH 558, BOTANY/F&W ECOL 455, BOTANY/F&W ECOL/ZOOLOGY 460, PL PATH 300, PL PATH 315, BOTANY 400, BOTANY 401, HORT/LAND ARC 263, HORT/PATH-BIO 500: Course also approved for lab credit",,,,,85,2
+11,18,INTERMEDIATE/ADVANCED COURSES,"AGRONOMY/BOTANY/HORT 339, AGRONOMY/BOTANY/HORT 340, BIOCORE 486, BOTANY 300, BOTANY 305, BOTANY 330, BOTANY/PL PATH 332, BOTANY/F&W ECOL 402, BOTANY 500, ENTOM/ZOOLOGY 302, PL PATH 558, BOTANY/F&W ECOL 455, BOTANY/F&W ECOL/ZOOLOGY 460, PL PATH 300, PL PATH 315, BOTANY 400, BOTANY 401, HORT/LAND ARC 263, HORT/PATH-BIO 500: Course also approved for lab credit",,,,,85,2
+11,19,A. Cellular and Subcellular Biology,,,,,,84,1
 11,20,B. Organismal Biology,,,,,,84,2
 11,21,C. Ecology,,,,,,84,2
 11,22,D. Evolution and Systematics,,,,,,84,2
@@ -271,10 +271,10 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 14,29,TECHNICAL ELECTIVES,Select courses from one or more of the following four technical elective categories to bring the total number of credits in the General Program Area or in the selected specialization area to 43. See the BSE Undergraduate Student Handbook for a list of recommended technical electives for various areas of specialization.,,,,,103,2
 14,30,A. INTRODUCTION TO ENGINEERING COURSES (FRESHMEN ONLY),,,,,,104,1
 14,31,TECHNICAL ELECTIVES: B. INDEPENDENT STUDY/INSTRUCTION COURSES,"CALS or CoE courses with a 001, 299, 399, or 699 course number. No more than 3 credits of coursework in this category can be used to meet technical elective requirements.",,,,,104,1
-14,32,Part 1. Upper-Level Engineering Courses,This includes BSE courses not taken to meet other curricular requirements. This does not include independent study/ instruction courses.,,,,,104,1
-14,33,Part 1. Upper-Level Engineering Courses,Any Engineering course numbered 300 or above,,,,,104,1
-14,34,Part 2. Upper-Level Science Courses,This includes BSE courses not taken to meet other curricular requirements. This does not include independent study/ instruction courses.,,,,,104,1
-14,35,Part 2. Upper-Level Science Courses,"Advanced biological, natural, and physical science courses (i.e., courses with a B, N, or P designation)",,,,,104,1
+14,32,C. UPPER-LEVEL COURSES: Part 1. Upper-Level Engineering Courses,This includes BSE courses not taken to meet other curricular requirements. This does not include independent study/ instruction courses.,,,,,104,1
+14,33,C. UPPER-LEVEL COURSES: Part 1. Upper-Level Engineering Courses,Any Engineering course numbered 300 or above,,,,,104,1
+14,34,C. UPPER-LEVEL COURSES: Part 2. Upper-Level Science Courses,This includes BSE courses not taken to meet other curricular requirements. This does not include independent study/ instruction courses.,,,,,104,1
+14,35,C. UPPER-LEVEL COURSES: Part 2. Upper-Level Science Courses,"Advanced biological, natural, and physical science courses (i.e., courses with a B, N, or P designation)",,,,,104,1
 14,36,"D. LOWER-LEVEL SCIENCE AND ENGINEERING COURSES, BREADTH COURSES","Elementary and intermediate biological, natural and physical science courses except elementary and intermediate math courses; College of Engineering courses with a 100 or 200 level designation; College of Agricultural and Life Sciences courses, Institute of Environmental Studies courses, and/or School of Business courses. Independent study/instruction courses cannot be counted in this category. No more than 12 credits of coursework in this category can be used to meet technical elective requirements.",,,,,104,1
 14,37,CAPSTONE,,,,,,104,2
 14,38,CAPSTONE,Fundamentals of Engineering Exam,,,,,104,2
@@ -1511,15 +1511,15 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 67,8,Capstone,"ANTHRO 352: ANTHRO 352 can count either for a methods course or for the capstone course, but not both.",,,,,385,2
 67,9,Capstone,"ANTHRO 490: ANTHRO 490 is a Topics course. In order to meet the capstone requirement, it must be on an archaeology topic.",,,,,385,2
 67,10,RESIDENCE AND QUALITY OF WORK,"• 2.000 GPA on all certificate-approved courses • At least 11 Certiﬁcate credits, taken in Residence",,,,,385,2
-68,1,FOREIGN LANGUAGE,Note: A unit is one year of high school work or one semester/term of college work. • Complete the fourth unit of a foreign language; or • Complete the third unit of a foreign language and the second unit of an additional foreign language.,,,,,389,1
-68,2,200-level ART HIST (two required),,courses,2,,,389,1
-68,3,300-level ART HIST (three required),,courses,3,,,389,1
-68,4,400-level ART HIST (two required),,courses,2,,,389,2
-68,5,500-level ART HIST (one required),,courses,1,,,390,1
-68,6,Electives to meet minimum nine courses required,ART HIST 100-699,,,,,390,2
-68,7,CHRONOLOGICAL DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from each area:",,,,,390,2
-68,8,Ancient to Medieval,,,,,,390,2
-68,9,REQUIREMENTS FOR THE MAJOR,"ART HIST 305, ART HIST 371, ART HIST 372, ART HIST/ASIAN 379, ART HIST 440, ART HIST 475, ART HIST 308, ART HIST/DS 363, ART HIST 364, ART HIST 346, ART HIST 354, ART HIST 355, ART HIST 457, ART HIST 412, ART HIST 413: Course is accepted in one or more Chronological or Geographical areas, but will only apply to one of of those areas. Students with questions should consult the academic advisor for this program.",,,,,393,2
+68,1,REQUIREMENTS FOR THE MAJOR,"ART HIST 305, ART HIST 371, ART HIST 372, ART HIST/ASIAN 379, ART HIST 440, ART HIST 475, ART HIST 308, ART HIST/DS 363, ART HIST 364, ART HIST 346, ART HIST 354, ART HIST 355, ART HIST 457, ART HIST 412, ART HIST 413: Course is accepted in one or more Chronological or Geographical areas, but will only apply to one of of those areas. Students with questions should consult the academic advisor for this program.",,,,,393,2
+68,2,FOREIGN LANGUAGE,Note: A unit is one year of high school work or one semester/term of college work. • Complete the fourth unit of a foreign language; or • Complete the third unit of a foreign language and the second unit of an additional foreign language.,,,,,389,1
+68,3,200-level ART HIST (two required),,courses,2,,,389,1
+68,4,300-level ART HIST (three required),,courses,3,,,389,1
+68,5,400-level ART HIST (two required),,courses,2,,,389,2
+68,6,500-level ART HIST (one required),,courses,1,,,390,1
+68,7,Electives to meet minimum nine courses required,ART HIST 100-699,,,,,390,2
+68,8,CHRONOLOGICAL DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from each area:",,,,,390,2
+68,9,Ancient to Medieval,,,,,,390,2
 68,10,Early Modern (Circa 1400–Circa 1800),,courses,1,,,391,1
 68,11,Modern (Circa 1800–Circa 1945),,courses,1,,,391,1
 68,12,Contemporary (Post 1945),,courses,1,,,391,2
@@ -1532,15 +1532,15 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 68,19,THEORY AND METHOD DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from:",,,,,393,1
 68,20,RESIDENCE AND QUALITY OF WORK,• 2.000 GPA in ART HIST and major courses • 2.000 GPA on 15 upper-level major credits in residence • 15 credits in ART HIST taken on the UW–Madison campus • AP Art History credits may count toward the nine (9) course minimum for the Art History major but not toward the 200-level requirement,,,,,393,2
 68,21,RESIDENCE AND QUALITY OF WORK,ART HIST courses numbered 300-699 are considered upper-level in the major.,,,,,393,2
-69,1,FOREIGN LANGUAGE,Note: A unit is one year of high school work or one semester/term of college work. • Complete the fourth unit of a foreign language; or • Complete the third unit of a foreign language and the second unit of an additional foreign language.,,,,,397,1
-69,2,200-level ART HIST (two required),,courses,2,,,397,1
-69,3,300-level ART HIST (three required),,courses,3,,,397,2
-69,4,400-level ART HIST (two required),,courses,2,,,398,1
-69,5,500-level ART HIST (one required),,courses,1,,,398,2
-69,6,Electives to meet minimum nine courses required,ART HIST 100-699,,,,,398,2
-69,7,CHRONOLOGICAL DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from each area:",,,,,398,2
-69,8,Ancient to Medieval,,,,,,398,2
-69,9,REQUIREMENTS FOR THE MAJOR,"ART HIST 305, ART HIST 371, ART HIST 372, ART HIST/ASIAN 379, ART HIST 440, ART HIST 475, ART HIST 308, ART HIST/DS 363, ART HIST 364, ART HIST 346, ART HIST 354, ART HIST 355, ART HIST 457, ART HIST 412, ART HIST 413: Course is accepted in one or more Chronological or Geographical areas, but will only apply to one of of those areas. Students with questions should consult the academic advisor for this program.",,,,,401,2
+69,1,REQUIREMENTS FOR THE MAJOR,"ART HIST 305, ART HIST 371, ART HIST 372, ART HIST/ASIAN 379, ART HIST 440, ART HIST 475, ART HIST 308, ART HIST/DS 363, ART HIST 364, ART HIST 346, ART HIST 354, ART HIST 355, ART HIST 457, ART HIST 412, ART HIST 413: Course is accepted in one or more Chronological or Geographical areas, but will only apply to one of of those areas. Students with questions should consult the academic advisor for this program.",,,,,401,2
+69,2,FOREIGN LANGUAGE,Note: A unit is one year of high school work or one semester/term of college work. • Complete the fourth unit of a foreign language; or • Complete the third unit of a foreign language and the second unit of an additional foreign language.,,,,,397,1
+69,3,200-level ART HIST (two required),,courses,2,,,397,1
+69,4,300-level ART HIST (three required),,courses,3,,,397,2
+69,5,400-level ART HIST (two required),,courses,2,,,398,1
+69,6,500-level ART HIST (one required),,courses,1,,,398,2
+69,7,Electives to meet minimum nine courses required,ART HIST 100-699,,,,,398,2
+69,8,CHRONOLOGICAL DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from each area:",,,,,398,2
+69,9,Ancient to Medieval,,,,,,398,2
 69,10,Early Modern (Circa 1400–Circa 1800),,courses,1,,,399,1
 69,11,Modern (Circa 1800–Circa 1945),,courses,1,,,399,2
 69,12,Contemporary (Post 1945),,courses,1,,,400,1
@@ -2377,10 +2377,10 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 144,1,REQUIREMENTS FOR THE MAJOR,"Majors in Gender and Women’s Studies are required to take foundational work in GEN&WS courses reflecting each of four approaches to knowledge (humanities, social science, theory, and biological or health sciences), one course from three of four issue areas (sexuality, disability and embodiment, race/ethnicity, and global), and a capstone seminar or thesis.",,,,,715,2
 144,2,REQUIREMENTS FOR THE MAJOR,All majors complete a minimum of 30 credits in GEN&WS including:,,,,,716,1
 144,3,REQUIREMENTS FOR THE MAJOR,"A maximum of three courses designated as elementary level may apply in the major, overall. Directed study courses typically do not count toward the minimum credits required in the major.",,,,,719,2
-144,4,INTRODUCTORY GEN&WS,,all,,,,716,1
-144,5,INTRODUCTORY GEN&WS,GEN&WS 101: GEN&WS 101 and GEN&WS 102 cannot both count toward the coursework required in the Gender and Women's Studies major. Students must choose one of these courses.,,,,,719,2
-144,6,APPROACHES,1 course from each area:,,,,,716,1
-144,7,REQUIREMENTS FOR THE MAJOR,"APPROACHES, ISSUE AREAS: A single course may apply to both an Approach and an Issue Area. However, a single course may not apply to more than one Approach or to more than one Issue Area.",,,,,719,2
+144,4,REQUIREMENTS FOR THE MAJOR,"APPROACHES, ISSUE AREAS: A single course may apply to both an Approach and an Issue Area. However, a single course may not apply to more than one Approach or to more than one Issue Area.",,,,,719,2
+144,5,INTRODUCTORY GEN&WS,,all,,,,716,1
+144,6,INTRODUCTORY GEN&WS,GEN&WS 101: GEN&WS 101 and GEN&WS 102 cannot both count toward the coursework required in the Gender and Women's Studies major. Students must choose one of these courses.,,,,,719,2
+144,7,APPROACHES,1 course from each area:,,,,,716,1
 144,8,Biology and Health,,,,,,716,1
 144,9,Humanities,,,,,,716,1
 144,10,Social Science,,,,,,717,1
@@ -2396,10 +2396,10 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 145,1,REQUIREMENTS FOR THE MAJOR,"Majors in Gender and Women’s Studies are required to take foundational work in GEN&WS courses reflecting each of four approaches to knowledge (humanities, social science, theory, and biological or health sciences), one course from three of four issue areas (sexuality, disability and embodiment, race/ethnicity, and global), and a capstone seminar or thesis.",,,,,723,1
 145,2,REQUIREMENTS FOR THE MAJOR,All majors complete a minimum of 30 credits in GEN&WS including:,,,,,723,1
 145,3,REQUIREMENTS FOR THE MAJOR,"A maximum of three courses designated as elementary level may apply in the major, overall. Directed study courses typically do not count toward the minimum credits required in the major.",,,,,726,2
-145,4,INTRODUCTORY GEN&WS,,all,,,,723,1
-145,5,INTRODUCTORY GEN&WS,GEN&WS 101: GEN&WS 101 and GEN&WS 102 cannot both count toward the coursework required in the Gender and Women's Studies major. Students must choose one of these courses.,,,,,726,2
-145,6,APPROACHES,1 course from each area:,,,,,723,1
-145,7,REQUIREMENTS FOR THE MAJOR,"APPROACHES, ISSUE AREAS: A single course may apply to both an Approach and an Issue Area. However, a single course may not apply to more than one Approach or to more than one Issue Area.",,,,,726,2
+145,4,REQUIREMENTS FOR THE MAJOR,"APPROACHES, ISSUE AREAS: A single course may apply to both an Approach and an Issue Area. However, a single course may not apply to more than one Approach or to more than one Issue Area.",,,,,726,2
+145,5,INTRODUCTORY GEN&WS,,all,,,,723,1
+145,6,INTRODUCTORY GEN&WS,GEN&WS 101: GEN&WS 101 and GEN&WS 102 cannot both count toward the coursework required in the Gender and Women's Studies major. Students must choose one of these courses.,,,,,726,2
+145,7,APPROACHES,1 course from each area:,,,,,723,1
 145,8,Biology and Health,,,,,,723,2
 145,9,Humanities,,,,,,723,2
 145,10,Social Science,,,,,,724,2
@@ -2414,8 +2414,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 145,19,RESIDENCE & QUALITY OF WORK,Courses in GEN&WS with Intermediate or Advanced level designation are considered upper level in the major.,,,,,727,1
 146,1,REQUIREMENTS FOR THE CERTIFICATE,"15 credits of which at least 12 credits are in GEN&WS courses, to include:",,,,,729,2
 146,2,REQUIREMENTS FOR THE CERTIFICATE,Students cannot take courses pass/fail for credit in the certiﬁcate.,,,,,731,2
-146,3,HUMANITIES,Complete one from:,courses,1,3,3,729,2
-146,4,REQUIREMENTS FOR THE CERTIFICATE,"GEN&WS 101, GEN&WS 102: Students may not take both GEN&WS 101 and GEN&WS 102 for the certiﬁcate.",,,,,731,2
+146,3,REQUIREMENTS FOR THE CERTIFICATE,"GEN&WS 101, GEN&WS 102: Students may not take both GEN&WS 101 and GEN&WS 102 for the certiﬁcate.",,,,,731,2
+146,4,HUMANITIES,Complete one from:,courses,1,3,3,729,2
 146,5,SOCIAL SCIENCE,Complete one from:,courses,1,3,3,730,2
 146,6,NATURAL AND BIOLOGICAL SCIENCE,Complete one from:,courses,1,3,3,731,1
 146,7,ELECTIVES,Additional courses in GEN&WS to reach 15 credits for the certiﬁcate,,,6,6,731,1
@@ -2595,11 +2595,11 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 166,6,REQUIREMENTS FOR THE MAJOR,SLAVIC 231: SLAVIC 231 may only count within one requirement for the major.,,,,,785,1
 166,7,RESIDENCE AND QUALITY OF WORK,"• 2.000 GPA in all major courses • 2.000 GPA on at least 15 credits of upper-level work in the major, in residence • 15 credits in the major taken on the UW–Madison campus",,,,,784,2
 167,1,REQUIREMENTS FOR THE MAJOR,"The Russian major requires 35 credits, which may be completed from one of two concentrations.",,,,,787,2
-167,2,CORE LANGUAGE & CULTURE,"Regardless of concentration, all students pursuing the Russian major must complete the following core courses:",,,,,787,2
-167,3,CORE LANGUAGE & CULTURE,Language (complete three sequences):,courses,3,20,20,787,2
-167,4,CORE LANGUAGE & CULTURE,Culture through Literature (complete one):,courses,1,3,4,788,1
-167,5,CORE LANGUAGE & CULTURE,Total Credits,,,23,24,788,1
-167,6,REQUIREMENTS FOR THE MAJOR,"SLAVIC 275 & SLAVIC 276, Literature in Translation (complete both): It is preferable to take these LITTRANS courses in numerical sequence, though they may be taken out of sequence.",,,,,788,1
+167,2,REQUIREMENTS FOR THE MAJOR,"SLAVIC 275 & SLAVIC 276, Literature in Translation (complete both): It is preferable to take these LITTRANS courses in numerical sequence, though they may be taken out of sequence.",,,,,788,1
+167,3,CORE LANGUAGE & CULTURE,"Regardless of concentration, all students pursuing the Russian major must complete the following core courses:",,,,,787,2
+167,4,CORE LANGUAGE & CULTURE,Language (complete three sequences):,courses,3,20,20,787,2
+167,5,CORE LANGUAGE & CULTURE,Culture through Literature (complete one):,courses,1,3,4,788,1
+167,6,CORE LANGUAGE & CULTURE,Total Credits,,,23,24,788,1
 167,7,Language & Literature,Literature in Translation (complete both):,all,,8,8,788,1
 167,8,Language & Literature,Literature in Russian (complete one):,courses,1,4,4,788,1
 167,9,Language & Literature,Total Credits,,,12,12,788,1
@@ -2610,11 +2610,11 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 167,14,Language & Civilization,"SLAVIC 433, SLAVIC 434: SLAVIC 433 and SLAVIC 434 are taught in Russian; enrollment requires consent of the instructor.",,,,,788,2
 167,15,RESIDENCE AND QUALITY OF WORK,"• 2.000 GPA in all major courses • 2.000 GPA on 15 upper-level credits for the major, taken in residence • 15 credits in the major, taken on campus",,,,,788,2
 168,1,REQUIREMENTS FOR THE MAJOR,"The Russian major requires 35 credits, which may be completed from one of two concentrations.",,,,,791,2
-168,2,CORE LANGUAGE & CULTURE,"Regardless of concentration, all students pursuing the Russian major must complete the following core courses:",,,,,791,2
-168,3,CORE LANGUAGE & CULTURE,Language (complete three sequences):,courses,3,20,20,791,2
-168,4,CORE LANGUAGE & CULTURE,Culture through Literature (complete one):,courses,1,3,4,791,2
-168,5,CORE LANGUAGE & CULTURE,Total Credits,,,23,24,792,1
-168,6,REQUIREMENTS FOR THE MAJOR,"SLAVIC 275 & SLAVIC 276, Literature in Translation (complete both): It is preferable to take these LITTRANS courses in numerical sequence, though they may be taken out of sequence.",,,,,792,1
+168,2,REQUIREMENTS FOR THE MAJOR,"SLAVIC 275 & SLAVIC 276, Literature in Translation (complete both): It is preferable to take these LITTRANS courses in numerical sequence, though they may be taken out of sequence.",,,,,792,1
+168,3,CORE LANGUAGE & CULTURE,"Regardless of concentration, all students pursuing the Russian major must complete the following core courses:",,,,,791,2
+168,4,CORE LANGUAGE & CULTURE,Language (complete three sequences):,courses,3,20,20,791,2
+168,5,CORE LANGUAGE & CULTURE,Culture through Literature (complete one):,courses,1,3,4,791,2
+168,6,CORE LANGUAGE & CULTURE,Total Credits,,,23,24,792,1
 168,7,Language & Literature,Literature in Translation (complete both):,all,,8,8,792,1
 168,8,Language & Literature,Literature in Russian (complete one):,courses,1,4,4,792,1
 168,9,Language & Literature,Total Credits,,,12,12,792,1
@@ -2835,11 +2835,11 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 194,7,ELECTIVES,A maximum of 3 credits of Advanced Language may apply to the Certiﬁcate.,,,,,963,1
 194,8,RESIDENCE AND QUALITY OF WORK,• A minimum of 9 Certiﬁcate credits must be in residence • Minimum 2.000 GPA in all Certiﬁcate courses,,,,,963,1
 195,1,CERTIFICATE REQUIREMENTS,"Seven courses are required, at least one from each of the following three groups.",,,,,964,2
-195,2,INTERDISCIPLINARY COURSES (GROUP 1),Complete at least one course:,courses,1,,,964,2
-195,3,HISTORY AND THE SOCIAL SCIENCES (GROUP 2):,Complete at least one course from any of these areas:,,,,,964,2
-195,4,Agricultural and Applied Economics,,,,,,964,2
-195,5,Anthropology,,,,,,964,2
-195,6,CERTIFICATE REQUIREMENTS,"ANTHRO 606, ECON 364, GEOG 318, FOLKLORE 460, SLAVIC 699: A course that is listed in more than one group will only apply to one group. A course that is more than minimally required in one group may apply to a different group.",,,,,967,1
+195,2,CERTIFICATE REQUIREMENTS,"ANTHRO 606, ECON 364, GEOG 318, FOLKLORE 460, SLAVIC 699: A course that is listed in more than one group will only apply to one group. A course that is more than minimally required in one group may apply to a different group.",,,,,967,1
+195,3,INTERDISCIPLINARY COURSES (GROUP 1),Complete at least one course:,courses,1,,,964,2
+195,4,HISTORY AND THE SOCIAL SCIENCES (GROUP 2):,Complete at least one course from any of these areas:,,,,,964,2
+195,5,Agricultural and Applied Economics,,,,,,964,2
+195,6,Anthropology,,,,,,964,2
 195,7,Economics,,,,,,964,2
 195,8,Geography,,,,,,964,2
 195,9,History,,,,,,965,1
@@ -2947,8 +2947,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 201,14,Introductory Biology,Option C:,,,,,992,1
 201,15,Foundation Course (complete one of the following):,,courses,1,,,992,1
 201,16,INTERMEDIATE/ADVANCED COURSES,Minimum of 13 credits required and must include one approved lab course. Approved lab courses are indicated by footnote. A course taken to meet the Foundation requirement may not also count as an Intermediate/Advanced course. • Complete one course and at least two credits from either category A or B. • Complete one course and at least two credits from either category C or D. • Complete one course and at least two credits from category E.,,,,,992,1
-201,17,Cellular and Subcellular Biology,,,,,,992,1
-201,18,INTERMEDIATE/ADVANCED COURSES,"AGRONOMY/BOTANY/HORT 339, AGRONOMY/BOTANY/HORT 340, BIOCORE 486, BOTANY 300, BOTANY 305, BOTANY 330, BOTANY/PL PATH 332, BOTANY/F&W ECOL 402, BOTANY 500, ENTOM/ZOOLOGY 302, PL PATH 558, BOTANY/F&W ECOL 455, BOTANY/F&W ECOL/ZOOLOGY 460, PL PATH 300, PL PATH 315, BOTANY 400, BOTANY 401, HORT/LAND ARC 263, HORT/PATH-BIO 500: Course also approved for lab credit",,,,,994,2
+201,17,INTERMEDIATE/ADVANCED COURSES,"AGRONOMY/BOTANY/HORT 339, AGRONOMY/BOTANY/HORT 340, BIOCORE 486, BOTANY 300, BOTANY 305, BOTANY 330, BOTANY/PL PATH 332, BOTANY/F&W ECOL 402, BOTANY 500, ENTOM/ZOOLOGY 302, PL PATH 558, BOTANY/F&W ECOL 455, BOTANY/F&W ECOL/ZOOLOGY 460, PL PATH 300, PL PATH 315, BOTANY 400, BOTANY 401, HORT/LAND ARC 263, HORT/PATH-BIO 500: Course also approved for lab credit",,,,,994,2
+201,18,Cellular and Subcellular Biology,,,,,,992,1
 201,19,B. Organismal Biology,,,,,,992,2
 201,20,C. Ecology,,,,,,992,2
 201,21,D. Evolution and Systematics,,,,,,993,1
@@ -3034,8 +3034,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 204,14,Introductory Biology,Option C:,,,,,1010,1
 204,15,Foundation Course (complete one of the following):,,courses,1,,,1010,1
 204,16,INTERMEDIATE/ADVANCED COURSES,Minimum of 13 credits required and must include one approved lab course. Approved lab courses are indicated by footnote. A course taken to meet the Foundation requirement may not also count as an Intermediate/Advanced course. • Complete one course and at least two credits from either category A or B. • Complete one course and at least two credits from either category C or D. • Complete one course and at least two credits from category E.,,,,,1010,2
-204,17,Cellular and Subcellular Biology,,,,,,1010,2
-204,18,INTERMEDIATE/ADVANCED COURSES,"AGRONOMY/BOTANY/HORT 339, AGRONOMY/BOTANY/HORT 340, BIOCORE 486, BOTANY 300, BOTANY 305, BOTANY 330, BOTANY/PL PATH 332, BOTANY/F&W ECOL 402, BOTANY 500, ENTOM/ZOOLOGY 302, PL PATH 558, BOTANY/F&W ECOL 455, BOTANY/F&W ECOL/ZOOLOGY 460, PL PATH 300, PL PATH 315, BOTANY 400, BOTANY 401, HORT/LAND ARC 263, HORT/PATH-BIO 500: Course also approved for lab credit",,,,,1013,1
+204,17,INTERMEDIATE/ADVANCED COURSES,"AGRONOMY/BOTANY/HORT 339, AGRONOMY/BOTANY/HORT 340, BIOCORE 486, BOTANY 300, BOTANY 305, BOTANY 330, BOTANY/PL PATH 332, BOTANY/F&W ECOL 402, BOTANY 500, ENTOM/ZOOLOGY 302, PL PATH 558, BOTANY/F&W ECOL 455, BOTANY/F&W ECOL/ZOOLOGY 460, PL PATH 300, PL PATH 315, BOTANY 400, BOTANY 401, HORT/LAND ARC 263, HORT/PATH-BIO 500: Course also approved for lab credit",,,,,1013,1
+204,18,Cellular and Subcellular Biology,,,,,,1010,2
 204,19,B. Organismal Biology,,,,,,1010,2
 204,20,C. Ecology,,,,,,1011,1
 204,21,D. Evolution and Systematics,,,,,,1011,1
@@ -4065,18 +4065,18 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 254,7,REQUIREMENTS FOR THE CERTIFICATE IN RELIGIOUS STUDIES,Total Credits,,,18,18,1247,2
 254,8,RESIDENCE & QUALITY OF WORK,• Minimum 2.000 GPA in all RELIG ST and certiﬁcate courses. • At least 9 credits for the certiﬁcate must be earned in residence.,,,,,1248,1
 255,1,REQUIREMENTS FOR THE MAJOR,"Students must complete 31 credits in major course work, to include:",,,,,1251,1
-255,2,INTRODUCTORY REQUIREMENTS,Introduction to Journalism,all,,,,1251,1
-255,3,INTRODUCTORY REQUIREMENTS,Social Science and Humanities,,,12,12,1251,1
-255,4,INTRODUCTORY REQUIREMENTS,Intermediate/Advanced courses from at least three distinct Subjects,,,,,1251,1
-255,5,INTRODUCTORY REQUIREMENTS,Total Credits,,,24,24,1251,1
-255,6,INTRODUCTORY REQUIREMENTS,Intermediate/Advanced courses from at least three distinct Subjects: Courses cross-listed in JOURN may not count toward this requirement.,,,,,1251,1
-255,7,TRACKS,"Students must complete one of two tracks: Journalism, which focuses on reporting, or Strategic Communication, which focuses on forms of persuasive communication that includes advertising and public relations).",,,,,1251,2
-255,8,TRACKS,Students planning to complete both tracks should consult with the undergraduate academic advisor about course availability and planning.,,,,,1252,1
-255,9,Journalism,,all,,,,1251,2
-255,10,Journalism,Advanced Reporting - one course:,courses,1,4,4,1251,2
-255,11,Journalism,Total Credits,,,8,8,1251,2
-255,12,REQUIREMENTS FOR THE MAJOR,"JOURN 411, JOURN 417, JOURN 425, JOURN 445, JOURN 449, JOURN 463, JOURN 464, JOURN 670, JOURN/L I S 677: Course may be applied to the digital studies certiﬁcate.",,,,,1252,1
-255,13,TRACKS,"JOURN 475: Special Topics courses may count for either track, or no track, depending on Topic. Consult the advisor for this major to determine eligibility of JOURN 475 to meet a major requirement.",,,,,1252,1
+255,2,REQUIREMENTS FOR THE MAJOR,"JOURN 411, JOURN 417, JOURN 425, JOURN 445, JOURN 449, JOURN 463, JOURN 464, JOURN 670, JOURN/L I S 677: Course may be applied to the digital studies certiﬁcate.",,,,,1252,1
+255,3,INTRODUCTORY REQUIREMENTS,Introduction to Journalism,all,,,,1251,1
+255,4,INTRODUCTORY REQUIREMENTS,Social Science and Humanities,,,12,12,1251,1
+255,5,INTRODUCTORY REQUIREMENTS,Intermediate/Advanced courses from at least three distinct Subjects,,,,,1251,1
+255,6,INTRODUCTORY REQUIREMENTS,Total Credits,,,24,24,1251,1
+255,7,INTRODUCTORY REQUIREMENTS,Intermediate/Advanced courses from at least three distinct Subjects: Courses cross-listed in JOURN may not count toward this requirement.,,,,,1251,1
+255,8,TRACKS,"Students must complete one of two tracks: Journalism, which focuses on reporting, or Strategic Communication, which focuses on forms of persuasive communication that includes advertising and public relations).",,,,,1251,2
+255,9,TRACKS,"JOURN 475: Special Topics courses may count for either track, or no track, depending on Topic. Consult the advisor for this major to determine eligibility of JOURN 475 to meet a major requirement.",,,,,1252,1
+255,10,TRACKS,Students planning to complete both tracks should consult with the undergraduate academic advisor about course availability and planning.,,,,,1252,1
+255,11,Journalism,,all,,,,1251,2
+255,12,Journalism,Advanced Reporting - one course:,courses,1,4,4,1251,2
+255,13,Journalism,Total Credits,,,8,8,1251,2
 255,14,Strategic Communication,,all,,,,1251,2
 255,15,Strategic Communication,Advanced Strategic Communication—one course:,courses,1,4,4,1251,2
 255,16,Strategic Communication,Total Credits,,,8,8,1251,2
@@ -4087,18 +4087,18 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 255,21,RESIDENCE AND QUALITY OF WORK,"• 2.000 GPA in all JOURN and all major courses • 2.000 GPA on 15 upper-level major credits, taken in residence • 15 credits in JOURN, taken on the UW–Madison campus",,,,,1252,1
 255,22,RESIDENCE AND QUALITY OF WORK,JOURN 400–699 are upper-level in the major.,,,,,1252,1
 256,1,REQUIREMENTS FOR THE MAJOR,"Students must complete 31 credits in major course work, to include:",,,,,1255,1
-256,2,INTRODUCTORY REQUIREMENTS,Introduction to Journalism,all,,,,1255,1
-256,3,INTRODUCTORY REQUIREMENTS,Social Science and Humanities,,,12,12,1255,2
-256,4,INTRODUCTORY REQUIREMENTS,Intermediate/Advanced courses from at least three distinct Subjects,,,,,1255,2
-256,5,INTRODUCTORY REQUIREMENTS,Total Credits,,,24,24,1255,2
-256,6,INTRODUCTORY REQUIREMENTS,Intermediate/Advanced courses from at least three distinct Subjects: Courses cross-listed in JOURN may not count toward this requirement.,,,,,1255,2
-256,7,TRACKS,"Students must complete one of two tracks: Journalism, which focuses on reporting, or Strategic Communication, which focuses on forms of persuasive communication that includes advertising and public relations).",,,,,1255,2
-256,8,TRACKS,Students planning to complete both tracks should consult with the undergraduate academic advisor about course availability and planning.,,,,,1256,1
-256,9,Journalism,,all,,,,1255,2
-256,10,Journalism,Advanced Reporting - one course:,courses,1,4,4,1255,2
-256,11,Journalism,Total Credits,,,8,8,1255,2
-256,12,REQUIREMENTS FOR THE MAJOR,"JOURN 411, JOURN 417, JOURN 425, JOURN 445, JOURN 449, JOURN 463, JOURN 464, JOURN 670, JOURN/L I S 677: Course may be applied to the digital studies certiﬁcate.",,,,,1256,1
-256,13,TRACKS,"JOURN 475: Special Topics courses may count for either track, or no track, depending on Topic. Consult the advisor for this major to determine eligibility of JOURN 475 to meet a major requirement.",,,,,1256,1
+256,2,REQUIREMENTS FOR THE MAJOR,"JOURN 411, JOURN 417, JOURN 425, JOURN 445, JOURN 449, JOURN 463, JOURN 464, JOURN 670, JOURN/L I S 677: Course may be applied to the digital studies certiﬁcate.",,,,,1256,1
+256,3,INTRODUCTORY REQUIREMENTS,Introduction to Journalism,all,,,,1255,1
+256,4,INTRODUCTORY REQUIREMENTS,Social Science and Humanities,,,12,12,1255,2
+256,5,INTRODUCTORY REQUIREMENTS,Intermediate/Advanced courses from at least three distinct Subjects,,,,,1255,2
+256,6,INTRODUCTORY REQUIREMENTS,Total Credits,,,24,24,1255,2
+256,7,INTRODUCTORY REQUIREMENTS,Intermediate/Advanced courses from at least three distinct Subjects: Courses cross-listed in JOURN may not count toward this requirement.,,,,,1255,2
+256,8,TRACKS,"Students must complete one of two tracks: Journalism, which focuses on reporting, or Strategic Communication, which focuses on forms of persuasive communication that includes advertising and public relations).",,,,,1255,2
+256,9,TRACKS,"JOURN 475: Special Topics courses may count for either track, or no track, depending on Topic. Consult the advisor for this major to determine eligibility of JOURN 475 to meet a major requirement.",,,,,1256,1
+256,10,TRACKS,Students planning to complete both tracks should consult with the undergraduate academic advisor about course availability and planning.,,,,,1256,1
+256,11,Journalism,,all,,,,1255,2
+256,12,Journalism,Advanced Reporting - one course:,courses,1,4,4,1255,2
+256,13,Journalism,Total Credits,,,8,8,1255,2
 256,14,Strategic Communication,,all,,,,1255,2
 256,15,Strategic Communication,Advanced Strategic Communication—one course:,courses,1,4,4,1255,2
 256,16,Strategic Communication,Total Credits,,,8,8,1255,2

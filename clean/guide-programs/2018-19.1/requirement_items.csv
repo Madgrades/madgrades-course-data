@@ -10405,9 +10405,9 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 148,3,5,1,LITTRANS 256,Lit in Translation: Images of the Individual in the Italian Renaissance,,,674,2
 148,3,6,1,LITTRANS 260,Italy and the Invention of America: from Columbus to World War II,,,674,2
 148,3,7,1,LITTRANS 410,In Translation: Special Topics in Italian Literature,,,674,2
-149,4,1,1,GEN&WS 101,"Gender, Women, and Cultural Representation (only one of these courses may count toward the major)",3,3,677,1
-149,4,1,2,GEN&WS 102,"Gender, Women, and Society in Global Perspective",,,677,1
-149,4,2,1,GEN&WS 103,Women and Their Bodies in Health and Disease,3,3,677,1
+149,5,1,1,GEN&WS 101,"Gender, Women, and Cultural Representation (only one of these courses may count toward the major)",3,3,677,1
+149,5,1,2,GEN&WS 102,"Gender, Women, and Society in Global Perspective",,,677,1
+149,5,2,1,GEN&WS 103,Women and Their Bodies in Health and Disease,3,3,677,1
 149,7,1,1,GEN&WS/HIST SCI/MED HIST 524,The Medical History of Sex and Sexuality,3,3,677,1
 149,7,2,1,GEN&WS 530,Biology and Gender,3,3,677,1
 149,7,3,1,GEN&WS/HIST SCI/MED HIST 531,Women and Health in American History,3,3,677,1
@@ -10557,9 +10557,9 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 149,15,1,1,GEN&WS 640,Capstone Seminar in Gender and Women's Studies,,,680,1
 149,15,2,1,GEN&WS 681 & GEN&WS 682,Senior Honors Thesis I and Senior Honors Thesis II,,,680,1
 149,15,3,1,GEN&WS 691 & GEN&WS 682,Senior Thesis I and Senior Honors Thesis II,,,680,1
-150,4,1,1,GEN&WS 101,"Gender, Women, and Cultural Representation (only one of these courses may count toward the major)",3,3,684,1
-150,4,1,2,GEN&WS 102,"Gender, Women, and Society in Global Perspective",,,684,1
-150,4,2,1,GEN&WS 103,Women and Their Bodies in Health and Disease,3,3,684,1
+150,5,1,1,GEN&WS 101,"Gender, Women, and Cultural Representation (only one of these courses may count toward the major)",3,3,684,1
+150,5,1,2,GEN&WS 102,"Gender, Women, and Society in Global Perspective",,,684,1
+150,5,2,1,GEN&WS 103,Women and Their Bodies in Health and Disease,3,3,684,1
 150,7,1,1,GEN&WS/HIST SCI/MED HIST 524,The Medical History of Sex and Sexuality,3,3,684,1
 150,7,2,1,GEN&WS 530,Biology and Gender,3,3,684,1
 150,7,3,1,GEN&WS/HIST SCI/MED HIST 531,Women and Health in American History,3,3,684,1
@@ -23530,18 +23530,18 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 213,7,2,1,PHYSICS 202,General Physics,,,1016,1
 213,7,3,1,PHYSICS 208,General Physics,,,1016,1
 213,7,4,1,PHYSICS 248,A Modern Introduction to Physics,,,1016,1
-213,11,1,1,ZOOLOGY/BIOLOGY/BOTANY 151,Introductory Biology,,,1016,1
-213,11,2,1,ZOOLOGY/BIOLOGY/BOTANY 152,Introductory Biology,,,1016,1
-213,12,1,1,BIOCORE 381,"Evolution, Ecology, and Genetics",,,1016,1
-213,12,2,1,BIOCORE 383,Cellular Biology,,,1016,1
-213,12,3,1,BIOCORE 485,Organismal Biology,,,1016,1
-213,12,4,1,BIOCORE 587,Biological Interactions,,,1016,1
-213,13,1,1,BIOCORE 382,"Evolution, Ecology, and Genetics Laboratory",,,1016,1
-213,13,2,1,BIOCORE 384,Cellular Biology Laboratory,,,1016,1
-213,13,3,1,BIOCORE 486,Organismal Biology Laboratory,,,1016,1
-213,14,1,1,ZOOLOGY/BIOLOGY 101,Animal Biology,,,1016,1
-213,14,2,1,ZOOLOGY/BIOLOGY 102,Animal Biology Laboratory,,,1016,1
-213,14,3,1,BOTANY/BIOLOGY 130,General Botany,,,1016,1
+213,12,1,1,ZOOLOGY/BIOLOGY/BOTANY 151,Introductory Biology,,,1016,1
+213,12,2,1,ZOOLOGY/BIOLOGY/BOTANY 152,Introductory Biology,,,1016,1
+213,13,1,1,BIOCORE 381,"Evolution, Ecology, and Genetics",,,1016,1
+213,13,2,1,BIOCORE 383,Cellular Biology,,,1016,1
+213,13,3,1,BIOCORE 485,Organismal Biology,,,1016,1
+213,13,4,1,BIOCORE 587,Biological Interactions,,,1016,1
+213,14,1,1,BIOCORE 382,"Evolution, Ecology, and Genetics Laboratory",,,1016,1
+213,14,2,1,BIOCORE 384,Cellular Biology Laboratory,,,1016,1
+213,14,3,1,BIOCORE 486,Organismal Biology Laboratory,,,1016,1
+213,15,1,1,ZOOLOGY/BIOLOGY 101,Animal Biology,,,1016,1
+213,15,2,1,ZOOLOGY/BIOLOGY 102,Animal Biology Laboratory,,,1016,1
+213,15,3,1,BOTANY/BIOLOGY 130,General Botany,,,1016,1
 213,16,1,1,ZOOLOGY/PSYCH 523,Neurobiology,3,3,1016,2
 213,17,1,1,PSYCH 454,Behavioral Neuroscience,3,3,1016,2
 213,18,1,1,ZOOLOGY 500,Undergraduate Neurobiology Seminar,1,1,1016,2
@@ -23720,18 +23720,18 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 214,7,2,1,PHYSICS 202,General Physics,,,1022,1
 214,7,3,1,PHYSICS 208,General Physics,,,1022,1
 214,7,4,1,PHYSICS 248,A Modern Introduction to Physics,,,1022,1
-214,11,1,1,ZOOLOGY/BIOLOGY/BOTANY 151,Introductory Biology,,,1022,1
-214,11,2,1,ZOOLOGY/BIOLOGY/BOTANY 152,Introductory Biology,,,1022,1
-214,12,1,1,BIOCORE 381,"Evolution, Ecology, and Genetics",,,1022,1
-214,12,2,1,BIOCORE 383,Cellular Biology,,,1022,1
-214,12,3,1,BIOCORE 485,Organismal Biology,,,1022,1
-214,12,4,1,BIOCORE 587,Biological Interactions,,,1022,1
-214,13,1,1,BIOCORE 382,"Evolution, Ecology, and Genetics Laboratory",,,1022,1
-214,13,2,1,BIOCORE 384,Cellular Biology Laboratory,,,1022,1
-214,13,3,1,BIOCORE 486,Organismal Biology Laboratory,,,1022,1
-214,14,1,1,ZOOLOGY/BIOLOGY 101,Animal Biology,,,1022,1
-214,14,2,1,ZOOLOGY/BIOLOGY 102,Animal Biology Laboratory,,,1022,1
-214,14,3,1,BOTANY/BIOLOGY 130,General Botany,,,1022,1
+214,12,1,1,ZOOLOGY/BIOLOGY/BOTANY 151,Introductory Biology,,,1022,1
+214,12,2,1,ZOOLOGY/BIOLOGY/BOTANY 152,Introductory Biology,,,1022,1
+214,13,1,1,BIOCORE 381,"Evolution, Ecology, and Genetics",,,1022,1
+214,13,2,1,BIOCORE 383,Cellular Biology,,,1022,1
+214,13,3,1,BIOCORE 485,Organismal Biology,,,1022,1
+214,13,4,1,BIOCORE 587,Biological Interactions,,,1022,1
+214,14,1,1,BIOCORE 382,"Evolution, Ecology, and Genetics Laboratory",,,1022,1
+214,14,2,1,BIOCORE 384,Cellular Biology Laboratory,,,1022,1
+214,14,3,1,BIOCORE 486,Organismal Biology Laboratory,,,1022,1
+214,15,1,1,ZOOLOGY/BIOLOGY 101,Animal Biology,,,1022,1
+214,15,2,1,ZOOLOGY/BIOLOGY 102,Animal Biology Laboratory,,,1022,1
+214,15,3,1,BOTANY/BIOLOGY 130,General Botany,,,1022,1
 214,16,1,1,ZOOLOGY/PSYCH 523,Neurobiology,3,3,1022,2
 214,17,1,1,PSYCH 454,Behavioral Neuroscience,3,3,1022,2
 214,18,1,1,ZOOLOGY 500,Undergraduate Neurobiology Seminar,1,1,1022,2
@@ -27837,22 +27837,22 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 257,1,2,1,RELIG ST 102,Exploring Religion in Sickness and Health,,,1221,2
 257,1,3,1,RELIG ST 103,Exploring Religion and Sexuality,,,1221,2
 257,2,1,1,RELIG ST 600,Religion in Critical Perspective,3,3,1221,2
-258,2,1,1,JOURN 201,Introduction to Mass Communication,4,4,1225,1
-258,2,2,1,JOURN 202,Mass Communication Practices,6,6,1225,1
-258,2,3,1,JOURN 203,Information for Communication,2,2,1225,1
-258,9,1,1,JOURN 335,Principles and Practices of Reporting,4,4,1225,1
-258,10,1,1,JOURN 401,In-Depth Reporting,,,1225,1
-258,10,2,1,JOURN 404,Interpretation of Contemporary Affairs,,,1225,1
-258,10,3,1,JOURN 405,Creative Nonﬁction,,,1225,1
-258,10,4,1,JOURN 411,Multimedia Design,,,1225,1
-258,10,5,1,JOURN 417,Magazine Publishing,,,1225,2
-258,10,6,1,JOURN 420,Investigative Reporting,,,1225,2
-258,10,7,1,JOURN 425,Video Journalism,,,1225,2
-258,10,8,1,JOURN 426,Community-Based Reporting,,,1225,2
-258,10,9,1,JOURN 453,Strategic Media Relations,,,1225,2
-258,10,10,1,JOURN 455,Emerging Media and the News,,,1225,2
-258,10,11,1,JOURN 456,Long Form Video,,,1225,2
-258,10,12,1,JOURN 475,Special Topics in Advanced Concepts and Skills,,,1225,2
+258,3,1,1,JOURN 201,Introduction to Mass Communication,4,4,1225,1
+258,3,2,1,JOURN 202,Mass Communication Practices,6,6,1225,1
+258,3,3,1,JOURN 203,Information for Communication,2,2,1225,1
+258,11,1,1,JOURN 335,Principles and Practices of Reporting,4,4,1225,1
+258,12,1,1,JOURN 401,In-Depth Reporting,,,1225,1
+258,12,2,1,JOURN 404,Interpretation of Contemporary Affairs,,,1225,1
+258,12,3,1,JOURN 405,Creative Nonﬁction,,,1225,1
+258,12,4,1,JOURN 411,Multimedia Design,,,1225,1
+258,12,5,1,JOURN 417,Magazine Publishing,,,1225,2
+258,12,6,1,JOURN 420,Investigative Reporting,,,1225,2
+258,12,7,1,JOURN 425,Video Journalism,,,1225,2
+258,12,8,1,JOURN 426,Community-Based Reporting,,,1225,2
+258,12,9,1,JOURN 453,Strategic Media Relations,,,1225,2
+258,12,10,1,JOURN 455,Emerging Media and the News,,,1225,2
+258,12,11,1,JOURN 456,Long Form Video,,,1225,2
+258,12,12,1,JOURN 475,Special Topics in Advanced Concepts and Skills,,,1225,2
 258,14,1,1,JOURN 345,Principles and Practice of Strategic Communication,4,4,1225,2
 258,15,1,1,JOURN 411,Multimedia Design,,,1225,2
 258,15,2,1,JOURN 417,Magazine Publishing,,,1225,2
@@ -27887,22 +27887,22 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 258,19,4,1,JOURN 670,Community Service Learning: Technology for Social Change,,,1226,1
 258,19,5,1,JOURN/L I S 677,Concepts and Tools for Data Analysis and Visualization,,,1226,1
 258,19,6,1,JOURN 678,Legal & Ethical Dimensions of Emerging Media,,,1226,1
-259,2,1,1,JOURN 201,Introduction to Mass Communication,4,4,1228,2
-259,2,2,1,JOURN 202,Mass Communication Practices,6,6,1228,2
-259,2,3,1,JOURN 203,Information for Communication,2,2,1228,2
-259,9,1,1,JOURN 335,Principles and Practices of Reporting,4,4,1229,1
-259,10,1,1,JOURN 401,In-Depth Reporting,,,1229,1
-259,10,2,1,JOURN 404,Interpretation of Contemporary Affairs,,,1229,1
-259,10,3,1,JOURN 405,Creative Nonﬁction,,,1229,1
-259,10,4,1,JOURN 411,Multimedia Design,,,1229,1
-259,10,5,1,JOURN 417,Magazine Publishing,,,1229,1
-259,10,6,1,JOURN 420,Investigative Reporting,,,1229,1
-259,10,7,1,JOURN 425,Video Journalism,,,1229,1
-259,10,8,1,JOURN 426,Community-Based Reporting,,,1229,1
-259,10,9,1,JOURN 453,Strategic Media Relations,,,1229,1
-259,10,10,1,JOURN 455,Emerging Media and the News,,,1229,1
-259,10,11,1,JOURN 456,Long Form Video,,,1229,1
-259,10,12,1,JOURN 475,Special Topics in Advanced Concepts and Skills,,,1229,1
+259,3,1,1,JOURN 201,Introduction to Mass Communication,4,4,1228,2
+259,3,2,1,JOURN 202,Mass Communication Practices,6,6,1228,2
+259,3,3,1,JOURN 203,Information for Communication,2,2,1228,2
+259,11,1,1,JOURN 335,Principles and Practices of Reporting,4,4,1229,1
+259,12,1,1,JOURN 401,In-Depth Reporting,,,1229,1
+259,12,2,1,JOURN 404,Interpretation of Contemporary Affairs,,,1229,1
+259,12,3,1,JOURN 405,Creative Nonﬁction,,,1229,1
+259,12,4,1,JOURN 411,Multimedia Design,,,1229,1
+259,12,5,1,JOURN 417,Magazine Publishing,,,1229,1
+259,12,6,1,JOURN 420,Investigative Reporting,,,1229,1
+259,12,7,1,JOURN 425,Video Journalism,,,1229,1
+259,12,8,1,JOURN 426,Community-Based Reporting,,,1229,1
+259,12,9,1,JOURN 453,Strategic Media Relations,,,1229,1
+259,12,10,1,JOURN 455,Emerging Media and the News,,,1229,1
+259,12,11,1,JOURN 456,Long Form Video,,,1229,1
+259,12,12,1,JOURN 475,Special Topics in Advanced Concepts and Skills,,,1229,1
 259,14,1,1,JOURN 345,Principles and Practice of Strategic Communication,4,4,1229,1
 259,15,1,1,JOURN 411,Multimedia Design,,,1229,1
 259,15,2,1,JOURN 417,Magazine Publishing,,,1229,1

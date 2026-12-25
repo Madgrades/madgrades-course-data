@@ -270,10 +270,10 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 14,27,TECHNICAL ELECTIVES,Select courses from one or more of the following four technical elective categories to bring the total number of credits in the General Program Area or in the selected specialization area to 43. See the BSE Undergraduate Student Handbook for a list of recommended technical electives for various areas of specialization.,,,,,124,1
 14,28,A. INTRODUCTION TO ENGINEERING COURSES (FIRST-YEAR STUDENTS ONLY),,,,,,124,1
 14,29,TECHNICAL ELECTIVES: B. INDEPENDENT STUDY/INSTRUCTION COURSES,"CALS or CoE courses with a 001, 299, 399, or 699 course number. No more than 3 credits of coursework in this category can be used to meet technical elective requirements.",,,,,124,1
-14,30,Part 1. Upper-Level Engineering Courses,This includes BSE courses not taken to meet other curricular requirements. This does not include independent study/ instruction courses.,,,,,124,1
-14,31,Part 1. Upper-Level Engineering Courses,Any Engineering course numbered 300 or above,,,,,124,1
-14,32,Part 2. Upper-Level Science Courses,This includes BSE courses not taken to meet other curricular requirements. This does not include independent study/ instruction courses.,,,,,124,1
-14,33,Part 2. Upper-Level Science Courses,"Advanced biological, natural, and physical science courses (i.e., courses with a B, N, or P designation)",,,,,124,1
+14,30,C. UPPER-LEVEL COURSES: Part 1. Upper-Level Engineering Courses,This includes BSE courses not taken to meet other curricular requirements. This does not include independent study/ instruction courses.,,,,,124,1
+14,31,C. UPPER-LEVEL COURSES: Part 1. Upper-Level Engineering Courses,Any Engineering course numbered 300 or above,,,,,124,1
+14,32,C. UPPER-LEVEL COURSES: Part 2. Upper-Level Science Courses,This includes BSE courses not taken to meet other curricular requirements. This does not include independent study/ instruction courses.,,,,,124,1
+14,33,C. UPPER-LEVEL COURSES: Part 2. Upper-Level Science Courses,"Advanced biological, natural, and physical science courses (i.e., courses with a B, N, or P designation)",,,,,124,1
 14,34,"TECHNICAL ELECTIVES: D. LOWER-LEVEL SCIENCE AND ENGINEERING COURSES, BREADTH COURSES","Elementary and intermediate biological, natural and physical science courses except elementary and intermediate math courses; College of Engineering courses numbered 100 through 299; College of Agricultural and Life Sciences courses, Institute of Environmental Studies courses, and/or School of Business courses. Independent study/instruction courses cannot be counted in this category. No more than 12 credits of coursework in this category can be used to meet technical elective requirements.",,,,,124,2
 14,35,CAPSTONE,,,,,,124,2
 14,36,CAPSTONE,Fundamentals of Engineering Exam,,,,,124,2
@@ -771,9 +771,9 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 37,15,Geospatial Sciences,,,,,,228,2
 37,16,Environmental Policy & Social Perspectives,,,,,,228,2
 37,17,MAJOR ELECTIVES,Students may consult with their environmental sciences advisor regarding pathways to complete the major electives requirement. Students must complete 12 credits of electives either by: 1. distributing 12 credits across at least three categories; 2. focusing 12 credits in a single category.,,,,,229,1
-37,18,Distributed Electives,"Students choosing the Distributed Electives path must complete a total of 12 credits of Environmental Sciences Electives from the categories below, including at least one course from each category (Ecology, Physical Environment, Geospatial Sciences) .",,,,,229,1
-37,19,Distributed Electives,Ecology,,,,,229,1
-37,20,MAJOR ELECTIVES,Students may consult their environmental sciences advisor regarding alternate ways to complete the major electives requirement.,,,,,232,1
+37,18,MAJOR ELECTIVES,Students may consult their environmental sciences advisor regarding alternate ways to complete the major electives requirement.,,,,,232,1
+37,19,Distributed Electives,"Students choosing the Distributed Electives path must complete a total of 12 credits of Environmental Sciences Electives from the categories below, including at least one course from each category (Ecology, Physical Environment, Geospatial Sciences) .",,,,,229,1
+37,20,Distributed Electives,Ecology,,,,,229,1
 37,21,Distributed Electives,Physical Environment,,,,,229,2
 37,22,Distributed Electives,Geospatial Sciences,,,,,230,1
 37,23,Focused Electives,"Students choosing the Focused Electives path must complete a total of 12 credits of Environmental Sciences Electives from one of the following categories (Ecology, Physical Environment, Geospatial Sciences, or Environmental Policy & Social Perspectives).",,,,,230,2
@@ -1327,11 +1327,11 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 57,20,COMPUTER SCIENCES,Total Credits,,,7,8,325,2
 57,21,REQUIRED I SY E COURSES,,all,,,,326,1
 57,22,I SY E FOCUS AREA TECHNICAL ELECTIVES,Choose 1 of the following 6 focus areas.,,,,,326,1
-57,23,Industrial Data Analytics,Choose at least 3:,courses,3,9,9,326,1
-57,24,Industrial Data Analytics,One elective I SY E course other than those listed in the Industrial Data Analytics area,,,3,3,326,1
-57,25,Industrial Data Analytics,Additional elective I SY E courses in any area,,,6,6,326,1
-57,26,Industrial Data Analytics,Total Credits,,,18,18,326,1
-57,27,I SY E FOCUS AREA TECHNICAL ELECTIVES,I SY E 603: The area to which I SY E 603 Special Topics in Engineering Analytics and Operations Research will count is dependent on course topic. Please consult your advisor for details.,,,,,327,1
+57,23,I SY E FOCUS AREA TECHNICAL ELECTIVES,I SY E 603: The area to which I SY E 603 Special Topics in Engineering Analytics and Operations Research will count is dependent on course topic. Please consult your advisor for details.,,,,,327,1
+57,24,Industrial Data Analytics,Choose at least 3:,courses,3,9,9,326,1
+57,25,Industrial Data Analytics,One elective I SY E course other than those listed in the Industrial Data Analytics area,,,3,3,326,1
+57,26,Industrial Data Analytics,Additional elective I SY E courses in any area,,,6,6,326,1
+57,27,Industrial Data Analytics,Total Credits,,,18,18,326,1
 57,28,Applications of Industrial Engineering,Choose at least 3 courses from the following applications:,,,9,9,326,1
 57,29,Applications of Industrial Engineering,Manufacturing,,,,,326,1
 57,30,Applications of Industrial Engineering,Health Systems,,,,,326,2
@@ -1722,15 +1722,15 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 79,8,Capstone,"ANTHRO 352: ANTHRO 352 can count either for a methods course or for the capstone course, but not both.",,,,,425,1
 79,9,Capstone,"ANTHRO 490: ANTHRO 490 is a Topics course. In order to meet the capstone requirement, it must be on an archaeology topic.",,,,,425,1
 79,10,RESIDENCE AND QUALITY OF WORK,"• 2.000 GPA on all certificate-approved courses • At least 11 Certificate credits, taken in Residence",,,,,425,1
-80,1,FOREIGN LANGUAGE,Note: A unit is one year of high school work or one semester/term of college work. • Complete the fourth unit of a foreign language; or • Complete the third unit of a foreign language and the second unit of an additional foreign language.,,,,,428,1
-80,2,Intro-level ART HIST (two required),,courses,2,,,428,2
-80,3,300-level ART HIST (three required),,courses,3,,,428,2
-80,4,400-level ART HIST (two required),,courses,2,,,429,1
-80,5,500-level ART HIST (one required),,courses,1,,,429,2
-80,6,Electives to Meet Minimum Nine Courses Required,ART HIST 100-699,,,,,430,1
-80,7,CHRONOLOGICAL DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from each area:",,,,,430,1
-80,8,Ancient to Medieval,,,,,,430,1
-80,9,REQUIREMENTS FOR THE MAJOR,"ART HIST 305, ART HIST/ASIAN 379, ART HIST 440, ART HIST 475, ART HIST 308, ART HIST/DS 363, ART HIST 364, ART HIST 346, ART HIST 354, ART HIST 355, ART HIST 457, ART HIST 412, ART HIST 413: Course is accepted in one or more Chronological or Geographical areas, but will only apply to one of of those areas. Students with questions should consult the academic advisor for this program.",,,,,432,2
+80,1,REQUIREMENTS FOR THE MAJOR,"ART HIST 305, ART HIST/ASIAN 379, ART HIST 440, ART HIST 475, ART HIST 308, ART HIST/DS 363, ART HIST 364, ART HIST 346, ART HIST 354, ART HIST 355, ART HIST 457, ART HIST 412, ART HIST 413: Course is accepted in one or more Chronological or Geographical areas, but will only apply to one of of those areas. Students with questions should consult the academic advisor for this program.",,,,,432,2
+80,2,FOREIGN LANGUAGE,Note: A unit is one year of high school work or one semester/term of college work. • Complete the fourth unit of a foreign language; or • Complete the third unit of a foreign language and the second unit of an additional foreign language.,,,,,428,1
+80,3,Intro-level ART HIST (two required),,courses,2,,,428,2
+80,4,300-level ART HIST (three required),,courses,3,,,428,2
+80,5,400-level ART HIST (two required),,courses,2,,,429,1
+80,6,500-level ART HIST (one required),,courses,1,,,429,2
+80,7,Electives to Meet Minimum Nine Courses Required,ART HIST 100-699,,,,,430,1
+80,8,CHRONOLOGICAL DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from each area:",,,,,430,1
+80,9,Ancient to Medieval,,,,,,430,1
 80,10,Early Modern (Circa 1400–Circa 1800),,courses,1,,,430,1
 80,11,Modern (Circa 1800–Circa 1945),,courses,1,,,430,2
 80,12,Contemporary (Post 1945),,courses,1,,,431,1
@@ -1743,15 +1743,15 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 80,19,THEORY AND METHOD DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from:",,,,,432,1
 80,20,RESIDENCE AND QUALITY OF WORK,• 2.000 GPA in ART HIST and major courses • 2.000 GPA on 15 upper-level major credits in residence • 15 credits in ART HIST taken on the UW–Madison campus • AP Art History credits may count toward the nine (9) course minimum for the Art History major but not toward the 200-level requirement,,,,,432,2
 80,21,RESIDENCE AND QUALITY OF WORK,ART HIST courses numbered 300-699 are considered upper-level in the major.,,,,,432,2
-81,1,FOREIGN LANGUAGE,Note: A unit is one year of high school work or one semester/term of college work. • Complete the fourth unit of a foreign language; or • Complete the third unit of a foreign language and the second unit of an additional foreign language.,,,,,436,1
-81,2,Intro-level ART HIST (two required),,courses,2,,,436,1
-81,3,300-level ART HIST (three required),,courses,3,,,436,2
-81,4,400-level ART HIST (two required),,courses,2,,,437,1
-81,5,500-level ART HIST (one required),,courses,1,,,437,2
-81,6,Electives to Meet Minimum Nine Courses Required,ART HIST 100-699,,,,,437,2
-81,7,CHRONOLOGICAL DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from each area:",,,,,437,2
-81,8,Ancient to Medieval,,,,,,437,2
-81,9,REQUIREMENTS FOR THE MAJOR,"ART HIST 305, ART HIST/ASIAN 379, ART HIST 440, ART HIST 475, ART HIST 308, ART HIST/DS 363, ART HIST 364, ART HIST 346, ART HIST 354, ART HIST 355, ART HIST 457, ART HIST 412, ART HIST 413: Course is accepted in one or more Chronological or Geographical areas, but will only apply to one of of those areas. Students with questions should consult the academic advisor for this program.",,,,,440,1
+81,1,REQUIREMENTS FOR THE MAJOR,"ART HIST 305, ART HIST/ASIAN 379, ART HIST 440, ART HIST 475, ART HIST 308, ART HIST/DS 363, ART HIST 364, ART HIST 346, ART HIST 354, ART HIST 355, ART HIST 457, ART HIST 412, ART HIST 413: Course is accepted in one or more Chronological or Geographical areas, but will only apply to one of of those areas. Students with questions should consult the academic advisor for this program.",,,,,440,1
+81,2,FOREIGN LANGUAGE,Note: A unit is one year of high school work or one semester/term of college work. • Complete the fourth unit of a foreign language; or • Complete the third unit of a foreign language and the second unit of an additional foreign language.,,,,,436,1
+81,3,Intro-level ART HIST (two required),,courses,2,,,436,1
+81,4,300-level ART HIST (three required),,courses,3,,,436,2
+81,5,400-level ART HIST (two required),,courses,2,,,437,1
+81,6,500-level ART HIST (one required),,courses,1,,,437,2
+81,7,Electives to Meet Minimum Nine Courses Required,ART HIST 100-699,,,,,437,2
+81,8,CHRONOLOGICAL DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from each area:",,,,,437,2
+81,9,Ancient to Medieval,,,,,,437,2
 81,10,Early Modern (Circa 1400–Circa 1800),,courses,1,,,438,1
 81,11,Modern (Circa 1800–Circa 1945),,courses,1,,,438,1
 81,12,Contemporary (Post 1945),,courses,1,,,438,2
@@ -2355,22 +2355,22 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 131,11,CERTIFICATE COMPLETION REQUIREMENT,This undergraduate certificate must be completed concurrently with the student’s undergraduate degree. Students cannot delay degree completion to complete the certificate.,,,,,676,2
 132,1,CS&D COURSES,11 courses and 33 credits from:,all,,,,679,2
 132,2,COURSES IN RELATED AREAS,15 credits and one course from each of the following areas:,,,,,679,2
-132,3,Psychology,,courses,1,,,679,2
-132,4,Statistics,,courses,1,,,679,2
-132,5,Linguistics,,courses,1,,,680,1
-132,6,Biological Sciences in the Major,,,,,,680,1
-132,7,COURSES IN RELATED AREAS,"BIOCHEM 104: BIOCHEM 104 can meet either the ""Biological Science in the Major"" or the ""Physical Science in the Major"" requirement, but not both. Please note that this course will not meet students' L&S Physical Science breath degree requirement.",,,,,680,2
+132,3,COURSES IN RELATED AREAS,"BIOCHEM 104: BIOCHEM 104 can meet either the ""Biological Science in the Major"" or the ""Physical Science in the Major"" requirement, but not both. Please note that this course will not meet students' L&S Physical Science breath degree requirement.",,,,,680,2
+132,4,Psychology,,courses,1,,,679,2
+132,5,Statistics,,courses,1,,,679,2
+132,6,Linguistics,,courses,1,,,680,1
+132,7,Biological Sciences in the Major,,,,,,680,1
 132,8,Physical Sciences in the Major,,,,,,680,1
 132,9,ELECTIVES,,,,,,680,1
 132,10,RESIDENCE AND QUALITY OF WORK,"• 2.000 GPA in all CS&D and major courses • 2.000 GPA on 15 upper-level major credits, taken in residence • 15 credits in CS&D, taken on the UW–Madison campus",,,,,680,2
 132,11,RESIDENCE AND QUALITY OF WORK,"2.000 GPA on 15 upper-level major credits, taken in residence: These courses are considered upper level in the major: CS&D 303, CS&D 315, CS&D 318, CS&D 320, CS&D 371, CS&D 424, CS&D 425, CS&D 440, CS&D 699",,,,,680,2
 133,1,CS&D COURSES,11 courses and 33 credits from:,all,,,,683,2
 133,2,COURSES IN RELATED AREAS,15 credits and one course from each of the following areas:,,,,,683,2
-133,3,Psychology,,courses,1,,,683,2
-133,4,Statistics,,courses,1,,,683,2
-133,5,Linguistics,,courses,1,,,684,1
-133,6,Biological Sciences in the Major,,,,,,684,1
-133,7,COURSES IN RELATED AREAS,"BIOCHEM 104: BIOCHEM 104 can meet either the ""Biological Science in the Major"" or the ""Physical Science in the Major"" requirement, but not both. Please note that this course will not meet students' L&S Physical Science breath degree requirement.",,,,,684,2
+133,3,COURSES IN RELATED AREAS,"BIOCHEM 104: BIOCHEM 104 can meet either the ""Biological Science in the Major"" or the ""Physical Science in the Major"" requirement, but not both. Please note that this course will not meet students' L&S Physical Science breath degree requirement.",,,,,684,2
+133,4,Psychology,,courses,1,,,683,2
+133,5,Statistics,,courses,1,,,683,2
+133,6,Linguistics,,courses,1,,,684,1
+133,7,Biological Sciences in the Major,,,,,,684,1
 133,8,Physical Sciences in the Major,,,,,,684,1
 133,9,ELECTIVES,,,,,,684,1
 133,10,RESIDENCE AND QUALITY OF WORK,"• 2.000 GPA in all CS&D and major courses • 2.000 GPA on 15 upper-level major credits, taken in residence • 15 credits in CS&D, taken on the UW–Madison campus",,,,,684,2
@@ -2536,22 +2536,22 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 148,4,REQUIREMENTS FOR THE CERTIFICATE,Students must take 3 credits of TESOL Workshops.,credits,3,3,3,737,1
 148,5,REQUIREMENTS FOR THE CERTIFICATE,Total Credits,,,15,15,737,1
 148,6,RESIDENCE AND QUALITY OF WORK,• Minimum 3.000 GPA in all courses approved for the certificate • At least 8 certificate credits must be completed in residence,,,,,737,1
-149,1,INTRODUCTORY COURSE (PREREQUISITE),,,,,,748,2
-149,2,TOTAL CREDITS,"To complete the French major, 24 credits are needed beyond the introductory course (prerequisite). Please note that only one course taught in English may count towards the French Major.",,,,,748,2
-149,3,REQUIREMENTS FOR THE MAJOR,"FRENCH 211, FRENCH/AFRICAN 216, FRENCH 248, FRENCH 285, FRENCH 288, FRENCH 345, FRENCH/AFRICAN 440, LITTRANS 209, LITTRANS 249, LITTRANS 268, LITTRANS 302, LITTRANS 303: Only one course taught in English may count toward the French Major.",,,,,750,2
-149,4,REQUIRED COURSES IN FRENCH/ FRANCOPHONE LITERATURE AND CULTURE,Complete the Required Courses:,all,,,,748,2
-149,5,REQUIREMENTS FOR THE MAJOR,"FRENCH 321, FRENCH 322, FRENCH 347: FRENCH 321, FRENCH 322, FRENCH 347 are rarely given as course equivalents for courses taken abroad. Students majoring in French who do not take these courses prior to studying abroad and who do not receive these equivalents from courses abroad, will need to take them upon their return.",,,,,750,2
+149,1,REQUIREMENTS FOR THE MAJOR,"FRENCH 211, FRENCH/AFRICAN 216, FRENCH 248, FRENCH 285, FRENCH 288, FRENCH 345, FRENCH/AFRICAN 440, LITTRANS 209, LITTRANS 249, LITTRANS 268, LITTRANS 302, LITTRANS 303: Only one course taught in English may count toward the French Major.",,,,,750,2
+149,2,REQUIREMENTS FOR THE MAJOR,"FRENCH 321, FRENCH 322, FRENCH 347: FRENCH 321, FRENCH 322, FRENCH 347 are rarely given as course equivalents for courses taken abroad. Students majoring in French who do not take these courses prior to studying abroad and who do not receive these equivalents from courses abroad, will need to take them upon their return.",,,,,750,2
+149,3,INTRODUCTORY COURSE (PREREQUISITE),,,,,,748,2
+149,4,TOTAL CREDITS,"To complete the French major, 24 credits are needed beyond the introductory course (prerequisite). Please note that only one course taught in English may count towards the French Major.",,,,,748,2
+149,5,REQUIRED COURSES IN FRENCH/ FRANCOPHONE LITERATURE AND CULTURE,Complete the Required Courses:,all,,,,748,2
 149,6,FRENCH/FRANCOPHONE LITERATURE AND/ OR CULTURE COURSE NUMBERED 400 OR ABOVE,Complete One course from:,courses,1,,,748,2
 149,7,ADDITIONAL FRENCH/FRANCOPHONE LITERATURE AND/OR CULTURE COURSE,Complete One course from:,courses,1,,,749,1
 149,8,LANGUAGE COURSE NUMBERED 300 OR ABOVE,Complete One course from:,courses,1,,,750,1
 149,9,ADDITIONAL FRENCH COURSEWORK TO REACH 24 CREDITS,"Many French majors will need additional elective credit to reach the 24- credit minimum requirement. Depending on the courses taken from the lists above to meet the other French major requirements, some students may need one or more additional elective course(s) to reach this 24-credit minimum. Courses in French numbered 211–699 are eligible electives.",,,,,750,1
 149,10,RESIDENCE AND QUALITY OF WORK,"• 2.000 GPA in all FRENCH and major courses • 2.000 GPA on at least 15 credits of upper-level work in the major, taken in residence • 15 credits in FRENCH taken on campus at UW–Madison",,,,,750,1
 149,11,RESIDENCE AND QUALITY OF WORK,FRENCH 300 and higher are considered upper-level in the major.,,,,,750,1
-150,1,INTRODUCTORY COURSE (PREREQUISITE),,,,,,753,1
-150,2,TOTAL CREDITS,"To complete the French major, 24 credits are needed beyond the introductory course (prerequisite). Please note that only one course taught in English may count towards the French Major.",,,,,753,1
-150,3,REQUIREMENTS FOR THE MAJOR,"FRENCH 211, FRENCH/AFRICAN 216, FRENCH 248, FRENCH 285, FRENCH 288, FRENCH 345, FRENCH/AFRICAN 440, LITTRANS 209, LITTRANS 249, LITTRANS 268, LITTRANS 302, LITTRANS 303: Only one course taught in English may count toward the French Major.",,,,,755,1
-150,4,REQUIRED COURSES IN FRENCH/ FRANCOPHONE LITERATURE AND CULTURE,Complete the Required Courses:,all,,,,753,2
-150,5,REQUIREMENTS FOR THE MAJOR,"FRENCH 321, FRENCH 322, FRENCH 347: FRENCH 321, FRENCH 322, FRENCH 347 are rarely given as course equivalents for courses taken abroad. Students majoring in French who do not take these courses prior to studying abroad and who do not receive these equivalents from courses abroad, will need to take them upon their return.",,,,,755,1
+150,1,REQUIREMENTS FOR THE MAJOR,"FRENCH 211, FRENCH/AFRICAN 216, FRENCH 248, FRENCH 285, FRENCH 288, FRENCH 345, FRENCH/AFRICAN 440, LITTRANS 209, LITTRANS 249, LITTRANS 268, LITTRANS 302, LITTRANS 303: Only one course taught in English may count toward the French Major.",,,,,755,1
+150,2,REQUIREMENTS FOR THE MAJOR,"FRENCH 321, FRENCH 322, FRENCH 347: FRENCH 321, FRENCH 322, FRENCH 347 are rarely given as course equivalents for courses taken abroad. Students majoring in French who do not take these courses prior to studying abroad and who do not receive these equivalents from courses abroad, will need to take them upon their return.",,,,,755,1
+150,3,INTRODUCTORY COURSE (PREREQUISITE),,,,,,753,1
+150,4,TOTAL CREDITS,"To complete the French major, 24 credits are needed beyond the introductory course (prerequisite). Please note that only one course taught in English may count towards the French Major.",,,,,753,1
+150,5,REQUIRED COURSES IN FRENCH/ FRANCOPHONE LITERATURE AND CULTURE,Complete the Required Courses:,all,,,,753,2
 150,6,FRENCH/FRANCOPHONE LITERATURE AND/ OR CULTURE COURSE NUMBERED 400 OR ABOVE,Complete One course from:,courses,1,,,753,2
 150,7,ADDITIONAL FRENCH/FRANCOPHONE LITERATURE AND/OR CULTURE COURSE,Complete One course from:,courses,1,,,754,1
 150,8,LANGUAGE COURSE NUMBERED 300 OR ABOVE,Complete One course from:,courses,1,,,754,2
@@ -2584,10 +2584,10 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 155,1,REQUIREMENTS FOR THE MAJOR,"Majors in Gender and Women’s Studies are required to take foundational work in GEN&WS courses reflecting each of four approaches to knowledge (humanities, social science, theory, and biological or health sciences), one course from three of four issue areas (sexuality, disability and embodiment, race/ethnicity, and global), and a capstone seminar or thesis.",,,,,769,1
 155,2,REQUIREMENTS FOR THE MAJOR,All majors complete a minimum of 30 credits in GEN&WS including:,,,,,769,1
 155,3,REQUIREMENTS FOR THE MAJOR,"A maximum of three courses designated as elementary level may apply in the major, overall. Directed study courses typically do not count toward the minimum credits required in the major.",,,,,773,1
-155,4,INTRODUCTORY GEN&WS,,all,,,,769,1
-155,5,INTRODUCTORY GEN&WS,GEN&WS 101: GEN&WS 101 and GEN&WS 102 cannot both count toward the coursework required in the Gender and Women's Studies major. Students must choose one of these courses.,,,,,773,2
-155,6,APPROACHES,1 course from each area:,,,,,769,1
-155,7,REQUIREMENTS FOR THE MAJOR,"APPROACHES, ISSUE AREAS: A single course may apply to both an Approach and an Issue Area. However, a single course may not apply to more than one Approach or to more than one Issue Area.",,,,,773,2
+155,4,REQUIREMENTS FOR THE MAJOR,"APPROACHES, ISSUE AREAS: A single course may apply to both an Approach and an Issue Area. However, a single course may not apply to more than one Approach or to more than one Issue Area.",,,,,773,2
+155,5,INTRODUCTORY GEN&WS,,all,,,,769,1
+155,6,INTRODUCTORY GEN&WS,GEN&WS 101: GEN&WS 101 and GEN&WS 102 cannot both count toward the coursework required in the Gender and Women's Studies major. Students must choose one of these courses.,,,,,773,2
+155,7,APPROACHES,1 course from each area:,,,,,769,1
 155,8,Biology and Health,,,,,,769,1
 155,9,Humanities,,,,,,769,2
 155,10,Social Science,,,,,,770,2
@@ -2603,10 +2603,10 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 156,1,REQUIREMENTS FOR THE MAJOR,"Majors in Gender and Women’s Studies are required to take foundational work in GEN&WS courses reflecting each of four approaches to knowledge (humanities, social science, theory, and biological or health sciences), one course from three of four issue areas (sexuality, disability and embodiment, race/ethnicity, and global), and a capstone seminar or thesis.",,,,,776,2
 156,2,REQUIREMENTS FOR THE MAJOR,All majors complete a minimum of 30 credits in GEN&WS including:,,,,,776,2
 156,3,REQUIREMENTS FOR THE MAJOR,"A maximum of three courses designated as elementary level may apply in the major, overall. Directed study courses typically do not count toward the minimum credits required in the major.",,,,,781,1
-156,4,INTRODUCTORY GEN&WS,,all,,,,776,2
-156,5,INTRODUCTORY GEN&WS,GEN&WS 101: GEN&WS 101 and GEN&WS 102 cannot both count toward the coursework required in the Gender and Women's Studies major. Students must choose one of these courses.,,,,,781,1
-156,6,APPROACHES,1 course from each area:,,,,,776,2
-156,7,REQUIREMENTS FOR THE MAJOR,"APPROACHES, ISSUE AREAS: A single course may apply to both an Approach and an Issue Area. However, a single course may not apply to more than one Approach or to more than one Issue Area.",,,,,781,1
+156,4,REQUIREMENTS FOR THE MAJOR,"APPROACHES, ISSUE AREAS: A single course may apply to both an Approach and an Issue Area. However, a single course may not apply to more than one Approach or to more than one Issue Area.",,,,,781,1
+156,5,INTRODUCTORY GEN&WS,,all,,,,776,2
+156,6,INTRODUCTORY GEN&WS,GEN&WS 101: GEN&WS 101 and GEN&WS 102 cannot both count toward the coursework required in the Gender and Women's Studies major. Students must choose one of these courses.,,,,,781,1
+156,7,APPROACHES,1 course from each area:,,,,,776,2
 156,8,Biology and Health,,,,,,776,2
 156,9,Humanities,,,,,,777,1
 156,10,Social Science,,,,,,778,1
@@ -2621,8 +2621,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 156,19,RESIDENCE AND QUALITY OF WORK,Courses in GEN&WS with Intermediate or Advanced level designation are considered upper level in the major.,,,,,781,1
 157,1,REQUIREMENTS,"15 credits of which at least 12 credits are in GEN&WS courses, to include:",,,,,783,2
 157,2,REQUIREMENTS,Students cannot take courses pass/fail for credit in the certificate.,,,,,785,2
-157,3,HUMANITIES,Complete one from:,courses,1,3,3,783,2
-157,4,REQUIREMENTS,"GEN&WS 101, GEN&WS 102: Students may not take both GEN&WS 101 and GEN&WS 102 for the certificate.",,,,,785,2
+157,3,REQUIREMENTS,"GEN&WS 101, GEN&WS 102: Students may not take both GEN&WS 101 and GEN&WS 102 for the certificate.",,,,,785,2
+157,4,HUMANITIES,Complete one from:,courses,1,3,3,783,2
 157,5,SOCIAL SCIENCE,Complete one from:,courses,1,3,3,784,2
 157,6,NATURAL AND BIOLOGICAL SCIENCE,Complete one from:,courses,1,3,3,785,1
 157,7,ELECTIVES,Additional courses in GENWS to reach 15 credits for the certificate,,,6,6,785,2
@@ -3529,52 +3529,52 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 231,3,PROGRAM OVERVIEW,Bachelor of Science – AMEP Degree Requirements,,,22,22,1163,1
 231,4,PROGRAM OVERVIEW,AMEP Program Requirements,,,83,83,1163,1
 231,5,PROGRAM OVERVIEW,Total Credits,,,125,125,1163,1
-231,6,FOUNDATIONAL MATHEMATICS,Single Variable Calculus,,,,,1163,2
-231,7,FOUNDATIONAL MATHEMATICS,Complete both.,all,,,,1163,2
-231,8,FOUNDATIONAL MATHEMATICS,Multivariable Calculus,,,,,1163,2
-231,9,FOUNDATIONAL MATHEMATICS,Complete one of the following:,courses,1,4,10,1163,2
-231,10,FOUNDATIONAL MATHEMATICS,Total Credits,,,13,19,1163,2
-231,11,FOUNDATIONAL MATHEMATICS,MATH 375 & MATH 376: MATH 375 may also be used to fulfill the Linear Algebra requirement below. MATH 376 may be used to fulfill the Differential Equations requirement below.,,,,,1165,1
-231,12,FOUNDATIONAL PHYSICS,First Introductory Course,,,,,1163,2
-231,13,FOUNDATIONAL PHYSICS,Complete one of the following:,courses,1,3,5,1163,2
-231,14,FOUNDATIONAL PHYSICS,Second Introductory Course,,,,,1163,2
-231,15,FOUNDATIONAL PHYSICS,Complete one of the following:,courses,1,5,5,1163,2
-231,16,FOUNDATIONAL PHYSICS,Third Introductory Course,,,,,1163,2
-231,17,FOUNDATIONAL PHYSICS,Complete one of the following:,courses,1,3,4,1163,2
-231,18,FOUNDATIONAL PHYSICS,Total Credits,,,11,14,1163,2
-231,19,CHEMISTRY,Complete one of the following:,courses,1,5,9,1163,2
-231,20,MATHEMATICS,Complete at least six courses for 18 credits.,,,,,1164,1
-231,21,MATHEMATICS,Core: Linear Algebra,,,,,1164,1
-231,22,MATHEMATICS,Complete one of the following:,courses,1,3,5,1164,1
-231,23,MATHEMATICS,Core: Differential Equations,,,,,1164,1
-231,24,MATHEMATICS,Complete one of the following:,courses,1,0,5,1164,1
-231,25,MATHEMATICS,Core: Applied Analysis,,,,,1164,1
-231,26,MATHEMATICS,Complete both.,all,,,,1164,1
-231,27,MATHEMATICS,Math Electives,,,,,1164,1
-231,28,MATHEMATICS,Complete at least three courses for 9 credits. Select from:,courses,3,9,9,1164,1
-231,29,MATHEMATICS,Total Credits,,,18,25,1164,1
-231,30,PHYSICS,Complete at least five courses for 15 credits.,,,,,1164,2
-231,31,PHYSICS,Core: Physics,,,,,1164,2
-231,32,PHYSICS,Complete both.,all,,,,1164,2
-231,33,PHYSICS,Physics Electives,,,,,1164,2
-231,34,PHYSICS,Remaining courses/credits from any PHYSICS course numbered 307 and above.,,,9,9,1164,2
-231,35,PHYSICS,Total Credits,,,15,15,1164,2
-231,36,ENGINEERING,Complete 21 credits meeting the following criteria: Must be distinct from any courses used to fulfill math and physics requirements above.,,,21,21,1164,2
-231,37,ENGINEERING,Selected from the following:,,,,,1164,2
-231,38,ENGINEERING,Biomedical Engineering (B M E) 300-699,,,,,1164,2
-231,39,ENGINEERING,Chemical and Biological Engineering (CBE) 300-699,,,,,1164,2
-231,40,ENGINEERING,Civil and Environmental Engineering (CIV ENGR) 300-699,,,,,1164,2
-231,41,ENGINEERING,Electrical and Computer Engineering (E C E) 300-699,,,,,1164,2
-231,42,ENGINEERING,Engineering Mechanics and Aerospace Engineering (E M A) 300-699,,,,,1164,2
-231,43,ENGINEERING,Engineering Physics (E P) 300-699,,,,,1164,2
-231,44,ENGINEERING,Engineering Professional Development (E P D) 300-699,,,,,1164,2
-231,45,ENGINEERING,Geological Engineering (G L E) 300-699,,,,,1164,2
-231,46,ENGINEERING,Industrial and Systems Engineering (I SY E) 300-699,,,,,1164,2
-231,47,ENGINEERING,Interdisciplinary Courses (Engineering) (INTEREGR) 300-699,,,,,1164,2
-231,48,ENGINEERING,Materials Science and Engineering (M S E) 300-699,,,,,1164,2
-231,49,ENGINEERING,Mechanical Engineering (M E) 300-699,,,,,1164,2
-231,50,ENGINEERING,Nuclear Engineering (N E) 300-699,,,,,1164,2
-231,51,AMEP PROGRAM REQUIREMENTS,"LABORATORY EXPERIENCE, COMPUTATIONAL EXPERIENCE: Courses used to fulfill this requirement need not be distinct from courses used to fulfill Mathematics, Physics, and Engineering requirements in AMEP.",,,,,1165,1
+231,6,AMEP PROGRAM REQUIREMENTS,"LABORATORY EXPERIENCE, COMPUTATIONAL EXPERIENCE: Courses used to fulfill this requirement need not be distinct from courses used to fulfill Mathematics, Physics, and Engineering requirements in AMEP.",,,,,1165,1
+231,7,FOUNDATIONAL MATHEMATICS,Single Variable Calculus,,,,,1163,2
+231,8,FOUNDATIONAL MATHEMATICS,Complete both.,all,,,,1163,2
+231,9,FOUNDATIONAL MATHEMATICS,Multivariable Calculus,,,,,1163,2
+231,10,FOUNDATIONAL MATHEMATICS,Complete one of the following:,courses,1,4,10,1163,2
+231,11,FOUNDATIONAL MATHEMATICS,Total Credits,,,13,19,1163,2
+231,12,FOUNDATIONAL MATHEMATICS,MATH 375 & MATH 376: MATH 375 may also be used to fulfill the Linear Algebra requirement below. MATH 376 may be used to fulfill the Differential Equations requirement below.,,,,,1165,1
+231,13,FOUNDATIONAL PHYSICS,First Introductory Course,,,,,1163,2
+231,14,FOUNDATIONAL PHYSICS,Complete one of the following:,courses,1,3,5,1163,2
+231,15,FOUNDATIONAL PHYSICS,Second Introductory Course,,,,,1163,2
+231,16,FOUNDATIONAL PHYSICS,Complete one of the following:,courses,1,5,5,1163,2
+231,17,FOUNDATIONAL PHYSICS,Third Introductory Course,,,,,1163,2
+231,18,FOUNDATIONAL PHYSICS,Complete one of the following:,courses,1,3,4,1163,2
+231,19,FOUNDATIONAL PHYSICS,Total Credits,,,11,14,1163,2
+231,20,CHEMISTRY,Complete one of the following:,courses,1,5,9,1163,2
+231,21,MATHEMATICS,Complete at least six courses for 18 credits.,,,,,1164,1
+231,22,MATHEMATICS,Core: Linear Algebra,,,,,1164,1
+231,23,MATHEMATICS,Complete one of the following:,courses,1,3,5,1164,1
+231,24,MATHEMATICS,Core: Differential Equations,,,,,1164,1
+231,25,MATHEMATICS,Complete one of the following:,courses,1,0,5,1164,1
+231,26,MATHEMATICS,Core: Applied Analysis,,,,,1164,1
+231,27,MATHEMATICS,Complete both.,all,,,,1164,1
+231,28,MATHEMATICS,Math Electives,,,,,1164,1
+231,29,MATHEMATICS,Complete at least three courses for 9 credits. Select from:,courses,3,9,9,1164,1
+231,30,MATHEMATICS,Total Credits,,,18,25,1164,1
+231,31,PHYSICS,Complete at least five courses for 15 credits.,,,,,1164,2
+231,32,PHYSICS,Core: Physics,,,,,1164,2
+231,33,PHYSICS,Complete both.,all,,,,1164,2
+231,34,PHYSICS,Physics Electives,,,,,1164,2
+231,35,PHYSICS,Remaining courses/credits from any PHYSICS course numbered 307 and above.,,,9,9,1164,2
+231,36,PHYSICS,Total Credits,,,15,15,1164,2
+231,37,ENGINEERING,Complete 21 credits meeting the following criteria: Must be distinct from any courses used to fulfill math and physics requirements above.,,,21,21,1164,2
+231,38,ENGINEERING,Selected from the following:,,,,,1164,2
+231,39,ENGINEERING,Biomedical Engineering (B M E) 300-699,,,,,1164,2
+231,40,ENGINEERING,Chemical and Biological Engineering (CBE) 300-699,,,,,1164,2
+231,41,ENGINEERING,Civil and Environmental Engineering (CIV ENGR) 300-699,,,,,1164,2
+231,42,ENGINEERING,Electrical and Computer Engineering (E C E) 300-699,,,,,1164,2
+231,43,ENGINEERING,Engineering Mechanics and Aerospace Engineering (E M A) 300-699,,,,,1164,2
+231,44,ENGINEERING,Engineering Physics (E P) 300-699,,,,,1164,2
+231,45,ENGINEERING,Engineering Professional Development (E P D) 300-699,,,,,1164,2
+231,46,ENGINEERING,Geological Engineering (G L E) 300-699,,,,,1164,2
+231,47,ENGINEERING,Industrial and Systems Engineering (I SY E) 300-699,,,,,1164,2
+231,48,ENGINEERING,Interdisciplinary Courses (Engineering) (INTEREGR) 300-699,,,,,1164,2
+231,49,ENGINEERING,Materials Science and Engineering (M S E) 300-699,,,,,1164,2
+231,50,ENGINEERING,Mechanical Engineering (M E) 300-699,,,,,1164,2
+231,51,ENGINEERING,Nuclear Engineering (N E) 300-699,,,,,1164,2
 231,52,LABORATORY EXPERIENCE,Completed with a minimum of 3 credits selected from the options below.,,,0,3,1164,2
 231,53,LABORATORY EXPERIENCE,The following course applies as 3 credits of lab:,,,,,1164,2
 231,54,LABORATORY EXPERIENCE,The following courses apply as 2 credits of lab each:,,,,,1164,2
@@ -4294,11 +4294,11 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 275,5,INTRODUCTORY REQUIREMENTS,Total Credits,,,25,25,1375,1
 275,6,INTRODUCTORY REQUIREMENTS,Intermediate/Advanced courses from at least three distinct Subjects: Courses cross-listed in JOURN may not count toward this requirement.,,,,,1375,1
 275,7,CONCENTRATIONS,"Students must complete one of two concentrations: Journalism, which focuses on reporting, or Strategic Communication, which focuses on forms of persuasive communication that includes advertising and public relations).",,,,,1375,1
-275,8,CONCENTRATIONS,Students planning to complete both concentrations should consult with the undergraduate academic advisor about course availability and planning.,,,,,1376,1
-275,9,Journalism,,all,,,,1375,1
-275,10,Journalism,Advanced Reporting - one course:,courses,1,4,4,1375,1
-275,11,Journalism,Total Credits,,,8,8,1375,1
-275,12,CONCENTRATIONS,"JOURN 475: Special Topics courses may count for either concentration, or no concentration, depending on Topic. Consult the advisor for this major to determine eligibility of JOURN 475 to meet a major requirement.",,,,,1376,1
+275,8,CONCENTRATIONS,"JOURN 475: Special Topics courses may count for either concentration, or no concentration, depending on Topic. Consult the advisor for this major to determine eligibility of JOURN 475 to meet a major requirement.",,,,,1376,1
+275,9,CONCENTRATIONS,Students planning to complete both concentrations should consult with the undergraduate academic advisor about course availability and planning.,,,,,1376,1
+275,10,Journalism,,all,,,,1375,1
+275,11,Journalism,Advanced Reporting - one course:,courses,1,4,4,1375,1
+275,12,Journalism,Total Credits,,,8,8,1375,1
 275,13,Strategic Communication,,all,,,,1375,2
 275,14,Strategic Communication,Advanced Strategic Communication—one course:,courses,1,4,4,1375,2
 275,15,Strategic Communication,Total Credits,,,8,8,1375,2
@@ -4315,11 +4315,11 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 276,5,INTRODUCTORY REQUIREMENTS,Total Credits,,,25,25,1380,1
 276,6,INTRODUCTORY REQUIREMENTS,Intermediate/Advanced courses from at least three distinct Subjects: Courses cross-listed in JOURN may not count toward this requirement.,,,,,1380,1
 276,7,CONCENTRATIONS,"Students must complete one of two concentrations: Journalism, which focuses on reporting, or Strategic Communication, which focuses on forms of persuasive communication that includes advertising and public relations).",,,,,1380,1
-276,8,CONCENTRATIONS,Students planning to complete both concentrations should consult with the undergraduate academic advisor about course availability and planning.,,,,,1381,1
-276,9,Journalism,,all,,,,1380,1
-276,10,Journalism,Advanced Reporting - one course:,courses,1,4,4,1380,1
-276,11,Journalism,Total Credits,,,8,8,1380,1
-276,12,CONCENTRATIONS,"JOURN 475: Special Topics courses may count for either concentration, or no concentration, depending on Topic. Consult the advisor for this major to determine eligibility of JOURN 475 to meet a major requirement.",,,,,1381,1
+276,8,CONCENTRATIONS,"JOURN 475: Special Topics courses may count for either concentration, or no concentration, depending on Topic. Consult the advisor for this major to determine eligibility of JOURN 475 to meet a major requirement.",,,,,1381,1
+276,9,CONCENTRATIONS,Students planning to complete both concentrations should consult with the undergraduate academic advisor about course availability and planning.,,,,,1381,1
+276,10,Journalism,,all,,,,1380,1
+276,11,Journalism,Advanced Reporting - one course:,courses,1,4,4,1380,1
+276,12,Journalism,Total Credits,,,8,8,1380,1
 276,13,Strategic Communication,,all,,,,1380,1
 276,14,Strategic Communication,Advanced Strategic Communication—one course:,courses,1,4,4,1380,2
 276,15,Strategic Communication,Total Credits,,,8,8,1380,2
