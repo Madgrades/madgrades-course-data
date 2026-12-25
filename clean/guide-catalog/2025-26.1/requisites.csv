@@ -5679,7 +5679,7 @@ LEGAL ST/SOC 694,Declared in Criminal Justice certificate and LEGAL ST/SOC 131,f
 LEGAL ST 699,Consent of instructor,full,"{""type"":""consent"",""of"":""instructor"",""id"":""consent:instructor""}",[]
 L I S 201,Satisfied Communications A requirement,full,"{""type"":""gened"",""code"":""COMM-A"",""id"":""gened:comm-a""}",[]
 L I S 202,None,none,"{""type"":""none""}",[]
-L I S 220,Satisfied Communications A requirement or concurrent enrollment,full,"{""type"":""gened"",""code"":""COMM-A"",""id"":""gened:comm-a""}",[]
+L I S 220,Satisfied Communications A requirement or concurrent enrollment,unparsed,"{""type"":""unparsed"",""text"":""Satisfied Communications A requirement or concurrent enrollment"",""mentions"":[]}",[]
 L I S 301,None,none,"{""type"":""none""}",[]
 L I S 340,Sophomore standing,full,"{""type"":""standing"",""levels"":[""sophomore""],""only"":false,""ids"":[""standing:sophomore""]}",[]
 L I S 341,Sophomore standing,full,"{""type"":""standing"",""levels"":[""sophomore""],""only"":false,""ids"":[""standing:sophomore""]}",[]

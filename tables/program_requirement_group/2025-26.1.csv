@@ -182,7 +182,7 @@ guide-catalog:ay:2025-26:1,ay:2025-26,12,14,MAJOR REQUIREMENTS,Complete one of t
 guide-catalog:ay:2025-26:1,ay:2025-26,12,15,MAJOR REQUIREMENTS,Microbiology Courses,,,,,103,2
 guide-catalog:ay:2025-26:1,ay:2025-26,12,16,MAJOR REQUIREMENTS,Microbiology Core:,,,,,103,2
 guide-catalog:ay:2025-26:1,ay:2025-26,12,17,MAJOR REQUIREMENTS,"Complete all of the following courses (except where noted, all microbiology core courses are offered every fall and spring semester):",all,,,,103,2
-guide-catalog:ay:2025-26:1,ay:2025-26,12,18,MAJOR REQUIREMENTS,Microbiology Capstone (required):,,,,,103,2
+guide-catalog:ay:2025-26:1,ay:2025-26,12,18,MAJOR REQUIREMENTS,Microbiology Capstone (required):,all,,,,103,2
 guide-catalog:ay:2025-26:1,ay:2025-26,12,19,MAJOR REQUIREMENTS,Microbiology Electives,,,,,103,2
 guide-catalog:ay:2025-26:1,ay:2025-26,12,20,MAJOR REQUIREMENTS,Complete at least 6 credits; at least 3 credits must come from Set A. Note that not all elective courses are offered every semester.,,,,,103,2
 guide-catalog:ay:2025-26:1,ay:2025-26,12,21,MAJOR REQUIREMENTS,Set A:,,,3,6,103,2
@@ -197,14 +197,14 @@ guide-catalog:ay:2025-26:1,ay:2025-26,13,7,Option A (Introductory and Upper-Leve
 guide-catalog:ay:2025-26:1,ay:2025-26,13,8,Option A (Introductory and Upper-Level Biology),Complete one of the following introductory biology options:,courses,1,,,110,1
 guide-catalog:ay:2025-26:1,ay:2025-26,13,9,Option A (Introductory and Upper-Level Biology),And Option A Upper-Level Biology At least 6 credits of upper-level biological science coursework are required (to achieve 16 total credits—more than 6 credits,,,,,110,2
 guide-catalog:ay:2025-26:1,ay:2025-26,13,10,Option A (Introductory and Upper-Level Biology),,,,,,110,2
-guide-catalog:ay:2025-26:1,ay:2025-26,13,11,Option B (Biocore),Complete these lecture courses:,,,,,113,2
+guide-catalog:ay:2025-26:1,ay:2025-26,13,11,Option B (Biocore),Complete these lecture courses:,all,,,,113,2
 guide-catalog:ay:2025-26:1,ay:2025-26,13,12,Option B (Biocore),Complete two of these lab classes:,courses,2,4,4,113,2
 guide-catalog:ay:2025-26:1,ay:2025-26,13,13,Physics Requirements,Complete one of the following options:,courses,1,,,113,2
 guide-catalog:ay:2025-26:1,ay:2025-26,13,14,Physics Requirements,Students should consult with their advisor if they have credit for PHYSICS 103 and PHYSICS 104 to discuss options.,,,,,113,2
 guide-catalog:ay:2025-26:1,ay:2025-26,13,15,BIOCHE MISTRY,"One set of introductory coursework and the capstone course are required, for a total of three BIOCHEM courses.",,,,,113,2
 guide-catalog:ay:2025-26:1,ay:2025-26,13,16,Introductory Courses,Complete one of the following options:,courses,1,,,113,2
 guide-catalog:ay:2025-26:1,ay:2025-26,13,17,Introductory Courses,AND one of the following advanced biochemistry electives:,courses,1,,,113,2
-guide-catalog:ay:2025-26:1,ay:2025-26,13,18,Capstone Course (required),,,,,,114,1
+guide-catalog:ay:2025-26:1,ay:2025-26,13,18,Capstone Course (required),,all,,,,114,1
 guide-catalog:ay:2025-26:1,ay:2025-26,14,1,MAJOR REQUIREMENTS,Major Requirements,,,,,119,1
 guide-catalog:ay:2025-26:1,ay:2025-26,14,2,MAJOR REQUIREMENTS,Common Requirements,,,53,53,119,1
 guide-catalog:ay:2025-26:1,ay:2025-26,14,3,MAJOR REQUIREMENTS,General Program Classes and Technical Electives,,,43,43,119,1
@@ -481,7 +481,7 @@ guide-catalog:ay:2025-26:1,ay:2025-26,29,9,REQUIRED COURSES,Capstone,,,,,180,1
 guide-catalog:ay:2025-26:1,ay:2025-26,29,10,Communication Strategy Depth,Complete two of the following:,courses,2,6,6,180,1
 guide-catalog:ay:2025-26:1,ay:2025-26,29,11,Communication Skills and Technologies Depth,Complete two of the following:,courses,2,6,6,180,1
 guide-catalog:ay:2025-26:1,ay:2025-26,30,1,REQUIREMENTS,• At least 9 credits must be taken in residence at UW-Madison,,,,,184,1
-guide-catalog:ay:2025-26:1,ay:2025-26,30,2,REQUIREMENTS,Core Course (Required),,,,,184,1
+guide-catalog:ay:2025-26:1,ay:2025-26,30,2,REQUIREMENTS,Core Course (Required),all,,,,184,1
 guide-catalog:ay:2025-26:1,ay:2025-26,30,3,REQUIREMENTS,"Focus Area, complete one course in each focus area (see lists below)",,,6,6,184,1
 guide-catalog:ay:2025-26:1,ay:2025-26,30,4,REQUIREMENTS,Communication Strategy,,,,,184,1
 guide-catalog:ay:2025-26:1,ay:2025-26,30,5,REQUIREMENTS,Communication Skills & Technology,,,,,184,1
@@ -1079,7 +1079,7 @@ guide-catalog:ay:2025-26:1,ay:2025-26,53,12,SCIENCE,Select one of the following:
 guide-catalog:ay:2025-26:1,ay:2025-26,53,13,ELECTRICAL ENGINEERING CORE,,all,,,,305,1
 guide-catalog:ay:2025-26:1,ay:2025-26,53,14,ELECTRICAL ENGINEERING ADVANCED ELECTIVES,"Students must take 24 credits of advanced electives. A minimum of 21 credits must be from at least three of the six areas. A minimum of two laboratory courses must be taken. • At least 9 credits must be in E C E courses numbered 400 and above. • At least one course must be a capstone design course from the following list: E C E 453 Embedded Microprocessor System Design, E C E 454 Mobile Computing Laboratory, E C E 455 Capstone Design in Electrical and Computer Engineering, E C E 554 Digital Engineering Laboratory. These courses are also indicated in the areas below with a *. • Students can count 1 credit of E C E 1 Cooperative Education Program toward advanced electives. • Students can count up to 6 credits of E C E 399 Independent Study , E C E 489 Honors in Research or E C E 699 Advanced Independent Study towards advanced electives. • Students can take E C E 379 Special Topics in Electrical and Computer Engineering and E C E 601 Special Topics in Electrical and Computer Engineering as advanced electives. • Students can count up to 5 credits of COMP SCI courses numbered 500 and above (not including independent study)",,,,,305,1
 guide-catalog:ay:2025-26:1,ay:2025-26,53,15,Laboratory,Select at least one course from E C E 301 to E C E 317,,,,,305,2
-guide-catalog:ay:2025-26:1,ay:2025-26,53,16,Laboratory,An additional laboratory course must be taken from the following list:,,,,,305,2
+guide-catalog:ay:2025-26:1,ay:2025-26,53,16,Laboratory,An additional laboratory course must be taken from the following list:,courses,1,,,305,2
 guide-catalog:ay:2025-26:1,ay:2025-26,53,17,Fields & Waves,,,,,,306,1
 guide-catalog:ay:2025-26:1,ay:2025-26,53,18,Systems & Control,,,,,,306,1
 guide-catalog:ay:2025-26:1,ay:2025-26,53,19,Power & Machines,,,,,,306,1
@@ -1100,7 +1100,7 @@ guide-catalog:ay:2025-26:1,ay:2025-26,53,33,PROFESSIONAL ELECTIVES,"Students may
 guide-catalog:ay:2025-26:1,ay:2025-26,53,34,COMMUNICATION SKILLS,,all,,,,307,1
 guide-catalog:ay:2025-26:1,ay:2025-26,53,35,LIBERAL STUDIES ELECTIVES,College of Engineering Liberal Studies Requirements,,,,,307,2
 guide-catalog:ay:2025-26:1,ay:2025-26,53,36,LIBERAL STUDIES ELECTIVES,Complete requirements (p. 254),,,15,15,307,2
-guide-catalog:ay:2025-26:1,ay:2025-26,54,1,MACHINE LEARNING AND DATA SCIENCE REQUIRED COURSES,,,,,,309,2
+guide-catalog:ay:2025-26:1,ay:2025-26,54,1,MACHINE LEARNING AND DATA SCIENCE REQUIRED COURSES,,all,,,,309,2
 guide-catalog:ay:2025-26:1,ay:2025-26,54,2,MACHINE LEARNING AND DATA SCIENCE REQUIRED COURSES,Choose one:,courses,1,3,3,309,2
 guide-catalog:ay:2025-26:1,ay:2025-26,54,3,MACHINE LEARNING AND DATA SCIENCE REQUIRED COURSES,,,,,,309,2
 guide-catalog:ay:2025-26:1,ay:2025-26,54,4,MACHINE LEARNING AND DATA SCIENCE ELECTIVE,Choose one as an Advanced or Professional Elective:,courses,1,3,4,309,2
@@ -1492,17 +1492,17 @@ guide-catalog:ay:2025-26:1,ay:2025-26,83,3,Area courses,Complete 6 credits from:
 guide-catalog:ay:2025-26:1,ay:2025-26,83,4,Methods,Complete 6 credits from:,credits,6,6,6,411,2
 guide-catalog:ay:2025-26:1,ay:2025-26,83,5,Field course,,all,,,,412,1
 guide-catalog:ay:2025-26:1,ay:2025-26,83,6,Capstone,Choose from:,,,3,4,412,1
-guide-catalog:ay:2025-26:1,ay:2025-26,84,1,Intro-level ART HIST (two required),,,,,,414,1
-guide-catalog:ay:2025-26:1,ay:2025-26,84,2,300-level ART HIST (three required),,,,,,414,2
-guide-catalog:ay:2025-26:1,ay:2025-26,84,3,400-level ART HIST (two required),,,,,,415,1
-guide-catalog:ay:2025-26:1,ay:2025-26,84,4,500-level ART HIST (one required),,,,,,415,2
+guide-catalog:ay:2025-26:1,ay:2025-26,84,1,Intro-level ART HIST (two required),,courses,2,,,414,1
+guide-catalog:ay:2025-26:1,ay:2025-26,84,2,300-level ART HIST (three required),,courses,3,,,414,2
+guide-catalog:ay:2025-26:1,ay:2025-26,84,3,400-level ART HIST (two required),,courses,2,,,415,1
+guide-catalog:ay:2025-26:1,ay:2025-26,84,4,500-level ART HIST (one required),,courses,1,,,415,2
 guide-catalog:ay:2025-26:1,ay:2025-26,84,5,Electives to Meet Minimum Nine Courses Required,ART HIST 100-699,,,,,415,2
 guide-catalog:ay:2025-26:1,ay:2025-26,84,6,CHRONOLOGICAL DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from each area:",,,,,415,2
 guide-catalog:ay:2025-26:1,ay:2025-26,84,7,Ancient to Medieval,,,,,,415,2
-guide-catalog:ay:2025-26:1,ay:2025-26,84,8,Early Modern (Circa 1400–Circa 1800),,,,,,416,1
+guide-catalog:ay:2025-26:1,ay:2025-26,84,8,Early Modern (Circa 1400–Circa 1800),,courses,1,,,416,1
 guide-catalog:ay:2025-26:1,ay:2025-26,84,9,Modern (Circa 1800–Circa 1945),,,,,,416,2
 guide-catalog:ay:2025-26:1,ay:2025-26,84,10,Modern (Circa 1800–Circa 1945),,,,,,416,2
-guide-catalog:ay:2025-26:1,ay:2025-26,84,11,Contemporary (Post 1945),,,,,,416,2
+guide-catalog:ay:2025-26:1,ay:2025-26,84,11,Contemporary (Post 1945),,courses,1,,,416,2
 guide-catalog:ay:2025-26:1,ay:2025-26,84,12,GEOGRAPHIC DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from three of these five areas:",,,,,417,1
 guide-catalog:ay:2025-26:1,ay:2025-26,84,13,Cross-Cultural/Diaspora,,,,,,417,1
 guide-catalog:ay:2025-26:1,ay:2025-26,84,14,Africa/Middle East,,,,,,417,1
@@ -1510,17 +1510,17 @@ guide-catalog:ay:2025-26:1,ay:2025-26,84,15,Asia,,,,,,417,1
 guide-catalog:ay:2025-26:1,ay:2025-26,84,16,Europe,,,,,,417,2
 guide-catalog:ay:2025-26:1,ay:2025-26,84,17,The Americas,,,,,,417,2
 guide-catalog:ay:2025-26:1,ay:2025-26,84,18,THEORY AND METHOD DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from:",,,,,418,1
-guide-catalog:ay:2025-26:1,ay:2025-26,85,1,Intro-level ART HIST (two required),,,,,,421,1
-guide-catalog:ay:2025-26:1,ay:2025-26,85,2,300-level ART HIST (three required),,,,,,421,2
-guide-catalog:ay:2025-26:1,ay:2025-26,85,3,400-level ART HIST (two required),,,,,,422,1
-guide-catalog:ay:2025-26:1,ay:2025-26,85,4,500-level ART HIST (one required),,,,,,422,1
+guide-catalog:ay:2025-26:1,ay:2025-26,85,1,Intro-level ART HIST (two required),,courses,2,,,421,1
+guide-catalog:ay:2025-26:1,ay:2025-26,85,2,300-level ART HIST (three required),,courses,3,,,421,2
+guide-catalog:ay:2025-26:1,ay:2025-26,85,3,400-level ART HIST (two required),,courses,2,,,422,1
+guide-catalog:ay:2025-26:1,ay:2025-26,85,4,500-level ART HIST (one required),,courses,1,,,422,1
 guide-catalog:ay:2025-26:1,ay:2025-26,85,5,Electives to Meet Minimum Nine Courses Required,ART HIST 100-699,,,,,422,2
 guide-catalog:ay:2025-26:1,ay:2025-26,85,6,CHRONOLOGICAL DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from each area:",,,,,422,2
 guide-catalog:ay:2025-26:1,ay:2025-26,85,7,Ancient to Medieval,,,,,,422,2
-guide-catalog:ay:2025-26:1,ay:2025-26,85,8,Early Modern (Circa 1400–Circa 1800),,,,,,423,1
+guide-catalog:ay:2025-26:1,ay:2025-26,85,8,Early Modern (Circa 1400–Circa 1800),,courses,1,,,423,1
 guide-catalog:ay:2025-26:1,ay:2025-26,85,9,Modern (Circa 1800–Circa 1945),,,,,,423,1
 guide-catalog:ay:2025-26:1,ay:2025-26,85,10,Modern (Circa 1800–Circa 1945),,,,,,423,2
-guide-catalog:ay:2025-26:1,ay:2025-26,85,11,Contemporary (Post 1945),,,,,,423,2
+guide-catalog:ay:2025-26:1,ay:2025-26,85,11,Contemporary (Post 1945),,courses,1,,,423,2
 guide-catalog:ay:2025-26:1,ay:2025-26,85,12,GEOGRAPHIC DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from three of these five areas:",,,,,423,2
 guide-catalog:ay:2025-26:1,ay:2025-26,85,13,Cross-Cultural/Diaspora,,,,,,423,2
 guide-catalog:ay:2025-26:1,ay:2025-26,85,14,Africa/Middle East,,,,,,424,1
@@ -1844,9 +1844,9 @@ guide-catalog:ay:2025-26:1,ay:2025-26,116,6,CHEMISTRY CORE COURSES,Analytical Ch
 guide-catalog:ay:2025-26:1,ay:2025-26,116,7,CHEMISTRY CORE COURSES,Inorganic Chemistry (1 course),courses,1,4,4,569,2
 guide-catalog:ay:2025-26:1,ay:2025-26,116,8,CHEMISTRY CORE COURSES,Organic Chemistry (3 courses),courses,3,8,8,569,2
 guide-catalog:ay:2025-26:1,ay:2025-26,116,9,CHEMISTRY CORE COURSES,Physical Chemistry,,,8,9,569,2
-guide-catalog:ay:2025-26:1,ay:2025-26,116,10,CHEMISTRY CORE COURSES,Part 1 (1 course),,,,,569,2
-guide-catalog:ay:2025-26:1,ay:2025-26,116,11,CHEMISTRY CORE COURSES,Part 2 (1 course),,,,,569,2
-guide-catalog:ay:2025-26:1,ay:2025-26,116,12,CHEMISTRY CORE COURSES,Part 3 (2 courses),,,,,569,2
+guide-catalog:ay:2025-26:1,ay:2025-26,116,10,CHEMISTRY CORE COURSES,Part 1 (1 course),courses,1,,,569,2
+guide-catalog:ay:2025-26:1,ay:2025-26,116,11,CHEMISTRY CORE COURSES,Part 2 (1 course),courses,1,,,569,2
+guide-catalog:ay:2025-26:1,ay:2025-26,116,12,CHEMISTRY CORE COURSES,Part 3 (2 courses),courses,2,,,569,2
 guide-catalog:ay:2025-26:1,ay:2025-26,116,13,ADVANCED CHEMISTRY AND LABORATORY,Advanced Non-laboratory Coursework,,,5,5,569,2
 guide-catalog:ay:2025-26:1,ay:2025-26,116,14,ADVANCED CHEMISTRY AND LABORATORY,Additional Laboratory Work,,,3,3,570,1
 guide-catalog:ay:2025-26:1,ay:2025-26,117,1,MATH & PHYSICS,Mathematics (1 course),courses,1,4,4,576,1
@@ -1858,14 +1858,14 @@ guide-catalog:ay:2025-26:1,ay:2025-26,117,6,CHEMISTRY CORE COURSES,Analytical Ch
 guide-catalog:ay:2025-26:1,ay:2025-26,117,7,CHEMISTRY CORE COURSES,Inorganic Chemistry (1 course),courses,1,4,4,576,1
 guide-catalog:ay:2025-26:1,ay:2025-26,117,8,CHEMISTRY CORE COURSES,Organic Chemistry (3 courses),courses,3,8,8,576,1
 guide-catalog:ay:2025-26:1,ay:2025-26,117,9,CHEMISTRY CORE COURSES,Physical Chemistry,,,8,9,576,1
-guide-catalog:ay:2025-26:1,ay:2025-26,117,10,CHEMISTRY CORE COURSES,Part 1 (1 course),,,,,576,1
-guide-catalog:ay:2025-26:1,ay:2025-26,117,11,CHEMISTRY CORE COURSES,Part 2 (1 course),,,,,576,1
-guide-catalog:ay:2025-26:1,ay:2025-26,117,12,CHEMISTRY CORE COURSES,Part 3 (2 courses),,,,,576,1
+guide-catalog:ay:2025-26:1,ay:2025-26,117,10,CHEMISTRY CORE COURSES,Part 1 (1 course),courses,1,,,576,1
+guide-catalog:ay:2025-26:1,ay:2025-26,117,11,CHEMISTRY CORE COURSES,Part 2 (1 course),courses,1,,,576,1
+guide-catalog:ay:2025-26:1,ay:2025-26,117,12,CHEMISTRY CORE COURSES,Part 3 (2 courses),courses,2,,,576,1
 guide-catalog:ay:2025-26:1,ay:2025-26,117,13,ADVANCED CHEMISTRY AND LABORATORY,Advanced Non-laboratory Coursework,,,5,5,576,2
 guide-catalog:ay:2025-26:1,ay:2025-26,117,14,ADVANCED CHEMISTRY AND LABORATORY,Additional Laboratory Work,,,3,3,576,2
 guide-catalog:ay:2025-26:1,ay:2025-26,118,1,REQUIREMENTS,Completion of the certificate requires a minimum of 15 credits in,,,,,582,1
-guide-catalog:ay:2025-26:1,ay:2025-26,118,2,REQUIREMENTS,Complete one Introduction Course:,,,,,582,1
-guide-catalog:ay:2025-26:1,ay:2025-26,118,3,REQUIREMENTS,Complete at least one additional course from the following list:,,,3,3,582,1
+guide-catalog:ay:2025-26:1,ay:2025-26,118,2,REQUIREMENTS,Complete one Introduction Course:,courses,1,,,582,1
+guide-catalog:ay:2025-26:1,ay:2025-26,118,3,REQUIREMENTS,Complete at least one additional course from the following list:,courses,1,3,3,582,1
 guide-catalog:ay:2025-26:1,ay:2025-26,118,4,REQUIREMENTS,Complete at least 9 credits of advanced courses:,credits,9,9,9,582,1
 guide-catalog:ay:2025-26:1,ay:2025-26,119,1,REQUIREMENTS FOR THE MAJOR,The major requires a minimum of 30 credits and the specific requirements include:,,,,,584,2
 guide-catalog:ay:2025-26:1,ay:2025-26,119,2,REQUIREMENTS FOR THE MAJOR,Introductory Course,,,,,584,2
@@ -1959,24 +1959,24 @@ guide-catalog:ay:2025-26:1,ay:2025-26,134,2,REQUIREMENTS,Electives (complete thr
 guide-catalog:ay:2025-26:1,ay:2025-26,135,1,REQUIREMENTS,The certificate requires a minimum of six courses and 16 credits. The courses must be distributed as follows:,,,,,645,1
 guide-catalog:ay:2025-26:1,ay:2025-26,135,2,CORE COURSES,Choose one course from this list:,courses,1,,,645,1
 guide-catalog:ay:2025-26:1,ay:2025-26,135,3,DISTRIBUTION,Choose one course from each area (a unique course must be taken to satisfy each area):,,,,,645,1
-guide-catalog:ay:2025-26:1,ay:2025-26,135,4,Digital Practice (P) Courses,,,,,,645,1
-guide-catalog:ay:2025-26:1,ay:2025-26,135,5,Digital Media (M) Courses,,,,,,645,2
-guide-catalog:ay:2025-26:1,ay:2025-26,135,6,Digital Information (I) Courses,,,,,,646,1
-guide-catalog:ay:2025-26:1,ay:2025-26,135,7,Digital Forms (F) Courses,,,,,,646,1
+guide-catalog:ay:2025-26:1,ay:2025-26,135,4,Digital Practice (P) Courses,,courses,1,,,645,1
+guide-catalog:ay:2025-26:1,ay:2025-26,135,5,Digital Media (M) Courses,,courses,1,,,645,2
+guide-catalog:ay:2025-26:1,ay:2025-26,135,6,Digital Information (I) Courses,,courses,1,,,646,1
+guide-catalog:ay:2025-26:1,ay:2025-26,135,7,Digital Forms (F) Courses,,courses,1,,,646,1
 guide-catalog:ay:2025-26:1,ay:2025-26,135,8,CAPSTONE,,,,,,646,2
 guide-catalog:ay:2025-26:1,ay:2025-26,136,1,CS&D COURSES,11 courses and 33 credits from:,,,,,649,1
 guide-catalog:ay:2025-26:1,ay:2025-26,136,2,COURSES IN RELATED AREAS,15 credits and one course from each of the following areas:,,,,,649,1
-guide-catalog:ay:2025-26:1,ay:2025-26,136,3,Psychology,,,,,,649,1
-guide-catalog:ay:2025-26:1,ay:2025-26,136,4,Statistics,,,,,,649,1
-guide-catalog:ay:2025-26:1,ay:2025-26,136,5,Linguistics,,,,,,649,2
+guide-catalog:ay:2025-26:1,ay:2025-26,136,3,Psychology,,courses,1,,,649,1
+guide-catalog:ay:2025-26:1,ay:2025-26,136,4,Statistics,,courses,1,,,649,1
+guide-catalog:ay:2025-26:1,ay:2025-26,136,5,Linguistics,,courses,1,,,649,2
 guide-catalog:ay:2025-26:1,ay:2025-26,136,6,Biological Sciences in the Major,,,,,,649,2
 guide-catalog:ay:2025-26:1,ay:2025-26,136,7,Physical Sciences in the Major,,,,,,649,2
 guide-catalog:ay:2025-26:1,ay:2025-26,136,8,ELECTIVES,,,,,,649,2
 guide-catalog:ay:2025-26:1,ay:2025-26,137,1,CS&D COURSES,11 courses and 33 credits from:,,,,,653,1
 guide-catalog:ay:2025-26:1,ay:2025-26,137,2,COURSES IN RELATED AREAS,15 credits and one course from each of the following areas:,,,,,653,1
-guide-catalog:ay:2025-26:1,ay:2025-26,137,3,Psychology,,,,,,653,1
-guide-catalog:ay:2025-26:1,ay:2025-26,137,4,Statistics,,,,,,653,1
-guide-catalog:ay:2025-26:1,ay:2025-26,137,5,Linguistics,,,,,,653,2
+guide-catalog:ay:2025-26:1,ay:2025-26,137,3,Psychology,,courses,1,,,653,1
+guide-catalog:ay:2025-26:1,ay:2025-26,137,4,Statistics,,courses,1,,,653,1
+guide-catalog:ay:2025-26:1,ay:2025-26,137,5,Linguistics,,courses,1,,,653,2
 guide-catalog:ay:2025-26:1,ay:2025-26,137,6,Biological Sciences in the Major,,,,,,653,2
 guide-catalog:ay:2025-26:1,ay:2025-26,137,7,Physical Sciences in the Major,,,,,,653,2
 guide-catalog:ay:2025-26:1,ay:2025-26,137,8,ELECTIVES,,,,,,653,2
@@ -2757,14 +2757,14 @@ guide-catalog:ay:2025-26:1,ay:2025-26,229,12,REQUIREMENTS,International Policy,,
 guide-catalog:ay:2025-26:1,ay:2025-26,230,1,LANGUAGE,"Complete the fourth unit or higher in a foreign language, by course or by examination",,,0,16,1057,1
 guide-catalog:ay:2025-26:1,ay:2025-26,230,2,CREDIT REQUIREMENT,Students pursuing the linguistics major must complete 30 credits as follows:,,,,,1057,1
 guide-catalog:ay:2025-26:1,ay:2025-26,230,3,Required Foundational Courses (4 courses),,courses,4,,,1057,1
-guide-catalog:ay:2025-26:1,ay:2025-26,230,4,Advanced Linguistics Coursework (2 courses),One 500-level LINGUIS course (choose one of the following):,,,3,3,1057,1
+guide-catalog:ay:2025-26:1,ay:2025-26,230,4,Advanced Linguistics Coursework (2 courses),One 500-level LINGUIS course (choose one of the following):,courses,1,3,3,1057,1
 guide-catalog:ay:2025-26:1,ay:2025-26,230,5,Advanced Linguistics Coursework (2 courses),Capstone course,,,,,1057,1
 guide-catalog:ay:2025-26:1,ay:2025-26,230,6,Electives in the Major (4 courses),Complete 4 of the following:,,,12,12,1057,1
 guide-catalog:ay:2025-26:1,ay:2025-26,230,7,Electives in the Major (4 courses),any LINGUIS course,,,,,1057,1
 guide-catalog:ay:2025-26:1,ay:2025-26,231,1,LANGUAGE,"Complete the fourth unit or higher in a foreign language, by course or by examination",,,0,16,1061,2
 guide-catalog:ay:2025-26:1,ay:2025-26,231,2,CREDIT REQUIREMENT,Students pursuing the linguistics major must complete 30 credits as follows:,,,,,1061,2
 guide-catalog:ay:2025-26:1,ay:2025-26,231,3,Required Foundational Courses (4 courses),,courses,4,,,1061,2
-guide-catalog:ay:2025-26:1,ay:2025-26,231,4,Advanced Linguistics Coursework (2 courses),One 500-level LINGUIS course (choose one of the following):,,,3,3,1061,2
+guide-catalog:ay:2025-26:1,ay:2025-26,231,4,Advanced Linguistics Coursework (2 courses),One 500-level LINGUIS course (choose one of the following):,courses,1,3,3,1061,2
 guide-catalog:ay:2025-26:1,ay:2025-26,231,5,Advanced Linguistics Coursework (2 courses),Capstone course,,,,,1061,2
 guide-catalog:ay:2025-26:1,ay:2025-26,231,6,Electives in the Major (4 courses),Complete 4 of the following:,,,12,12,1061,2
 guide-catalog:ay:2025-26:1,ay:2025-26,231,7,Electives in the Major (4 courses),any LINGUIS course,,,,,1061,2
@@ -2791,7 +2791,7 @@ guide-catalog:ay:2025-26:1,ay:2025-26,233,7,Option A (Introductory and Upper-Lev
 guide-catalog:ay:2025-26:1,ay:2025-26,233,8,Option A (Introductory and Upper-Level Biology),Complete one of the following introductory biology options:,courses,1,,,1069,1
 guide-catalog:ay:2025-26:1,ay:2025-26,233,9,Option A (Introductory and Upper-Level Biology),And Option A Upper-Level Biology At least 6 credits of upper-level biological science coursework are required (to achieve 16 total credits—more than 6 credits,,,,,1069,1
 guide-catalog:ay:2025-26:1,ay:2025-26,233,10,Option A (Introductory and Upper-Level Biology),,,,,,1069,2
-guide-catalog:ay:2025-26:1,ay:2025-26,233,11,Option B (Biocore),Complete these lecture courses:,,,,,1072,2
+guide-catalog:ay:2025-26:1,ay:2025-26,233,11,Option B (Biocore),Complete these lecture courses:,all,,,,1072,2
 guide-catalog:ay:2025-26:1,ay:2025-26,233,12,Option B (Biocore),Complete two of these lab classes:,courses,2,4,4,1072,2
 guide-catalog:ay:2025-26:1,ay:2025-26,233,13,Physics Requirements,Complete one of the following options:,courses,1,,,1072,2
 guide-catalog:ay:2025-26:1,ay:2025-26,233,14,BIOCHEMISTRY,"One set of introductory coursework and the capstone course are required, for a total of three BIOCHEM courses.",,,,,1072,2
@@ -2808,7 +2808,7 @@ guide-catalog:ay:2025-26:1,ay:2025-26,234,7,Option A (Introductory and Upper-Lev
 guide-catalog:ay:2025-26:1,ay:2025-26,234,8,Option A (Introductory and Upper-Level Biology),Complete one of the following introductory biology options:,courses,1,,,1077,1
 guide-catalog:ay:2025-26:1,ay:2025-26,234,9,Option A (Introductory and Upper-Level Biology),And Option A Upper-Level Biology At least 6 credits of upper-level biological science coursework are required (to achieve 16 total credits—more than 6 credits,,,,,1077,1
 guide-catalog:ay:2025-26:1,ay:2025-26,234,10,Option A (Introductory and Upper-Level Biology),,,,,,1077,2
-guide-catalog:ay:2025-26:1,ay:2025-26,234,11,Option B (Biocore),Complete these lecture courses:,,,,,1080,2
+guide-catalog:ay:2025-26:1,ay:2025-26,234,11,Option B (Biocore),Complete these lecture courses:,all,,,,1080,2
 guide-catalog:ay:2025-26:1,ay:2025-26,234,12,Option B (Biocore),Complete two of these lab classes:,courses,2,4,4,1080,2
 guide-catalog:ay:2025-26:1,ay:2025-26,234,13,Physics Requirements,Complete one of the following options:,courses,1,,,1080,2
 guide-catalog:ay:2025-26:1,ay:2025-26,234,14,BIOCHEMISTRY,"One set of introductory coursework and the capstone course are required, for a total of three BIOCHEM courses.",,,,,1080,2
@@ -2832,7 +2832,7 @@ guide-catalog:ay:2025-26:1,ay:2025-26,237,14,REQUIREMENTS FOR THE MAJOR,Complete
 guide-catalog:ay:2025-26:1,ay:2025-26,237,15,REQUIREMENTS FOR THE MAJOR,Microbiology Courses,,,,,1092,1
 guide-catalog:ay:2025-26:1,ay:2025-26,237,16,REQUIREMENTS FOR THE MAJOR,Microbiology Core (all required):,,,,,1092,1
 guide-catalog:ay:2025-26:1,ay:2025-26,237,17,REQUIREMENTS FOR THE MAJOR,"Except where noted, all Microbiology Core courses are offered every fall and spring semester.",,,,,1092,1
-guide-catalog:ay:2025-26:1,ay:2025-26,237,18,REQUIREMENTS FOR THE MAJOR,Microbiology Capstone (required):,,,,,1092,1
+guide-catalog:ay:2025-26:1,ay:2025-26,237,18,REQUIREMENTS FOR THE MAJOR,Microbiology Capstone (required):,all,,,,1092,1
 guide-catalog:ay:2025-26:1,ay:2025-26,237,19,REQUIREMENTS FOR THE MAJOR,Microbiology Electives,,,,,1092,1
 guide-catalog:ay:2025-26:1,ay:2025-26,237,20,REQUIREMENTS FOR THE MAJOR,Complete at least 6 credits; at least 3 credits must come from Set A. Not all elective courses are offered every semester.,,,,,1092,1
 guide-catalog:ay:2025-26:1,ay:2025-26,237,21,REQUIREMENTS FOR THE MAJOR,Set A:,,,3,6,1092,1
@@ -2854,7 +2854,7 @@ guide-catalog:ay:2025-26:1,ay:2025-26,238,14,REQUIREMENTS FOR THE MAJOR,Complete
 guide-catalog:ay:2025-26:1,ay:2025-26,238,15,REQUIREMENTS FOR THE MAJOR,Microbiology Courses,,,,,1096,1
 guide-catalog:ay:2025-26:1,ay:2025-26,238,16,REQUIREMENTS FOR THE MAJOR,Microbiology Core (all required):,,,,,1096,1
 guide-catalog:ay:2025-26:1,ay:2025-26,238,17,REQUIREMENTS FOR THE MAJOR,"Except where noted, all Microbiology Core courses are offered every fall and spring semester.",,,,,1096,1
-guide-catalog:ay:2025-26:1,ay:2025-26,238,18,REQUIREMENTS FOR THE MAJOR,Microbiology Capstone (required):,,,,,1096,1
+guide-catalog:ay:2025-26:1,ay:2025-26,238,18,REQUIREMENTS FOR THE MAJOR,Microbiology Capstone (required):,all,,,,1096,1
 guide-catalog:ay:2025-26:1,ay:2025-26,238,19,REQUIREMENTS FOR THE MAJOR,Microbiology Electives,,,,,1096,1
 guide-catalog:ay:2025-26:1,ay:2025-26,238,20,REQUIREMENTS FOR THE MAJOR,Complete at least 6 credits; at least 3 credits must come from Set A. Not all elective courses are offered every semester.,,,,,1096,1
 guide-catalog:ay:2025-26:1,ay:2025-26,238,21,REQUIREMENTS FOR THE MAJOR,Set A:,,,3,6,1096,1
@@ -3727,9 +3727,9 @@ guide-catalog:ay:2025-26:1,ay:2025-26,316,5,REQUIREMENTS,Elective Courses,,,6,6,
 guide-catalog:ay:2025-26:1,ay:2025-26,316,6,REQUIREMENTS,"Complete a minimum of 6 credits of electives, including at least 3 credits from the Fundamental Electives list.",,,,,1365,1
 guide-catalog:ay:2025-26:1,ay:2025-26,316,7,REQUIREMENTS,Fundamental Electives,,,3,6,1365,1
 guide-catalog:ay:2025-26:1,ay:2025-26,316,8,REQUIREMENTS,Domain Electives,,,0,3,1365,2
-guide-catalog:ay:2025-26:1,ay:2025-26,317,1,MATHEMATICS,Calculus 1 (Complete one):,,,5,10,1367,2
+guide-catalog:ay:2025-26:1,ay:2025-26,317,1,MATHEMATICS,Calculus 1 (Complete one):,courses,1,5,10,1367,2
 guide-catalog:ay:2025-26:1,ay:2025-26,317,2,MATHEMATICS,Calculus 2,,,,,1367,2
-guide-catalog:ay:2025-26:1,ay:2025-26,317,3,MATHEMATICS,Calculus 3 (Complete one):,,,4,5,1367,2
+guide-catalog:ay:2025-26:1,ay:2025-26,317,3,MATHEMATICS,Calculus 3 (Complete one):,courses,1,4,5,1367,2
 guide-catalog:ay:2025-26:1,ay:2025-26,317,4,MATHEMATICS,Linear Algebra (Complete one):,courses,1,3,5,1367,2
 guide-catalog:ay:2025-26:1,ay:2025-26,317,5,COMPUTER PROGRAMMING,Complete one of:,courses,1,3,4,1368,1
 guide-catalog:ay:2025-26:1,ay:2025-26,317,6,STATISTICS,Introductory Statistics & Basic Statistical Language:,,,4,5,1368,1
@@ -3765,9 +3765,9 @@ guide-catalog:ay:2025-26:1,ay:2025-26,317,35,DEPARTMENTAL EXPECTATIONS,Humanitie
 guide-catalog:ay:2025-26:1,ay:2025-26,317,36,DEPARTMENTAL EXPECTATIONS,Physical Science Breadth 3 Biological Science Breadth,,,3,3,1370,2
 guide-catalog:ay:2025-26:1,ay:2025-26,317,37,DEPARTMENTAL EXPECTATIONS,Social Science Breadth 3 Elective,,,3,3,1370,2
 guide-catalog:ay:2025-26:1,ay:2025-26,317,38,DEPARTMENTAL EXPECTATIONS,15,,,15,15,1370,2
-guide-catalog:ay:2025-26:1,ay:2025-26,318,1,MATHEMATICS,Calculus 1 (Complete one):,,,5,10,1372,1
+guide-catalog:ay:2025-26:1,ay:2025-26,318,1,MATHEMATICS,Calculus 1 (Complete one):,courses,1,5,10,1372,1
 guide-catalog:ay:2025-26:1,ay:2025-26,318,2,MATHEMATICS,Calculus 2,,,,,1372,1
-guide-catalog:ay:2025-26:1,ay:2025-26,318,3,MATHEMATICS,Calculus 3 (Complete one):,,,4,5,1372,1
+guide-catalog:ay:2025-26:1,ay:2025-26,318,3,MATHEMATICS,Calculus 3 (Complete one):,courses,1,4,5,1372,1
 guide-catalog:ay:2025-26:1,ay:2025-26,318,4,MATHEMATICS,Linear Algebra (Complete one):,courses,1,3,5,1372,1
 guide-catalog:ay:2025-26:1,ay:2025-26,318,5,COMPUTER PROGRAMMING,Complete one of:,courses,1,3,4,1372,2
 guide-catalog:ay:2025-26:1,ay:2025-26,318,6,STATISTICS,Introductory Statistics & Basic Statistical Language:,,,4,5,1372,2
@@ -4103,7 +4103,7 @@ guide-catalog:ay:2025-26:1,ay:2025-26,348,4,SCHOOL OF BUSINESS REQUIREMENTS,Busi
 guide-catalog:ay:2025-26:1,ay:2025-26,348,5,SCHOOL OF BUSINESS REQUIREMENTS,Business Core Requirement,,,,,1476,2
 guide-catalog:ay:2025-26:1,ay:2025-26,348,6,SCHOOL OF BUSINESS REQUIREMENTS,Business Signature Requirement,,,,,1476,2
 guide-catalog:ay:2025-26:1,ay:2025-26,348,7,BUSINESS: SUPPLY CHAIN MANAGEMENT (SCM) MAJOR REQUIREMENTS,,,,,,1476,2
-guide-catalog:ay:2025-26:1,ay:2025-26,348,8,BUSINESS: SUPPLY CHAIN MANAGEMENT (SCM) MAJOR REQUIREMENTS,Select ONE of the following four courses:,,,3,3,1476,2
+guide-catalog:ay:2025-26:1,ay:2025-26,348,8,BUSINESS: SUPPLY CHAIN MANAGEMENT (SCM) MAJOR REQUIREMENTS,Select ONE of the following four courses:,courses,1,3,3,1476,2
 guide-catalog:ay:2025-26:1,ay:2025-26,349,1,SCHOOL OF BUSINESS REQUIREMENTS,School of Business BBA Requirements,,,,,1480,2
 guide-catalog:ay:2025-26:1,ay:2025-26,349,2,SCHOOL OF BUSINESS REQUIREMENTS,Complete requirements: (p. 1399),,,,,1480,2
 guide-catalog:ay:2025-26:1,ay:2025-26,349,3,SCHOOL OF BUSINESS REQUIREMENTS,School of Business Liberal Studies Requirements,,,,,1480,2
@@ -4165,7 +4165,7 @@ guide-catalog:ay:2025-26:1,ay:2025-26,354,16,Focus Four: Photography (Film and D
 guide-catalog:ay:2025-26:1,ay:2025-26,354,17,Focus Four: Photography (Film and Digital),Development,,,,,1529,2
 guide-catalog:ay:2025-26:1,ay:2025-26,354,18,Focus Four: Photography (Film and Digital),Complete the following:,all,,,,1529,2
 guide-catalog:ay:2025-26:1,ay:2025-26,355,1,AESTHETICS REQUIREMENTS,"The BFA programs require a total of 18 aesthetics credits, including four required courses. The remaining credits will be met by selecting from a list of aesthetics electives. Liberal studies coursework in fine arts and literature can also can count as aesthetics electives. Additional courses may be approved by the art department advisor.",,,,,1532,2
-guide-catalog:ay:2025-26:1,ay:2025-26,355,2,REQUIRED AESTHETICS COURSES,,,,,,1532,2
+guide-catalog:ay:2025-26:1,ay:2025-26,355,2,REQUIRED AESTHETICS COURSES,,all,,,,1532,2
 guide-catalog:ay:2025-26:1,ay:2025-26,355,3,REQUIRED AESTHETICS COURSES,Select two additional courses from the following:,,,8,8,1532,2
 guide-catalog:ay:2025-26:1,ay:2025-26,355,4,REQUIRED AESTHETICS COURSES,"If taken prior to summer, 2018, ART 438 may count toward either the aesthetics or studio requirements, but not both. Effective summer, 2018, it may only count toward the aesthetics requirement. This course is designed for students pursuing graphic design.",,,,,1532,2
 guide-catalog:ay:2025-26:1,ay:2025-26,355,5,AESTHETICS ELECTIVES,Select from the following to complete the required 18 credits. Liberal studies coursework in fine arts and literature can also double count as aesthetics electives.,,,,,1532,2
@@ -4180,13 +4180,13 @@ guide-catalog:ay:2025-26:1,ay:2025-26,355,13,4D Studio,Select one of the followi
 guide-catalog:ay:2025-26:1,ay:2025-26,355,14,Graphics,Select one of the following:,courses,1,,,1536,1
 guide-catalog:ay:2025-26:1,ay:2025-26,355,15,ART COLLOQUIUM,Complete the following:,all,,,,1536,1
 guide-catalog:ay:2025-26:1,ay:2025-26,356,1,AESTHETICS REQUIREMENTS - GRAPHIC DESIGN OPTION,"The BFA Graphic Design option program requires a total of 18 aesthetics credits, including four required courses. The remaining credits will be met by selecting from a list of aesthetics electives. Additional aesthetics courses may be approved by the art department advisor.",,,,,1539,2
-guide-catalog:ay:2025-26:1,ay:2025-26,356,2,REQUIRED AESTHETICS COURSES,,,,,,1539,2
-guide-catalog:ay:2025-26:1,ay:2025-26,356,3,REQUIRED AESTHETICS COURSES,Select one additional courses from the following:,,,4,4,1539,2
+guide-catalog:ay:2025-26:1,ay:2025-26,356,2,REQUIRED AESTHETICS COURSES,,all,,,,1539,2
+guide-catalog:ay:2025-26:1,ay:2025-26,356,3,REQUIRED AESTHETICS COURSES,Select one additional courses from the following:,courses,1,4,4,1539,2
 guide-catalog:ay:2025-26:1,ay:2025-26,356,4,AESTHETICS ELECTIVES,Select from the following to complete the required 18 credits. Liberal studies coursework in fine arts and literature can also double count as aesthetics electives.,,,,,1539,2
 guide-catalog:ay:2025-26:1,ay:2025-26,356,5,Elective Courses,,,,,,1539,2
 guide-catalog:ay:2025-26:1,ay:2025-26,356,6,Elective Courses,All Art History courses,,,,,1540,1
 guide-catalog:ay:2025-26:1,ay:2025-26,356,7,MAJOR REQUIREMENTS - GRAPHIC DESIGN OPTION,"Complete a minimum of 72 studio credits, including the specific coursework below. The BFA degree requires 126 credits. At least 36 credits of major studio coursework be completed in residence at UW–Madison. Art and BFA degree students have priority access to studio courses. Note: Some courses are offered for 3 or 4 credits; it is preferred that the course be taken for 4 credits.",,,,,1542,1
-guide-catalog:ay:2025-26:1,ay:2025-26,356,8,REQUIRED STUDIO FOUNDATION COURSES - GRAPHIC DESIGN OPTION,,,,,,1542,1
+guide-catalog:ay:2025-26:1,ay:2025-26,356,8,REQUIRED STUDIO FOUNDATION COURSES - GRAPHIC DESIGN OPTION,,all,,,,1542,1
 guide-catalog:ay:2025-26:1,ay:2025-26,356,9,REQUIRED STUDIO BREADTH COURSES - GRAPHIC DESIGN OPTION,"Complete one course in each of the Graphic Design, 2D, 3D, and 4D areas. Students will also take ART 508 at least once and complete a 500-level or 600-level art studio course in graphic design and also in another discipline.",,,,,1542,2
 guide-catalog:ay:2025-26:1,ay:2025-26,356,10,Graphic Design,,,,,,1542,2
 guide-catalog:ay:2025-26:1,ay:2025-26,356,11,2D Studio,Select one of the following:,courses,1,,,1542,2
@@ -4206,7 +4206,7 @@ guide-catalog:ay:2025-26:1,ay:2025-26,357,9,4D Studio,Select one of the followin
 guide-catalog:ay:2025-26:1,ay:2025-26,357,10,Graphics,Select one of the following:,courses,1,,,1547,2
 guide-catalog:ay:2025-26:1,ay:2025-26,357,11,ART COLLOQUIUM,Complete the following:,all,,,,1548,1
 guide-catalog:ay:2025-26:1,ay:2025-26,358,1,AESTHETICS REQUIREMENTS - GRAPHIC DESIGN OPTION,,,,,,1551,1
-guide-catalog:ay:2025-26:1,ay:2025-26,358,2,AESTHETICS REQUIREMENTS - GRAPHIC DESIGN OPTION,Select one additional courses from the following:,,,4,4,1551,2
+guide-catalog:ay:2025-26:1,ay:2025-26,358,2,AESTHETICS REQUIREMENTS - GRAPHIC DESIGN OPTION,Select one additional courses from the following:,courses,1,4,4,1551,2
 guide-catalog:ay:2025-26:1,ay:2025-26,358,3,MAJOR REQUIREMENTS - GRAPHIC DESIGN OPTION,"Complete a minimum of 45 studio credits, including the specific coursework below. No more than 58 studio credits will be counted toward the minimum 120 credits required for the BS degree. Thus, if a student wishes to graduate with the minimum of 120 credits, 62 of these credits must be ""non-studio"" coursework. Major residency requirement: Students completing the BS degree must complete at least 24 credits of major studio coursework in residence on the UW–Madison campus. All graphic design coursework must be completed in residence. Art and BFA degree students have priority access to studio courses. Note: Some courses are offered for 3 or 4 credits; it is preferred that the course be taken for 4 credits.",,,,,1551,2
 guide-catalog:ay:2025-26:1,ay:2025-26,358,4,REQUIRED STUDIO FOUNDATION COURSES - GRAPHIC DESIGN OPTION,Complete the following:,all,,,,1551,2
 guide-catalog:ay:2025-26:1,ay:2025-26,358,5,REQUIRED STUDIO BREADTH COURSES - GRAPHIC DESIGN OPTION,"Complete one course in each of the Graphic Design, 2D, 3D, and 4D areas. Students will also take ART 508 at least once and complete a 500-level or 600-level art studio course in graphic design.",,,,,1551,2

@@ -5668,7 +5668,7 @@
 {"code":"LEGAL ST 699","text":"Consent of instructor","status":"full","tree":{"type":"consent","of":"instructor","id":"consent:instructor"},"exclusions":[],"edges":[]}
 {"code":"L I S 201","text":"Satisfied Communications A","status":"full","tree":{"type":"gened","code":"COMM-A","id":"gened:comm-a"},"exclusions":[],"edges":[]}
 {"code":"L I S 202","text":"None","status":"none","tree":{"type":"none"},"exclusions":[],"edges":[]}
-{"code":"L I S 220","text":"Satisfied Communications A or concurrent enrollment","status":"full","tree":{"type":"gened","code":"COMM-A","id":"gened:comm-a"},"exclusions":[],"edges":[]}
+{"code":"L I S 220","text":"Satisfied Communications A or concurrent enrollment","status":"unparsed","tree":{"type":"unparsed","text":"Satisfied Communications A or concurrent enrollment","mentions":[]},"exclusions":[],"edges":[]}
 {"code":"L I S 301","text":"None","status":"none","tree":{"type":"none"},"exclusions":[],"edges":[]}
 {"code":"L I S 340","text":"Sophomore standing","status":"full","tree":{"type":"standing","levels":["sophomore"],"only":false,"ids":["standing:sophomore"]},"exclusions":[],"edges":[]}
 {"code":"L I S 341","text":"Sophomore standing","status":"full","tree":{"type":"standing","levels":["sophomore"],"only":false,"ids":["standing:sophomore"]},"exclusions":[],"edges":[]}
