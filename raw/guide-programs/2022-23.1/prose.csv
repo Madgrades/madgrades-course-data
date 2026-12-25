@@ -879,6 +879,10 @@ line,page,column,start,name,text
 8489,87,1,true,,• Complete at least two credits from either category C or D.
 8490,87,1,true,,"• Complete at least two credits from an unused category (A, B, C,"
 8491,87,1,false,,"D, or E)."
+8964,91,1,true,,Course also approved for lab credit
+8966,91,1,true,,"To count BIOCORE 486 Principles of Physiology Laboratory for capstone,"
+8967,91,1,false,,"students must also complete BIOCORE 382 Evolution, Ecology, and"
+8968,91,1,false,,Genetics Laboratory and BIOCORE 384 Cellular Biology Laboratory.
 9255,93,2,true,,The Evolutionary Biology Named Option allows biology majors to
 9256,93,2,false,,concentrate their studies in evolution and to have this reflected on their
 9257,93,2,false,,transcript. Since there is no evolutionary biology major available at UW–
@@ -914,6 +918,10 @@ line,page,column,start,name,text
 9359,94,2,true,,• Additional courses needed to reach 13 credits of Upper-Level
 9360,94,2,false,,"Breadth in the Major may be taken from any category (A, B, C, D,"
 9361,94,2,false,,E).
+9792,98,2,true,,Course also approved for lab credit
+9794,98,2,true,,"To count BIOCORE 486 Principles of Physiology Laboratory for capstone,"
+9795,98,2,false,,"students must also complete BIOCORE 382 Evolution, Ecology, and"
+9796,98,2,false,,Genetics Laboratory and BIOCORE 384 Cellular Biology Laboratory.
 9856,99,1,true,,"Admissions to the Biology: Plant Biology, B.S. named option have been"
 9857,99,1,false,,suspended as of fall 2021 and will be discontinued as of fall 2024. If you
 9858,99,1,false,,"have any questions, please contact the department."
@@ -951,6 +959,10 @@ line,page,column,start,name,text
 9967,100,1,true,,• Complete at least two credits from either category A or B.
 9968,100,1,true,,• Complete at least two credits from either category C or D.
 9969,100,1,true,,• Complete at least two credits from category E.
+10157,101,2,true,,Course also approved for lab credit
+10159,102,1,true,,"To count BIOCORE 486 Principles of Physiology Laboratory for capstone,"
+10160,102,1,false,,"students must also complete BIOCORE 382 Evolution, Ecology, and"
+10161,102,1,false,,Genetics Laboratoryy and BIOCORE 384 Cellular Biology Laboratory.
 10223,102,2,true,,"The smallest living things – including bacteria, viruses and yeast—may"
 10224,102,2,false,,"not be visible to the human eye, but they have big effects on health, food,"
 10225,102,2,false,,"medicine, energy and the environment. These tiny organisms, called"
@@ -1640,9 +1652,11 @@ line,page,column,start,name,text
 13935,138,2,false,,"Thesis, ENTOM 699 Special Problems can be substituted in special"
 13936,138,2,false,,circumstances (and can double count up to 3 credits in Core Category);
 13937,138,2,false,,see advisor.
-13969,139,1,true,,and Applied Insect Ecology Laboratory can count toward either the
+13968,139,1,true,,ENTOM 450 Basic and Applied Insect Ecology and ENTOM 451 Basic
+13969,139,1,false,,and Applied Insect Ecology Laboratory can count toward either the
 13970,139,1,false,,"organismal or applied categories, not both"
-13995,139,1,true,,and Applied Insect Ecology Laboratory can count toward either the
+13994,139,1,true,,ENTOM 450 Basic and Applied Insect Ecology and ENTOM 451 Basic
+13995,139,1,false,,and Applied Insect Ecology Laboratory can count toward either the
 13996,139,1,false,,"organismal or applied categories, not both"
 14356,142,2,true,,"In addition to the University General Education Requirements, all"
 14357,142,2,false,,undergraduate students in CALS must satisfy a set of college and
@@ -2557,6 +2571,7 @@ line,page,column,start,name,text
 22717,224,2,false,,by advisor and 116 Ag Hall.
 22719,224,2,true,,SOIL SCI 499 capstone required for Turf and Grounds Track.
 23015,227,2,true,,Some courses may fulﬁll GEN ED requirements.
+23057,227,2,true,,"Counts toward Soil Science Major Biology requirements, above."
 24521,242,1,true,,The biology in engineering certiﬁcate (BEC) is designed for engineering
 24522,242,1,false,,students who want to strengthen their biology backgrounds. It is offered
 24523,242,1,false,,especially to encourage engineering students in traditional disciplines to
@@ -2721,6 +2736,79 @@ line,page,column,start,name,text
 25264,249,1,false,,on their transcript and diploma by completing 8 credits of undergraduate
 25265,249,1,false,,"honors research, including a senior thesis. Further information is"
 25266,249,1,false,,available in the department ofﬁce.
+25405,250,2,true,,Med
+25406,250,2,false,,—These courses are identiﬁed as requirements for most medical schools
+25407,250,2,false,,and are included within the 128 degree credits. Students not wishing to
+25408,250,2,false,,attend medical school may choose any of the listed options. Choosing
+25409,250,2,false,,other options (such as CHEM 103/CHEM 104 vs. CHEM 109) will affect
+25410,250,2,false,,the total number of credits.
+25411,250,2,false,,"Medical schools have varying requirements. Liberal electives, free-"
+25412,250,2,false,,"general electives, and zoology electives can often be used to satisfy"
+25413,250,2,false,,"these. Check requirements early. For example, to prepare for the MCAT"
+25414,250,2,false,,it is recommended that students take psychology and sociology. In
+25415,250,2,false,,"addition, some schools require an intermediate humanities or social"
+25416,250,2,false,,science with an intensive writing component (Comm B) or credits in
+25417,250,2,false,,the English department. All these can be fulﬁlled within the liberal
+25418,250,2,false,,studies requirements and thus early planning starting freshman year is
+25419,250,2,false,,important. A good resource is: http://prehealth.wisc.edu/.
+25421,250,2,true,,CHEM 103 General Chemistry I & CHEM 104 General Chemistry II may be
+25422,250,2,false,,"substituted for CHEM 109 Advanced General Chemistry. For this choice,"
+25423,250,2,false,,the excess 4 credits are counted as free-general electives. Most medical
+25424,250,2,false,,schools require one year of basic chemistry. UW–Madison’s medical
+25425,250,2,false,,school (and others) accepts CHEM 109 as a full-year equivalent.
+25427,250,2,true,,INTEREGR 170 Design Practicum is required only for students directly
+25428,250,2,false,,admitted to B M E as freshmen and counts toward the 48 engineering
+25429,250,2,false,,credits.
+25431,250,2,true,,It is highly recommended that students take E M A 201 Statics instead
+25432,250,2,false,,of PHYSICS 201 General Physics. If PHYSICS 201 is chosen instead
+25433,250,2,false,,"of E M A 201, another engineering course from a degree-granting"
+25434,250,2,false,,engineering program might need to be substituted for E M A 201.
+25435,250,2,false,,The excess 5 credits from PHYSICS 201 are counted as free-general
+25436,250,2,false,,elective credits. PHYSICS 207 General Physics & PHYSICS 208
+25437,250,2,false,,General Physics may be used to substitute for PHYSICS 201 General
+25438,250,2,false,,Physics & PHYSICS 202 General Physics.
+25440,250,2,true,,It is recommended that students take statistics and/or computer science
+25441,250,2,false,,in the freshman year for those needing additional core course options.
+25443,250,2,true,,Students who are admitted late to the program and/or students who take
+25444,250,2,false,,"part in another experience (such as co-op and/or study abroad), missing"
+25445,250,2,false,,B M E 200 Biomedical Engineering Design or B M E 300 Biomedical
+25446,250,2,false,,"Engineering Design, may substitute for up to two of these courses for the"
+25447,250,2,false,,semester they are not in the program or at UW-Madison.
+25448,250,2,false,,"Approved substitutions include: B M E 1 Cooperative Education Program,"
+25449,250,2,false,,"engineering research credit, or any 200-level or above additional"
+25450,250,2,false,,engineering technical elective lab experience.
+25451,250,2,false,,For more information on the unique design sequence see: http://
+25452,250,2,false,,bmedesign.engr.wisc.edu/about/.
+25454,250,2,true,,"Premeds or students interested in biomaterials, cellular and tissue"
+25455,250,2,false,,engineering should choose to take CHEM 345 and it is recommended to
+25456,250,2,false,,use Free-General Electives for CHEM 344.
+25458,251,1,true,,Students very serious about medical school or a career in research
+25459,251,1,false,,"and learning about biology may select to apply for BIOCORE, a rigorous"
+25460,251,1,false,,biology honors program:
+25461,251,1,false,,"• BIOCORE 381 Evolution, Ecology, and Genetics"
+25462,251,1,true,,"• BIOCORE 382 Evolution, Ecology, and Genetics Laboratory"
+25463,251,1,true,,• BIOCORE 383 Cellular Biology
+25464,251,1,true,,• BIOCORE 384 Cellular Biology Laboratory
+25465,251,1,true,,• BIOCORE 485 Principles of Physiology
+25466,251,1,true,,• BIOCORE 486 Principles of Physiology Laboratory
+25467,251,1,true,,The BIOCORE courses have limited enrollment and students must
+25468,251,1,false,,be accepted into this program (applying as freshman). It is generally
+25469,251,1,false,,advisable to complete the entire sequence once it is started.
+25470,251,1,false,,"Only BIOCORE 382 Evolution, Ecology, and Genetics Laboratory is not"
+25471,251,1,false,,"required and is not necessary to fulﬁll premed requirements; however, it"
+25472,251,1,false,,is recommended as it has been helpful in understanding the BICORE lab
+25473,251,1,false,,"process. If all the other BIOCORE courses are taken (a total of 16 cr), this"
+25474,251,1,false,,will replace the ZOOLOGY/BIOLOGY 101 Animal Biology and ZOOLOGY/
+25475,251,1,false,,"BIOLOGY 102 Animal Biology Laboratory, the Advanced Life Science"
+25476,251,1,false,,"Elective, ANAT&PHY 335 Physiology, and fulﬁll the Communication B"
+25477,251,1,false,,requirement.
+25479,251,1,true,,The three core courses are all required: B M E 310
+25480,251,1,false,,"Bioinstrumentation, B M E 315 Biomechanics, B M E/PHM SCI 430"
+25481,251,1,false,,"Biological Interactions with Materials, but they can be taken in any order."
+25482,251,1,false,,It is recommended that students take the one in their track of interest
+25483,251,1,false,,"ﬁrst, or as early as possible."
+25485,251,1,true,,ZOOLOGY/BIOLOGY/BOTANY 152 Introductory Biology or BIOCORE 384
+25486,251,1,false,,Cellular Biology Laboratory satisﬁes Communication Part B.
 25638,252,2,true,,Chemical engineers exploit advances in chemistry and biology to create
 25639,252,2,false,,"new products, design chemical processes, develop energy resources,"
 25640,252,2,false,,and protect the environment. Students receive a thorough grounding in
@@ -3294,6 +3382,7 @@ line,page,column,start,name,text
 28121,276,2,true,,"Within this track, the 16 credits of liberal studies can be framed to"
 28122,276,2,false,,match those of the Energy Institute certiﬁcate in Energy Sustainability
 28123,276,2,false,,(p. 301).
+28150,277,1,true,,Only certain G L E 401 topics count as design courses.
 28152,277,1,true,,"Methods for quantifying the long-term effects of development, natural"
 28153,277,1,false,,"resource extraction, and environmental damage are often neglected"
 28154,277,1,false,,or misapplied in cost-beneﬁt life cycle analysis. This track intends to
@@ -3302,7 +3391,8 @@ line,page,column,start,name,text
 28157,277,1,false,,"quantiﬁcation, design, and optimization in relation to the use of natural"
 28158,277,1,false,,resources and construction materials/methods as well as minimizing the
 28159,277,1,false,,long-term impacts of these activities.
-28189,277,2,true,,count as design courses.
+28188,277,2,true,,Only certain G L E 401 Special Topics in Geological Engineering topics
+28189,277,2,false,,count as design courses.
 28191,277,2,true,,The number of fatalities and amount of economic loss due to geohazards
 28192,277,2,false,,"increase every year. These losses may result from various geohazards,"
 28193,277,2,false,,"such as volcanic eruptions, earthquakes, landslides, flooding and"
@@ -3326,6 +3416,7 @@ line,page,column,start,name,text
 28250,278,1,false,,"perform engineering calculations to design, construct, assess the current"
 28251,278,1,false,,"condition (level of safety), and develop repair and retroﬁt solutions for"
 28252,278,1,false,,"civil engineering structures resting on, or constructed in, soil or rock."
+28280,278,1,true,,Only certain G L E 401 topics count as design courses.
 28296,278,2,true,,Students must complete the 16 credits of College of Engineering
 28297,278,2,false,,Liberal Studies Requirements (http://guide.wisc.edu/undergraduate/
 28298,278,2,false,,engineering/#requirementstext).
@@ -3365,7 +3456,8 @@ line,page,column,start,name,text
 28864,284,1,true,,E C E 454 Mobile Computing Laboratory and COMP SCI 407 Foundations
 28865,284,1,false,,of Mobile Systems and Applications cannot both be taken for degree
 28866,284,1,false,,credit.
-28927,284,2,true,,and Differential Equations or MATH 340 Elementary Matrix and Linear
+28926,284,2,true,,Students may only earn degree credit for MATH 320 Linear Algebra
+28927,284,2,false,,and Differential Equations or MATH 340 Elementary Matrix and Linear
 28928,284,2,false,,"Algebra, not both."
 28946,284,2,true,,"All liberal studies credits must be identiﬁed with the letter H, S, L, or Z."
 28947,284,2,false,,Language courses are acceptable without the letter and are considered
@@ -3470,7 +3562,8 @@ line,page,column,start,name,text
 29629,291,1,false,,Senior Design Project for capstone credit.
 29654,291,1,true,,Designated as a capstone course. Students can also take E C E 491
 29655,291,1,false,,Senior Design Project for capstone credit.
-29713,291,2,true,,and Differential Equations or MATH 340 Elementary Matrix and Linear
+29712,291,2,true,,Students may only earn degree credit for MATH 320 Linear Algebra
+29713,291,2,false,,and Differential Equations or MATH 340 Elementary Matrix and Linear
 29714,291,2,false,,"Algebra, not both."
 29732,292,1,true,,"All liberal studies credits must be identiﬁed with the letter H, S, L, or Z."
 29733,292,1,false,,Language courses are acceptable without the letter and are considered
@@ -5240,6 +5333,8 @@ line,page,column,start,name,text
 40273,393,2,true,,• 2.000 GPA in all AFRICAN and major courses
 40275,393,2,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence"
 40276,393,2,true,,"• 15 credits in AFRICAN, taken on the UW–Madison campus"
+40297,393,2,true,,Courses with Intermediate or Advanced level are considered upper level in
+40298,393,2,false,,this major.
 40511,395,2,true,,The mission of the Department of African Cultural Studies is to research
 40512,395,2,false,,and teach the languages and expressive cultures of Africa and Africans
 40513,395,2,false,,around the world. This includes work at the graduate and undergraduate
@@ -5270,6 +5365,8 @@ line,page,column,start,name,text
 40810,398,2,true,,• 2.000 GPA in all AFRICAN and major courses
 40812,398,2,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence"
 40813,398,2,true,,"• 15 credits in AFRICAN, taken on the UW–Madison campus"
+40834,398,2,true,,Courses with Intermediate or Advanced level are considered upper level in
+40835,398,2,false,,this major.
 41082,401,2,true,,A certiﬁcate in American Indian studies is a way of giving recognition
 41083,401,2,false,,to students who have made a significant effort to learn about American
 41084,401,2,false,,Indian culture and the place of American Indians in American society. Stu-
@@ -5421,6 +5518,11 @@ line,page,column,start,name,text
 43278,423,1,true,,• 15 credits in ART HIST taken on the UW–Madison campus
 43279,423,1,true,,• AP Art History credits may count toward the nine (9) course minimum
 43280,423,1,false,,for the Art History major but not toward the 200-level requirement
+43295,423,1,true,,"Course is accepted in one or more Chronological or Geographical areas,"
+43296,423,1,false,,but will only apply to one of of those areas. Students with questions
+43297,423,1,false,,should consult the academic advisor for this program.
+43299,423,1,true,,ART HIST courses numbered 300-699 are considered upper-level in the
+43300,423,1,false,,major.
 43647,426,2,true,,Note: A unit is one year of high school work or one semester/term of
 43648,426,2,false,,college work.
 43649,426,2,true,,• Complete the fourth unit of a foreign language; or
@@ -5437,6 +5539,11 @@ line,page,column,start,name,text
 44139,431,1,true,,• 15 credits in ART HIST taken on the UW–Madison campus
 44140,431,1,true,,• AP Art History credits may count toward the nine (9) course minimum
 44141,431,1,false,,for the Art History major but not toward the 200-level requirement
+44156,431,1,true,,"Course is accepted in one or more Chronological or Geographical areas,"
+44157,431,1,false,,but will only apply to one of of those areas. Students with questions
+44158,431,1,false,,should consult the academic advisor for this program.
+44160,431,1,true,,ART HIST courses numbered 300-699 are considered upper-level in the
+44161,431,1,false,,major.
 44403,433,2,true,,The art history certiﬁcate requires four courses and is open to any
 44404,433,2,false,,undergraduate major.
 44405,433,2,true,,The certiﬁcate is designed to meet twenty-ﬁrst century needs by
@@ -5644,6 +5751,11 @@ line,page,column,start,name,text
 46009,449,2,false,,least 3 credits. This course must be taken before ASIAN 681 .
 46045,449,2,true,,• A two-semester Senior Honors Thesis in ASIAN 681
 46046,449,2,false,,"and ASIAN 682 , for a total of 6 credits."
+46049,449,2,true,,Students who test above 4th semester language must still complete
+46050,449,2,false,,a minimum of 32 credits in the major. These students may complete
+46051,449,2,false,,another language sequence or other coursework as approved by the
+46052,449,2,false,,advisor.
+46054,449,2,true,,Intermediate and Advanced level major courses are upper-level.
 46435,453,2,true,,East Asia
 46436,453,2,false,,The East Asian Studies named option offers a multidisciplinary range
 46437,453,2,false,,"of courses that explore the diverse and vibrant cultures, arts, histories,"
@@ -5792,6 +5904,11 @@ line,page,column,start,name,text
 47307,462,1,false,,least 3 credits. This course must be taken before ASIAN 681 .
 47343,462,2,true,,• A two-semester Senior Honors Thesis in ASIAN 681
 47344,462,2,false,,"and ASIAN 682 , for a total of 6 credits."
+47347,462,2,true,,Students who test above 4th semester language must still complete
+47348,462,2,false,,a minimum of 32 credits in the major. These students may complete
+47349,462,2,false,,another language sequence or other coursework as approved by the
+47350,462,2,false,,advisor.
+47352,462,2,true,,Intermediate and Advanced level major courses are upper-level.
 47739,466,2,true,,East Asia
 47740,466,2,false,,The East Asian Studies named option offers a multidisciplinary range
 47741,466,2,false,,"of courses that explore the diverse and vibrant cultures, arts, histories,"
@@ -6127,12 +6244,28 @@ line,page,column,start,name,text
 51648,505,2,true,,"• 2.000 GPA in all ASTRON, all PHYSICS, and all major courses"
 51650,505,2,true,,• 2.000 GPA on 15 upper-level major credits in residence
 51651,505,2,true,,"• 15 credits in ASTRON and PHYSICS, taken on campus"
+51668,505,2,true,,ASTRON 103 and ASTRON 104 are not required for majors.
+51670,505,2,true,,"ASTRON 310 is a prerequisite for ASTRON 330, ASTRON 335, and"
+51671,505,2,false,,ASTRON 500.
+51673,505,2,true,,"E M A 201, E M A 202, and M E 240 count toward the 28 credits of"
+51674,505,2,false,,"PHYSICS requirement. E M A 201 & E M A 202, or E M A 201 & M E 240"
+51675,505,2,false,,"count as a ﬁrst semester, introductory course (e.g., PHYSICS 247,"
+51676,505,2,false,,"PHYSICS 201, PHYSICS 207)."
+51678,505,2,true,,ASTRON 300-699 and PHYSICS 300-699 are upper-level in the major.
 51984,509,1,true,,"The major requires a minimum of 34 credits in the ﬁeld of specialization,"
 51985,509,1,false,,with at least 6 of these credits in ASTRON and at least 28 credits in
 51986,509,1,false,,PHYSICS.
 52039,509,2,true,,"• 2.000 GPA in all ASTRON, all PHYSICS, and all major courses"
 52041,509,2,true,,• 2.000 GPA on 15 upper-level major credits in residence
 52042,509,2,true,,"• 15 credits in ASTRON and PHYSICS, taken on campus"
+52059,509,2,true,,ASTRON 103 and ASTRON 104 are not required for majors.
+52061,509,2,true,,"ASTRON 310 is a prerequisite for ASTRON 330, ASTRON 335, and"
+52062,509,2,false,,ASTRON 500.
+52064,509,2,true,,"E M A 201, E M A 202, and M E 240 count toward the 28 credits of"
+52065,509,2,false,,"PHYSICS requirement. E M A 201 & E M A 202, or E M A 201 & M E 240"
+52066,509,2,false,,"count as a ﬁrst semester, introductory course (e.g., PHYSICS 247,"
+52067,509,2,false,,"PHYSICS 201, PHYSICS 207)."
+52069,509,2,true,,ASTRON 300-699 and PHYSICS 300-699 are upper-level in the major.
 52296,512,1,true,,The study of atmospheric and oceanic sciences includes all aspects of
 52297,512,1,false,,"the atmosphere and physical oceanography, their mutual interaction, and"
 52298,512,1,false,,their interaction with space and the rest of the earth system. Although a
@@ -6162,6 +6295,10 @@ line,page,column,start,name,text
 52635,515,1,true,,"• 2.000 GPA on 15 upper-level credits in the major, taken in"
 52637,515,1,false,,Residence.
 52638,515,1,true,,"• 15 credits in ATM OCN, taken on campus"
+52655,515,2,true,,Note that core sequence begins in the fall semester only.
+52657,515,2,true,,A maximum 2 credits of Electives may come from Internship or Directed
+52658,515,2,false,,Study courses.
+52660,515,2,true,,ATM OCN 300 through ATM OCN 699 are upper-level in the major.
 52824,517,1,true,,The study of atmospheric and oceanic sciences includes all aspects of
 52825,517,1,false,,"the atmosphere and physical oceanography, their mutual interaction, and"
 52826,517,1,false,,their interaction with space and the rest of the earth system. Although a
@@ -6191,6 +6328,10 @@ line,page,column,start,name,text
 53162,520,1,true,,"• 2.000 GPA on 15 upper-level credits in the major, taken in"
 53164,520,1,false,,Residence.
 53165,520,1,true,,"• 15 credits in ATM OCN, taken on campus"
+53182,520,2,true,,Note that core sequence begins in the fall semester only.
+53184,520,2,true,,A maximum 2 credits of Electives may come from Internship or Directed
+53185,520,2,false,,Study courses.
+53187,520,2,true,,ATM OCN 300 through ATM OCN 699 are upper-level in the major.
 53351,522,1,true,,The Environmental Sciences major satisﬁes the growing demand among
 53352,522,1,false,,"entry-level students for a rigorous, science-based program that promotes"
 53353,522,1,false,,critical thinking and emphasizes environmental problem solving in
@@ -6237,7 +6378,8 @@ line,page,column,start,name,text
 53828,526,2,false,,following categories.
 53997,528,1,true,,Students may consult their environmental sciences advisor regarding
 53998,528,1,false,,alternate ways to complete the major electives requirement.
-54017,528,2,true,,"alternatives (e.g., courses, directed study, senior thesis) to complete the"
+54016,528,2,true,,Students may speak with their environmental science advisor about
+54017,528,2,false,,"alternatives (e.g., courses, directed study, senior thesis) to complete the"
 54018,528,2,false,,"capstone. To be approved, the alternative must be taken for a minimum"
 54019,528,2,false,,"of 3 credits, clearly focused on environmental science, and approved"
 54020,528,2,false,,by the Environmental Sciences Administrative Committee. Students
@@ -6294,7 +6436,8 @@ line,page,column,start,name,text
 54684,534,2,false,,following categories.
 54853,536,2,true,,Students may consult their environmental sciences advisor regarding
 54854,536,2,false,,alternate ways to complete the major electives requirement.
-54873,536,2,true,,"alternatives (e.g., courses, directed study, senior thesis) to complete the"
+54872,536,2,true,,Students may speak with their environmental science advisor about
+54873,536,2,false,,"alternatives (e.g., courses, directed study, senior thesis) to complete the"
 54874,536,2,false,,"capstone. To be approved, the alternative must be taken for a minimum"
 54875,536,2,false,,"of 3 credits, clearly focused on environmental science, and approved"
 54876,536,2,false,,by the Environmental Sciences Administrative Committee. Students
@@ -6417,7 +6560,8 @@ line,page,column,start,name,text
 55487,543,1,false,,(PHYSICS 103-PHYSICS 104 or PHYSICS 201-PHYSICS 202 or
 55488,543,1,false,,PHYSICS 207-PHYSICS 208).
 55490,543,1,true,,30 credits from:
-55589,544,1,true,,ZOOLOGY/BIOLOGY 102 will count towards 30 credits of Botany major.
+55588,544,1,true,,"In addition to BOTANY/BIOLOGY 130, ZOOLOGY/BIOLOGY 101 and/or"
+55589,544,1,false,,ZOOLOGY/BIOLOGY 102 will count towards 30 credits of Botany major.
 55591,544,1,true,,"Completion of the BIOCORE sequence also satisﬁes the Genetics,"
 55592,544,1,false,,Evolution area (BIOCORE 381 & BIOCORE 382 & BIOCORE 383 &
 55593,544,1,false,,BIOCORE 384 & BIOCORE 485).
@@ -6463,7 +6607,8 @@ line,page,column,start,name,text
 55923,547,2,false,,(PHYSICS 103-PHYSICS 104 or PHYSICS 201-PHYSICS 202 or
 55924,547,2,false,,PHYSICS 207-PHYSICS 208).
 55926,547,2,true,,30 credits from:
-56025,548,1,true,,ZOOLOGY/BIOLOGY 102 will count towards 30 credits of Botany major.
+56024,548,1,true,,"In addition to BOTANY/BIOLOGY 130, ZOOLOGY/BIOLOGY 101 and/or"
+56025,548,1,false,,ZOOLOGY/BIOLOGY 102 will count towards 30 credits of Botany major.
 56027,548,1,true,,"Completion of the BIOCORE sequence also satisﬁes the Genetics,"
 56028,548,1,false,,Evolution area (BIOCORE 381 & BIOCORE 382 & BIOCORE 383 &
 56029,548,1,false,,BIOCORE 384 & BIOCORE 485).
@@ -6507,6 +6652,14 @@ line,page,column,start,name,text
 56618,554,1,true,,• 2
 56619,554,1,false,,"2.000 GPA on 15 upper-level major credits, taken in residence"
 56620,554,1,true,,"• 15 credits in the major, taken on the UW–Madison campus"
+56636,554,1,true,,Students may NOT apply both ZOOLOGY 425 Behavioral
+56637,554,1,false,,Ecology and PSYCH 449 Animal Behavior in the conservation biology
+56638,554,1,false,,program.
+56640,554,1,true,,Courses in the major numbered 300 through 699 are considered upper
+56641,554,1,false,,level.
+56643,554,1,true,,"Examples include Botany, Zoology, Environmental Studies; see the"
+56644,554,1,false,,Conservation Biology advisor to verify that your thesis department will be
+56645,554,1,false,,acceptable.
 56768,555,2,true,,Students in the conservation biology major are assigned to a
 56769,555,2,false,,team of advisors composed of a faculty advisor and the major's
 56770,555,2,false,,student services coordinator. See the major's advising page (https://
@@ -6560,6 +6713,14 @@ line,page,column,start,name,text
 57320,560,2,true,,• 2
 57321,560,2,false,,"2.000 GPA on 15 upper-level major credits, taken in residence"
 57322,560,2,true,,"• 15 credits in the major, taken on the UW–Madison campus"
+57338,561,1,true,,Students may NOT apply both ZOOLOGY 425 Behavioral
+57339,561,1,false,,Ecology and PSYCH 449 Animal Behavior in the conservation biology
+57340,561,1,false,,program.
+57342,561,1,true,,Courses in the major numbered 300 through 699 are considered upper
+57343,561,1,false,,level.
+57345,561,1,true,,"Examples include Botany, Zoology, Environmental Studies; see the"
+57346,561,1,false,,Conservation Biology advisor to verify that your thesis department will be
+57347,561,1,false,,acceptable.
 57470,562,1,true,,Students in the conservation biology major are assigned to a
 57471,562,1,false,,team of advisors composed of a faculty advisor and the major's
 57472,562,1,false,,student services coordinator. See the major's advising page (https://
@@ -6691,6 +6852,8 @@ line,page,column,start,name,text
 58441,571,2,true,,• 2.000 GPA in all LEGAL ST and major courses
 58443,571,2,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence"
 58444,571,2,true,,"• 15 credits in LEGAL ST and courses for the major, taken on campus"
+58473,571,2,true,,Upper-level in the major includes all LEGAL ST and major courses that are
+58474,571,2,false,,designated Intermediate or Advanced level.
 58610,573,1,true,,Legal studies is an undergraduate major in the College of Letters &
 58611,573,1,false,,Science. The program's mission is to provide a liberal education across
 58612,573,1,false,,"traditional disciplines, focusing on the theory and operation of law and"
@@ -6785,6 +6948,8 @@ line,page,column,start,name,text
 59112,578,1,true,,• 2.000 GPA in all LEGAL ST and major courses
 59114,578,1,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence"
 59115,578,1,true,,"• 15 credits in LEGAL ST and courses for the major, taken on campus"
+59144,578,1,true,,Upper-level in the major includes all LEGAL ST and major courses that are
+59145,578,1,false,,designated Intermediate or Advanced level.
 59463,581,1,true,,"The mission of the Department of Chemistry is to conduct world-class,"
 59464,581,1,false,,groundbreaking research in the chemical sciences while offering the
 59465,581,1,false,,"highest quality of education to undergraduate students, graduate"
@@ -6833,6 +6998,17 @@ line,page,column,start,name,text
 59698,583,2,false,,"BIOCHEM 682, BIOCHEM 691, CHEM 692, BIOCHEM 699, CBE 310,"
 59699,583,2,false,,"CBE 440, CBE 540, CBE 547, CBE 599, and M S & E 330."
 59700,583,2,true,,"• 15 credits in CHEM, taken on the UW–Madison campus"
+59723,583,2,true,,Enrollment in CHEM 115 and CHEM 116 is by invitation only. Entering
+59724,583,2,false,,ﬁrst-year students are screened on the basis of high school record and
+59725,583,2,false,,"placement scores, and additional information is sent to those who might"
+59726,583,2,false,,be eligible.
+59728,583,2,true,,"CHEM 343 must be taken ﬁrst, followed by CHEM 345. CHEM 344 may be"
+59729,583,2,false,,taken concurrently with or after CHEM 345.
+59731,583,2,true,,One credit from each of CHEM 116 and CHEM 565 count toward the
+59732,583,2,false,,required 5 credits of Advanced Non-laboratory Coursework.
+59734,583,2,true,,Only 2 of the 3 credits from CHEM 524 count towards Advanced Non-
+59735,583,2,false,,laboratory Coursework. The remaining 1 credit counts towards the
+59736,583,2,false,,Additional Laboratory Work requirement.
 60272,588,2,true,,"The mission of the Department of Chemistry is to conduct world-class,"
 60273,588,2,false,,groundbreaking research in the chemical sciences while offering the
 60274,588,2,false,,"highest quality of education to undergraduate students, graduate"
@@ -6881,6 +7057,17 @@ line,page,column,start,name,text
 60506,591,1,false,,"BIOCHEM 682, BIOCHEM 691, CHEM 692, BIOCHEM 699, CBE 310,"
 60507,591,1,false,,"CBE 440, CBE 540, CBE 547, CBE 599, and M S & E 330."
 60508,591,1,true,,"• 15 credits in CHEM, taken on the UW–Madison campus"
+60531,591,1,true,,Enrollment in CHEM 115 and CHEM 116 is by invitation only. Entering
+60532,591,1,false,,ﬁrst-year students are screened on the basis of high school record and
+60533,591,1,false,,"placement scores, and additional information is sent to those who might"
+60534,591,1,false,,be eligible.
+60536,591,1,true,,"CHEM 343 must be taken ﬁrst, followed by CHEM 345. CHEM 344 may be"
+60537,591,1,false,,taken concurrently with or after CHEM 345.
+60539,591,1,true,,One credit from each of CHEM 116 and CHEM 565 count toward the
+60540,591,1,false,,required 5 credits of Advanced Non-laboratory Coursework.
+60542,591,2,true,,Only 2 of the 3 credits from CHEM 524 count towards Advanced Non-
+60543,591,2,false,,laboratory Coursework. The remaining 1 credit counts towards the
+60544,591,2,false,,Additional Laboratory Work requirement.
 61149,597,1,true,,The program in Chican@ and Latin@ Studies (CLS) offers a systematic
 61150,597,1,false,,and interdisciplinary analysis of Mexican- and Latin-American-origin
 61151,597,1,false,,"people, cultures, and collectivities within the United States. The CLS"
@@ -6925,6 +7112,12 @@ line,page,column,start,name,text
 61737,603,1,true,,"• 2.000 GPA in 15 upper-level major credits, taken in residence"
 61738,603,1,true,,"• 15 credits in CLASSICS, GREEK, HEBR-BIB and LATIN, taken on"
 61739,603,1,false,,the UW–Madison campus
+61759,603,1,true,,Students who place into second through ﬁfth semester language
+61760,603,1,false,,courses may be eligible to earn retroactive language credits.
+61762,603,1,true,,The Undergraduate Seminar course is typically offered every spring
+61763,603,1,false,,semester; it is normally taken senior year.
+61765,603,1,true,,Courses at the Intermediate and Advanced levels are considered upper-
+61766,603,1,false,,level in this major.
 62000,605,2,true,,The classical humanities major allows students to combine their love of
 62001,605,2,false,,"ancient language with the exploration of the literature, civilization, and"
 62002,605,2,false,,"culture of Greece, Rome, and the Ancient Near East."
@@ -6951,6 +7144,12 @@ line,page,column,start,name,text
 62253,608,1,true,,"• 2.000 GPA in 15 upper-level major credits, taken in residence"
 62254,608,1,true,,"• 15 credits in CLASSICS, GREEK, HEBR-BIB and LATIN, taken on"
 62255,608,1,false,,the UW–Madison campus
+62275,608,1,true,,Students who place into second through ﬁfth semester language
+62276,608,1,false,,courses may be eligible to earn retroactive language credits.
+62278,608,1,true,,The Undergraduate Seminar course is typically offered every spring
+62279,608,1,false,,semester; it is normally taken senior year.
+62281,608,1,true,,Courses at the Intermediate and Advanced levels are considered upper-
+62282,608,1,false,,level in this major.
 62516,610,2,true,,"The classical studies certiﬁcate allows students to explore the literature,"
 62517,610,2,false,,"civilization, and culture of the ancient world. It is especially ideal for"
 62518,610,2,false,,"students drawn to Greek, Roman or Ancient Near Eastern society but less"
@@ -6995,6 +7194,8 @@ line,page,column,start,name,text
 62856,614,1,true,,• 2.000 GPA in all CLASSICS and major courses
 62858,614,1,true,,• 2.000 GPA in at least 15 credits of upper-level work in the major
 62859,614,1,true,,"• 15 credits in CLASSICS, taken at UW–Madison"
+62875,614,1,true,,Courses at the Intermediate and Advanced levels are considered upper-
+62876,614,1,false,,level in this major.
 63126,616,2,true,,The classics major allows students to achieve proﬁciency in both Greek
 63127,616,2,false,,and Latin. Majors who choose an emphasis in Greek also complete four
 63128,616,2,false,,"semesters of Latin, and likewise, those who choose an emphasis in Latin"
@@ -7021,6 +7222,8 @@ line,page,column,start,name,text
 63270,618,1,true,,• 2.000 GPA in all CLASSICS and major courses
 63272,618,1,true,,• 2.000 GPA in at least 15 credits of upper-level work in the major
 63273,618,1,true,,"• 15 credits in CLASSICS, taken at UW–Madison"
+63289,618,1,true,,Courses at the Intermediate and Advanced levels are considered upper-
+63290,618,1,false,,level in this major.
 63540,620,2,true,,Students who pursue the Latin major read a wide variety of authors and
 63541,620,2,false,,can expect to achieve a high level of competency in the ancient language
 63542,620,2,false,,"of the Romans. Coursework includes such favorites as Vergil, Ovid,"
@@ -7039,6 +7242,8 @@ line,page,column,start,name,text
 63657,622,1,true,,• 2.000 GPA in all LATIN and all major courses
 63659,622,1,true,,• 2.000 GPA in 15 upper-level credits in Residence
 63660,622,1,true,,"• 15 credits in LATIN, taken on campus"
+63675,622,1,true,,Courses at the Intermediate and Advanced levels are considered upper-
+63676,622,1,false,,level in this major.
 63895,624,1,true,,Students who pursue the Latin major read a wide variety of authors and
 63896,624,1,false,,can expect to achieve a high level of competency in the ancient language
 63897,624,2,false,,"of the Romans. Coursework includes such favorites as Vergil, Ovid,"
@@ -7057,6 +7262,8 @@ line,page,column,start,name,text
 64011,625,2,true,,• 2.000 GPA in all LATIN and all major courses
 64013,625,2,true,,• 2.000 GPA in 15 upper-level credits in Residence
 64014,625,2,true,,"• 15 credits in LATIN, taken on campus"
+64029,625,2,true,,Courses at the Intermediate and Advanced levels are considered upper-
+64030,625,2,false,,level in this major.
 64428,629,2,true,,View as listView as grid
 64429,630,1,false,,•
 64432,630,1,true,,•
@@ -7066,9 +7273,18 @@ line,page,column,start,name,text
 64439,630,1,false,,level are considered upper-level).
 64440,630,1,true,,• 15 credits of COM ARTS major courses (200-699) taken on the UW-
 64441,630,1,false,,Madison campus.
+64470,630,1,true,,Submission and approval of a Senior Honors Thesis Proposal is required
+64471,630,1,false,,prior to the term in which students enroll for COM ARTS 681 Senior
+64472,630,1,false,,Honors Thesis. See the Communication Arts undergraduate advisor for
+64473,630,1,false,,current process. Approval of the completed thesis by the thesis advisor
+64474,630,1,false,,and a second Communication Arts faculty member is required.
 64667,632,2,true,,A minimum of 10 courses and at least 30 credits are required for the
 64669,632,2,false,,major.
+64987,635,2,true,,A course can be applied to only one requirement within the major.
+64989,635,2,true,,"Excluding COM ARTS 605, COM ARTS 614 and COM ARTS 615."
 65065,636,1,true,,A minimum of 10 courses and at 30 credits are required for this major.
+65368,639,1,true,,A course can be applied to only one requirement within the major.
+65370,639,1,true,,"Excluding COM ARTS 605, COM ARTS 614 and COM ARTS 615."
 65549,641,1,true,,View as listView as grid
 65550,641,1,true,,•
 65553,641,1,true,,•
@@ -7078,9 +7294,18 @@ line,page,column,start,name,text
 65560,641,1,false,,level are considered upper-level).
 65561,641,1,true,,• 15 credits of COM ARTS major courses (200-699) taken on the UW-
 65562,641,1,false,,Madison campus.
+65591,641,2,true,,Submission and approval of a Senior Honors Thesis Proposal is required
+65592,641,2,false,,prior to the term in which students enroll for COM ARTS 681 Senior
+65593,641,2,false,,Honors Thesis. See the Communication Arts undergraduate advisor for
+65594,641,2,false,,current process. Approval of the completed thesis by the thesis advisor
+65595,641,2,false,,and a second Communication Arts faculty member is required.
 65788,643,2,true,,A minimum of 10 courses and at least 30 credits are required for the
 65790,643,2,false,,major.
+66108,646,2,true,,A course can be applied to only one requirement within the major.
+66110,646,2,true,,"Excluding COM ARTS 605, COM ARTS 614 and COM ARTS 615."
 66186,647,2,true,,A minimum of 10 courses and at 30 credits are required for this major.
+66489,650,1,true,,A course can be applied to only one requirement within the major.
+66491,650,1,true,,"Excluding COM ARTS 605, COM ARTS 614 and COM ARTS 615."
 66562,651,1,true,,Explore the fundamentals of storytelling through the digital cinema
 66563,651,1,false,,production certiﬁcate. Certiﬁcate students complete coursework in
 66564,651,1,false,,"screenwriting, producing, directing, cinematography and sound, editing,"
@@ -7189,6 +7414,13 @@ line,page,column,start,name,text
 67396,659,1,false,,"Honors candidates may earn Distinction in the Major, provided that they"
 67397,659,1,false,,"obtain consent of the department honors advisor, achieve a minimum"
 67398,659,1,false,,"GPA of 3.750 in CS&D and major courses, and satisfy these requirements:"
+67409,659,2,true,,"BIOCHEM 104 can meet either the ""Biological Science in the Major"" or"
+67410,659,2,false,,"the ""Physical Science in the Major"" requirement, but not both. Please"
+67411,659,2,false,,note that this course will not meet students' L&S Physical Science breath
+67412,659,2,false,,degree requirement.
+67414,659,2,true,,These courses are considered upper level in the
+67415,659,2,false,,"major: CS&D 303, CS&D 315, CS&D 318, CS&D 320, CS&D 371, CS&D 424,"
+67416,659,2,false,,"CS&D 425, CS&D 440, CS&D 699"
 67569,661,1,true,,The major in communication sciences and disorders provides students
 67570,661,1,false,,"with opportunities for study in the areas of speech–language pathology,"
 67571,661,1,false,,"audiology, and the normal aspects of speech, hearing, and language."
@@ -7239,6 +7471,13 @@ line,page,column,start,name,text
 67835,663,2,false,,"Honors candidates may earn Distinction in the Major, provided that they"
 67836,663,2,false,,"obtain consent of the department honors advisor, achieve a minimum"
 67837,663,2,false,,"GPA of 3.750 in CS&D and major courses, and satisfy these requirements:"
+67848,663,2,true,,"BIOCHEM 104 can meet either the ""Biological Science in the Major"" or"
+67849,663,2,false,,"the ""Physical Science in the Major"" requirement, but not both. Please"
+67850,663,2,false,,note that this course will not meet students' L&S Physical Science breath
+67851,663,2,false,,degree requirement.
+67853,664,1,true,,These courses are considered upper level in the
+67854,664,1,false,,"major: CS&D 303, CS&D 315, CS&D 318, CS&D 320, CS&D 371, CS&D 424,"
+67855,664,1,false,,"CS&D 425, CS&D 440, CS&D 699"
 68040,665,2,true,,Our graduates discover that computer science (CS) opens up a world of
 68041,665,2,false,,possibilities.
 68042,665,2,true,,"Computer scientists enjoy exceptional career opportunities, in settings"
@@ -7375,6 +7614,10 @@ line,page,column,start,name,text
 69963,684,2,true,,• 2.000 GPA in all ECON and major courses
 69965,684,2,true,,• 2.000 GPA on 15 upper-level major credits taken in residence
 69966,684,2,true,,"• 15 credits in ECON, taken on the UW–Madison campus"
+69974,684,2,true,,At least two advanced ECON courses must be taken in residence at UW–
+69975,684,2,false,,"Madison, and not via transfer or a UW–Madison Study Abroad program."
+69977,684,2,true,,Intermediate and Advanced level ECON courses are Upper Level in the
+69978,684,2,false,,major.
 70152,686,2,true,,Students interested in pursuing graduate study should pursue Option
 70153,686,2,false,,B (mathematical emphasis) and augment the standard curriculum with
 70154,686,2,false,,higher-level mathematics and statistics courses. These may include:
@@ -7393,6 +7636,10 @@ line,page,column,start,name,text
 70518,690,1,true,,• Earn a 3.500 GPA for all ECON and major courses
 70519,690,1,true,,"• Complete the following courses, taken for Honors, with grades of B or"
 70520,690,1,false,,better in each:
+70535,690,1,true,,At least two advanced ECON courses must be taken in residence at UW–
+70536,690,1,false,,"Madison, and not via transfer or a UW–Madison Study Abroad program."
+70538,690,1,true,,Intermediate and Advanced level ECON courses are Upper Level in the
+70539,690,1,false,,major.
 70541,690,1,true,,A major in economics gives students a greater understanding of how
 70542,690,1,false,,"people, businesses, and governments respond to their economic"
 70543,690,1,false,,"environments. Many of the issues that ﬁll the newspapers—jobs, wages,"
@@ -7434,6 +7681,10 @@ line,page,column,start,name,text
 70824,693,1,true,,• 2.000 GPA in all ECON and major courses
 70826,693,1,true,,• 2.000 GPA on 15 upper-level major credits taken in residence
 70827,693,1,true,,"• 15 credits in ECON, taken on the UW–Madison campus"
+70835,693,1,true,,At least two advanced ECON courses must be taken in residence at UW–
+70836,693,1,false,,"Madison, and not via transfer or a UW–Madison Study Abroad program."
+70838,693,1,true,,Intermediate and Advanced level ECON courses are Upper Level in the
+70839,693,1,false,,major.
 71013,694,2,true,,Students interested in pursuing graduate study should pursue Option
 71014,694,2,false,,B (mathematical emphasis) and augment the standard curriculum with
 71015,694,2,false,,higher-level mathematics and statistics courses. These may include:
@@ -7452,6 +7703,10 @@ line,page,column,start,name,text
 71379,698,1,true,,• Earn a 3.500 GPA for all ECON and major courses
 71380,698,1,true,,"• Complete the following courses, taken for Honors, with grades of B or"
 71381,698,1,false,,better in each:
+71396,698,2,true,,At least two advanced ECON courses must be taken in residence at UW–
+71397,698,2,false,,"Madison, and not via transfer or a UW–Madison Study Abroad program."
+71399,698,2,true,,Intermediate and Advanced level ECON courses are Upper Level in the
+71400,698,2,false,,major.
 71471,699,1,true,,The English major teaches students to appreciate and use the English
 71472,699,1,false,,"language and literature effectively for critical thinking, effective"
 71473,699,1,false,,"communication, citizenship, and career success. English majors build"
@@ -7672,6 +7927,15 @@ line,page,column,start,name,text
 74738,731,1,true,,"• 2.000 GPA on at least 15 credits of upper-level work in the major,"
 74740,731,1,false,,taken in residence
 74741,731,1,true,,• 15 credits in FRENCH taken on campus at UW–Madison
+74758,731,1,true,,FRENCH 300 and higher are considered upper-level in the major.
+74760,731,1,true,,Study abroad in France or in another French-speaking country is highly
+74761,731,1,false,,"recommended, and the 8 credits taken for Honors can be fulﬁlled through"
+74762,731,1,false,,French courses taken abroad at the appropriate level.
+74764,731,1,true,,In certain circumstances (particularly when the student is an Honors
+74765,731,1,false,,"candidate in two or more departments), two courses in literature or"
+74766,731,1,false,,cultural studies at the 500 or 600 level may be substituted for the Senior
+74767,731,1,false,,Honors Thesis.
+74769,731,1,true,,Only one course taught in English may count toward the French Major.
 74944,733,1,true,,The French program at UW–Madison offers students opportunities for
 74945,733,1,false,,cultural and literary learning about the French-speaking world through
 74946,733,1,false,,"dynamic, in-class experiences and extracurricular components such as"
@@ -7699,6 +7963,15 @@ line,page,column,start,name,text
 75216,735,2,true,,"• 2.000 GPA on at least 15 credits of upper-level work in the major,"
 75218,735,2,false,,taken in residence
 75219,735,2,true,,• 15 credits in FRENCH taken on campus at UW–Madison
+75236,736,1,true,,FRENCH 300 and higher are considered upper-level in the major.
+75238,736,1,true,,Study abroad in France or in another French-speaking country is highly
+75239,736,1,false,,"recommended, and the 8 credits taken for Honors can be fulﬁlled through"
+75240,736,1,false,,French courses taken abroad at the appropriate level.
+75242,736,1,true,,In certain circumstances (particularly when the student is an Honors
+75243,736,1,false,,"candidate in two or more departments), two courses in literature or"
+75244,736,1,false,,cultural studies at the 500 or 600 level may be substituted for the Senior
+75245,736,1,false,,Honors Thesis.
+75247,736,1,true,,Only one course taught in English may count toward the French Major.
 75422,737,2,true,,The undergraduate certiﬁcate in French offers students the opportunity
 75423,737,2,false,,to develop their proﬁciency in French language and their knowledge
 75424,737,2,false,,"of literature and culture in the French-speaking world, thereby"
@@ -7869,6 +8142,23 @@ line,page,column,start,name,text
 77011,753,2,true,,• 2.000 GPA in all GEN&WS and major courses
 77013,753,2,true,,"• 2.000 GPA on 15 upper-level major credits, taken in Residence"
 77014,753,2,true,,"• 15 credits in GEN&WS, taken on the UW–Madison campus"
+77017,753,2,true,,A maximum of three courses designated as elementary level may apply
+77018,753,2,false,,"in the major, overall. Directed study courses typically do not count toward"
+77019,753,2,false,,the minimum credits required in the major.
+77021,753,2,true,,GEN&WS 101 and GEN&WS 102 cannot both count toward the
+77022,753,2,false,,coursework required in the Gender and Women's Studies major. Students
+77023,753,2,false,,must choose one of these courses.
+77025,753,2,true,,A single course may apply to both an Approach and an Issue Area.
+77026,753,2,false,,"However, a single course may not apply to more than one Approach or to"
+77027,753,2,false,,more than one Issue Area.
+77029,753,2,true,,Students interested in the doing research in Gender & Women's
+77030,753,2,false,,Studies will develop a thesis topic in consultation with a
+77031,753,2,false,,member of the faculty. The senior thesis course sequence
+77032,753,2,false,,(GEN&WS 691-GEN&WS 692 or GEN&WS 681-GEN&WS 682) serves as the
+77033,753,2,false,,"capstone requirement for the major. In this case, the student may still"
+77034,753,2,false,,count GEN&WS 640 as an elective in the major.
+77036,753,2,true,,Courses in GEN&WS with Intermediate or Advanced level designation are
+77037,753,2,false,,considered upper level in the major.
 77252,755,2,true,,The Gender and Women’s Studies (GWS) curriculum provides a platform
 77253,755,2,false,,for students to study how equity and social justice are connected to
 77254,755,2,false,,"gender, sexuality, and identity. Gender and Women's Studies students"
@@ -7942,6 +8232,23 @@ line,page,column,start,name,text
 77797,761,1,true,,• 2.000 GPA in all GEN&WS and major courses
 77799,761,1,true,,"• 2.000 GPA on 15 upper-level major credits, taken in Residence"
 77800,761,1,true,,"• 15 credits in GEN&WS, taken on the UW–Madison campus"
+77803,761,1,true,,A maximum of three courses designated as elementary level may apply
+77804,761,1,false,,"in the major, overall. Directed study courses typically do not count toward"
+77805,761,1,false,,the minimum credits required in the major.
+77807,761,1,true,,GEN&WS 101 and GEN&WS 102 cannot both count toward the
+77808,761,1,false,,coursework required in the Gender and Women's Studies major. Students
+77809,761,1,false,,must choose one of these courses.
+77811,761,1,true,,A single course may apply to both an Approach and an Issue Area.
+77812,761,1,false,,"However, a single course may not apply to more than one Approach or to"
+77813,761,1,false,,more than one Issue Area.
+77815,761,1,true,,Students interested in the doing research in Gender & Women's
+77816,761,1,false,,Studies will develop a thesis topic in consultation with a
+77817,761,1,false,,member of the faculty. The senior thesis course sequence
+77818,761,1,false,,(GEN&WS 691-GEN&WS 692 or GEN&WS 681-GEN&WS 682) serves as the
+77819,761,1,false,,"capstone requirement for the major. In this case, the student may still"
+77820,761,1,false,,count GEN&WS 640 as an elective in the major.
+77822,761,1,true,,Courses in GEN&WS with Intermediate or Advanced level designation are
+77823,761,1,false,,considered upper level in the major.
 78036,763,1,true,,The Gender and Women’s Studies (GWS) curriculum provides a platform
 78037,763,1,false,,for students to study how equity and social justice are connected to
 78038,763,1,false,,"gender, sexuality, and identity. Gender and Women's Studies students"
@@ -8342,6 +8649,13 @@ line,page,column,start,name,text
 82622,809,2,true,,• Earn a 3.300 in all Advanced-level GERMAN courses
 82623,809,2,true,,"• Complete 29 total Advanced-level credits in German, 20 of which"
 82624,809,2,false,,"must be taken for Honors, to include:"
+82637,809,2,true,,At least 3 of these credits must be taken on the UW–Madison campus
+82638,809,2,false,,(not through Study Abroad).
+82640,809,2,true,,"GERMAN courses numbered 300-699 are upper-level in the major,"
+82641,809,2,false,,"except: GERMAN 311, GERMAN 312, GERMAN 313, GERMAN 314,"
+82642,809,2,false,,"GERMAN 325, GERMAN 335, GERMAN 377, GERMAN 378, GERMAN 379,"
+82643,809,2,false,,"GERMAN 391, GERMAN 392, GERMAN 401, GERMAN 402, GERMAN 403,"
+82644,809,2,false,,"GERMAN 404, GERMAN 445, and any Dutch topic course."
 82801,811,1,true,,The German program affords students the opportunity to begin or to
 82802,811,1,false,,continue their study of German and/or Dutch.
 82803,811,1,true,,Knowledge of German provides access to a culture that for more
@@ -8429,6 +8743,13 @@ line,page,column,start,name,text
 83062,814,1,true,,• Earn a 3.300 in all Advanced-level GERMAN courses
 83063,814,1,true,,"• Complete 29 total Advanced-level credits in German, 20 of which"
 83064,814,1,false,,"must be taken for Honors, to include:"
+83077,814,1,true,,At least 3 of these credits must be taken on the UW–Madison campus
+83078,814,1,false,,(not through Study Abroad).
+83080,814,1,true,,"GERMAN courses numbered 300-699 are upper-level in the major,"
+83081,814,1,false,,"except: GERMAN 311, GERMAN 312, GERMAN 313, GERMAN 314,"
+83082,814,1,false,,"GERMAN 325, GERMAN 335, GERMAN 377, GERMAN 378, GERMAN 379,"
+83083,814,1,false,,"GERMAN 391, GERMAN 392, GERMAN 401, GERMAN 402, GERMAN 403,"
+83084,814,1,false,,"GERMAN 404, GERMAN 445, and any Dutch topic course."
 83241,815,2,true,,The certiﬁcate in German offers students the opportunity to develop
 83242,815,2,false,,"proﬁciency in German, thereby complementing major(s) in other subjects"
 83243,815,2,false,,across the university. It also strengthens the proﬁles of students who
@@ -8471,6 +8792,7 @@ line,page,column,start,name,text
 83554,819,1,true,,• Complete a two-semester Senior Honors Thesis
 83555,819,1,false,,"in SLAVIC 681 and SLAVIC 682, for a total of 6 credits"
 83556,819,1,true,,• 9 credits from the following list:
+83571,819,1,true,,SLAVIC 231 may only count within one requirement for the major.
 83725,820,2,true,,Polish is the most commonly spoken Slavic language of the European
 83726,820,2,false,,"Union and the second largest Slavic language in the world, with over"
 83727,820,2,false,,50 million users across the globe. Polish culture has a remarkably rich
@@ -8501,6 +8823,7 @@ line,page,column,start,name,text
 83913,822,2,true,,• Complete a two-semester Senior Honors Thesis
 83914,822,2,false,,"in SLAVIC 681 and SLAVIC 682, for a total of 6 credits"
 83915,822,2,true,,• 9 credits from the following list:
+83930,822,2,true,,SLAVIC 231 may only count within one requirement for the major.
 84084,824,2,true,,Russian is a National Security Education Program Critical Language.
 84085,824,2,false,,Students in the Russian major not only learn the language but become
 84086,824,2,false,,"familiar with the treasure of Russian cultural heritage in literature, visual"
@@ -8650,6 +8973,8 @@ line,page,column,start,name,text
 86598,849,1,false,,courses
 86600,849,1,true,,• 2.000 GPA on 15 upper-level major credits in residence.
 86601,849,1,true,,• 15 credits HISTORY and/or HISTORY of SCIENCE taken on campus
+86625,849,1,true,,Major courses with Intermediate or Advanced Level are counted as upper-
+86626,849,1,false,,level in the History major.
 87214,855,1,true,,"3211 Mosse Humanities Building, 455 North Park Street, Madison, WI"
 87215,855,1,false,,53706; 608-263-1800; history.wisc.edu (https://history.wisc.edu/)
 87343,856,1,true,,Students may use courses from History and History of Science to meet
@@ -8690,6 +9015,8 @@ line,page,column,start,name,text
 87913,861,2,false,,courses
 87915,861,2,true,,• 2.000 GPA on 15 upper-level major credits in residence.
 87916,861,2,true,,• 15 credits HISTORY and/or HISTORY of SCIENCE taken on campus
+87940,861,2,true,,Major courses with Intermediate or Advanced Level are counted as upper-
+87941,861,2,false,,level in the History major.
 88529,867,1,true,,WHY STUDY HISTORY AT UW-MADISON?
 88530,867,1,true,,History is so much more than memorizing names and dates. Are you
 88531,867,1,false,,interested in technology? Religion? The environment? Human rights? If
@@ -8811,6 +9138,10 @@ line,page,column,start,name,text
 89450,876,1,false,,the major
 89451,876,1,true,,• Minimum 15 credits in L I S courses taken on the UW-Madison
 89453,876,1,false,,campus
+89456,876,1,true,,All Intermediate or Advanced-level courses are considered upper-level in
+89457,876,1,false,,the major.
+89459,876,1,true,,A course is considered “at UW-Madison” when it is taken on the UW-
+89460,876,1,false,,Madison campus.
 89613,878,1,true,,Information Science (iSci) majors study concepts and examine issues
 89614,878,1,false,,"at the nexus of people, data, information and computing. Majors gain"
 89615,878,1,false,,"the knowledge and skills to create data driven technologies, and to make"
@@ -8827,6 +9158,10 @@ line,page,column,start,name,text
 89923,881,1,false,,the major
 89924,881,1,true,,• Minimum 15 credits in L I S courses taken on the UW-Madison
 89926,881,1,false,,campus
+89929,881,1,true,,All Intermediate or Advanced-level courses are considered upper-level in
+89930,881,1,false,,the major.
+89932,881,1,true,,A course is considered “at UW-Madison” when it is taken on the UW-
+89933,881,1,false,,Madison campus.
 90094,882,2,true,,The African Studies Program (https://africa.wisc.edu/) supports
 90095,882,2,false,,"research, teaching, and outreach at the University of Wisconsin–Madison,"
 90096,882,2,false,,"bringing together scholars in multiple disciplines, students, teachers,"
@@ -8863,13 +9198,15 @@ line,page,column,start,name,text
 90127,883,1,false,,Many undergraduate certiﬁcate holders launch their internationally-
 90128,883,1,false,,oriented careers by joining the Peace Corps after graduation.
 90137,883,1,true,,At least two SUBJECTs represented:
-90409,885,2,true,,the certiﬁcate. A cross-listed course may count in either—but not both—
+90408,885,2,true,,No more than two courses from any one SUBJECT may count toward
+90409,885,2,false,,the certiﬁcate. A cross-listed course may count in either—but not both—
 90410,885,2,false,,SUBJECTs in which it is cross-listed.
 90412,885,2,true,,• Minimum 2.000 GPA on all certiﬁcate courses
 90413,885,2,true,,• At least 8 certiﬁcate credits must be completed in residence
 90556,887,1,true,,"Complete 21 credits representing at least three SUBJECTs, from:"
 90771,889,1,true,,• Minimum 2.000 GPA on all certiﬁcate courses
 90772,889,1,true,,• At least 11 certiﬁcate credits must be completed in residence
+90775,889,1,true,,A maximum 12 credits of East Asian language may apply.
 90858,890,1,true,,"The European Studies Program (https://europe.wisc.edu/), in cooperation"
 90859,890,1,false,,"with the Center for European Studies, the Jean Monnet European Union"
 90860,890,1,false,,"Center of Excellence (JMEUCE), and the DAAD Center for German and"
@@ -8951,6 +9288,24 @@ line,page,column,start,name,text
 92485,905,1,true,,"• Complete a two-semester Senior Honors Thesis, for a total of"
 92486,905,1,false,,"6 credits, or two Senior Seminars, with grades of B or better;"
 92487,905,1,false,,choose from:
+92520,905,2,true,,A maximum four courses from a single SUBJECT may be applied to the
+92521,905,2,false,,35 credits in the major. This excludes INTL ST courses and courses cross-
+92522,905,2,false,,listed in INTL ST. For example: A student with ﬁve POLI SCI courses that
+92523,905,2,false,,could apply to the major will see only four of those courses applying
+92524,905,2,false,,"in the International Studies major. (However, if one of those POLI SCI"
+92525,905,2,false,,"courses is also cross-listed in INTL ST, that course will not count against"
+92526,905,2,false,,"the limit, and thus, all ﬁve POLI SCI courses will apply in the major.) The"
+92527,905,2,false,,degree audit (DARS) enforces this limitation.
+92528,905,2,true,,Though some courses are identiﬁed as acceptable for two or more
+92529,905,2,false,,"requirements, a course may meet only one requirement within the"
+92530,905,2,false,,"major. For example, a course that could count in either Option Core or"
+92531,905,2,false,,"Option Issues will meet only one of those requirements, based on which"
+92532,905,2,false,,requirement needs that course to become satisﬁed. The degree audit
+92533,905,2,false,,(DARS) determines the best scenario.
+92535,905,2,true,,Major courses designated Intermediate and Advanced level are
+92536,905,2,false,,considered upper-level.
+92538,905,2,true,,A maximum of two courses and 8 credits from UW–Madison Study
+92539,905,2,false,,Abroad may apply to this requirement.
 92750,908,1,true,,"In this option, majors investigate cross-cultural interactions at different"
 92751,908,1,false,,"levels: local, national, and transnational. Students engage in such issues"
 92752,908,1,false,,"as cosmopolitanism; international and global flows of images, ideas, and"
@@ -9038,6 +9393,24 @@ line,page,column,start,name,text
 96693,944,1,true,,"• Complete a two-semester Senior Honors Thesis, for a total of"
 96694,944,1,false,,"6 credits, or two Senior Seminars, with grades of B or better;"
 96695,944,1,false,,choose from:
+96728,944,2,true,,A maximum four courses from a single SUBJECT may be applied to the
+96729,944,2,false,,35 credits in the major. This excludes INTL ST courses and courses cross-
+96730,944,2,false,,listed in INTL ST. For example: A student with ﬁve POLI SCI courses that
+96731,944,2,false,,could apply to the major will see only four of those courses applying
+96732,944,2,false,,"in the International Studies major. (However, if one of those POLI SCI"
+96733,944,2,false,,"courses is also cross-listed in INTL ST, that course will not count against"
+96734,944,2,false,,"the limit, and thus, all ﬁve POLI SCI courses will apply in the major.) The"
+96735,944,2,false,,degree audit (DARS) enforces this limitation.
+96736,944,2,true,,Though some courses are identiﬁed as acceptable for two or more
+96737,944,2,false,,"requirements, a course may meet only one requirement within the"
+96738,944,2,false,,"major. For example, a course that could count in either Option Core or"
+96739,944,2,false,,"Option Issues will meet only one of those requirements, based on which"
+96740,944,2,false,,requirement needs that course to become satisﬁed. The degree audit
+96741,944,2,false,,(DARS) determines the best scenario.
+96743,944,2,true,,Major courses designated Intermediate and Advanced level are
+96744,944,2,false,,considered upper-level.
+96746,944,2,true,,A maximum of two courses and 8 credits from UW–Madison Study
+96747,944,2,false,,Abroad may apply to this requirement.
 96958,947,1,true,,"In this option, majors investigate cross-cultural interactions at different"
 96959,947,1,false,,"levels: local, national, and transnational. Students engage in such issues"
 96960,947,1,false,,"as cosmopolitanism; international and global flows of images, ideas, and"
@@ -9094,6 +9467,13 @@ line,page,column,start,name,text
 100775,981,2,true,,• Earn a 3.400 GPA for all major courses
 100776,981,2,true,,"• Complete 18 credits, taken for Honors, with individual grades of B or"
 100777,981,2,false,,"better, to include:"
+100814,982,1,true,,Can only meet requirements in multiple sections if the topic title is
+100815,982,1,false,,different
+100817,982,1,true,,Only one Quechua or Yucatec Maya course may be used to meet this
+100818,982,1,false,,requirement (and may not meet both Depth/Interdisciplinary and
+100819,982,1,false,,Language & Cultural Studies requirement)
+100821,982,1,true,,May meet either the Depth/Interdisciplinary or Language & Cultural
+100822,982,1,false,,"Studies requirement, but not both."
 101005,984,1,true,,"The Latin American, Caribbean, and Iberian Studies Program is one of"
 101006,984,1,false,,the major US centers for research about Latin America. This program
 101007,984,1,false,,"is for those who seek a multidisciplinary education on Latin America,"
@@ -9113,6 +9493,13 @@ line,page,column,start,name,text
 101387,987,2,true,,• Earn a 3.400 GPA for all major courses
 101388,987,2,true,,"• Complete 18 credits, taken for Honors, with individual grades of B or"
 101389,987,2,false,,"better, to include:"
+101426,987,2,true,,Can only meet requirements in multiple sections if the topic title is
+101427,987,2,false,,different
+101429,987,2,true,,Only one Quechua or Yucatec Maya course may be used to meet this
+101430,987,2,false,,requirement (and may not meet both Depth/Interdisciplinary and
+101431,987,2,false,,Language & Cultural Studies requirement)
+101433,987,2,true,,May meet either the Depth/Interdisciplinary or Language & Cultural
+101434,987,2,false,,"Studies requirement, but not both."
 101603,989,2,true,,Given the immense importance of the Middle East and North Africa
 101604,989,2,false,,"(MENA) region in shaping contemporary world politics, the Middle"
 101605,989,2,false,,East Studies certiﬁcate is designed to provide an interdisciplinary
@@ -9136,6 +9523,8 @@ line,page,column,start,name,text
 101850,992,1,false,,be used to meet reach the minimum 18 credits required.
 101887,992,1,true,,• At least 9 certiﬁcate credits must be completed in residence.
 101888,992,1,true,,• Minimum 2.000 GPA on all certiﬁcate courses.
+101891,992,1,true,,A maximum of 3 credits of Advanced Language may apply to the
+101892,992,1,false,,certiﬁcate.
 101981,993,1,true,,"The undergraduate certiﬁcate program in Russian, East European, and"
 101982,993,1,false,,Central Asian studies seeks to provide undergraduate students with area
 101983,993,1,false,,knowledge of the societies and cultures of the peoples of Eastern Europe
@@ -9161,6 +9550,9 @@ line,page,column,start,name,text
 102097,994,2,true,,Complete at least one course from any of these areas:
 102261,996,1,true,,• Minimum 2.500 GPA on all certiﬁcate courses
 102262,996,1,true,,• At least 11 certiﬁcate credits must be completed in residence
+102265,996,1,true,,A course that is listed in more than one group will only apply to one
+102266,996,1,false,,group. A course that is more than minimally required in one group may
+102267,996,1,false,,apply to a different group.
 102356,997,1,true,,Undergraduates interested in cross-disciplinary study of South Asia
 102357,997,1,false,,"(generally deﬁned as the countries of Afghanistan, Bangladesh,"
 102358,997,1,false,,"Bhutan, India, Nepal, Pakistan, Sri Lanka, and the Tibetan region)"
@@ -9267,6 +9659,9 @@ line,page,column,start,name,text
 104317,1015,2,true,,"• 2.000 GPA on at least 15 credits of Upper-Level work in the major, in"
 104319,1015,2,true,,Residence
 104320,1015,2,true,,"• 15 credits in the major, taken on the UW–Madison campus"
+104335,1015,2,true,,Course also approved for lab credit
+104337,1015,2,true,,Foundation and Upper-Level Breadth in the Major are considered Upper-
+104338,1015,2,false,,Level for purposes of this requirement.
 104524,1017,2,true,,The Evolutionary Biology Option allows biology majors to concentrate
 104525,1017,2,false,,their studies in evolution and to have this reflected on their transcript.
 104526,1017,2,false,,"Since there is no evolutionary biology major available at UW–Madison,"
@@ -9315,6 +9710,9 @@ line,page,column,start,name,text
 105145,1023,1,true,,• 2.000 GPA on at least 15 credits of Upper-Level work in the
 105147,1023,1,false,,"major, in Residence"
 105148,1023,1,true,,"• 15 credits in the major, taken on the UW–Madison campus"
+105151,1023,1,true,,Course also approved for lab credit
+105153,1023,1,true,,Foundation and Upper-Level Breadth in the Major courses are considered
+105154,1023,1,false,,Upper-Level for purposes of this requirement.
 105219,1024,1,true,,"Admissions to the Biology: Plant Biology, B.A. named option have been"
 105220,1024,1,false,,suspended as of fall 2021 and will be discontinued as of fall 2024. If you
 105221,1024,1,false,,"have any questions, please contact the department."
@@ -9367,6 +9765,9 @@ line,page,column,start,name,text
 105606,1027,2,true,,• 2.000 GPA on at least 15 credits of Upper-Level work in the
 105608,1027,2,false,,"major, in Residence"
 105609,1027,2,true,,"• 15 credits in the major, taken on the UW–Madison campus"
+105612,1027,2,true,,Course also approved for lab credit
+105614,1027,2,true,,Foundation and Upper-Level Breadth in the Major courses are considered
+105615,1027,2,false,,Upper-Level for purposes of this requirement.
 105678,1028,1,true,,The biology major is designed for students with broad interests in the
 105679,1028,1,false,,biological sciences. It is intended primarily to:
 105680,1028,1,true,,1. prepare undergraduates for graduate studies in diverse areas of
@@ -9415,6 +9816,9 @@ line,page,column,start,name,text
 106387,1034,2,true,,"• 2.000 GPA on at least 15 credits of Upper-Level work in the major, in"
 106389,1034,2,true,,Residence
 106390,1034,2,true,,"• 15 credits in the major, taken on the UW–Madison campus"
+106405,1034,2,true,,Course also approved for lab credit
+106407,1034,2,true,,Foundation and Upper-Level Breadth in the Major are considered Upper-
+106408,1034,2,false,,Level for purposes of this requirement.
 106594,1036,2,true,,The Evolutionary Biology Named Option allows biology majors to
 106595,1036,2,false,,concentrate their studies in evolution and to have this reflected on their
 106596,1036,2,false,,transcript. Since there is no evolutionary biology major available at UW–
@@ -9463,6 +9867,9 @@ line,page,column,start,name,text
 107215,1042,1,true,,• 2.000 GPA on at least 15 credits of Upper-Level work in the
 107217,1042,1,false,,"major, in Residence"
 107218,1042,1,true,,"• 15 credits in the major, taken on the UW–Madison campus"
+107221,1042,1,true,,Course also approved for lab credit
+107223,1042,1,true,,Foundation and Upper-Level Breadth in the Major courses are considered
+107224,1042,1,false,,Upper-Level for purposes of this requirement.
 107226,1042,1,true,,"Admissions to the Biology: Plant Biology, B.S. named option have been"
 107227,1042,1,false,,suspended as of fall 2021 and will be discontinued as of fall 2024. If you
 107228,1042,1,false,,"have any questions, please contact the department."
@@ -9514,6 +9921,9 @@ line,page,column,start,name,text
 107612,1045,2,true,,• 2.000 GPA on at least 15 credits of Upper-Level work in the
 107614,1045,2,false,,"major, in Residence"
 107615,1045,2,true,,"• 15 credits in the major, taken on the UW–Madison campus"
+107618,1045,2,true,,Course also approved for lab credit
+107620,1046,1,true,,Foundation and Upper-Level Breadth in the Major courses are considered
+107621,1046,1,false,,Upper-Level for purposes of this requirement.
 107934,1048,2,true,,Complete 2 credits minimum:
 107957,1049,1,true,,• 2.000 GPA in all MOL BIOL and major courses
 107958,1049,1,true,,"• 2.000 GPA on at least 15 credits of upper-level in the major, taken in"
@@ -9536,6 +9946,11 @@ line,page,column,start,name,text
 107979,1049,1,false,,research composition.
 107983,1049,1,true,,• Complete one semester of the Molecular Biology senior honors
 107984,1049,1,false,,seminar course.
+107990,1049,2,true,,BIOCORE is a competitive honors program and certiﬁcate.
+107992,1049,2,true,,Students are encouraged to see their advisor for assistance in choosing
+107993,1049,2,false,,depth coursework.
+107995,1049,2,true,,Courses accepted in the major that are Intermediate or Advanced are
+107996,1049,2,false,,considered upper-level in this major.
 108507,1054,2,true,,Complete 2 credits minimum:
 108530,1054,2,true,,• 2.000 GPA in all MOL BIOL and major courses
 108531,1054,2,true,,"• 2.000 GPA on at least 15 credits of upper-level in the major, taken in"
@@ -9558,6 +9973,11 @@ line,page,column,start,name,text
 108552,1055,1,false,,research composition.
 108556,1055,1,true,,• Complete one semester of the Molecular Biology senior honors
 108557,1055,1,false,,seminar course.
+108563,1055,1,true,,BIOCORE is a competitive honors program and certiﬁcate.
+108565,1055,1,true,,Students are encouraged to see their advisor for assistance in choosing
+108566,1055,1,false,,depth coursework.
+108568,1055,1,true,,Courses accepted in the major that are Intermediate or Advanced are
+108569,1055,1,false,,considered upper-level in this major.
 108770,1057,1,true,,Neuroscience is the scientiﬁc study of the central (brain and spinal
 108771,1057,1,false,,cord) and peripheral (nerves in body) nervous system. The neurobiology
 108772,1057,1,false,,major at UW–Madison will provide a rigorous education in neuroscience
@@ -9612,6 +10032,18 @@ line,page,column,start,name,text
 109250,1061,2,false,,"Neuroscience course lists (above), taken for honors credit"
 109252,1061,2,true,,"• A two-semester Senior Honors Thesis , for a total of 6 credits,"
 109253,1061,2,false,,from:
+109279,1061,2,true,,Students may apply only one DNS course toward the elective requirement
+109281,1061,2,true,,Lab courses may also count in the Distributed Neuroscience Coursework
+109282,1061,2,false,,above.
+109284,1061,2,true,,Only Directed Study courses taken after—and not concurrent with—the
+109285,1061,2,false,,completion of an Introductory Biology sequence are accepted in the
+109286,1061,2,false,,major.
+109288,1061,2,true,,Major courses numbered 300–699 are considered upper-level.
+109290,1062,1,true,,The Senior Honors Thesis project must be approved by the Neurobiology
+109291,1062,1,false,,Major Program Committee at least one month before beginning the ﬁrst
+109292,1062,1,false,,course (681). The project must focus on its relevance to a neuroscience-
+109293,1062,1,false,,related topic. Please see the Neurobiology major website (https://
+109294,1062,1,false,,neuromajor.wisc.edu/) for more information.
 109474,1063,2,true,,Neuroscience is the scientiﬁc study of the central (brain and spinal
 109475,1063,2,false,,cord) and peripheral (nerves in body) nervous system. The neurobiology
 109476,1063,2,false,,major at UW–Madison will provide a rigorous education in neuroscience
@@ -9666,6 +10098,18 @@ line,page,column,start,name,text
 109953,1068,1,false,,"Neuroscience course lists (above), taken for honors credit"
 109955,1068,1,true,,"• A two-semester Senior Honors Thesis , for a total of 6 credits,"
 109956,1068,1,false,,from:
+109982,1068,2,true,,Students may apply only one DNS course toward the elective requirement
+109984,1068,2,true,,Lab courses may also count in the Distributed Neuroscience Coursework
+109985,1068,2,false,,above.
+109987,1068,2,true,,Only Directed Study courses taken after—and not concurrent with—the
+109988,1068,2,false,,completion of an Introductory Biology sequence are accepted in the
+109989,1068,2,false,,major.
+109991,1068,2,true,,Major courses numbered 300–699 are considered upper-level.
+109993,1068,2,true,,The Senior Honors Thesis project must be approved by the Neurobiology
+109994,1068,2,false,,Major Program Committee at least one month before beginning the ﬁrst
+109995,1068,2,false,,course (681). The project must focus on its relevance to a neuroscience-
+109996,1068,2,false,,related topic. Please see the Neurobiology major website (https://
+109997,1068,2,false,,neuromajor.wisc.edu/) for more information.
 110177,1070,1,true,,The zoology major is a gateway to the diverse areas of modern biology.
 110178,1070,1,false,,The major can be tailored to prepare students for advanced study and
 110179,1070,1,false,,careers in many different areas: health professions and public health; law;
@@ -9796,6 +10240,11 @@ line,page,column,start,name,text
 112036,1088,2,true,,• 2.000 GPA in all LINGUIS and all major courses
 112038,1088,2,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence"
 112039,1088,2,true,,"• 15 credits in LINGUIS, taken on the UW–Madison campus"
+112100,1089,1,true,,"Except LINGUIS 481, LINGUIS 482, LINGUIS 583,"
+112101,1089,1,false,,"LINGUIS 681, LINGUIS 682."
+112103,1089,1,true,,Intermediate and Advanced level LINGUIS
+112104,1089,1,false,,"courses, LINGUIS 340, LINGUIS 373 and some elective courses from"
+112105,1089,1,false,,other subjects are upper-level in the major (see list).
 112258,1091,1,true,,Language Sciences at UW–Madison is an interdisciplinary hub for
 112259,1091,1,false,,research and collaboration that houses the Linguistics major.
 112260,1091,1,true,,Linguistics is the scientiﬁc study of human language. It investigates the
@@ -9826,6 +10275,11 @@ line,page,column,start,name,text
 112484,1093,1,true,,• 2.000 GPA in all LINGUIS and all major courses
 112486,1093,1,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence"
 112487,1093,1,true,,"• 15 credits in LINGUIS, taken on the UW–Madison campus"
+112548,1093,2,true,,"Except LINGUIS 481, LINGUIS 482, LINGUIS 583,"
+112549,1093,2,false,,"LINGUIS 681, LINGUIS 682."
+112551,1093,2,true,,Intermediate and Advanced level LINGUIS
+112552,1093,2,false,,"courses, LINGUIS 340, LINGUIS 373 and some elective courses from"
+112553,1093,2,false,,other subjects are upper-level in the major (see list).
 112717,1095,2,true,,The Major in Applied Social Science (MASS) is completed with the
 112718,1095,2,false,,Bachelor of Liberal Studies degree. The BLS and MASS are offered fully
 112719,1095,2,false,,online and are ideal for returning students with some college credit. UW-
@@ -9896,6 +10350,8 @@ line,page,column,start,name,text
 112915,1097,2,true,,• 2.000 GPA in all major courses
 112917,1097,2,true,,"• 15 upper-level credits, taken in residence"
 112918,1097,2,true,,"• 15 credit in the major, taken on campus"
+112921,1097,2,true,,Upper-level courses in the major are course with the Intermediate or
+112922,1097,2,false,,Advanced level designation
 113022,1098,2,true,,Biochemistry is a very broad science that studies the molecules and
 113023,1098,2,false,,"chemistry of life. Biochemistry focuses on the structure, properties,"
 113024,1098,2,false,,"and interactions of molecules such as proteins, nucleic acids, sugars"
@@ -10334,6 +10790,29 @@ line,page,column,start,name,text
 116859,1135,2,false,,taken in residence.
 116860,1135,2,true,,"• 15 credits in AMEP program courses, taken on the UW–Madison"
 116862,1135,2,false,,campus.
+116868,1135,2,true,,MATH 375 may also be used to fulﬁll the Linear Algebra requirement
+116869,1135,2,false,,below. MATH 376 may be used to fulﬁll the Diferential Equations
+116870,1135,2,false,,requirment below.
+116872,1135,2,true,,MATH 320 fulﬁlls both the Linear Algebra and Differential Equaitions
+116873,1135,2,false,,requirement. AMEP students are encouraged to consider the honors
+116874,1135,2,false,,version of the course which is taught by AMEP faculty.
+116876,1135,2,true,,"A default plan may include MATH 415, MATH/STAT 431, and MATH/"
+116877,1135,2,false,,COMP SCI 514.
+116879,1135,2,true,,A default plan might inlcude courses slected from
+116880,1135,2,false,,"PHYSICS 307, PHYSICS 321, PHYSICS 325, PHYSICS 415, PHYSICS 448,"
+116881,1135,2,false,,and PHYSICS 449.
+116883,1135,2,true,,Work with an AMEP Engineering advisor to construct a progressive and
+116884,1135,2,false,,cohesive sequence of courses. We recommend you begin enrolling
+116885,1135,2,false,,in engineering courses at or near the completion of your MATH and
+116886,1135,2,false,,PHYSICS core requirements.
+116888,1135,2,true,,Course used to fulﬁll this requirement need not be distinct from courses
+116889,1135,2,false,,"used to fulﬁll Mathematics, Physics, and Engineering requirements in"
+116890,1135,2,false,,AMEP.
+116892,1135,2,true,,This includes only those courses which may be used to fulﬁll
+116893,1135,2,false,,"Mathematics, Physics, Engineering, Chemistry, Laboratory, and"
+116894,1135,2,false,,Computational requirements described in the tables above.
+116896,1135,2,true,,A course numbered 300 or above is considered upper level in the
+116897,1135,2,false,,program.
 117021,1137,1,true,,Mathematics bridges the humanities and the sciences. Its position
 117022,1137,1,false,,among the humanities is based on the study of mathematics as one of
 117023,1137,1,false,,the liberal arts for more than two thousand years. The natural sciences
@@ -10377,6 +10856,25 @@ line,page,column,start,name,text
 117321,1139,2,true,,"• Earn a 3.300 GPA for all MATH courses, and all courses accepted in"
 117322,1139,2,false,,the major
 117323,1139,2,true,,"• Complete the following courses, with individual grades of B or better:"
+117348,1140,1,true,,A course may only apply once toward the courses/credits required for the
+117349,1140,1,false,,"major. Thus, a course used to meet the Analysis, Topology and Algebra"
+117350,1140,1,false,,requirement may not also be used to meet the requirement for MATH
+117351,1140,1,false,,500-699 requirement and a course used to meet the MATH 500-699
+117352,1140,1,false,,requirement may not also be used in the Additional Math requirement.
+117354,1140,1,true,,Only one of these courses will be used to fulﬁll minimum course/credit
+117355,1140,1,false,,"requirements for the major: MATH 320, MATH 340, MATH 341, MATH 375"
+117357,1140,1,true,,At most one course in Introductory Probability may be used to fulﬁll the
+117358,1140,1,false,,course/credit requirements for the major: MATH/STAT 309 and MATH/
+117359,1140,1,false,,STAT 431.
+117361,1140,1,true,,At most one course in Elementary Differential Equations
+117362,1140,1,false,,may be used to fulﬁll the course/credit requirements for the
+117363,1140,1,false,,"major: MATH 319, MATH 320, MATH 376."
+117365,1140,1,true,,MATH courses numbered 307–699 are considered upper level in the
+117366,1140,1,false,,major.
+117368,1140,1,true,,At least one of the two sequences
+117369,1140,1,false,,(MATH 521–MATH 522 or MATH 541–MATH 542) must be completed
+117370,1140,1,false,,prior to enrolling in the Capstone project.
+117372,1140,1,true,,Chosen in consultation with the Mathematics Honors advisor.
 117557,1142,1,true,,All majors are required to complete at least one of the following. It is
 117558,1142,1,false,,suggested that majors (and those interested in the major) complete such
 117559,1142,1,false,,a course as soon in their academic career as possible.
@@ -10411,6 +10909,23 @@ line,page,column,start,name,text
 117863,1144,2,true,,• 2.000 GPA on at least 15 credits of upper level credit in the major.
 117864,1145,1,true,,• 7
 117865,1145,1,false,,15 credits in MATH in the major taken on the UW-Madison campus.
+117868,1145,1,true,,Students taking STAT 312 to satisfy the Statistics requirement will not
+117869,1145,1,false,,be able to use this course towards the six courses/18 credits of MATH
+117870,1145,1,false,,courses.
+117872,1145,1,true,,This course must be distinct from the advanced mathematics
+117873,1145,1,false,,requirement.
+117875,1145,1,true,,The courses which follow may have prerequisites outside of this program.
+117877,1145,1,true,,Any MATH course from the elective list above may be used in lieu of any
+117878,1145,1,false,,of the following courses.
+117880,1145,1,true,,This includes any course with a MATH preﬁx (or cross-listed with MATH)
+117881,1145,1,false,,regardless of its appearance in the tables above and any non-MATH
+117882,1145,1,false,,course explicitly listed in the tables above.
+117884,1145,1,true,,This includes any MATH course (including those crosslisted with MATH)
+117885,1145,1,false,,"which are numbered 307 and above, regardless of its appearance in the"
+117886,1145,1,false,,"tables above, as well as only those non-MATH course which appear in the"
+117887,1145,1,false,,tables above and have the advanced LAS attribute.
+117889,1145,1,true,,This includes any MATH course (and those crosslisted with MATH)
+117890,1145,1,false,,numbered 307 and above.
 117954,1145,2,true,,The mathematics named option programs allow students to develop a
 117955,1145,2,false,,deep understanding of how the subject relates to other areas of human
 117956,1145,2,false,,inquiry. The requirements for these programs feature mathematics
@@ -10435,6 +10950,19 @@ line,page,column,start,name,text
 118110,1147,1,true,,• 2.000 GPA on all MATH courses and courses eligible for the major.
 118112,1147,1,true,,• 2.000 GPA on at least 15 credits of upper level credit in the major.
 118114,1147,1,true,,• 15 credits in MATH in the major taken on the UW-Madison campus.
+118117,1147,1,true,,Some courses which follow may have prerequisites outside of the
+118118,1147,1,false,,courses approved for this named option.
+118120,1147,1,true,,Any MATH course from the elective list above may be used in lieu of any
+118121,1147,1,false,,of the following courses.
+118123,1147,1,true,,This includes any MATH courses (and those cross-listed with MATH)
+118124,1147,1,false,,regardless of appearing in the tables above as well as only those non-
+118125,1147,1,false,,MATH courses which are explicitly listed in the tables above.
+118127,1147,1,true,,This includes any MATH courses (and those cross-listed with MATH)
+118128,1147,1,false,,"numbered 307 and above, regardless of appearing in the tables above, as"
+118129,1147,1,false,,well as only those non-MATH course explicitly listed in the tables above
+118130,1147,1,false,,which carry the advanced LAS designation.
+118132,1147,2,true,,This includes any MATH courses (and courses cross-listed with MATH)
+118133,1147,2,false,,numbered 307 and above regardless of appearing in the tables above.
 118202,1148,1,true,,The mathematics named option programs allow students to develop a
 118203,1148,1,false,,deep understanding of how the subject relates to other areas of human
 118204,1148,1,false,,inquiry. The requirements for these programs feature mathematics
@@ -10458,6 +10986,21 @@ line,page,column,start,name,text
 118365,1149,2,true,,• 2.000 GPA on all MATH courses and courses eligible for the major.
 118367,1149,2,true,,• 2.000 GPA on at least 15 credits of upper level credit in the major.
 118369,1149,2,true,,• 15 credits in MATH in the major taken on the UW-Madison campus.
+118372,1149,2,true,,This course must be distinct from the advanced mathematics
+118373,1149,2,false,,requirement.
+118375,1149,2,true,,Courses below may have prerequisites outside of the requirements for
+118376,1149,2,false,,this named option.
+118378,1149,2,true,,Any MATH course from the elective list above may be used in lieu of any
+118379,1149,2,false,,of the following courses.
+118381,1149,2,true,,This includes any course with a MATH preﬁx (including those cross-listed
+118382,1149,2,false,,with MATH) regardless of major program as well as only those non-MATH
+118383,1149,2,false,,course explicitly listed in the tables above.
+118385,1149,2,true,,This includes any course with a MATH preﬁx (including those cross-listed
+118386,1149,2,false,,with MATH) numbered 307 and above as well as only those non-MATH
+118387,1149,2,false,,courses which appear in the tables above and carry the advanced LAS
+118388,1149,2,false,,designation.
+118390,1149,2,true,,This includes only those courses with a MATH preﬁx (or crosslisted with
+118391,1149,2,false,,MATH).
 118454,1150,2,true,,The mathematics named option programs allow students to develop a
 118455,1150,2,false,,deep understanding of how the subject relates to other areas of human
 118456,1150,2,false,,inquiry. The requirements for these programs feature mathematics
@@ -10482,6 +11025,19 @@ line,page,column,start,name,text
 118558,1151,2,true,,• 2.000 GPA on all MATH courses and courses eligible for the major.
 118560,1151,2,true,,• 2.000 GPA on at least 15 credits of upper level credit in the major.
 118562,1151,2,true,,• 15 credits in MATH in the major taken on the UW-Madison campus.
+118565,1151,2,true,,Course options below may have prerequisites outside of those listed for
+118566,1151,2,false,,this program.
+118568,1151,2,true,,This includes any course with a MATH preﬁx (including those cross-listed
+118569,1151,2,false,,with MATH) regardless of its appearance in the tables above as well as
+118570,1151,2,false,,only those speciﬁc non-MATH courses listed in the tables above.
+118572,1151,2,true,,This includes all MATH courses (including those crosslisted with MATH)
+118573,1151,2,false,,"which are numbered 307 and above, regardless of appearing in the course"
+118574,1151,2,false,,"lists above, as well as only those non-MATH courses which appear in the"
+118575,1151,2,false,,lists above and carry the advanced LAS designation.
+118577,1151,2,true,,This includes only those courses with a MATH preﬁx (or cross-listed with
+118578,1151,2,false,,MATH) numbered 307 and above.
+118639,1152,1,true,,Students should declare their major upon the successful completion of
+118640,1152,1,false,,this course
 118644,1152,1,true,,The mathematics named option programs allow students to develop a
 118645,1152,1,false,,deep understanding of how the subject relates to other areas of human
 118646,1152,1,false,,inquiry. The requirements for these programs feature mathematics
@@ -10506,6 +11062,21 @@ line,page,column,start,name,text
 118996,1155,2,true,,• 2.000 GPA for all MATH courses and courses eligible for the major.
 118998,1155,2,true,,• 2.000 GPA on at least 15 credits of upper level credit in the major.
 119000,1155,2,true,,• 15 credits in MATH in the major taken on the UW-Madison campus.
+119003,1155,2,true,,Courses listed in the tables below may have prerequisites outside of the
+119004,1155,2,false,,program requirements.
+119006,1155,2,true,,Any MATH course from the elective list above may be used in lieu of any
+119007,1155,2,false,,of the following courses.
+119009,1155,2,true,,This includes any course with the MATH preﬁx (or cross-listed with
+119010,1155,2,false,,MATH) regardless of appearing in the tables above as well as only those
+119011,1155,2,false,,non-MATH courses which appear in the tables above.
+119013,1155,2,true,,This includes any MATH courses (or courses cross-listed with MATH)
+119014,1155,2,false,,"numbered 307 and above, regardless of appearing in the tables above, as"
+119015,1155,2,false,,well as any non-MATH course listed in the tables above which carries the
+119016,1155,2,false,,advanced LAS designation.
+119018,1155,2,true,,This includes any course with the MATH preﬁx (or cross-listed with
+119019,1155,2,false,,MATH) numbered 307 and above.
+119078,1156,1,true,,Students should declare their major upon the successful completion of
+119079,1156,1,false,,this course
 119081,1156,1,true,,Mathematics bridges the humanities and the sciences. Its position
 119082,1156,1,false,,among the humanities is based on the study of mathematics as one of
 119083,1156,1,false,,the liberal arts for more than two thousand years. The natural sciences
@@ -10549,6 +11120,25 @@ line,page,column,start,name,text
 119380,1159,1,true,,"• Earn a 3.300 GPA for all MATH courses, and all courses accepted in"
 119381,1159,1,false,,the major
 119382,1159,1,true,,"• Complete the following courses, with individual grades of B or better:"
+119407,1159,2,true,,A course may only apply once toward the courses/credits required for the
+119408,1159,2,false,,"major. Thus, a course used to meet the Analysis, Topology and Algebra"
+119409,1159,2,false,,requirement may not also be used to meet the requirement for MATH
+119410,1159,2,false,,500-699 requirement and a course used to meet the MATH 500-699
+119411,1159,2,false,,requirement may not also be used in the Additional Math requirement.
+119413,1159,2,true,,Only one of these courses will be used to fulﬁll minimum course/credit
+119414,1159,2,false,,"requirements for the major: MATH 320, MATH 340, MATH 341, MATH 375"
+119416,1159,2,true,,At most one course in Introductory Probability may be used to fulﬁll the
+119417,1159,2,false,,course/credit requirements for the major: MATH/STAT 309 and MATH/
+119418,1159,2,false,,STAT 431.
+119420,1159,2,true,,At most one course in Elementary Differential Equations
+119421,1159,2,false,,may be used to fulﬁll the course/credit requirements for the
+119422,1159,2,false,,"major: MATH 319, MATH 320, MATH 376."
+119424,1159,2,true,,MATH courses numbered 307–699 are considered upper level in the
+119425,1159,2,false,,major.
+119427,1159,2,true,,At least one of the two sequences
+119428,1159,2,false,,(MATH 521–MATH 522 or MATH 541–MATH 542) must be completed
+119429,1159,2,false,,prior to enrolling in the Capstone project.
+119431,1159,2,true,,Chosen in consultation with the Mathematics Honors advisor.
 119616,1161,2,true,,All majors are required to complete at least one of the following. It is
 119617,1161,2,false,,suggested that majors (and those interested in the major) complete such
 119618,1161,2,false,,a course as soon in their academic career as possible.
@@ -10572,6 +11162,23 @@ line,page,column,start,name,text
 119911,1164,1,true,,• 2.000 GPA on at least 15 credits of upper level credit in the major.
 119912,1164,1,true,,• 7
 119913,1164,1,false,,15 credits in MATH in the major taken on the UW-Madison campus.
+119916,1164,1,true,,Students taking STAT 312 to satisfy the Statistics requirement will not
+119917,1164,1,false,,be able to use this course towards the six courses/18 credits of MATH
+119918,1164,1,false,,courses.
+119920,1164,1,true,,This course must be distinct from the advanced mathematics
+119921,1164,1,false,,requirement.
+119923,1164,1,true,,The courses which follow may have prerequisites outside of this program.
+119925,1164,1,true,,Any MATH course from the elective list above may be used in lieu of any
+119926,1164,1,false,,of the following courses.
+119928,1164,1,true,,This includes any course with a MATH preﬁx (or cross-listed with MATH)
+119929,1164,1,false,,regardless of its appearance in the tables above and any non-MATH
+119930,1164,1,false,,course explicitly listed in the tables above.
+119932,1164,1,true,,This includes any MATH course (including those crosslisted with MATH)
+119933,1164,1,false,,"which are numbered 307 and above, regardless of its appearance in the"
+119934,1164,1,false,,"tables above, as well as only those non-MATH course which appear in the"
+119935,1164,1,false,,tables above and have the advanced LAS attribute.
+119937,1164,1,true,,This includes any MATH course (and those crosslisted with MATH)
+119938,1164,1,false,,numbered 307 and above.
 120003,1165,1,true,,The Mathematics Major with Economics and Finance focus requires 10
 120004,1165,1,false,,distinct courses for at least 30 credits as described below. Note that
 120005,1165,1,false,,while some courses may be used to fulﬁll more than one requirement
@@ -10585,6 +11192,19 @@ line,page,column,start,name,text
 120147,1166,1,true,,• 2.000 GPA on all MATH courses and courses eligible for the major.
 120149,1166,1,true,,• 2.000 GPA on at least 15 credits of upper level credit in the major.
 120151,1166,1,true,,• 15 credits in MATH in the major taken on the UW-Madison campus.
+120154,1166,2,true,,Some courses which follow may have prerequisites outside of the
+120155,1166,2,false,,courses approved for this named option.
+120157,1166,2,true,,Any MATH course from the elective list above may be used in lieu of any
+120158,1166,2,false,,of the following courses.
+120160,1166,2,true,,This includes any MATH courses (and those cross-listed with MATH)
+120161,1166,2,false,,regardless of appearing in the tables above as well as only those non-
+120162,1166,2,false,,MATH courses which are explicitly listed in the tables above.
+120164,1166,2,true,,This includes any MATH courses (and those cross-listed with MATH)
+120165,1166,2,false,,"numbered 307 and above, regardless of appearing in the tables above, as"
+120166,1166,2,false,,well as only those non-MATH course explicitly listed in the tables above
+120167,1166,2,false,,which carry the advanced LAS designation.
+120169,1166,2,true,,This includes any MATH courses (and courses cross-listed with MATH)
+120170,1166,2,false,,numbered 307 and above regardless of appearing in the tables above.
 120240,1167,1,true,,The Mathematics for Programming and Computing program requires 10
 120241,1167,1,false,,distinct courses for at least 30 credits as described below. While a single
 120242,1167,1,false,,"courses may be used to fulﬁll more than one requirement, it will only"
@@ -10597,6 +11217,21 @@ line,page,column,start,name,text
 120391,1168,2,true,,• 2.000 GPA on all MATH courses and courses eligible for the major.
 120393,1168,2,true,,• 2.000 GPA on at least 15 credits of upper level credit in the major.
 120395,1168,2,true,,• 15 credits in MATH in the major taken on the UW-Madison campus.
+120398,1168,2,true,,This course must be distinct from the advanced mathematics
+120399,1168,2,false,,requirement.
+120401,1168,2,true,,Courses below may have prerequisites outside of the requirements for
+120402,1168,2,false,,this named option.
+120404,1168,2,true,,Any MATH course from the elective list above may be used in lieu of any
+120405,1168,2,false,,of the following courses.
+120407,1168,2,true,,This includes any course with a MATH preﬁx (including those cross-listed
+120408,1168,2,false,,with MATH) regardless of major program as well as only those non-MATH
+120409,1168,2,false,,course explicitly listed in the tables above.
+120411,1168,2,true,,This includes any course with a MATH preﬁx (including those cross-listed
+120412,1168,2,false,,with MATH) numbered 307 and above as well as only those non-MATH
+120413,1168,2,false,,courses which appear in the tables above and carry the advanced LAS
+120414,1168,2,false,,designation.
+120416,1168,2,true,,This includes only those courses with a MATH preﬁx (or crosslisted with
+120417,1168,2,false,,MATH).
 120481,1169,2,true,,The Mathematics Major for Secondary Education named option
 120482,1169,2,false,,requires at least 8 distinct courses for at least 24 credits as described
 120483,1169,2,false,,below. While a single courses may be used to fulﬁll more than one
@@ -10610,6 +11245,19 @@ line,page,column,start,name,text
 120573,1170,2,true,,• 2.000 GPA on all MATH courses and courses eligible for the major.
 120575,1170,2,true,,• 2.000 GPA on at least 15 credits of upper level credit in the major.
 120577,1170,2,true,,• 15 credits in MATH in the major taken on the UW-Madison campus.
+120580,1170,2,true,,Course options below may have prerequisites outside of those listed for
+120581,1170,2,false,,this program.
+120583,1170,2,true,,This includes any course with a MATH preﬁx (including those cross-listed
+120584,1170,2,false,,with MATH) regardless of its appearance in the tables above as well as
+120585,1170,2,false,,only those speciﬁc non-MATH courses listed in the tables above.
+120587,1170,2,true,,This includes all MATH courses (including those crosslisted with MATH)
+120588,1170,2,false,,"which are numbered 307 and above, regardless of appearing in the course"
+120589,1170,2,false,,"lists above, as well as only those non-MATH courses which appear in the"
+120590,1170,2,false,,lists above and carry the advanced LAS designation.
+120592,1170,2,true,,This includes only those courses with a MATH preﬁx (or cross-listed with
+120593,1170,2,false,,MATH) numbered 307 and above.
+120654,1171,1,true,,Students should declare their major upon the successful completion of
+120655,1171,1,false,,this course
 120660,1171,1,true,,The Mathematics for the Physical and Biological Sciences program
 120661,1171,1,false,,requires 10 distinct courses for at least 30 credits as described
 120662,1171,1,false,,below. While a single courses may be used to fulﬁll more than one
@@ -10623,6 +11271,21 @@ line,page,column,start,name,text
 121000,1174,1,true,,• 2.000 GPA for all MATH courses and courses eligible for the major.
 121002,1174,1,true,,• 2.000 GPA on at least 15 credits of upper level credit in the major.
 121004,1174,1,true,,• 15 credits in MATH in the major taken on the UW-Madison campus.
+121007,1174,2,true,,Courses listed in the tables below may have prerequisites outside of the
+121008,1174,2,false,,program requirements.
+121010,1174,2,true,,Any MATH course from the elective list above may be used in lieu of any
+121011,1174,2,false,,of the following courses.
+121013,1174,2,true,,This includes any course with the MATH preﬁx (or cross-listed with
+121014,1174,2,false,,MATH) regardless of appearing in the tables above as well as only those
+121015,1174,2,false,,non-MATH courses which appear in the tables above.
+121017,1174,2,true,,This includes any MATH courses (or courses cross-listed with MATH)
+121018,1174,2,false,,"numbered 307 and above, regardless of appearing in the tables above, as"
+121019,1174,2,false,,well as any non-MATH course listed in the tables above which carries the
+121020,1174,2,false,,advanced LAS designation.
+121022,1174,2,true,,This includes any course with the MATH preﬁx (or cross-listed with
+121023,1174,2,false,,MATH) numbered 307 and above.
+121082,1175,1,true,,Students should declare their major upon the successful completion of
+121083,1175,1,false,,this course
 121085,1175,1,true,,The primary purpose of the mathematics certiﬁcate is to serve those
 121086,1175,1,false,,students who wish to enhance their content knowledge in mathematics
 121087,1175,1,false,,but are unable to complete the requirements of a second major.
@@ -10758,7 +11421,8 @@ line,page,column,start,name,text
 122433,1188,1,true,,"42 credits required, as follows:"
 122546,1189,1,true,,"A student may complete a proﬁciency exam in piano, instead of"
 122547,1189,1,false,,completing this course.
-122716,1191,1,true,,100.
+122715,1191,1,true,,A maximum of 16 credits can be taken from courses numbered below
+122716,1191,1,false,,100.
 122718,1191,1,true,,The same requirements for Residence & Quality of Work apply to the
 122719,1191,1,false,,"Performance Option. The same Honors in the Major requirements apply,"
 122720,1191,1,false,,as well.
@@ -10861,7 +11525,8 @@ line,page,column,start,name,text
 123750,1201,1,true,,"42 credits required, as follows:"
 123863,1202,1,true,,"A student may complete a proﬁciency exam in piano, instead of"
 123864,1202,1,false,,completing this course.
-124033,1203,2,true,,100.
+124032,1203,2,true,,A maximum of 16 credits can be taken from courses numbered below
+124033,1203,2,false,,100.
 124035,1203,2,true,,The same requirements for Residence & Quality of Work apply to the
 124036,1203,2,false,,"Performance Option. The same Honors in the Major requirements apply,"
 124037,1203,2,false,,as well.
@@ -11154,6 +11819,12 @@ line,page,column,start,name,text
 128767,1250,2,true,,"• 2.000 GPA on 15 upper-level credits in the major, taken in"
 128769,1250,2,false,,residence
 128770,1250,2,true,,"• 15 credits in PHILOS, taken on campus"
+128788,1250,2,true,,Courses between PHILOS 400–699 are considered upper-level in the
+128789,1250,2,false,,major.
+128791,1250,2,true,,Students will not be permitted to write a Senior Honors Thesis unless
+128792,1250,2,false,,they have taken at least one advanced course on the topic on which they
+128793,1250,2,false,,will be writing. Credits earned by writing a Senior Honors Thesis will not
+128794,1250,2,false,,count toward the 27 minimum credits required for the major.
 128957,1252,2,true,,Philosophy involves reflection upon and understanding of all phases
 128958,1252,2,false,,of human activity. Philosophy especially directs itself to the nature of
 128959,1252,2,false,,knowledge and the most basic concepts of human understanding and
@@ -11180,6 +11851,12 @@ line,page,column,start,name,text
 129139,1254,1,true,,"• 2.000 GPA on 15 upper-level credits in the major, taken in"
 129141,1254,1,false,,residence
 129142,1254,1,true,,"• 15 credits in PHILOS, taken on campus"
+129160,1254,2,true,,Courses between PHILOS 400–699 are considered upper-level in the
+129161,1254,2,false,,major.
+129163,1254,2,true,,Students will not be permitted to write a Senior Honors Thesis unless
+129164,1254,2,false,,they have taken at least one advanced course on the topic on which they
+129165,1254,2,false,,will be writing. Credits earned by writing a Senior Honors Thesis will not
+129166,1254,2,false,,count toward the 27 minimum credits required for the major.
 129648,1259,2,true,,The physics major requires 35 credits from the following:
 129725,1260,1,true,,The introductory course sequence consists of three courses:
 129726,1260,1,false,,PHYSICS 247/PHYSICS 248/PHYSICS 249 in the honors
@@ -11388,6 +12065,7 @@ line,page,column,start,name,text
 132529,1288,2,false,,the BLA program
 132531,1288,2,true,,"• 2.000 GPA on 15 Upper Level credits, taken in Residence"
 132532,1288,2,true,,"• 15 credits in LAND ARC, taken on the UW–Madison campus"
+132535,1288,2,true,,LAND ARC and major courses numbered 500-699 are Upper Level.
 132743,1290,2,true,,"Why enroll in the political economy, philosophy, and politics certiﬁcate?"
 132744,1290,2,true,,"The political economy, philosophy, and politics (PEPP) certiﬁcate is"
 132745,1290,2,false,,"rooted in a core insight: social, economic, and political problems have"
@@ -11417,6 +12095,7 @@ line,page,column,start,name,text
 132776,1291,1,true,,"Four courses for 12 credits, one course each from these areas:"
 132821,1291,2,true,,Take one (1) additional course (3 credits) from the list of courses above in
 132822,1291,2,false,,either Economics (p. 1291) or Philosophy (p. 1291).
+132828,1291,2,true,,Courses taken Pass/Fail do not count
 132830,1291,2,true,,• Minimum 2.000 GPA in all certiﬁcate courses
 132831,1291,2,true,,• At least 9 certiﬁcate credits must be completed in residence
 133036,1293,2,true,,30 credits are required in the following areas:
@@ -11434,6 +12113,15 @@ line,page,column,start,name,text
 133263,1295,2,true,,• Earn a 3.300 or higher University GPA
 133264,1295,2,true,,• Earn 3.500 GPA or higher in all POLI SCI courses
 133266,1295,2,true,,• Complete at least 15 credits in POLI SCI for Honors to include:
+133278,1296,1,true,,Courses may only meet one Distribution area. A course may meet both
+133279,1296,1,false,,"a Distribution and the Research Methods requirement, but will only be"
+133280,1296,1,false,,applied once toward the 30 credits required in the major.
+133282,1296,1,true,,No more than 6 total credits of Directed Study
+133283,1296,1,false,,"(POLI SCI 199, POLI SCI 698, POLI SCI 699) and Internship (POLI SCI 315)"
+133284,1296,1,false,,may count in the major.
+133286,1296,1,true,,POLI SCI courses numbered 300 and higher count as upper-level in the
+133287,1296,1,false,,major.
+133289,1296,1,true,,A grade of B or higher is required to earn Honors credit.
 133673,1299,2,true,,30 credits are required in the following areas:
 133886,1301,2,true,,Additional POLI SCI courses to attain 30 credits in the major.
 133888,1301,2,true,,• 2.000 GPA in all POLI SCI courses and courses that count
@@ -11449,6 +12137,15 @@ line,page,column,start,name,text
 133900,1302,1,true,,• Earn a 3.300 or higher University GPA
 133901,1302,1,true,,• Earn 3.500 GPA or higher in all POLI SCI courses
 133903,1302,1,true,,• Complete at least 15 credits in POLI SCI for Honors to include:
+133915,1302,1,true,,Courses may only meet one Distribution area. A course may meet both
+133916,1302,1,false,,"a Distribution and the Research Methods requirement, but will only be"
+133917,1302,1,false,,applied once toward the 30 credits required in the major.
+133919,1302,1,true,,No more than 6 total credits of Directed Study
+133920,1302,1,false,,"(POLI SCI 199, POLI SCI 698, POLI SCI 699) and Internship (POLI SCI 315)"
+133921,1302,1,false,,may count in the major.
+133923,1302,1,true,,POLI SCI courses numbered 300 and higher count as upper-level in the
+133924,1302,1,false,,major.
+133926,1302,1,true,,A grade of B or higher is required to earn Honors credit.
 134177,1304,2,true,,There are many deﬁnitions of political science. But whether a deﬁnition
 134178,1304,2,false,,"focuses on the analysis of governmental structures, or influences on"
 134179,1304,2,false,,"voter choice, or the relationship between national governments, or"
@@ -11536,6 +12233,11 @@ line,page,column,start,name,text
 134644,1309,1,true,,• 3
 134645,1309,1,false,,"2.000 GPA on 15 upper-level major credits, taken in residence"
 134646,1309,1,true,,"• 15 credits in PSYCH, taken on the UW–Madison campus"
+134679,1309,2,true,,A score of 4 or higher on the IB Psychology exam or a score of 4 or 5 on
+134680,1309,2,false,,the AP Psychology exam.
+134682,1309,2,true,,"A score of 4 or better on the IB Biology exam, or a score of 4 or 5 on the"
+134683,1309,2,false,,AP Biology exam will satisfy the Introductory Biology requirement.
+134685,1309,2,true,,PSYCH 300–699 are upper-level in the major.
 134856,1311,1,true,,The Psychology major is one of the largest majors in the College of
 134857,1311,1,false,,"Letters & Science, focusing on several areas in the ﬁeld of Psychological"
 134858,1311,1,false,,"Science: biological, clinical, cognition & cognitive neuroscience,"
@@ -11591,6 +12293,11 @@ line,page,column,start,name,text
 135076,1313,2,true,,• 3
 135077,1313,2,false,,"2.000 GPA on 15 upper-level major credits, taken in residence"
 135078,1313,2,true,,"• 15 credits in PSYCH, taken on the UW–Madison campus"
+135111,1314,1,true,,A score of 4 or higher on the IB Psychology exam or a score of 4 or 5 on
+135112,1314,1,false,,the AP Psychology exam.
+135114,1314,1,true,,"A score of 4 or better on the IB Biology exam, or a score of 4 or 5 on the"
+135115,1314,1,false,,AP Biology exam will satisfy the Introductory Biology requirement.
+135117,1314,1,true,,PSYCH 300–699 are upper-level in the major.
 135347,1316,2,true,,Religious studies is an academic discipline that looks at religious
 135348,1316,2,false,,phenomena worldwide from a variety of angles in order to understand
 135349,1316,2,false,,"the many roles that religion plays in human life. To this end, students of"
@@ -11736,6 +12443,19 @@ line,page,column,start,name,text
 137033,1332,2,true,,• 2.000 GPA in all SOC WORK and all major courses
 137035,1332,2,true,,• 2.000 GPA on 15 upper-level major credits taken in residence
 137036,1332,2,true,,"• 15 credits in SOC WORK, taken on the UW–Madison campus"
+137039,1332,2,true,,Social Science Concentration courses listed are a selected list of eligible
+137040,1332,2,false,,courses. Consult with a Social Work advisor for other exceptions or
+137041,1332,2,false,,additions to the list.
+137043,1332,2,true,,Students with an interest in a particular area of study may develop a plan
+137044,1332,2,false,,of independent work with the assistance of an interested Social Work
+137045,1332,2,false,,faculty member. They may obtain information about instructors and their
+137046,1332,2,false,,areas of interest from the School of Social Work website. Consent of
+137047,1332,2,false,,instructor is required for the noted course offerings in independent work.
+137049,1333,1,true,,No more than 3 credits of SOC WORK 699 may be used to meet this
+137050,1333,1,false,,requirement.
+137052,1333,1,true,,"PSYCH 225, SOC/C&E SOC 357, STAT 301, STAT 371, PSYCH 210,"
+137053,1333,1,false,,"and SOC/C&E SOC 360, and all SOC WORK courses designated as"
+137054,1333,1,false,,Intermediate or Advanced level count as upper-level in the major.
 137239,1334,2,true,,The Sandra Rosenbaum School of Social Work core mission is to
 137240,1334,2,false,,enhance human well-being and promote human rights and social and
 137241,1334,2,false,,economic justice for people who are disadvantaged to achieve an
@@ -11785,6 +12505,19 @@ line,page,column,start,name,text
 137816,1340,1,true,,• 2.000 GPA in all SOC WORK and all major courses
 137818,1340,1,true,,• 2.000 GPA on 15 upper-level major credits taken in residence
 137819,1340,1,true,,"• 15 credits in SOC WORK, taken on the UW–Madison campus"
+137822,1340,1,true,,Social Science Concentration courses listed are a selected list of eligible
+137823,1340,1,false,,courses. Consult with a Social Work advisor for other exceptions or
+137824,1340,1,false,,additions to the list.
+137826,1340,1,true,,Students with an interest in a particular area of study may develop a plan
+137827,1340,1,false,,of independent work with the assistance of an interested Social Work
+137828,1340,1,false,,faculty member. They may obtain information about instructors and their
+137829,1340,1,false,,areas of interest from the School of Social Work website. Consent of
+137830,1340,1,false,,instructor is required for the noted course offerings in independent work.
+137832,1340,1,true,,No more than 3 credits of SOC WORK 699 may be used to meet this
+137833,1340,1,false,,requirement.
+137835,1340,1,true,,"PSYCH 225, SOC/C&E SOC 357, STAT 301, STAT 371, PSYCH 210,"
+137836,1340,1,false,,"and SOC/C&E SOC 360, and all SOC WORK courses designated as"
+137837,1340,1,false,,Intermediate or Advanced level count as upper-level in the major.
 138022,1342,1,true,,Undergraduates in the Sandra Rosenbaum School of Social Work receive
 138023,1342,1,false,,a liberal arts education in the social and behavioral sciences and their
 138024,1342,1,false,,application to human problems that prepares them to be informed
@@ -11814,6 +12547,27 @@ line,page,column,start,name,text
 138653,1348,1,true,,"• Minimum 2.000 GPA on 15 upper-level major credits, taken in"
 138655,1348,1,false,,residence
 138656,1348,1,true,,"• 15 credits in SOC WORK, taken on campus"
+138659,1348,1,true,,Social Science Concentration courses listed are a selected list of eligible
+138660,1348,1,false,,courses. Consult with a Social Work advisor for other exceptions or
+138661,1348,1,false,,additions to the list.
+138663,1348,1,true,,BSW students take two semesters (16 hours per week—256 hours/
+138664,1348,1,false,,semester) of ﬁeld education during their senior year (SOC WORK 400 fall
+138665,1348,1,false,,"semester, SOC WORK 401 spring semester)."
+138667,1348,1,true,,Students with an interest in a particular area of study may develop a
+138668,1348,1,false,,plan of independent work with the assistance of an interested Social
+138669,1348,1,false,,Work faculty member. They may obtain information about instructors and
+138670,1348,1,false,,their areas of interest from the School of Social Work website (https://
+138671,1348,1,false,,socwork.wisc.edu/directory/). Consent of instructor is required for the
+138672,1348,1,false,,noted course offerings in independent work.
+138674,1348,2,true,,"PSYCH 225, SOC/C&E SOC 357, STAT 301, STAT 371, PSYCH 210, SOC/"
+138675,1348,2,false,,"C&E SOC 360, and all SOC WORK courses designated as Intermediate or"
+138676,1348,2,false,,Advanced count as upper-level in the major.
+138678,1348,2,true,,Please refer to the Advising and Careers tab (https://guide.wisc.edu/
+138679,1348,2,false,,undergraduate/letters-science/social-work/social-work-bsw/
+138680,1348,2,false,,"#advisingandcareerstext) for more information on ﬁeld education"
+138681,1348,2,false,,placements.
+138683,1348,2,true,,No more than 3 credits of SOC WORK 699 Directed Study may be used
+138684,1348,2,false,,toward fulﬁllment of this requirement.
 139214,1353,2,true,,"The School of Journalism and Mass Communication (SJMC), founded"
 139215,1353,2,false,,"in 1905, offers professional education within the context of the liberal"
 139216,1353,2,false,,arts degree of the College of Letters & Science. The student earns the
@@ -12126,6 +12880,10 @@ line,page,column,start,name,text
 142154,1382,1,true,,• 2
 142155,1382,1,false,,2.000 GPA on 15 upper-level major credits in residence
 142156,1382,1,true,,"• 15 credits in PORTUG, taken at UW–Madison"
+142173,1382,2,true,,May not include PORTUG 301 which is the equivalent of PORTUG 101 and
+142174,1382,2,false,,PORTUG 102.
+142176,1382,2,true,,PORTUG courses with the Advanced level designation are considered
+142177,1382,2,false,,upper-level in the major.
 142332,1384,1,true,,Here are some of the many reasons to learn Portuguese.
 142333,1384,1,true,,• Close to 250 million people speak Portuguese. Brazil alone has a
 142334,1384,1,false,,population of 205 million.
@@ -12161,6 +12919,10 @@ line,page,column,start,name,text
 142474,1385,2,true,,• 2
 142475,1385,2,false,,2.000 GPA on 15 upper-level major credits in residence
 142476,1385,2,true,,"• 15 credits in PORTUG, taken at UW–Madison"
+142493,1385,2,true,,May not include PORTUG 301 which is the equivalent of PORTUG 101 and
+142494,1385,2,false,,PORTUG 102.
+142496,1385,2,true,,PORTUG courses with the Advanced level designation are considered
+142497,1385,2,false,,upper-level in the major.
 142653,1387,1,true,,Did you know that by 2050 the United States could have more Spanish
 142654,1387,1,false,,speakers than any other country (http://qz.com/441174/by-2050-united-
 142655,1387,1,false,,states-will-have-more-spanish-speakers-than-any-other-country/)?
@@ -12202,6 +12964,14 @@ line,page,column,start,name,text
 142979,1390,2,true,,"• 2.000 GPA on at least 15 credits of upper-level work in the major,"
 142981,1390,2,false,,taken in residence
 142982,1390,2,true,,"• 15 credits in SPANISH, taken on the UW–Madison campus"
+143000,1390,2,true,,Courses numbered above SPANISH 311 Advanced Language Practice are
+143001,1390,2,false,,considered upper-level in the major.
+143003,1391,1,true,,In certain circumstances (particularly when the student is an Honors
+143004,1391,1,false,,"candidate in two or more departments), 6 credits in literature, linguistics,"
+143005,1391,1,false,,"or cultural studies at the 500 or 600 level, excluding SPANISH 681,"
+143006,1391,1,false,,"SPANISH 682, SPANISH 691, SPANISH 692, and SPANISH 699, may be"
+143007,1391,1,false,,"substituted for the Honors Thesis, upon recommendation by the Spanish"
+143008,1391,1,false,,undergraduate advisor.
 143170,1392,2,true,,Did you know that by 2050 the United States could have more Spanish
 143171,1392,2,false,,speakers than any other country (http://qz.com/441174/by-2050-united-
 143172,1392,2,false,,states-will-have-more-spanish-speakers-than-any-other-country/)?
@@ -12230,6 +13000,14 @@ line,page,column,start,name,text
 143339,1394,1,true,,"• 2.000 GPA on at least 15 credits of upper-level work in the major,"
 143341,1394,1,false,,taken in residence
 143342,1394,1,true,,"• 15 credits in SPANISH, taken on the UW–Madison campus"
+143360,1394,2,true,,Courses numbered above SPANISH 311 Advanced Language Practice are
+143361,1394,2,false,,considered upper-level in the major.
+143363,1394,2,true,,In certain circumstances (particularly when the student is an Honors
+143364,1394,2,false,,"candidate in two or more departments), 6 credits in literature, linguistics,"
+143365,1394,2,false,,"or cultural studies at the 500 or 600 level, excluding SPANISH 681,"
+143366,1394,2,false,,"SPANISH 682, SPANISH 691, SPANISH 692, and SPANISH 699, may be"
+143367,1394,2,false,,"substituted for the Honors Thesis, upon recommendation by the Spanish"
+143368,1394,2,false,,undergraduate advisor.
 143585,1396,2,true,,"Students in the Data Science major will be able to apply computational,"
 143586,1396,2,false,,"mathematical, and statistical thinking to data-rich problems in a wide"
 143587,1396,2,false,,variety of ﬁelds in a responsible and ethical manner. This includes the
@@ -12242,6 +13020,9 @@ line,page,column,start,name,text
 143813,1399,1,true,,• 2.000 GPA in all major courses
 143815,1399,1,true,,• 2.000 GPA in all upper level work in the major
 143816,1399,1,true,,"• 15 credits in the major, taken on the UW-Madison campus"
+143819,1399,1,true,,Upper-level in the major includes L I S 461 and all courses listed in the
+143820,1399,1,false,,"Data Science Electives (i.e. Machine Learning, Advanced Computing,"
+143821,1399,1,false,,"Statistical Modeling, Linear Algebra, and Other Electives)."
 144033,1401,1,true,,"Students in the Data Science major will be able to apply computational,"
 144034,1401,1,false,,"mathematical, and statistical thinking to data-rich problems in a wide"
 144035,1401,1,false,,variety of ﬁelds in a responsible and ethical manner. This includes the
@@ -12254,6 +13035,9 @@ line,page,column,start,name,text
 144260,1403,1,true,,• 2.000 GPA in all major courses
 144262,1403,1,true,,• 2.000 GPA in all upper level work in the major
 144263,1403,1,true,,"• 15 credits in the major, taken on the UW-Madison campus"
+144266,1403,2,true,,Upper-level in the major includes L I S 461 and all courses listed in the
+144267,1403,2,false,,"Data Science Electives (i.e. Machine Learning, Advanced Computing,"
+144268,1403,2,false,,"Statistical Modeling, Linear Algebra, and Other Electives)."
 144476,1405,2,true,,Students in the data science certiﬁcate will develop abilities such as
 144477,1405,2,false,,"data management, reproducibility, modeling strategies, and ethical"
 144478,1405,2,false,,considerations of data science to be paired with their knowledge gained
@@ -12267,6 +13051,8 @@ line,page,column,start,name,text
 144498,1405,2,true,,The certiﬁcate requires a minimum of 16 credits.
 144554,1406,1,true,,• Minimum 2.000 GPA on all certiﬁcate courses
 144555,1406,1,true,,• At least 9 credits must be taken in residence at UW-Madison
+144558,1406,1,true,,COMP SCI 320 may count toward either the Foundation Courses or
+144559,1406,1,false,,"Fundamental Electives requirement, but not both."
 144641,1407,1,true,,Modern statistics is an exciting subject that affects most aspects of
 144642,1407,1,false,,modern living. It has been developed to deal rationally and objectively
 144643,1407,1,false,,with the uncertainty that accompanies variation in phenomena as highly
@@ -12286,6 +13072,19 @@ line,page,column,start,name,text
 144862,1409,1,true,,• 2.000 GPA in all STAT and major courses
 144864,1409,1,true,,"• 2.000 GPA on 15 Upper-Level Major credits, taken In Residence"
 144865,1409,1,true,,"• 15 credits in STAT courses, taken on the UW-Madison campus"
+144888,1409,2,true,,A grade of C or higher is required for this course to meet the requirement.
+144890,1409,2,true,,STAT 479 and STAT 679 can be repeated for elective credit when enrolled
+144891,1409,2,false,,for different topics.
+144893,1409,2,true,,"Courses that are considered Upper-Level in the major are STAT 303,"
+144894,1409,2,false,,"STAT 304, STAT 305, STAT/MATH 309, STAT/MATH 310,"
+144895,1409,2,false,,"STAT 311, STAT 312, STAT 327, STAT 333, STAT 340, STAT 349,"
+144896,1409,2,false,,"STAT 351, STAT 360, STAT 411, STAT 421, STAT/M E 424, STAT/"
+144897,1409,2,false,,"MATH 431,STAT 433,STAT 443,STAT 451 STAT 453, STAT 456,"
+144898,1409,2,false,,"STAT 461, STAT/COMP SCI 471, STAT 479, STAT/I SY E/MATH/"
+144899,1409,2,false,,"OTM 632, STAT/B M I 641 STAT/B M I 642, STAT 699, ACT SCI 653,"
+144900,1409,2,false,,"ACT SCI 654, COMP SCI/E C E/M E 532, COMP SCI/E C E 561, ECON 570,"
+144901,1409,2,false,,"GEN BUS 656, GEOG 560, I SY E 521, MATH 635, SOC 362, SOC 375,"
+144902,1409,2,false,,"STAT/COMP SCI/MATH 475, STAT/COMP SCI/I SY E/MATH 525."
 144997,1410,2,true,,This Sample Three-Year Plan is a tool to assist students and their
 144998,1410,2,false,,"advisor(s). Students should use it —along with their DARS report, the"
 144999,1410,2,false,,"Degree Planner, and Course Search & Enroll tools — to make their own"
@@ -12321,6 +13120,19 @@ line,page,column,start,name,text
 145364,1414,1,true,,• 2.000 GPA in all STAT and major courses
 145366,1414,1,true,,"• 2.000 GPA on 15 Upper-Level Major credits, taken In Residence"
 145367,1414,1,true,,"• 15 credits in STAT courses, taken on the UW-Madison campus"
+145390,1414,2,true,,A grade of C or higher is required for this course to meet the requirement.
+145392,1414,2,true,,STAT 479 and STAT 679 can be repeated for elective credit when enrolled
+145393,1414,2,false,,for different topics.
+145395,1414,2,true,,"Courses that are considered Upper-Level in the major are STAT 303,"
+145396,1414,2,false,,"STAT 304, STAT 305, STAT/MATH 309, STAT/MATH 310,"
+145397,1414,2,false,,"STAT 311, STAT 312, STAT 327, STAT 333, STAT 340, STAT 349,"
+145398,1414,2,false,,"STAT 351, STAT 360, STAT 411, STAT 421, STAT/M E 424, STAT/"
+145399,1414,2,false,,"MATH 431,STAT 433,STAT 443,STAT 451 STAT 453, STAT 456,"
+145400,1414,2,false,,"STAT 461, STAT/COMP SCI 471, STAT 479, STAT/I SY E/MATH/"
+145401,1414,2,false,,"OTM 632, STAT/B M I 641 STAT/B M I 642, STAT 699, ACT SCI 653,"
+145402,1414,2,false,,"ACT SCI 654, COMP SCI/E C E/M E 532, COMP SCI/E C E 561, ECON 570,"
+145403,1414,2,false,,"GEN BUS 656, GEOG 560, I SY E 521, MATH 635, SOC 362, SOC 375,"
+145404,1414,2,false,,"STAT/COMP SCI/MATH 475, STAT/COMP SCI/I SY E/MATH 525."
 145499,1415,2,true,,This Sample Three-Year Plan is a tool to assist students and their
 145500,1415,2,false,,"advisor(s). Students should use it —along with their DARS report, the"
 145501,1415,2,false,,"Degree Planner, and Course Search & Enroll tools — to make their own"
@@ -13171,7 +13983,8 @@ line,page,column,start,name,text
 154950,1509,1,true,,Undergraduate students are encouraged to take additional electives
 154951,1509,1,false,,from among the following real estate courses. Electives are typically not
 154952,1509,1,false,,offered every semester.
-154971,1509,1,true,,electives under REAL EST 365 Contemporary Topics. Students should
+154970,1509,1,true,,The real estate department regularly offers innovative and cutting-edge
+154971,1509,1,false,,electives under REAL EST 365 Contemporary Topics. Students should
 154972,1509,1,false,,check the Course Guide every semester.
 154974,1509,1,true,,Electives may also be selected outside the business-economics core
 154975,1509,1,false,,"from among a number of courses elsewhere in the university, which will"
@@ -13477,6 +14290,7 @@ line,page,column,start,name,text
 159582,1553,1,false,,"Art courses numbered 214 and above, excluding ART 236 and ART 338."
 159583,1553,1,false,,Note: These requirements are effective beginning spring 2016 admission
 159584,1553,1,false,,to art education.
+159626,1553,1,true,,Will also fulﬁll the liberal studies requirement in U.S./European history.
 159644,1553,2,true,,Requirements are based on UW–Madison coursework.
 159645,1553,2,true,,"• 2.75 minimum cumulative grade point average, ﬁrst"
 159646,1553,2,false,,effective for students admitted into the art education
@@ -13862,7 +14676,8 @@ line,page,column,start,name,text
 160527,1562,1,true,,The Department of Art believes that hardworking students who learn
 160528,1562,1,false,,to harness and nurture their creative energies today will be the people
 160529,1562,1,false,,influencing progress tomorrow. Come join us!
-160772,1564,1,true,,"aesthetics or studio requirements, but not both. Effective summer, 2018,"
+160771,1564,1,true,,"If taken prior to summer, 2018, ART 438 may count toward either the"
+160772,1564,1,false,,"aesthetics or studio requirements, but not both. Effective summer, 2018,"
 160773,1564,1,false,,it may only count toward the aesthetics requirement. This course is
 160774,1564,1,false,,designed for students pursuing graphic design.
 160776,1564,1,true,,The requirements listed here are effective for students admitted to
@@ -14153,7 +14968,8 @@ line,page,column,start,name,text
 161652,1573,1,false,,list of aesthetics electives. Liberal studies coursework in ﬁne arts and
 161653,1573,1,false,,literature can also can count as aesthetics electives. Additional courses
 161654,1573,1,false,,may be approved by the art department advisor.
-161674,1573,1,true,,"aesthetics or studio requirements, but not both. Effective summer, 2018,"
+161673,1573,1,true,,"If taken prior to summer, 2018, ART 438 may count toward either the"
+161674,1573,1,false,,"aesthetics or studio requirements, but not both. Effective summer, 2018,"
 161675,1573,1,false,,it may only count toward the aesthetics requirement. This course is
 161676,1573,1,false,,designed for students pursuing graphic design.
 161678,1573,1,true,,Select from the following to complete the required 18 credits. Liberal
@@ -15368,7 +16184,8 @@ line,page,column,start,name,text
 167332,1627,1,false,,~lempp/Exemptionsfor130-32.htm) for this coursework. More detailed
 167333,1627,1,false,,information (http://www.math.wisc.edu/~lempp/educ.html) about these
 167334,1627,1,false,,courses is available on the math department website.
-167357,1627,2,true,,be substituted for ED PSYCH 320 Human Development in Infancy
+167356,1627,2,true,,"With permission, PSYCH 460 Child Development (formerly 560) may"
+167357,1627,2,false,,be substituted for ED PSYCH 320 Human Development in Infancy
 167358,1627,2,false,,and Childhood. Students are strongly encouraged to complete this
 167359,1627,2,false,,requirement before program admission.
 167361,1627,2,true,,Elementary Education majors choosing the Content Focus option are
@@ -15428,7 +16245,8 @@ line,page,column,start,name,text
 167768,1631,2,false,,~lempp/Exemptionsfor130-32.htm) for this coursework. More detailed
 167769,1631,2,false,,information (http://www.math.wisc.edu/~lempp/educ.html) about these
 167770,1631,2,false,,courses is available on the math department website.
-167791,1631,2,true,,be substituted for ED PSYCH 320 Human Development in Infancy
+167790,1631,2,true,,"With permission, PSYCH 460 Child Development (formerly 560) may"
+167791,1631,2,false,,be substituted for ED PSYCH 320 Human Development in Infancy
 167792,1631,2,false,,and Childhood. Students are strongly encouraged to complete this
 167793,1631,2,false,,requirement before program admission.
 167795,1631,2,true,,Admitted students complete a four-semester sequence of professional
@@ -15970,7 +16788,8 @@ line,page,column,start,name,text
 170280,1655,2,false,,"to the major requirements. Other courses, especially those transferred"
 170281,1655,2,false,,"from international programs, may be substituted with the approval of the"
 170282,1655,2,false,,program coordinator.
-170297,1656,1,true,,speaking world and may be taken at any time during the degree work on
+170296,1656,1,true,,"These ""cognate"" courses must deal substantially with the German-"
+170297,1656,1,false,,speaking world and may be taken at any time during the degree work on
 170298,1656,1,false,,"campus. Courses come from related ﬁelds such as history, art history,"
 170299,1656,1,false,,"philosophy, or music, and must receive prior approval from the program"
 170300,1656,1,false,,coordinator..
@@ -16701,6 +17520,7 @@ line,page,column,start,name,text
 172924,1680,2,true,,The Italian minor requires a minimum of 26 credits and a minimum
 172925,1680,2,false,,"cumulative grade point average of 2.75, based on all Italian minor"
 172926,1680,2,false,,coursework taken on the UW–Madison campus.
+172934,1680,2,true,,Or demonstrated proﬁciency at the equivalent levels.
 173317,1684,2,true,,Complete the following courses or demonstrate proﬁciency at the
 173318,1684,2,false,,equivalent levels. Prerequisite courses do not count toward the credits
 173319,1684,2,false,,required of the major. Note: Prerequisite coursework was listed under the
@@ -20216,7 +21036,8 @@ line,page,column,start,name,text
 188141,1828,2,false,,~lempp/Exemptionsfor130-32.htm) for this coursework. More detailed
 188142,1828,2,false,,information (http://www.math.wisc.edu/~lempp/educ.html) about these
 188143,1828,2,false,,courses is available on the math department website.
-188164,1828,2,true,,be substituted for ED PSYCH 320 Human Development in Infancy
+188163,1828,2,true,,"With permission, PSYCH 460 Child Development (formerly 560) may"
+188164,1828,2,false,,be substituted for ED PSYCH 320 Human Development in Infancy
 188165,1828,2,false,,and Childhood. Students are strongly encouraged to complete this
 188166,1828,2,false,,requirement before program admission.
 188168,1828,2,true,,Admitted students complete a four-semester sequence of professional
@@ -20385,7 +21206,8 @@ line,page,column,start,name,text
 189126,1838,1,true,,"The Certiﬁcate in Theatre requires a minimum of 16 credits, with at least"
 189127,1838,1,false,,8 credits taken in residence. Completion of the certiﬁcate requires a
 189128,1838,1,false,,minimum GPA of 2.5 in certiﬁcate coursework.
-189204,1838,2,true,,fulﬁll this requirement.
+189203,1838,2,true,,Students may request to take similar courses in other departments to
+189204,1838,2,false,,fulﬁll this requirement.
 189219,1839,1,true,,The School of Human Ecology (SoHE) at UW–Madison is a place where
 189220,1839,1,false,,faculty and advisors work closely with students to prepare them for
 189221,1839,1,false,,careers that improve the quality of people’s lives. Our majors are:

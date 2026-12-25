@@ -3382,7 +3382,6 @@ line,table,row,page,column,indent,bold,start,code,title,credits
 14103,122,22,139,1,11,false,false,F&W ECOL/,Ecosystems,
 14104,122,23,139,1,11,false,false,M&ENVTOX 634,,
 14105,122,24,139,1,1,false,true,ENTOM 701,Advanced Taxonomy,3
-14107,122,25,139,1,2,false,true,ENTOM 450 Basic and,Applied Insect Ecology and ENTOM 451 Basic and,
 14112,123,1,139,1,1,false,true,ENTOM 321,Physiology of Insects,3
 14113,123,2,139,1,1,false,true,ENTOM/BOTANY/,Plant-Microbe Interactions:,3
 14114,123,3,139,1,1,false,false,PL PATH 505,Molecular and Ecological Aspects,
@@ -3399,7 +3398,6 @@ line,table,row,page,column,indent,bold,start,code,title,credits
 14129,124,9,139,2,80,false,false,,Laboratory,
 14130,124,10,139,2,1,false,true,ENTOM/,Insects in Forest Ecosystem,2
 14131,124,11,139,2,1,false,false,F&W ECOL 500,Function and Management,
-14133,124,12,139,2,2,false,true,ENTOM 450 Basic and,Applied Insect Ecology and ENTOM 451 Basic and,
 14138,125,1,139,2,1,false,true,ENTOM 375,Special Topics,1-4
 14139,125,2,139,2,1,false,true,ENTOM 399,Coordinative Internship/,1-8
 14140,125,3,139,2,80,false,false,,Cooperative Education,
@@ -7015,7 +7013,6 @@ line,table,row,page,column,indent,bold,start,code,title,credits
 23183,201,35,227,2,11,false,true,HORT 120,Survey of Horticulture,
 23184,201,36,227,2,11,false,true,HORT/,Turfgrass Management Laboratory,
 23185,201,37,227,2,11,false,false,PL PATH 262,,
-23187,201,38,227,2,2,false,true,Counts toward Soil Science,"Major Biology requirements, above.",
 24684,202,1,242,1,1,true,true,Choose one combination:,,5
 24685,202,2,242,1,1,false,true,BIOCORE 381,"Evolution, Ecology, and Genetics",5
 24686,202,3,242,1,1,false,false,& BIOCORE 382,"and Evolution, Ecology, and",
@@ -8153,7 +8150,6 @@ line,table,row,page,column,indent,bold,start,code,title,credits
 28442,257,24,278,2,1,false,true,G L E/GEOSCI 757,Advanced Rock Mechanics,3
 28443,257,25,278,2,1,false,true,G L E 801,Special Topics in Geological,1-3
 28444,257,26,278,2,80,false,false,,Engineering (Topic: Geomechanics),
-28446,257,27,278,2,2,false,true,Only certain G L E 401,topics count as design courses.,
 28457,258,1,278,2,1,false,true,BSE/ENVIR ST 367,Renewable Energy Systems,3
 28458,258,2,278,2,1,false,true,CBE 562,Special Topics in Chemical,1-3
 28459,258,3,278,2,80,false,false,,Engineering (Topic: Energy &,
@@ -8180,7 +8176,6 @@ line,table,row,page,column,indent,bold,start,code,title,credits
 28481,258,24,279,1,1,false,true,SOIL SCI 321,Soils and Environmental Chemistry,3
 28482,258,25,279,1,1,false,true,SOIL SCI/,Soils and Environmental Quality,3
 28483,258,26,279,1,1,false,false,ENVIR ST 324,,
-28485,258,27,279,1,2,false,true,Only certain G L E 401,Special Topics in Geological Engineering topics,
 28495,259,1,279,1,1,false,true,CIV ENGR/,An Introduction to Geographic,4
 28496,259,2,279,1,1,false,false,ENVIR ST/,Information Systems,
 28497,259,3,279,1,1,false,false,GEOG 377,,
@@ -8249,7 +8244,6 @@ line,table,row,page,column,indent,bold,start,code,title,credits
 28584,261,26,279,2,1,false,false,CIV ENGR 730,,
 28585,261,27,279,2,1,false,true,G L E/,Soil Dynamics (D),3
 28586,261,28,279,2,1,false,false,CIV ENGR 735,,
-28588,261,29,279,2,2,false,true,Only certain G L E 401,topics count as design courses.,
 28591,262,1,280,1,1,false,true,ENGL 100,Introduction to College Composition,3
 28592,262,2,280,1,11,false,true,or COM ARTS 100,Introduction to Speech Composition,
 28593,262,3,280,1,11,false,true,or LSC 100,Science and Storytelling,
@@ -8413,7 +8407,6 @@ line,table,row,page,column,indent,bold,start,code,title,credits
 29234,268,52,286,1,80,false,false,,Technologies),
 29235,268,53,286,1,11,false,true,DANCE 560,Current Topics in Dance: Workshop,
 29236,268,54,286,1,80,false,false,,(Making Digital Lighting Controls),
-29238,268,55,286,1,2,false,true,Students may only earn,degree credit for MATH 320 Linear Algebra,
 29243,269,1,286,1,1,false,true,ENGL 100,Introduction to College Composition,3
 29244,269,2,286,1,11,false,true,or LSC 100,Science and Storytelling,
 29245,269,3,286,1,11,false,true,or COM ARTS 100,Introduction to Speech Composition,
@@ -8686,7 +8679,6 @@ line,table,row,page,column,indent,bold,start,code,title,credits
 30034,284,49,293,2,80,false,false,,Technologies),
 30035,284,50,293,2,11,false,true,DANCE 560,Current Topics in Dance: Workshop,
 30036,284,51,293,2,80,false,false,,(Making Digital Lighting Controls),
-30038,284,52,293,2,2,false,true,Students may only earn,degree credit for MATH 320 Linear Algebra,
 30043,285,1,293,2,1,false,true,ENGL 100,Introduction to College Composition,3
 30044,285,2,293,2,11,false,true,or LSC 100,Science and Storytelling,
 30045,285,3,293,2,11,false,true,or COM ARTS 100,Introduction to Speech Composition,
@@ -15663,7 +15655,6 @@ line,table,row,page,column,indent,bold,start,code,title,credits
 52773,534,11,515,2,1,false,true,LAND ARC 668,Restoration Ecology,3
 52774,534,12,515,2,1,false,true,PL PATH 315,Plant Microbiomes,4
 52775,534,13,515,2,1,false,true,SOIL SCI 499,Soil Management,3
-52777,534,14,515,2,2,false,true,Students may speak with,their environmental science advisor about,
 53072,535,1,518,2,1,false,true,Complete one of the following:,,5-10
 53073,535,2,518,2,11,false,true,MATH 221,Calculus and Analytic Geometry 1,
 53074,535,3,518,2,80,false,false,,(Recommended),
@@ -16232,7 +16223,6 @@ line,table,row,page,column,indent,bold,start,code,title,credits
 53689,551,11,524,2,1,false,true,LAND ARC 668,Restoration Ecology,3
 53690,551,12,524,2,1,false,true,PL PATH 315,Plant Microbiomes,4
 53691,551,13,524,2,1,false,true,SOIL SCI 499,Soil Management,3
-53693,551,14,524,2,2,false,true,Students may speak with,their environmental science advisor about,
 53937,552,1,527,1,1,true,true,Introductory Chemistry,,
 53938,552,2,527,1,1,false,true,Complete one of the following:,,5
 53939,552,3,527,1,11,false,true,CHEM 104,General Chemistry II,
@@ -20330,7 +20320,6 @@ line,table,row,page,column,indent,bold,start,code,title,credits
 66630,651,21,651,2,80,false,false,,Sciences,
 66631,651,22,651,2,1,false,true,LSC 532,Web Design for the Sciences,3
 66635,652,1,651,2,1,false,true,COM ARTS 605,Digital Studies Capstone,1
-66637,652,2,651,2,2,false,true,The Capstone cannot,be completed until students are in their senior year,
 66931,653,1,654,2,1,false,true,CS&D 201,Anatomy and Physiology of Speech,3
 66932,653,2,654,2,80,false,false,,Production,
 66933,653,3,654,2,1,false,true,CS&D 202,Normal Aspects of Hearing,3
@@ -29310,7 +29299,6 @@ line,table,row,page,column,indent,bold,start,code,title,credits
 91153,871,221,892,1,11,false,true,RELIG ST/,Religions of the Ancient,
 91154,871,222,892,1,11,false,false,CLASSICS/,Mediterranean,
 91155,871,223,892,1,11,false,false,HISTORY 517,,
-91157,871,224,892,1,2,false,true,No more than two courses,from any one SUBJECT may count toward,
 91309,872,1,893,2,1,true,true,Core Course,,
 91310,872,2,893,2,1,false,true,HISTORY/ASIAN/,Introduction to East Asian,3-4
 91311,872,3,893,2,1,false,false,POLI SCI 255,Civilizations,
@@ -51894,7 +51882,6 @@ line,table,row,page,column,indent,bold,start,code,title,credits
 134570,1224,6,1309,1,1,false,true,POLI SCI 356,Principles of International Law,3-4
 134576,1225,1,1309,1,1,false,true,POLI SCI 461,Interdisciplinary Seminar in Political,3
 134577,1225,2,1309,1,80,false,false,,"Economy, Philosophy, & Politics",
-134579,1225,3,1309,1,2,false,true,Courses taken Pass/Fail,do not count,
 134793,1226,1,1311,1,1,true,true,Three courses and three,areas required:,9-12
 134794,1226,2,1311,1,1,false,true,International Relations,,
 134795,1226,3,1311,2,11,false,true,POLI SCI 140,Introduction to International,
@@ -59002,7 +58989,6 @@ line,table,row,page,column,indent,bold,start,code,title,credits
 156768,1454,10,1528,2,1,false,true,REAL EST 651,Green - Sustainable Development,3
 156769,1454,11,1528,2,1,false,true,REAL EST 661,Real Estate Investment Analysis and,3
 156770,1454,12,1528,2,80,false,false,,Presentation,
-156772,1454,13,1528,2,2,false,true,The real estate department,regularly offers innovative and cutting-edge,
 156780,1455,1,1528,2,1,false,true,ENVIR ST/,Assessment of Environmental,3
 156781,1455,2,1528,2,1,false,false,SOIL SCI 575,Impact,
 156782,1455,3,1528,2,1,false,true,LAND ARC 250,Survey of Landscape Architecture,3
@@ -60340,7 +60326,6 @@ line,table,row,page,column,indent,bold,start,code,title,credits
 161421,1469,11,1572,2,1,true,true,Special Education,,3
 161422,1469,12,1572,2,11,false,true,CURRIC/,Strategies for Inclusive Schooling,
 161423,1469,13,1572,2,11,false,false,RP & SE 506,,
-161425,1469,14,1572,2,2,false,true,Will also fulfill the liberal,studies requirement in U.S./European history.,
 161428,1470,1,1572,2,1,false,true,ART ED 321,Introduction to Teaching Art,2
 161429,1470,2,1572,2,1,false,true,ART ED 323,Foundations in Art Education,3
 161430,1470,3,1572,2,1,false,true,ART ED 324,Methods in Art Education,3
@@ -60466,7 +60451,6 @@ line,table,row,page,column,indent,bold,start,code,title,credits
 162387,1476,12,1582,1,11,false,true,ART HIST 205,Global Arts,
 162388,1476,13,1582,1,11,false,true,ART 438,History of Graphic Design and,
 162390,1476,14,1582,1,80,false,false,,Typography,
-162392,1476,15,1582,1,2,false,true,"If taken prior to summer,","2018, ART 438 may count toward either the",
 162415,1477,1,1582,2,1,false,true,ART 102,Two-Dimensional Design,3
 162416,1477,2,1582,2,1,false,true,ART 104,Three-Dimensional Design,3
 162417,1477,3,1582,2,1,false,true,ART 107,Introduction to Digital Forms,3
@@ -60594,7 +60578,6 @@ line,table,row,page,column,indent,bold,start,code,title,credits
 163399,1492,12,1592,1,11,false,true,ART HIST 205,Global Arts,
 163400,1492,13,1592,1,11,false,true,ART 438,History of Graphic Design and,
 163402,1492,14,1592,1,80,false,false,,Typography,
-163404,1492,15,1592,1,2,false,true,"If taken prior to summer,","2018, ART 438 may count toward either the",
 163414,1493,1,1592,2,1,false,true,AFRICAN/,The African Storyteller,3
 163415,1493,2,1592,2,1,false,false,FOLKLORE 210,,
 163416,1493,3,1592,2,1,false,true,AFRICAN/,Africa: An Introductory Survey,4
@@ -61970,7 +61953,6 @@ line,table,row,page,column,indent,bold,start,code,title,credits
 167811,1535,15,1635,1,11,false,false,HISTORY 412,,
 167812,1535,16,1635,1,11,false,true,ED POL 500,Topics on Social Issues and,
 167813,1535,17,1635,1,80,false,false,,Education,
-167815,1535,18,1635,1,2,false,true,"With permission, PSYCH",460 Child Development (formerly 560) may,
 167851,1536,1,1635,1,1,true,true,Semester 1,,
 167852,1536,2,1635,1,1,false,true,CURRIC 364,Introduction to Education,3
 167853,1536,3,1635,1,1,false,true,CURRIC 309,Reading and Writing Across the,3
@@ -62145,7 +62127,6 @@ line,table,row,page,column,indent,bold,start,code,title,credits
 168223,1544,13,1639,1,11,false,true,ED POL 300,School and Society,
 168224,1544,14,1639,1,11,false,true,ED POL/,History of American Education,
 168225,1544,15,1639,1,11,false,false,HISTORY 412,,
-168227,1544,16,1639,1,2,false,true,"With permission, PSYCH",460 Child Development (formerly 560) may,
 168237,1545,1,1639,1,1,true,true,Semester 1,,
 168238,1545,2,1639,1,1,false,true,CURRIC 364,Introduction to Education,3
 168239,1545,3,1639,1,1,false,true,CURRIC 368,The Teaching of Reading,3
@@ -66874,7 +66855,6 @@ line,table,row,page,column,indent,bold,start,code,title,credits
 181458,1672,13,1768,2,11,false,true,ED POL 300,School and Society,
 181459,1672,14,1768,2,11,false,true,ED POL/,History of American Education,
 181460,1672,15,1768,2,11,false,false,HISTORY 412,,
-181462,1672,16,1768,2,2,false,true,"With permission, PSYCH",460 Child Development (formerly 560) may,
 181472,1673,1,1768,2,1,true,true,Semester 1,,
 181473,1673,2,1768,2,1,false,true,CURRIC 364,Introduction to Education,3
 181474,1673,3,1768,2,1,false,true,CURRIC 368,The Teaching of Reading,3
@@ -67115,7 +67095,6 @@ line,table,row,page,column,indent,bold,start,code,title,credits
 182532,1683,68,1779,1,1,true,true,Choose one Hands-On/Practicum,course:,1-3
 182533,1683,69,1779,2,11,false,true,THEATRE 360,Performance in Practice,
 182534,1683,70,1779,2,11,false,true,THEATRE 361,Backstage Laboratory II,
-182536,1683,71,1779,2,2,false,true,Students may request,to take similar courses in other departments to,
 183071,1684,1,1784,2,1,true,true,Literature,,3
 183072,1684,2,1784,2,11,false,true,Select 3 credits designated,Literature breadth,
 183074,1684,3,1784,2,1,true,true,Humanities,,6
