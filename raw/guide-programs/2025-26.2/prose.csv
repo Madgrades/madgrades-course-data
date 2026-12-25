@@ -1137,12 +1137,6 @@ line,page,column,start,name,text
 11165,110,1,false,,"biology), or Option B (biocore), for 16 total credits of biological science"
 11166,110,1,false,,coursework.
 11168,110,1,true,,Option A Introductory Biology
-11186,110,2,true,,may be required if introductory biology totals less than 10
-11187,110,2,false,,credits due to transfer credits). Select from the course
-11188,110,2,false,,list below. To see courses offered in specific upcoming
-11189,110,2,false,,"semesters, please see the biochemistry website (https://"
-11190,110,2,false,,biochem.wisc.edu/undergraduate_program/advanced-
-11191,110,2,false,,biology-courses-undergraduate-program/).
 11192,110,2,true,,"Important: A course may not double count in both the ""upper-"
 11193,110,2,false,,"level biology"" and the ""biochemistry"" requirements for the"
 11194,110,2,false,,major. Biochemistry courses on this list can count only for
@@ -2250,8 +2244,6 @@ line,page,column,start,name,text
 23865,234,2,true,,Physical Environment
 23922,235,1,true,,Geospatial Sciences
 23950,235,1,true,,Environmental Policy & Social Perspectives
-24024,235,2,true,,must consult with their environmental sciences advisor and fill out all
-24025,235,2,false,,necessary paperwork before registering.
 24163,237,1,true,,The Environmental Soil Science Certificate is a gateway to understanding
 24164,237,1,false,,"the dynamics of Earth’s thin living skin. Soil is where the atmosphere,"
 24165,237,1,false,,"lithosphere, and hydrosphere connect and is pivotal in shaping"
@@ -3321,10 +3313,6 @@ line,page,column,start,name,text
 32012,313,1,false,,may require five years. Engineering students in an ROTC program may
 32013,313,2,false,,require four and one-half to five years to complete both degree and
 32014,313,2,false,,commissioning requirements.
-32078,314,1,true,,"semester, NAV SCI 576 Professional Naval Laboratory II if taking a 10th"
-32079,314,1,false,,semester.
-32081,314,1,true,,AP/IB/Transfer credits accepted only for first-semester course. Contact
-32082,314,1,false,,the NROTC staff for more information.
 32168,315,1,true,,"Admissions to the Technical Communication, Certificate have been"
 32169,315,1,false,,suspended as of fall 2025 and will be discontinued as of fall 2027. If
 32170,315,1,false,,"you have any questions, please contact the department."
@@ -4439,6 +4427,13 @@ line,page,column,start,name,text
 38848,380,1,true,,3. Arts and Culture;
 38849,380,1,true,,4. Seminars and Advanced Courses; and
 38850,380,1,true,,5. Electives.
+38957,381,1,true,,• 2.000 GPA in all AFROAMER and major courses
+38958,381,1,true,,"• 2.000 GPA on at least 15 credits of upper-level work in the major, in"
+38960,381,1,false,,residence
+38961,381,1,true,,"• 15 credits in AFROAMER, taken on the UW–Madison campus"
+38963,381,1,true,,Upper-level in the major includes AFROAMER courses numbered 300
+38964,381,1,false,,and above and courses that count for the major that are designated as
+38965,381,1,false,,Intermediate or Advanced level.
 38967,381,1,true,,Students may declare Honors in the African American Studies Major in
 38968,381,1,false,,consultation with the African American Studies undergraduate advisor.
 38971,381,1,true,,"To earn Honors in the Major in African American Studies, students must"
@@ -4449,7 +4444,6 @@ line,page,column,start,name,text
 38976,381,1,false,,major
 38977,381,2,false,,• Complete at least one course with a cross-cultural or comparative
 38978,381,2,false,,focus:
-39003,381,2,true,,"Thesis in AFROAMER 681 and AFROAMER 682, for a total of 6 credits."
 39149,383,1,true,,The Department of African American Studies offers you an opportunity
 39150,383,1,false,,"to study Black history, culture, and society in interdisciplinary models that"
 39151,383,1,false,,reconstruct African American life. It challenges you to critically examine
@@ -4488,6 +4482,13 @@ line,page,column,start,name,text
 39271,384,1,true,,3. Arts and Culture;
 39272,384,2,true,,4. Seminars and Advanced Courses; and
 39273,384,2,true,,5. Electives.
+39380,385,2,true,,• 2.000 GPA in all AFROAMER and major courses
+39381,385,2,true,,"• 2.000 GPA on at least 15 credits of upper-level work in the major, in"
+39383,385,2,false,,residence
+39384,385,2,true,,"• 15 credits in AFROAMER, taken on the UW–Madison campus"
+39386,385,2,true,,Upper-level in the major includes AFROAMER courses numbered 300
+39387,385,2,false,,and above and courses that count for the major that are designated as
+39388,385,2,false,,Intermediate or Advanced level.
 39390,385,2,true,,Students may declare Honors in the African American Studies Major in
 39391,385,2,false,,consultation with the African American Studies undergraduate advisor.
 39394,385,2,true,,"To earn Honors in the Major in African American Studies, students must"
@@ -4498,7 +4499,6 @@ line,page,column,start,name,text
 39399,385,2,false,,major
 39400,385,2,true,,• Complete at least one course with a cross-cultural or comparative
 39401,385,2,false,,focus:
-39426,385,2,true,,"Thesis in AFROAMER 681 and AFROAMER 682, for a total of 6 credits."
 39572,387,1,true,,The certificate in African American Studies introduces you to the
 39573,387,1,false,,"interdisciplinary study of African American, African diaspora and African"
 39574,387,1,false,,"history, society, and culture. You may choose courses in African American"
@@ -4520,6 +4520,10 @@ line,page,column,start,name,text
 39600,387,2,true,,• Students may not substitute courses from other academic
 39601,387,2,false,,programs or subject listings to fulfill the requirements for this
 39602,387,2,false,,program
+39638,388,1,true,,• At least 8 credits must be completed in residence.
+39639,388,1,true,,• Minimum 2.500 GPA on all certificate courses.
+39640,388,1,true,,• Courses taken pass/fail or credit/no credit may not apply to the
+39641,388,1,false,,certificate.
 39716,388,2,true,,The mission of the Department of African Cultural Studies is to research
 39717,388,2,false,,and teach the languages and expressive cultures of Africa and Africans
 39718,388,2,false,,"around the world. Our faculty specialize in literature, history, music, film,"
@@ -4551,6 +4555,9 @@ line,page,column,start,name,text
 39831,390,1,false,,and culture courses and two semesters of an African language for a
 39832,390,1,false,,minimum of 32 credits. The major requirements are divided into three
 39833,390,1,false,,"areas: Language, Literature and Culture, and Capstone Course."
+40015,391,2,true,,• 2.000 GPA in all AFRICAN and major courses
+40017,391,2,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence"
+40018,391,2,true,,"• 15 credits in AFRICAN, taken on the UW–Madison campus"
 40244,394,1,true,,The mission of the Department of African Cultural Studies is to research
 40245,394,1,false,,and teach the languages and expressive cultures of Africa and Africans
 40246,394,1,false,,"around the world. Our faculty specialize in literature, history, music, film,"
@@ -4582,6 +4589,9 @@ line,page,column,start,name,text
 40357,395,1,false,,and culture courses and two semesters of an African language for a
 40358,395,1,false,,minimum of 32 credits. The major requirements are divided into three
 40359,395,1,false,,"areas: Language, Literature and Culture, and Capstone Course."
+40541,397,1,true,,• 2.000 GPA in all AFRICAN and major courses
+40543,397,1,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence"
+40544,397,1,true,,"• 15 credits in AFRICAN, taken on the UW–Madison campus"
 40770,399,1,true,,The mission of the Department of African Cultural Studies is to research
 40771,399,1,false,,and teach the languages and expressive cultures of Africa and Africans
 40772,399,1,false,,"around the world. Our faculty specialize in literature, music, film, critical"
@@ -4600,6 +4610,8 @@ line,page,column,start,name,text
 40794,399,2,false,,must complete through the fourth unit (semester) of Arabic language.
 40795,399,2,false,,"Students may earn the remaining credits with courses on culture,"
 40796,399,2,false,,"literature, and/or additional language study."
+40874,400,1,true,,• At least 7 credits must be completed in residence.
+40875,400,1,true,,• Minimum 2.000 GPA on all certificate courses.
 40951,401,1,true,,A certificate in American Indian & Indigenous Studies is a way of giv-
 40952,401,1,false,,ing recognition to students who have made a significant effort to learn
 40953,401,1,false,,about Native culture and the role of American Indians and Indigenous
@@ -4623,6 +4635,10 @@ line,page,column,start,name,text
 40971,401,2,false,,"indigenous.wisc.edu/scholarships/), a one-time, nonrenewable award"
 40972,401,2,false,,supporting education-related expenses.
 40982,401,2,true,,"15 total credits are required, as follows:"
+41081,402,2,true,,• Minimum 2.000 GPA on all certificate courses.
+41082,402,2,true,,• 6 credits may be taken as pass/fail. All other credits must be
+41083,402,2,false,,taken for a letter grade.
+41084,402,2,true,,• At least 8 certificate credits must be completed in residence.
 41171,403,2,true,,Anthropology is the comparative study of human diversity through time
 41172,403,2,false,,"and across the world. Its scope spans the humanities, the social sciences,"
 41173,403,2,false,,"and the biological, physical, and evolutionary sciences. As a history of the"
@@ -4643,6 +4659,13 @@ line,page,column,start,name,text
 41188,403,2,true,,"Students can also take classes in anthropological linguistics, the analysis of"
 41189,403,2,false,,language and its place in social life. Comparative and empirical work—and
 41190,403,2,false,,fieldwork in particular—are the hallmarks of anthropology on this campus.
+41292,404,2,true,,• 2.000 GPA in all ANTHRO and major courses
+41294,404,2,true,,• 2.000 GPA in 15 upper-level major credits in residence
+41295,404,2,true,,"• 15 credits in ANTHRO, taken on campus"
+41297,404,2,true,,"ANTHRO 300 and above are upper-level, with the exception"
+41298,404,2,false,,of Quechua and Yucatec Maya language courses (ANTHRO/
+41299,404,2,false,,"LACIS 361, ANTHRO/LACIS 362, ANTHRO/LACIS 363, ANTHRO/"
+41300,404,2,false,,"LACIS 364, ANTHRO/LACIS 376, ANTHRO/LACIS 377)."
 41302,404,2,true,,Students may declare Honors in the Major in consultation with the
 41303,404,2,false,,Anthropology major advisor.
 41305,404,2,true,,"To earn Honors in the Major, students must satisfy both the requirements"
@@ -4671,6 +4694,13 @@ line,page,column,start,name,text
 41560,407,1,true,,"Students can also take classes in anthropological linguistics, the analysis of"
 41561,407,1,false,,language and its place in social life. Comparative and empirical work—and
 41562,407,1,false,,fieldwork in particular—are the hallmarks of anthropology on this campus.
+41662,408,1,true,,• 2.000 GPA in all ANTHRO and major courses
+41664,408,1,true,,• 2.000 GPA in 15 upper-level major credits in residence
+41665,408,1,true,,"• 15 credits in ANTHRO, taken on campus"
+41667,408,1,true,,"ANTHRO 300 and above are upper-level, with the exception"
+41668,408,1,false,,of Quechua and Yucatec Maya language courses (ANTHRO/
+41669,408,1,false,,"LACIS 361, ANTHRO/LACIS 362, ANTHRO/LACIS 363, ANTHRO/"
+41670,408,1,false,,"LACIS 364, ANTHRO/LACIS 376, ANTHRO/LACIS 377)."
 41672,408,2,true,,Students may declare Honors in the Major in consultation with the
 41673,408,2,false,,Anthropology major advisor.
 41675,408,2,true,,"To earn Honors in the Major, students must satisfy both the requirements"
@@ -4710,6 +4740,9 @@ line,page,column,start,name,text
 42049,412,1,false,,"capstone course, but not both."
 42051,412,1,true,,ANTHRO 490 is a Topics course. In order to meet the capstone
 42052,412,1,false,,"requirement, it must be on an archaeology topic."
+42055,412,1,true,,•
+42056,412,1,false,,2.000 GPA on all certificate-approved courses
+42057,412,1,true,,"• At least 11 Certificate credits, taken in Residence"
 42124,412,2,true,,The Art History major provides a foundation for answering key questions
 42125,412,2,false,,about what it means to be human as well as valuable skills for today’s
 42126,412,2,false,,"workplaces. A specialized focus on images, objects, and the built"
@@ -4736,6 +4769,9 @@ line,page,column,start,name,text
 42540,416,2,true,,"Of the nine required ART HIST courses, at least one course from"
 42541,416,2,false,,three of these five areas:
 42656,417,2,true,,"Of the nine required ART HIST courses, at least one course from:"
+42678,418,1,true,,• 2.000 GPA in ART HIST and major courses
+42680,418,1,true,,• 2.000 GPA on 15 upper-level major credits in residence
+42681,418,1,true,,• 15 credits in ART HIST taken on the UW–Madison campus
 42863,419,2,true,,The Art History major provides a foundation for answering key questions
 42864,419,2,false,,about what it means to be human as well as valuable skills for today’s
 42865,419,2,false,,"workplaces. A specialized focus on images, objects, and the built"
@@ -4762,6 +4798,9 @@ line,page,column,start,name,text
 43277,423,2,true,,"Of the nine required ART HIST courses, at least one course from"
 43278,423,2,false,,three of these five areas:
 43393,424,2,true,,"Of the nine required ART HIST courses, at least one course from:"
+43415,424,2,true,,• 2.000 GPA in ART HIST and major courses
+43417,424,2,true,,• 2.000 GPA on 15 upper-level major credits in residence
+43418,424,2,true,,• 15 credits in ART HIST taken on the UW–Madison campus
 43600,426,2,true,,The Art History Certificate is designed to meet twenty-first-century
 43601,426,2,false,,needs by promoting visual literacy in an increasingly visual world. Our
 43602,426,2,false,,"classes teach critical and creative approaches to analysis, problem-"
@@ -4777,6 +4816,9 @@ line,page,column,start,name,text
 43742,428,1,false,,"above not needed for the area requirements, or any of the courses in the"
 43743,428,1,false,,list below. AP credits may count toward the “Electives” course requirement
 43744,428,1,false,,for the Art History Certificate.
+43785,428,2,true,,• At least 6 Certificate credits must be earned in residence
+43786,428,2,true,,• A 2.000 GPA is required in all courses approved for the
+43787,428,2,false,,certificate
 43867,429,1,true,,The Asian American Studies Program is an interdisciplinary program
 43868,429,1,false,,"that focuses on the scholarship and experiences of Americans, Pacific"
 43869,429,1,false,,"Islanders, and immigrants to the United States from Asian heritage"
@@ -4807,6 +4849,8 @@ line,page,column,start,name,text
 43900,429,2,false,,"American racial formation, history, literature, culture, and social concerns."
 43901,429,2,false,,"Interdisciplinary in nature, the certificate can be obtained by completing 12"
 43902,429,2,false,,credits of coursework.
+43956,430,1,true,,• Minimum 2.000 GPA on all certificate courses
+43957,430,1,true,,"• 6 credits in the certificate, in residence"
 43991,430,2,true,,"The 21st century has been called the “Asian Century”: indeed, many of"
 43992,430,2,false,,the world's most pressing issues cannot be understood without a grasp
 43993,430,2,false,,"of the histories, cultures, and languages of Asia. Asia is home to over half"
@@ -4868,6 +4912,10 @@ line,page,column,start,name,text
 44225,432,2,false,,undergraduate advisor is especially important.
 44357,434,1,true,,Students must take 32 credits as follows:
 44363,434,1,true,,Complete Third and Fourth Semester language courses:
+44604,436,2,true,,"• 2.000 GPA in all ASIAN, ASIALANG, and approved courses for"
+44605,436,2,false,,the major
+44607,436,2,true,,"• 2.000 GPA in 15 upper-level major credits, taken in residence"
+44608,436,2,true,,"• 15 credits in the major, taken in residence"
 44610,436,2,true,,Students may declare Honors in the Major in consultation with the Asian
 44611,436,2,false,,Languages & Cultures undergraduate advisor.
 44613,436,2,true,,"To earn Honors in the Major, students must satisfy both the requirements"
@@ -4976,6 +5024,10 @@ line,page,column,start,name,text
 45655,446,2,false,,undergraduate advisor is especially important.
 45785,448,1,true,,Students must take 32 credits as follows:
 45791,448,1,true,,Complete Third and Fourth Semester language courses:
+46032,450,2,true,,"• 2.000 GPA in all ASIAN, ASIALANG, and approved courses for"
+46033,450,2,false,,the major
+46035,450,2,true,,"• 2.000 GPA in 15 upper-level major credits, taken in residence"
+46036,450,2,true,,"• 15 credits in the major, taken in residence"
 46038,450,2,true,,Students may declare Honors in the Major in consultation with the Asian
 46039,450,2,false,,Languages & Cultures undergraduate advisor.
 46041,450,2,true,,"To earn Honors in the Major, students must satisfy both the requirements"
@@ -5081,6 +5133,8 @@ line,page,column,start,name,text
 47085,460,2,true,,Students declared in the Chinese major are not eligible to declare the
 47086,460,2,false,,Chinese Professional Communication certificate.
 47095,461,1,true,,15 credits distributed as follows:
+47154,461,2,true,,• Minimum 2.000 GPA on all certificate courses
+47155,461,2,true,,• At least 8 certificate credits must be completed in residence
 47366,463,2,true,,The Chinese major offers students a range of courses and activities which
 47367,463,2,false,,impart an understanding of the culture and civilization of China. With
 47368,463,2,false,,"the completion of three years of the language, students will be prepared"
@@ -5289,6 +5343,8 @@ line,page,column,start,name,text
 48681,477,1,true,,Students declared in the Japanese major are not eligible to declare the
 48682,477,1,false,,Japanese Professional Communication certificate.
 48697,477,1,true,,15 credits distributed as follows:
+48750,477,2,true,,• Minimum 2.000 GPA on all certificate courses
+48751,477,2,true,,• At least 8 certificate credits must be completed in residence
 48918,479,2,true,,The Japanese major offers students a range of courses and activities
 48919,479,2,false,,that enhance students' intercultural and transcultural competencies. With
 48920,479,2,false,,"the completion of the four basic years of the language, students will be"
@@ -5411,6 +5467,9 @@ line,page,column,start,name,text
 50907,499,2,true,,"The major requires a minimum of 39 credits in the field of specialization,"
 50908,499,2,false,,with at least 12 of these credits in ASTRON and at least 25 credits in
 50909,499,2,false,,PHYSICS.
+50964,500,1,true,,"• 2.000 GPA in all ASTRON, all PHYSICS, and all major courses"
+50966,500,1,true,,• 2.000 GPA on 15 upper-level major credits in residence
+50967,500,1,true,,"• 15 credits in ASTRON and PHYSICS, taken on campus"
 51268,503,1,true,,"Astronomy, the oldest of the sciences, originated in the human urge to"
 51269,503,1,false,,"understand the mysterious lights we see in the sky above us: the Sun,"
 51270,503,1,false,,"the Moon, the planets, and the stars. Over the centuries, new tools have"
@@ -5437,6 +5496,9 @@ line,page,column,start,name,text
 51393,504,2,true,,"The major requires a minimum of 39 credits in the field of specialization,"
 51394,504,2,false,,with at least 12 of these credits in ASTRON and at least 25 credits in
 51395,504,2,false,,PHYSICS.
+51450,505,1,true,,"• 2.000 GPA in all ASTRON, all PHYSICS, and all major courses"
+51452,505,1,true,,• 2.000 GPA on 15 upper-level major credits in residence
+51453,505,1,true,,"• 15 credits in ASTRON and PHYSICS, taken on campus"
 51764,508,1,true,,The study of atmospheric and oceanic sciences includes all aspects of
 51765,508,1,false,,"the atmosphere and physical oceanography, their mutual interaction, and"
 51766,508,1,false,,their interaction with space and the rest of the earth system. Although a
@@ -5466,6 +5528,10 @@ line,page,column,start,name,text
 51790,508,2,false,,"want preparation for careers in areas such as operational forecasting,"
 51791,508,2,false,,"environmental consulting, and broadcasting. Others will seek preparation"
 51792,508,2,false,,for graduate work leading to a broader range of careers.
+52099,511,2,true,,• 2.000 GPA in all ATM OCN and major courses
+52100,511,2,true,,"• 2.000 GPA on 15 upper-level credits in the major, taken in"
+52102,511,2,false,,Residence.
+52103,511,2,true,,"• 15 credits in ATM OCN, taken on campus"
 52249,513,1,true,,The study of atmospheric and oceanic sciences includes all aspects of
 52250,513,1,false,,"the atmosphere and physical oceanography, their mutual interaction, and"
 52251,513,1,false,,their interaction with space and the rest of the earth system. Although a
@@ -5495,6 +5561,10 @@ line,page,column,start,name,text
 52275,513,1,false,,"want preparation for careers in areas such as operational forecasting,"
 52276,513,1,false,,"environmental consulting, and broadcasting. Others will seek preparation"
 52277,513,1,false,,for graduate work leading to a broader range of careers.
+52582,516,1,true,,• 2.000 GPA in all ATM OCN and major courses
+52583,516,1,true,,"• 2.000 GPA on 15 upper-level credits in the major, taken in"
+52585,516,1,false,,Residence.
+52586,516,1,true,,"• 15 credits in ATM OCN, taken on campus"
 52732,517,2,true,,The Environmental Sciences major satisfies the growing demand among
 52733,517,2,false,,"entry-level students for a rigorous, science-based program that promotes"
 52734,517,2,false,,critical thinking and emphasizes environmental problem solving in service
@@ -5549,8 +5619,11 @@ line,page,column,start,name,text
 53241,522,2,false,,"categories (Ecology, Physical Environment, Geospatial Sciences, or"
 53242,522,2,false,,Environmental Policy & Social Perspectives).
 53243,522,2,true,,Ecology
-53448,524,2,true,,must consult with their environmental sciences advisor and fill out all
-53449,524,2,false,,necessary paperwork before registering.
+53451,524,2,true,,• 2.000 GPA in all major courses
+53452,524,2,true,,• 2.000 GPA and 15 credits of upper level major courses taken in
+53454,524,2,false,,residence
+53455,524,2,true,,• 15 credits in the major taken on the UW–Madison campus
+53457,524,2,true,,Major courses numbered 300 through 699 are considered upper level.
 53605,526,1,true,,The Environmental Sciences major satisfies the growing demand among
 53606,526,1,false,,"entry-level students for a rigorous, science-based program that promotes"
 53607,526,1,false,,critical thinking and emphasizes environmental problem solving in service
@@ -5605,8 +5678,11 @@ line,page,column,start,name,text
 54112,531,1,false,,"categories (Ecology, Physical Environment, Geospatial Sciences, or"
 54113,531,1,false,,Environmental Policy & Social Perspectives).
 54114,531,1,true,,Ecology
-54319,533,1,true,,must consult with their environmental sciences advisor and fill out all
-54320,533,1,false,,necessary paperwork before registering.
+54322,533,1,true,,• 2.000 GPA in all major courses
+54323,533,1,true,,• 2.000 GPA and 15 credits of upper level major courses taken in
+54325,533,1,false,,residence
+54326,533,1,true,,• 15 credits in the major taken on the UW–Madison campus
+54328,533,1,true,,Major courses numbered 300 through 699 are considered upper level.
 54483,534,2,true,,Biology Core Curriculum (Biocore (http://www.biocore.wisc.edu/)) is an
 54484,534,2,false,,undergraduate Honors biology certificate program for students who are
 54485,534,2,false,,"motivated to learn biology within a small community of students, peer"
@@ -5643,6 +5719,9 @@ line,page,column,start,name,text
 54518,535,1,true,,• Rolling application review after March deadline right up to the start of
 54519,535,1,false,,fall classes
 54521,535,1,true,,Please inquire about course equivalents.
+54547,535,1,true,,• Minimum 3.3000 University GPA
+54548,535,1,true,,• Grade of B or better in all BIOCORE and courses used for the
+54549,535,1,false,,certificate
 54637,536,1,true,,The Department of Botany provides an introduction to the living world:
 54638,536,1,false,,the diversity of its organisms; its historical origins through evolution;
 54639,536,1,false,,"its principles of structure, function, and ecology; and its interactions,"
@@ -5686,6 +5765,9 @@ line,page,column,start,name,text
 54701,537,1,false,,"natural world through private and governmental programs, and research"
 54702,537,1,false,,and teaching in academia.
 54817,538,1,true,,30 credits from:
+54910,539,1,true,,• 2.000 GPA in all BOTANY and major courses
+54912,539,1,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence"
+54913,539,1,true,,"• 15 credits in BOTANY, taken on the UW–Madison campus"
 55112,540,2,true,,The Department of Botany provides an introduction to the living world:
 55113,540,2,false,,the diversity of its organisms; its historical origins through evolution;
 55114,540,2,false,,"its principles of structure, function, and ecology; and its interactions,"
@@ -5703,6 +5785,9 @@ line,page,column,start,name,text
 55126,541,1,false,,"natural world through private and governmental programs, and research"
 55127,541,1,false,,and teaching in academia.
 55240,542,1,true,,30 credits from:
+55333,543,1,true,,• 2.000 GPA in all BOTANY and major courses
+55335,543,1,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence"
+55336,543,1,true,,"• 15 credits in BOTANY, taken on the UW–Madison campus"
 55536,544,2,true,,Conservation Biology is a science-based major designed to provide
 55537,544,2,false,,"students broad training in biological, ecological, and related disciplines"
 55538,544,2,false,,most relevant to conservation. The program emphasizes basic knowledge
@@ -5730,6 +5815,10 @@ line,page,column,start,name,text
 55647,546,1,false,,encouraged to meet with their Academic Advising Manager to discuss
 55648,546,1,false,,courses that align with their areas of academic interest.
 55794,547,1,true,,BOTANY/ENVIR ST/F&W ECOL/ZOOLOGY 516 Conservation Biology
+55895,548,1,true,,• 2.000 GPA in all major courses
+55896,548,1,true,,• 2
+55897,548,1,false,,"2.000 GPA on 15 upper-level major credits, taken in residence"
+55898,548,1,true,,"• 15 credits in the major, taken on the UW–Madison campus"
 56046,549,2,true,,Please follow the process described on the Conservation Biology website
 56047,549,2,false,,(https://conservationbiology.ls.wisc.edu/requirements/).
 56048,549,2,true,,Conservation Biology majors are assigned a professional academic
@@ -5800,6 +5889,10 @@ line,page,column,start,name,text
 56279,552,1,false,,encouraged to meet with their Academic Advising Manager to discuss
 56280,552,1,false,,courses that align with their areas of academic interest.
 56426,553,1,true,,BOTANY/ENVIR ST/F&W ECOL/ZOOLOGY 516 Conservation Biology
+56527,554,1,true,,• 2.000 GPA in all major courses
+56528,554,1,true,,• 2
+56529,554,1,false,,"2.000 GPA on 15 upper-level major credits, taken in residence"
+56530,554,1,true,,"• 15 credits in the major, taken on the UW–Madison campus"
 56678,555,2,true,,Please follow the process described on the Conservation Biology website
 56679,555,2,false,,(https://conservationbiology.ls.wisc.edu/requirements/).
 56680,555,2,true,,Conservation Biology majors are assigned a professional academic
@@ -5879,6 +5972,8 @@ line,page,column,start,name,text
 56898,558,1,false,,for enrollment by the specific program.
 56920,558,1,true,,Students must take three additional courses to meet the six course
 56921,558,1,false,,minimum and to reach at least 16 credits.
+57005,559,1,true,,• At least 8 certificate credits must be completed in residence
+57006,559,1,true,,• Minimum 2.000 GPA on all certificate courses.
 57067,559,2,true,,The Legal Studies major provides a liberal arts education across
 57068,559,2,false,,"traditional disciplines, focusing on law, legal processes, legal"
 57069,559,2,false,,"institutions, and their operation in society. In addition to courses in"
@@ -5917,6 +6012,9 @@ line,page,column,start,name,text
 57686,565,2,false,,"Justice Studies requirement. For this requirement, a course can count both"
 57687,565,2,false,,for purposes of meeting Theme or Core requirements and the Race and
 57688,565,2,false,,Justice Studies requirement.
+57730,566,1,true,,• 2.000 GPA in all LEGAL ST and major courses
+57732,566,1,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence"
+57733,566,1,true,,"• 15 credits in LEGAL ST and courses for the major, taken on campus"
 57887,567,2,true,,The Legal Studies major provides a liberal arts education across
 57888,567,2,false,,"traditional disciplines, focusing on law, legal processes, legal"
 57889,567,2,false,,"institutions, and their operation in society. In addition to courses in"
@@ -5955,6 +6053,9 @@ line,page,column,start,name,text
 58504,573,1,false,,"Justice Studies requirement. For this requirement, a course can count both"
 58505,573,1,false,,for purposes of meeting Theme or Core requirements and the Race and
 58506,573,1,false,,Justice Studies requirement.
+58548,573,2,true,,• 2.000 GPA in all LEGAL ST and major courses
+58550,573,2,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence"
+58551,573,2,true,,"• 15 credits in LEGAL ST and courses for the major, taken on campus"
 58789,576,1,true,,The mission of the Department of Chemistry is to conduct world-
 58790,576,1,false,,"class, groundbreaking research in the chemical sciences while offering"
 58791,576,1,false,,"the highest quality of education to undergraduate students, graduate"
@@ -5991,6 +6092,19 @@ line,page,column,start,name,text
 58822,576,2,false,,chemistry in secondary schools. Chemistry students have also been
 58823,576,2,false,,successful in a variety of professional programs where they have studied
 58824,576,2,false,,"medicine, pharmacy, dentistry, veterinary medicine, business, or law."
+59021,578,2,true,,• 2.000 GPA in all CHEM and major courses
+59022,578,2,true,,• 2.000 GPA in at least 15 upper-level credits in the major in
+59023,578,2,false,,"residence. Upper-level work includes CHEM 346, CHEM/"
+59024,578,2,false,,"M S & E 421, CHEM/CBE 505, CHEM 509, CHEM 511,"
+59025,578,2,false,,"CHEM 512, CHEM 524, CHEM 547, CHEM 555, CHEM 561,"
+59026,578,2,false,,"CHEM 562, CHEM 563, CHEM 564, CHEM 575, CHEM 605,"
+59027,578,2,false,,"CHEM 629, CHEM 654, CHEM 665, CHEM 681, CHEM 682,"
+59028,578,2,false,,"CHEM 691, CHEM 692, CHEM 699, BIOCHEM 501,"
+59029,578,2,false,,"BIOCHEM 507, BIOCHEM 508, BIOCHEM/NUTR SCI 510,"
+59030,578,2,false,,"BIOCHEM 625, BIOCHEM 681, BIOCHEM 682, BIOCHEM 691,"
+59031,578,2,false,,"CHEM 692, BIOCHEM 699, CBE 310, CBE 440, CBE 540, CBE 547,"
+59032,578,2,false,,"CBE 599, and M S & E 330."
+59033,578,2,true,,"• 15 credits in CHEM, taken on the UW–Madison campus"
 59515,583,1,true,,The mission of the Department of Chemistry is to conduct world-
 59516,583,1,false,,"class, groundbreaking research in the chemical sciences while offering"
 59517,583,1,false,,"the highest quality of education to undergraduate students, graduate"
@@ -6027,6 +6141,19 @@ line,page,column,start,name,text
 59548,583,1,false,,chemistry in secondary schools. Chemistry students have also been
 59549,583,1,false,,successful in a variety of professional programs where they have studied
 59550,583,1,false,,"medicine, pharmacy, dentistry, veterinary medicine, business, or law."
+59745,585,1,true,,• 2.000 GPA in all CHEM and major courses
+59746,585,1,true,,• 2.000 GPA in at least 15 upper-level credits in the major in
+59747,585,1,false,,"residence. Upper-level work includes CHEM 346, CHEM/"
+59748,585,1,false,,"M S & E 421, CHEM/CBE 505, CHEM 509, CHEM 511,"
+59749,585,1,false,,"CHEM 512, CHEM 524, CHEM 547, CHEM 555, CHEM 561,"
+59750,585,1,false,,"CHEM 562, CHEM 563, CHEM 564, CHEM 575, CHEM 605,"
+59751,585,1,false,,"CHEM 629, CHEM 654, CHEM 665, CHEM 681, CHEM 682,"
+59752,585,1,false,,"CHEM 691, CHEM 692, CHEM 699, BIOCHEM 501,"
+59753,585,1,false,,"BIOCHEM 507, BIOCHEM 508, BIOCHEM/NUTR SCI 510,"
+59754,585,1,false,,"BIOCHEM 625, BIOCHEM 681, BIOCHEM 682, BIOCHEM 691,"
+59755,585,1,false,,"CHEM 692, BIOCHEM 699, CBE 310, CBE 440, CBE 540, CBE 547,"
+59756,585,1,false,,"CBE 599, and M S & E 330."
+59757,585,1,true,,"• 15 credits in CHEM, taken on the UW–Madison campus"
 60266,590,1,true,,The Chicana/o and Latina/o Studies undergraduate certificate is being
 60267,590,1,false,,renamed Chicanx/e and Latinx/e Studies. Students will be able to earn a
 60268,590,1,false,,Certificate in Chicana/o and Latina/o Studies through the end of Summer
@@ -6046,6 +6173,10 @@ line,page,column,start,name,text
 60408,591,1,true,,A maximum of 3 credits earned through a directed study course
 60409,591,1,false,,(CHICLA 699) can count toward the certificate. Pass/Fail courses don't
 60410,591,1,false,,count for the certificate.
+60413,591,2,true,,"• 8 credits in CHICLA or credits counting toward the certificate,"
+60414,591,2,false,,taken in residence
+60415,591,2,true,,• A cumulative 2.000 GPA in courses counting approved for the
+60416,591,2,false,,certificate
 60472,592,1,true,,The Chicanx/e and Latinx/e Studies major offers a systematic and
 60473,592,1,false,,"interdisciplinary analysis of Mexican- and Latin-American-origin people,"
 60474,592,1,false,,"cultures, and collectivities within the United States. The Chicanx/"
@@ -6068,6 +6199,12 @@ line,page,column,start,name,text
 60491,592,1,false,,the United States.
 60538,592,2,true,,The major requires a minimum of 30 credits and the specific requirements
 60539,592,2,false,,include:
+60665,593,2,true,,• 2.000 GPA in all CHICLA and major courses
+60666,593,2,true,,"• 2.000 GPA on at least 15 credits of upper-level work in the major,"
+60667,593,2,false,,in residence. Upper-level in the major includes CHICLA courses
+60668,594,1,false,,numbered 300 and above and courses that count for the major that
+60669,594,1,false,,are designated as Intermediate or Advanced level.
+60670,594,1,true,,• 15 credits in CHICLA taken in residence on the UW-Madison campus
 60935,596,2,true,,The Chicanx/e and Latinx/e Studies major offers a systematic and
 60936,596,2,false,,"interdisciplinary analysis of Mexican- and Latin-American-origin people,"
 60937,596,2,false,,"cultures, and collectivities within the United States. The Chicanx/"
@@ -6090,6 +6227,12 @@ line,page,column,start,name,text
 60954,596,2,false,,the United States.
 61001,597,1,true,,The major requires a minimum of 30 credits and the specific requirements
 61002,597,1,false,,include:
+61128,598,1,true,,• 2.000 GPA in all CHICLA and major courses
+61129,598,1,true,,"• 2.000 GPA on at least 15 credits of upper-level work in the major,"
+61130,598,1,false,,in residence. Upper-level in the major includes CHICLA courses
+61131,598,2,false,,numbered 300 and above and courses that count for the major that
+61132,598,2,false,,are designated as Intermediate or Advanced level.
+61133,598,2,true,,• 15 credits in CHICLA taken in residence on the UW-Madison campus
 61480,602,1,true,,The Classical Humanities major combines two semesters of language
 61481,602,1,false,,"study with elective coursework that explores the literature, civilization, and"
 61482,602,1,false,,"culture of Greece, Rome, and the Ancient Near East. Students choose"
@@ -6116,6 +6259,11 @@ line,page,column,start,name,text
 61594,603,1,false,,include:
 61596,603,1,true,,Complete one of the following:
 61614,603,1,true,,21 credits as follows:
+61795,605,1,true,,"• 2.000 GPA in all CLASSICS, GREEK, HEBR-BIB, and LATIN"
+61796,605,1,false,,courses and all other courses in the major
+61798,605,1,true,,"• 2.000 GPA in 15 upper-level major credits, taken in residence"
+61799,605,1,true,,"• 15 credits in CLASSICS, GREEK, and LATIN, taken on the UW–"
+61800,605,1,false,,Madison campus
 62040,607,1,true,,The Classical Humanities major combines two semesters of language
 62041,607,1,false,,"study with elective coursework that explores the literature, civilization, and"
 62042,607,1,false,,"culture of Greece, Rome, and the Ancient Near East. Students choose"
@@ -6142,6 +6290,11 @@ line,page,column,start,name,text
 62152,608,2,false,,include:
 62154,608,2,true,,Complete one of the following:
 62172,608,2,true,,21 credits as follows:
+62353,610,2,true,,"• 2.000 GPA in all CLASSICS, GREEK, HEBR-BIB, and LATIN"
+62354,610,2,false,,courses and all other courses in the major
+62356,610,2,true,,"• 2.000 GPA in 15 upper-level major credits, taken in residence"
+62357,610,2,true,,"• 15 credits in CLASSICS, GREEK, and LATIN, taken on the UW–"
+62358,610,2,false,,Madison campus
 62599,613,1,true,,"The Classical Studies certificate allows students to explore the literature,"
 62600,613,1,false,,"civilization, and culture of the ancient world. Students choose from a wide"
 62601,613,1,false,,"variety of courses (https://guide.wisc.edu/courses/classics/), including"
@@ -6159,6 +6312,8 @@ line,page,column,start,name,text
 62613,613,1,false,,understanding of the ancient world.
 62623,613,1,true,,The certificate is 15 credits comprised of the following:
 62735,614,1,true,,Courses taken Pass/Fail do not count in the certificate.
+62738,614,1,true,,• Minimum 2.000 GPA in all courses approved for the certificate
+62739,614,1,true,,"• At least 8 credits in the certificate, taken in residence"
 62803,615,1,true,,Admissions to the Classics BA/BS have been suspended as of
 62804,615,1,false,,summer 2024 and will be discontinued as of summer 2028. If
 62805,615,1,false,,"you have any questions, please contact the department (http://"
@@ -6172,6 +6327,9 @@ line,page,column,start,name,text
 62897,616,1,false,,"primary language of study is Greek or Latin, the major requires 23"
 62898,616,1,false,,credits and assumes students have taken the first two semesters of both
 62899,616,1,false,,languages prior to entering the major.
+62945,616,2,true,,• 2.000 GPA in all CLASSICS and major courses
+62947,616,2,true,,• 2.000 GPA in at least 15 credits of upper-level work in the major
+62948,616,2,true,,"• 15 credits in CLASSICS, taken at UW–Madison"
 63165,618,2,true,,Admissions to the Classics BA/BS have been suspended as of
 63166,618,2,false,,summer 2024 and will be discontinued as of summer 2028. If
 63167,618,2,false,,"you have any questions, please contact the department (http://"
@@ -6185,6 +6343,9 @@ line,page,column,start,name,text
 63257,619,2,false,,"primary language of study is Greek or Latin, the major requires 23"
 63258,619,2,false,,credits and assumes students have taken the first two semesters of both
 63259,619,2,false,,languages prior to entering the major.
+63305,620,1,true,,• 2.000 GPA in all CLASSICS and major courses
+63307,620,1,true,,• 2.000 GPA in at least 15 credits of upper-level work in the major
+63308,620,1,true,,"• 15 credits in CLASSICS, taken at UW–Madison"
 63525,622,2,true,,Admissions to the Latin BA/BS are suspended as of fall 2024 and
 63526,622,2,false,,"will be discontinued as of fall 2028. If you have any questions,"
 63527,622,2,false,,please contact the department (http://canes.wisc.edu/).
@@ -6192,6 +6353,9 @@ line,page,column,start,name,text
 63529,622,2,false,,(advising@canes.wisc.edu) (advising@canes.wisc.edu) with questions
 63530,622,2,false,,about the Latin major.
 63613,623,1,true,,The Latin major requires 26 total credits from below:
+63638,623,2,true,,• 2.000 GPA in all LATIN and all major courses
+63640,623,2,true,,• 2.000 GPA in 15 upper-level credits in Residence
+63641,623,2,true,,"• 15 credits in LATIN, taken on campus"
 63856,625,2,true,,Admissions to the Latin BA/BS are suspended as of fall 2024 and
 63857,625,2,false,,"will be discontinued as of fall 2028. If you have any questions,"
 63858,625,2,false,,please contact the department (http://canes.wisc.edu/).
@@ -6199,15 +6363,30 @@ line,page,column,start,name,text
 63860,625,2,false,,(advising@canes.wisc.edu) (advising@canes.wisc.edu) with questions
 63861,625,2,false,,about the Latin major.
 63942,626,2,true,,The Latin major requires 26 total credits from below:
+63967,627,1,true,,• 2.000 GPA in all LATIN and all major courses
+63969,627,1,true,,• 2.000 GPA in 15 upper-level credits in Residence
+63970,627,1,true,,"• 15 credits in LATIN, taken on campus"
 64348,630,2,true,,View as listView as grid
 64349,631,1,false,,•
 64353,631,1,true,,•
+64358,631,1,true,,• Minimum 2.000 GPA in all COM ARTS and major courses
+64359,631,1,true,,• Minimum 2.000 GPA on at least 15 credits of upper-level work in the
+64360,631,1,false,,"COM ARTS major, in residence. (Upper-level in the COM ARTS major"
+64361,631,1,false,,includes courses at the Intermediate or Advanced level).
+64362,631,1,true,,• 15 credits of COM ARTS major courses (200-699) taken on the UW-
+64363,631,1,false,,Madison campus.
 64548,633,1,true,,A minimum of 10 courses and at least 30 credits are required for the
 64550,633,1,false,,major.
 64948,636,2,true,,A minimum of 10 courses and at 30 credits are required for this major.
 65445,641,2,true,,View as listView as grid
 65446,641,2,true,,•
 65450,641,2,true,,•
+65455,641,2,true,,• Minimum 2.000 GPA in all COM ARTS and major courses
+65456,641,2,true,,• Minimum 2.000 GPA on at least 15 credits of upper-level work in the
+65457,641,2,false,,"COM ARTS major, in residence. (Upper-level in the COM ARTS major"
+65458,641,2,false,,includes courses at the Intermediate or Advanced level).
+65459,641,2,true,,• 15 credits of COM ARTS major courses (200-699) taken on the UW-
+65460,641,2,false,,Madison campus.
 65645,643,2,true,,A minimum of 10 courses and at least 30 credits are required for the
 65647,643,2,false,,major.
 66045,647,2,true,,A minimum of 10 courses and at 30 credits are required for this major.
@@ -6227,6 +6406,8 @@ line,page,column,start,name,text
 66450,651,1,true,,Eligible students should contact a Communication Arts advisor to declare
 66451,651,1,false,,the certificate.
 66454,651,2,true,,Four courses and at least 13 credits are required.
+66471,651,2,true,,• Minimum 2.000 GPA in all certificate courses.
+66472,651,2,true,,• At least 7 certificate credits must be completed in residence.
 66557,652,2,true,,The Digital Studies Certificate helps students learn about digital culture
 66558,652,2,false,,and develop their skills in producing digital media content. Each student
 66559,652,2,false,,that completes the Digital Studies Certificate will be able to better
@@ -6256,6 +6437,8 @@ line,page,column,start,name,text
 66604,653,1,false,,satisfy each area):
 66749,654,2,true,,The Capstone cannot be completed until students are in their senior year
 66750,654,2,false,,and have completed or are enrolled in their final course of the certificate.
+66755,654,2,true,,• At least 9 Certificate credits in Residence
+66756,654,2,true,,• Minimum 2.000 GPA in all Certificate courses
 66881,655,2,true,,The Communication Sciences and Disorders major provides students
 66882,655,2,false,,"with opportunities for study in the areas of speech–language pathology,"
 66883,655,2,false,,"audiology, and the normal aspects of speech, hearing, and language. Most"
@@ -6284,6 +6467,9 @@ line,page,column,start,name,text
 66906,656,1,false,,licensure.
 66998,657,1,true,,11 courses and 33 credits from:
 67019,657,1,true,,15 credits and one course from each of the following areas:
+67087,658,1,true,,• 2.000 GPA in all CS&D and major courses
+67089,658,1,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence"
+67090,658,1,true,,"• 15 credits in CS&D, taken on the UW–Madison campus"
 67092,658,1,true,,Students may declare Honors in the Communication Sciences and
 67093,658,1,false,,Disorders Major in consultation with the undergraduate advisor in that
 67094,658,1,false,,department.
@@ -6322,6 +6508,9 @@ line,page,column,start,name,text
 67287,660,1,false,,licensure.
 67377,661,1,true,,11 courses and 33 credits from:
 67398,661,1,true,,15 credits and one course from each of the following areas:
+67466,662,1,true,,• 2.000 GPA in all CS&D and major courses
+67468,662,1,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence"
+67469,662,1,true,,"• 15 credits in CS&D, taken on the UW–Madison campus"
 67471,662,1,true,,Students may declare Honors in the Communication Sciences and
 67472,662,1,false,,Disorders Major in consultation with the undergraduate advisor in that
 67473,662,1,false,,department.
@@ -6350,6 +6539,10 @@ line,page,column,start,name,text
 67679,664,1,false,,interests you may have. You will enjoy a strong career outlook while having
 67680,664,1,false,,an impact on society.
 67782,665,1,true,,Students must complete a minimum of 48 total credits as detailed below.
+67966,667,1,true,,• 2.000 GPA in all COMP SCI courses and courses counting
+67967,667,1,false,,toward the major
+67969,667,1,true,,"• 2.000 GPA on 15 upper-level credits, taken in residence"
+67970,667,1,true,,"• 15 credits in COMP SCI, taken on campus"
 68148,668,2,true,,Our graduates discover the field of computer science helps open up a
 68149,668,2,false,,world of possibilities.
 68150,668,2,true,,"Computer scientists enjoy exceptional career opportunities, in settings"
@@ -6368,6 +6561,10 @@ line,page,column,start,name,text
 68163,669,1,false,,interests you may have. You will enjoy a strong career outlook while having
 68164,669,1,false,,an impact on society.
 68264,670,1,true,,Students must complete a minimum of 48 total credits as detailed below.
+68448,671,2,true,,• 2.000 GPA in all COMP SCI courses and courses counting
+68449,671,2,false,,toward the major
+68451,671,2,true,,"• 2.000 GPA on 15 upper-level credits, taken in residence"
+68452,671,2,true,,"• 15 credits in COMP SCI, taken on campus"
 68611,673,1,true,,"Regardless of your major, you can enhance your career with a background"
 68612,673,1,false,,in computer sciences. The Computer Sciences certificate is designed
 68613,673,1,false,,to deepen and validate your computing savvy for your future career
@@ -6376,6 +6573,8 @@ line,page,column,start,name,text
 68616,673,1,false,,in course selection.
 68638,673,2,true,,Five courses and at least 14 credits from:
 68725,674,2,true,,Courses taken Pass/Fail do not meet requirements of the Certificate.
+68728,674,2,true,,• At least 7 Certificate credits must be completed in Residence
+68729,674,2,true,,• Minimum 2.000 GPA on all COMP SCI and Certificate courses
 68826,675,2,true,,"When analyzing data, economists use many of the same statistical tools"
 68827,675,2,false,,"as other disciplines. However, economists have a tradition of formally"
 68828,675,2,false,,"combining data analysis with economic models, giving a different"
@@ -6394,6 +6593,8 @@ line,page,column,start,name,text
 68841,675,2,false,,"tools by teaching students a mix of microeconomic theory, statistics and"
 68842,675,2,false,,"econometrics, and hands-on experience analyzing real data."
 68852,675,2,true,,"The certificate requires at least 14 credits, from:"
+68878,676,1,true,,• Minimum 2.000 GPA on all certificate courses
+68879,676,1,true,,• At least 7 credits must be taken in residence at UW-Madison
 68925,676,2,true,,A major in Economics gives students a greater understanding of how
 68926,676,2,false,,"people, businesses, and governments respond to their economic"
 68927,676,2,false,,"environments. Many of the issues that fill the newspapers—jobs, wages,"
@@ -6432,6 +6633,9 @@ line,page,column,start,name,text
 69091,678,1,true,,30 credits to include:
 69212,679,2,true,,View as listView as grid
 69213,679,2,true,,•
+69218,679,2,true,,• 2.000 GPA in all ECON and major courses
+69220,679,2,true,,• 2.000 GPA on 15 upper-level major credits taken in residence
+69221,679,2,true,,"• 15 credits in ECON, taken on the UW–Madison campus"
 69388,681,1,true,,Academic advising (https://econ.wisc.edu/undergraduate/find-academic-
 69389,681,1,false,,"advising/), along with general information about the undergraduate major"
 69390,681,1,false,,"and coursework, is available in Room 7238 of the Social Science Building."
@@ -6481,6 +6685,9 @@ line,page,column,start,name,text
 69452,681,2,false,,successworks.wisc.edu/canvas/) an interactive guide in Canvas for
 69453,681,2,false,,enrolled UW–Madison students
 69490,682,1,true,,30 credits to include:
+69610,683,2,true,,• 2.000 GPA in all major and ECON courses
+69612,683,2,true,,• 2.000 GPA on 15 upper-level major courses taken in residence
+69613,683,2,true,,"• 15 credits in ECON, taken on the UW–Madison campus"
 69617,683,2,true,,"To earn Honors in the Major in Economics, students must be declared"
 69618,683,2,false,,in and satisfy the requirements for the Economics–Mathematical
 69619,683,2,false,,"Emphasis Option (above), and satisfy the following additional"
@@ -6527,6 +6734,9 @@ line,page,column,start,name,text
 69809,685,2,true,,30 credits to include:
 69930,686,2,true,,View as listView as grid
 69931,686,2,true,,•
+69936,686,2,true,,• 2.000 GPA in all ECON and major courses
+69938,686,2,true,,• 2.000 GPA on 15 upper-level major credits taken in residence
+69939,686,2,true,,"• 15 credits in ECON, taken on the UW–Madison campus"
 70106,688,1,true,,Academic advising (https://econ.wisc.edu/undergraduate/find-academic-
 70107,688,1,false,,"advising/), along with general information about the undergraduate major"
 70108,688,1,false,,"and coursework, is available in Room 7238 of the Social Science Building."
@@ -6576,6 +6786,9 @@ line,page,column,start,name,text
 70170,689,1,false,,successworks.wisc.edu/canvas/) an interactive guide in Canvas for
 70171,689,1,false,,enrolled UW–Madison students
 70208,689,1,true,,30 credits to include:
+70328,690,2,true,,• 2.000 GPA in all major and ECON courses
+70330,690,2,true,,• 2.000 GPA on 15 upper-level major courses taken in residence
+70331,690,2,true,,"• 15 credits in ECON, taken on the UW–Madison campus"
 70335,690,2,true,,"To earn Honors in the Major in Economics, students must be declared"
 70336,690,2,false,,in and satisfy the requirements for the Economics–Mathematical
 70337,690,2,false,,"Emphasis Option (above), and satisfy the following additional"
@@ -6617,6 +6830,12 @@ line,page,column,start,name,text
 70629,693,2,true,,View as listView as grid
 70630,693,2,true,,•
 70633,693,2,true,,•
+70638,693,2,true,,• 2.000 GPA in all ENGL courses and all major courses
+70639,693,2,true,,"• 2.000 GPA on at least 15 credits of upper-level work in the major,"
+70641,693,2,false,,taken in residence
+70642,693,2,true,,"• 15 credits in ENGL, taken on the UW–Madison campus"
+70644,693,2,true,,Intermediate and Advanced level ENGL courses are considered upper
+70645,693,2,false,,level in the major.
 70919,696,1,true,,NOTE: This is a formal Option and will appear on the transcript.
 70920,696,2,true,,L&S undergraduates with a particular interest in creative writing may
 70921,696,2,false,,combine a background in literature with a concentration of courses in
@@ -6662,6 +6881,12 @@ line,page,column,start,name,text
 71483,701,2,true,,View as listView as grid
 71484,701,2,true,,•
 71487,701,2,true,,•
+71492,701,2,true,,• 2.000 GPA in all ENGL courses and all major courses
+71493,701,2,true,,"• 2.000 GPA on at least 15 credits of upper-level work in the major,"
+71495,701,2,false,,taken in residence
+71496,701,2,true,,"• 15 credits in ENGL, taken on the UW–Madison campus"
+71498,701,2,true,,Intermediate and Advanced level ENGL courses are considered upper
+71499,701,2,false,,level in the major.
 71773,704,2,true,,NOTE: This is a formal Option and will appear on the transcript.
 71774,704,2,true,,L&S undergraduates with a particular interest in creative writing may
 71775,704,2,false,,combine a background in literature with a concentration of courses in
@@ -6680,6 +6905,8 @@ line,page,column,start,name,text
 72119,708,1,true,,Please see the How to Get in section (p. 708) for the qualifications for
 72120,708,1,false,,declaring this certificate.
 72143,708,1,true,,15 credits of course work include:
+72162,708,2,true,,• Minimum 3.000 GPA in all courses approved for the certificate
+72163,708,2,true,,• At least 8 certificate credits must be completed in residence
 72216,709,1,true,,The Gaylord Nelson Institute for Environmental Studies is one of
 72217,709,1,false,,the world’s leading institutions for environmental studies and is the
 72218,709,1,false,,administrative home for the major. The Environmental Studies major offers
@@ -6751,6 +6978,12 @@ line,page,column,start,name,text
 73029,716,2,false,,the Classroom experience gives students practice in an outward-facing
 73030,716,2,false,,application of environmental studies and sustainability.
 73071,717,1,true,,3 credits from:
+73076,717,1,true,,• 2.000 GPA in all ENVIR ST courses and courses in the major
+73077,717,1,true,,"• 2.000 GPA on 15 upper-level major credits, taken in Residence."
+73078,717,1,false,,Intermediate and Advanced level courses in the major are considered
+73079,717,1,false,,upper level.
+73080,717,1,true,,"• 15 credits in ENVIR ST or in the major, taken on campus (at UW–"
+73081,717,1,false,,Madison)
 73199,718,1,true,,The French program at UW–Madison offers students opportunities for
 73200,718,1,false,,cultural and literary learning about the French-speaking world through
 73201,718,2,false,,"dynamic, in-class experiences and extracurricular components such as the"
@@ -6777,6 +7010,11 @@ line,page,column,start,name,text
 73312,719,2,true,,Students pursuing a French major must complete 27 credits beyond
 73313,719,2,false,,FRENCH 204. Only one course taught in English can count towards the
 73315,719,2,false,,French Major.
+73427,720,2,true,,• 2.000 GPA in all FRENCH and major courses
+73428,720,2,true,,"• 2.000 GPA on at least 15 credits of upper-level work in the major,"
+73429,720,2,false,,taken in residence: (French 300 and higher are considered upper-level
+73430,720,2,false,,in the major)
+73431,720,2,true,,• 15 credits in FRENCH taken on campus at UW–Madison
 73629,722,2,true,,The French program at UW–Madison offers students opportunities for
 73630,722,2,false,,cultural and literary learning about the French-speaking world through
 73631,722,2,false,,"dynamic, in-class experiences and extracurricular components such as the"
@@ -6803,6 +7041,11 @@ line,page,column,start,name,text
 73740,723,2,true,,Students pursuing a French major must complete 27 credits beyond
 73741,723,2,false,,FRENCH 204. Only one course taught in English can count towards the
 73743,723,2,false,,French Major.
+73855,724,2,true,,• 2.000 GPA in all FRENCH and major courses
+73856,724,2,true,,"• 2.000 GPA on at least 15 credits of upper-level work in the major,"
+73857,724,2,false,,taken in residence: (French 300 and higher are considered upper-level
+73858,724,2,false,,in the major)
+73859,724,2,true,,• 15 credits in FRENCH taken on campus at UW–Madison
 74057,726,2,true,,The undergraduate certificate in French offers students the opportunity
 74058,726,2,false,,to develop their proficiency in French language and their knowledge
 74059,726,2,false,,"of literature and culture in the French-speaking world, thereby"
@@ -6811,6 +7054,13 @@ line,page,column,start,name,text
 74062,726,2,false,,or graduate study in areas where French is useful.
 74073,726,2,true,,Students pursuing a French certificate must complete 15 credits beyond
 74074,726,2,false,,FRENCH 204.
+74140,727,1,true,,• Minimum 2.000 GPA on all certificate courses.
+74141,727,1,true,,• At least 12 credits of the FRENCH certificate must be taken in
+74142,727,1,false,,residence.
+74143,727,1,true,,• At least 9 credits of the FRENCH certificate must be taken on campus.
+74144,727,1,false,,Study abroad programs sponsored by UW–Madison are considered in
+74145,727,1,false,,residence but are not on campus.
+74146,727,1,true,,• Courses taken pass/fail are not eligible for the FRENCH certificate.
 74204,728,1,true,,The Italian program at UW–Madison offers students opportunities
 74205,728,1,false,,for growth in the language and for increased cultural fluency through
 74206,728,1,false,,"dynamic, in-class learning experiences and multiple extracurricular"
@@ -6886,6 +7136,11 @@ line,page,column,start,name,text
 74920,735,1,true,,Students pursuing an Italian certificate must complete 15 credits
 74921,735,1,false,,beyond ITALIAN 204 or ITALIAN 205. Only one Literature in Translation
 74923,735,1,false,,(LITTRANS) course can count towards the Italian certificate.
+74990,735,2,true,,• Minimum 2.000 GPA in all certificate courses.
+74991,735,2,true,,• At least 9 credits of the ITALIAN certificate must be taken on campus.
+74992,735,2,false,,Study abroad programs sponsored by UW–Madison are considered in
+74993,735,2,false,,residence but are not on campus.
+74994,735,2,true,,• Courses taken pass/fail are not eligible for the ITALIAN certificate.
 75066,736,2,true,,The Gender and Women’s Studies curriculum provides a platform
 75067,736,2,false,,for students to study how equity and social justice are connected to
 75068,736,2,false,,"gender, sexuality, and identity. Gender and Women’s Studies students"
@@ -6946,6 +7201,9 @@ line,page,column,start,name,text
 75607,741,2,false,,"These courses focus on gender and disability, exploring disability as"
 75608,741,2,false,,"a social category, a medical realm, a political identity, an analytical"
 75609,741,2,false,,"approach, and a lived experience."
+75634,742,1,true,,• 2.000 GPA in all GEN&WS and major courses
+75636,742,1,true,,"• 2.000 GPA on 15 upper-level major credits, taken in Residence"
+75637,742,1,true,,"• 15 credits in GEN&WS, taken on the UW–Madison campus"
 75844,744,1,true,,The Gender and Women’s Studies curriculum provides a platform
 75845,744,1,false,,for students to study how equity and social justice are connected to
 75846,744,1,false,,"gender, sexuality, and identity. Gender and Women’s Studies students"
@@ -7006,6 +7264,9 @@ line,page,column,start,name,text
 76383,749,1,false,,"These courses focus on gender and disability, exploring disability as"
 76384,749,1,false,,"a social category, a medical realm, a political identity, an analytical"
 76385,749,1,false,,"approach, and a lived experience."
+76410,749,2,true,,• 2.000 GPA in all GEN&WS and major courses
+76412,749,2,true,,"• 2.000 GPA on 15 upper-level major credits, taken in Residence"
+76413,749,2,true,,"• 15 credits in GEN&WS, taken on the UW–Madison campus"
 76620,751,2,true,,The Gender and Women’s Studies certificate provides a platform
 76621,751,2,false,,for students to study how equity and social justice are connected to
 76622,751,2,false,,"gender, sexuality, and identity. Gender and Women's Studies students"
@@ -7015,6 +7276,9 @@ line,page,column,start,name,text
 76626,751,2,false,,"to reflect their interests, complement their major, or plan for graduate or"
 76627,751,2,false,,professional school.
 76643,751,2,true,,"15 credits of which at least 12 credits are in GEN&WS courses, to include:"
+76875,754,1,true,,• Minimum 2.000 GPA on all certificate courses.
+76876,754,1,true,,• At least 9 credits at the intermediate or advanced level.
+76877,754,1,true,,• At least 8 certificate credits must be completed in residence.
 76938,754,2,true,,The LGBTQ+ Studies Certificate Program is a campus-wide program open
 76939,754,2,false,,to students in any major. Courses that count toward this interdisciplinary
 76940,754,2,false,,"certificate come from a wide range of fields including literature, history,"
@@ -7030,6 +7294,9 @@ line,page,column,start,name,text
 77044,755,2,true,,"Topics courses, such as HISTORY 275 and GEN&WS 340, may be"
 77045,755,2,false,,taught with a number of different LGBTQ+ Studies topics and therefore
 77046,755,2,false,,"may be taken more than once, so long as the topic is different."
+77049,755,2,true,,• Minimum 2.000 GPA in all GEN&WS courses and all certificate
+77050,755,2,false,,courses.
+77051,755,2,true,,• At least 8 certificate credits must be completed in residence.
 77139,756,2,true,,Hasn’t everything already been mapped? Cartographers are not explorers
 77140,756,2,false,,"charting borders in an ancient time. We are artists, community organizers,"
 77141,756,2,false,,"data scientists, visual storytellers, and full-stack web developers visualizing"
@@ -7046,6 +7313,11 @@ line,page,column,start,name,text
 77152,756,2,false,,cartographers and GIS professionals are needed now more than ever to
 77153,756,2,false,,help us understand our changing planet.
 77242,757,2,true,,"3 courses, 1 each from these areas:"
+77427,759,2,true,,• 2.000 GPA in GEOG and major courses
+77429,759,2,true,,"• 2.000 GPA on 15 upper-level credits, taken in residence"
+77430,759,2,true,,"• 15 credits in GEOG, taken on the UW–Madison campus"
+77432,759,2,true,,GEOG courses designated Intermediate/Advanced are upper level in
+77433,759,2,false,,this major.
 77587,761,1,true,,Hasn’t everything already been mapped? Cartographers are not explorers
 77588,761,1,false,,"charting borders in an ancient time. We are artists, community organizers,"
 77589,761,1,false,,"data scientists, visual storytellers, and full-stack web developers visualizing"
@@ -7062,6 +7334,11 @@ line,page,column,start,name,text
 77600,761,1,false,,cartographers and GIS professionals are needed now more than ever to
 77601,761,1,false,,help us understand our changing planet.
 77688,762,1,true,,"3 courses, 1 each from these areas:"
+77873,763,2,true,,• 2.000 GPA in GEOG and major courses
+77875,763,2,true,,"• 2.000 GPA on 15 upper-level credits, taken in residence"
+77876,763,2,true,,"• 15 credits in GEOG, taken on the UW–Madison campus"
+77878,764,1,true,,GEOG courses designated Intermediate/Advanced are upper level in
+77879,764,1,false,,this major.
 78031,765,2,true,,Are you passionate about environmental sustainability? Are you curious
 78032,765,2,false,,about what a socially just world might look like? Do you find physical
 78033,765,2,false,,landscapes inspiring? Are you interested in the analysis and visualization
@@ -7085,6 +7362,11 @@ line,page,column,start,name,text
 78138,766,2,false,,specific requirements for their declared option.
 78140,766,2,true,,"30 credits the major, to include these core requirements:"
 78142,766,2,true,,"3 courses, 1 each from these areas:"
+78294,768,1,true,,• 2.000 GPA in GEOG and major courses
+78296,768,1,true,,"• 2.000 GPA on 15 upper-level credits, taken in residence"
+78297,768,1,true,,"• 15 credits in GEOG, taken on the UW–Madison campus"
+78299,768,1,true,,GEOG courses designated Intermediate/Advanced are upper level in
+78300,768,1,false,,this major.
 78455,769,2,true,,"In addition to completing the Core Requirements for all options, complete"
 78456,769,2,false,,these requirements specific to this option
 78536,770,2,true,,"In addition to completing the requirements for all options, complete these"
@@ -7114,6 +7396,11 @@ line,page,column,start,name,text
 78793,773,1,false,,specific requirements for their declared option.
 78795,773,1,true,,"30 credits the major, to include these core requirements:"
 78797,773,1,true,,"3 courses, 1 each from these areas:"
+78949,774,2,true,,• 2.000 GPA in GEOG and major courses
+78951,774,2,true,,"• 2.000 GPA on 15 upper-level credits, taken in residence"
+78952,774,2,true,,"• 15 credits in GEOG, taken on the UW–Madison campus"
+78954,774,2,true,,GEOG courses designated Intermediate/Advanced are upper level in
+78955,774,2,false,,this major.
 79110,776,1,true,,"In addition to completing the Core Requirements for all options, complete"
 79111,776,1,false,,these requirements specific to this option
 79191,777,1,true,,"In addition to completing the requirements for all options, complete these"
@@ -7144,6 +7431,8 @@ line,page,column,start,name,text
 79365,778,2,false,,Data Science Certificate offers a flexible and forward-thinking path into
 79366,778,2,false,,one of today’s most in-demand skillsets.
 79376,778,2,true,,The Geospatial Data Science Certificate requires a minimum of 17 credits.
+79426,779,1,true,,• At least 9 certificate credits must be completed in residence.
+79427,779,1,true,,• Minimum 2.000 GPA on all certificate courses.
 79537,780,2,true,,The interdisciplinary department of Geoscience offers an undergraduate
 79538,780,2,false,,"degree in geology and geophysics, with graduate degrees offered in both"
 79539,780,2,false,,disciplines.
@@ -7191,6 +7480,11 @@ line,page,column,start,name,text
 79748,782,2,false,,"34 credits in the major. GEOSCI courses numbered 300-692, except"
 79749,782,2,false,,"GEOSCI 331, are considered upper-level.Complete additional upper-level"
 79750,782,2,false,,coursework to reach a minimum of 34 credits in the major.
+79753,782,2,true,,• 2.000 GPA in all GEOSCI and major courses
+79755,782,2,true,,"• 2.000 on 15 upper-level major credits, taken in residence"
+79756,782,2,true,,"• 15 credits in GEOSCI, taken on campus"
+79758,782,2,true,,"GEOSCI 300-699, excluding GEOSCI 331, are considered Upper Level"
+79759,782,2,false,,in the Major
 79905,784,1,true,,The interdisciplinary department of Geoscience offers an undergraduate
 79906,784,1,false,,"degree in geology and geophysics, with graduate degrees offered in both"
 79907,784,1,false,,disciplines.
@@ -7238,6 +7532,11 @@ line,page,column,start,name,text
 80114,786,1,false,,"34 credits in the major. GEOSCI courses numbered 300-692, except"
 80115,786,1,false,,"GEOSCI 331, are considered upper-level.Complete additional upper-level"
 80116,786,1,false,,coursework to reach a minimum of 34 credits in the major.
+80119,786,1,true,,• 2.000 GPA in all GEOSCI and major courses
+80121,786,1,true,,"• 2.000 on 15 upper-level major credits, taken in residence"
+80122,786,1,true,,"• 15 credits in GEOSCI, taken on campus"
+80124,786,1,true,,"GEOSCI 300-699, excluding GEOSCI 331, are considered Upper Level"
+80125,786,1,false,,in the Major
 80455,789,2,true,,"Admissions to the East Central European Languages, Literatures,"
 80456,789,2,false,,and Cultures Certificate were suspended as of fall 2023 and will
 80457,789,2,false,,"be discontinued as of fall 2027. If you have any questions, please"
@@ -7301,6 +7600,10 @@ line,page,column,start,name,text
 80627,791,1,true,,"A total of 12 credits to complete the Certificate, to include:"
 80630,791,1,true,,"One course and three credits are required, from:"
 80645,791,2,true,,"One course and three credits are required, from:"
+80721,792,1,true,,• At least 6 certificate credits must be completed in residence.
+80722,792,1,true,,• Minimum 2.000 GPA on all certificate courses.
+80724,792,1,true,,"Courses taken on a Pass/Fail grading basis are not eligible, and do not"
+80725,792,1,false,,"count, in the Certificate."
 80764,792,2,true,,The German program affords students the opportunity to begin or
 80765,792,2,false,,continue their study of German and/or Dutch.
 80767,792,2,true,,Knowledge of German provides access to a culture that for more than a
@@ -7376,6 +7679,9 @@ line,page,column,start,name,text
 80968,794,2,false,,departments must be at the Advanced level only. Any questions about
 80969,794,2,false,,which courses may be counted as cognate courses may be directed to the
 80970,794,2,false,,undergraduate advisor. Currently the cognate list includes:
+81017,795,1,true,,• 2.000 GPA in all GERMAN courses and all major courses
+81019,795,1,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence"
+81020,795,1,true,,"• 15 credits in GERMAN, taken on campus"
 81022,795,1,true,,Students may declare Honors in the Major in consultation with the German
 81023,795,1,false,,undergraduate advisor.
 81025,795,1,true,,"To earn Honors in the Major, students must satisfy both the requirements"
@@ -7459,6 +7765,9 @@ line,page,column,start,name,text
 81397,798,2,false,,departments must be at the Advanced level only. Any questions about
 81398,798,2,false,,which courses may be counted as cognate courses may be directed to the
 81399,798,2,false,,undergraduate advisor. Currently the cognate list includes:
+81446,799,1,true,,• 2.000 GPA in all GERMAN courses and all major courses
+81448,799,1,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence"
+81449,799,1,true,,"• 15 credits in GERMAN, taken on campus"
 81451,799,1,true,,Students may declare Honors in the Major in consultation with the German
 81452,799,1,false,,undergraduate advisor.
 81454,799,2,true,,"To earn Honors in the Major, students must satisfy both the requirements"
@@ -7480,6 +7789,9 @@ line,page,column,start,name,text
 81642,801,1,false,,and 6 credits in Advanced German courses.
 81644,801,1,true,,Complete one of the following sequences:
 81656,801,2,true,,Complete at least two courses:
+81674,801,2,true,,• Minimum 2.000 GPA on all courses eligible for the certificate
+81675,801,2,true,,• At least 8 certificate credits must be completed in residence
+81676,801,2,true,,Pass/fail courses do not apply to the certificate.
 81729,802,1,true,,The Languages and Cultures of Northern Europe certificate offers an
 81730,802,1,false,,"opportunity to study the many diverse linguistic, cultural, and religious"
 81731,802,1,false,,communities that have become part of Northern Europe as a result
@@ -7496,6 +7808,9 @@ line,page,column,start,name,text
 81748,802,2,false,,courses must be distributed as follows:
 81869,803,2,true,,"Courses in the Colonialism, Diversity, Indigeneity, and Migration list may"
 81870,803,2,false,,each only count once for the certificate.
+81873,803,2,true,,• At least 9 certificate credits must be completed in residence
+81874,803,2,true,,• Minimum 2.000 GPA on all certificate courses.
+81875,803,2,true,,• Courses taken pass/fail may not apply to the certificate.
 81929,804,1,true,,Polish is the most commonly spoken Slavic language of the European
 81930,804,1,false,,"Union and the second largest Slavic language in the world, with over 50"
 81931,804,1,false,,million users across the globe. Poland has a unique and vibrant culture
@@ -7636,6 +7951,15 @@ line,page,column,start,name,text
 83366,818,2,false,,"education, law, international trade, translation, civil service, nonprofits,"
 83367,818,2,false,,"the arts, linguistics, literature, environmental sciences, conservation,"
 83368,818,2,false,,"diplomacy, and more."
+83570,820,2,true,,•
+83571,820,2,false,,2.000 GPA in all SCAND ST and all major courses
+83572,820,2,true,,•
+83573,820,2,false,,2.000 GPA on at least 15 credits of upper-level work in the
+83575,820,2,false,,major
+83576,820,2,true,,•
+83577,820,2,false,,"15 credits in SCAND ST, taken on campus"
+83579,820,2,true,,SCAND ST/LITTRANS 320 to SCAND ST 699 are considered upper
+83580,820,2,false,,level in the major.
 83728,822,1,true,,The Scandinavian Studies major provides the opportunity to learn the
 83729,822,1,false,,"literature, folklore, history, and culture of the Nordic countries in the"
 83730,822,1,false,,original languages and in English translation. Partly in cooperation with
@@ -7660,6 +7984,15 @@ line,page,column,start,name,text
 83749,822,2,false,,"education, law, international trade, translation, civil service, nonprofits,"
 83750,822,2,false,,"the arts, linguistics, literature, environmental sciences, conservation,"
 83751,822,2,false,,"diplomacy, and more."
+83951,824,2,true,,•
+83952,824,2,false,,2.000 GPA in all SCAND ST and all major courses
+83953,824,2,true,,•
+83954,824,2,false,,2.000 GPA on at least 15 credits of upper-level work in the
+83956,824,2,false,,major
+83957,824,2,true,,•
+83958,824,2,false,,"15 credits in SCAND ST, taken on campus"
+83960,824,2,true,,SCAND ST/LITTRANS 320 to SCAND ST 699 are considered upper
+83961,824,2,false,,level in the major.
 84110,826,1,true,,Admissions to the Scandinavian Studies Certificate have been
 84111,826,1,false,,suspended as of fall 2023 and will be discontinued as of fall 2027. If
 84112,826,1,false,,"you have any questions, please contact the department."
@@ -7682,6 +8015,10 @@ line,page,column,start,name,text
 84138,826,2,true,,The Scandinavian studies certificate requires 18 credits of SCAND ST. 9
 84139,826,2,false,,credits must be taken in coursework numbered 300 or higher. Select at
 84140,826,2,false,,least one course from each of the following areas:
+84259,827,2,true,,• At least a 2.000 GPA is required among all courses eligible for the
+84260,827,2,false,,certificate.
+84261,827,2,true,,• At least 9 credits must be taken in residence. A UW–Madison-
+84262,827,2,false,,sponsored study abroad program applies as in-residence credit.
 84306,828,1,true,,"In the Slavic Studies Certificate, students have the opportunity to pair a"
 84307,828,1,false,,"strong language study of Russian or Polish with a contextual, integrative"
 84308,828,1,false,,"regional view to complement their studies in political science, international"
@@ -7692,6 +8029,8 @@ line,page,column,start,name,text
 84313,828,1,false,,interest or take a comparative approach to the region as a whole.
 84323,828,1,true,,The Slavic Studies Certificate consists of 19 credits from the following
 84324,828,1,false,,requirements:
+84457,829,2,true,,• At least 10 certificate credits must be completed in residence.
+84458,829,2,true,,• Minimum 2.000 GPA on all certificate courses.
 84516,830,1,true,,Why study history? (https://history.wisc.edu/undergraduate-program/
 84517,830,1,false,,history-careers/why-history/) History is so much more than memorizing
 84518,830,1,false,,names and dates. Are you interested in technology? Religion? The
@@ -7758,6 +8097,10 @@ line,page,column,start,name,text
 85212,836,2,false,,Enrolling in a HISTORY 600 or HIST SCI 555 seminar requires
 85213,836,2,false,,instructor consent. Available seminars can be found on the history
 85214,836,2,false,,department website (https://history.wisc.edu/history600-seminars/).
+85217,836,2,true,,• 2.000 GPA in HISTORY/HISTORY of SCIENCE and all other major
+85218,836,2,false,,courses
+85220,836,2,true,,• 2.000 GPA on 15 upper-level major credits in residence
+85221,836,2,true,,• 15 credits HISTORY and/or HISTORY of SCIENCE taken on campus
 85843,842,2,true,,Why study history? (https://history.wisc.edu/undergraduate-program/
 85844,842,2,false,,history-careers/why-history/) History is so much more than memorizing
 85845,842,2,false,,names and dates. Are you interested in technology? Religion? The
@@ -7824,6 +8167,10 @@ line,page,column,start,name,text
 86537,848,2,false,,Enrolling in a HISTORY 600 or HIST SCI 555 seminar requires
 86538,848,2,false,,instructor consent. Available seminars can be found on the history
 86539,848,2,false,,department website (https://history.wisc.edu/history600-seminars/).
+86542,849,1,true,,• 2.000 GPA in HISTORY/HISTORY of SCIENCE and all other major
+86543,849,1,false,,courses
+86545,849,1,true,,• 2.000 GPA on 15 upper-level major credits in residence
+86546,849,1,true,,• 15 credits HISTORY and/or HISTORY of SCIENCE taken on campus
 87168,854,2,true,,Why study history? (https://history.wisc.edu/undergraduate-program/
 87169,854,2,false,,history-careers/why-history/) History is so much more than memorizing
 87170,854,2,false,,names and dates. Are you interested in technology? Religion? The
@@ -7843,6 +8190,8 @@ line,page,column,start,name,text
 87200,854,2,true,,Students may use courses from HISTORY and HIST SCI to meet the
 87201,854,2,false,,requirements of the History certificate. The certificate requires 15 total
 87202,854,2,false,,"credits/5 courses, including:"
+87231,855,1,true,,• At least 12 certificate credits must be completed in residence.
+87232,855,1,true,,• Minimum 2.000 GPA on all certificate courses.
 87488,857,2,true,,The Medieval Studies certificate offers students interdisciplinary
 87489,857,2,false,,perspectives on the history and culture of Europe and the Mediterranean
 87490,857,2,false,,rim between ca. 300–1500. Courses from 18 departments allow
@@ -7915,6 +8264,8 @@ line,page,column,start,name,text
 87566,858,1,false,,(http://www.medievalstudies.wisc.edu).
 87585,858,2,true,,For a list of which individual courses count toward Category A and which
 87586,858,2,false,,"toward Category B, see the course lists below."
+87730,859,2,true,,• At least 8 certificate credits must be completed in residence.
+87731,859,2,true,,• Minimum 2.000 GPA on all certificate courses.
 87791,860,2,true,,Information Science students study concepts and examine issues at
 87792,860,2,false,,"the nexus of people, data, information, and computing. They gain the"
 87793,860,2,false,,knowledge and skills to create data-driven technologies and to make them
@@ -7944,6 +8295,10 @@ line,page,column,start,name,text
 87990,862,2,true,,Complete additional coursework to reach 30 credits in the major from the
 87991,862,2,false,,"following list, all Breadth Coursework, or Additional Core L I S Coursework"
 87992,862,2,false,,list.
+88082,863,2,true,,• Minimum 2.000 GPA in all L I S and major courses
+88083,863,2,true,,• Minimum 2.000 GPA computed on 15 credits of upper-level work in
+88085,863,2,false,,the major
+88087,863,2,true,,• Minimum 15 credits in L I S courses taken on the UW-Madison campus
 88238,865,1,true,,Information Science students study concepts and examine issues at
 88239,865,1,false,,"the nexus of people, data, information, and computing. They gain the"
 88240,865,1,false,,knowledge and skills to create data-driven technologies and to make them
@@ -7973,6 +8328,10 @@ line,page,column,start,name,text
 88435,867,1,true,,Complete additional coursework to reach 30 credits in the major from the
 88436,867,1,false,,"following list, all Breadth Coursework, or Additional Core L I S Coursework"
 88437,867,1,false,,list.
+88527,867,2,true,,• Minimum 2.000 GPA in all L I S and major courses
+88528,867,2,true,,• Minimum 2.000 GPA computed on 15 credits of upper-level work in
+88530,867,2,false,,the major
+88532,867,2,true,,• Minimum 15 credits in L I S courses taken on the UW-Madison campus
 88702,869,2,true,,The African Studies Program (https://africa.wisc.edu/) supports
 88703,869,2,false,,"research, teaching, and outreach at the University of Wisconsin–Madison,"
 88704,869,2,false,,"bringing together scholars in multiple disciplines, students, teachers,"
@@ -8010,10 +8369,12 @@ line,page,column,start,name,text
 88736,870,1,false,,peacecorps.wisc.edu/) after graduation.
 88744,870,1,true,,15 credits in African Studies approved courses
 88746,870,1,true,,At least two SUBJECTs represented:
-88935,871,2,true,,the certificate. A cross-listed course may count in either—but not both—
-88936,871,2,false,,SUBJECTs in which it is cross-listed.
+88939,872,1,true,,• Minimum 2.000 GPA on all certificate courses
+88940,872,1,true,,• At least 8 certificate credits must be completed in residence
 89063,873,1,true,,"Complete 21 credits representing at least three Subjects, from:"
 89076,873,1,true,,A maximum 12 credits of East Asian language may apply.
+89252,875,1,true,,• Minimum 2.000 GPA on all certificate courses
+89253,875,1,true,,• At least 11 certificate credits must be completed in residence
 89332,875,2,true,,"The European Studies Program (https://europe.wisc.edu/), in cooperation"
 89333,875,2,false,,"with the Center for European Studies, the Jean Monnet European Union"
 89334,876,1,false,,"Center of Excellence (JMEUCE), and the DAAD Center for German and"
@@ -8044,6 +8405,8 @@ line,page,column,start,name,text
 89640,878,2,true,,Complete seven courses from at least two subjects and from at least
 89641,878,2,false,,three regions/countries
 89642,878,2,true,,Ancient Europe
+90188,884,1,true,,• Minimum 2.500 GPA on all certificate courses.
+90189,884,1,true,,• At least 11 certificate credits must be completed in residence.
 90266,884,2,true,,International Studies (IS) is an interdisciplinary major with a broad
 90267,884,2,false,,"background in international and transnational political, social, economic,"
 90268,884,2,false,,"commercial, and environmental affairs, together with a comparative"
@@ -8068,6 +8431,9 @@ line,page,column,start,name,text
 90345,885,2,false,,INTL ST 101 and/or before studying abroad.
 90346,885,2,true,,"To be eligible to declare the International Studies Major, students must be"
 90347,885,2,false,,enrolled or working toward the following courses:
+90603,888,1,true,,• 2.000 GPA in all INTL ST courses and courses approved for the major
+90605,888,1,true,,"• 2.000 GPA on 15 Upper-Level major credits, taken in residence"
+90606,888,1,true,,"• 15 credits in the major, taken on the UW–Madison campus"
 90608,888,1,true,,Students may declare Honors in the International Studies Major in
 90609,888,1,false,,consultation with the International Studies advisor(s). They must declare
 90610,888,1,false,,prior to enrollment in their Senior Honors Thesis (typically second
@@ -8126,6 +8492,9 @@ line,page,column,start,name,text
 94535,924,1,false,,INTL ST 101 and/or before studying abroad.
 94536,924,1,true,,"To be eligible to declare the International Studies Major, students must be"
 94537,924,1,false,,enrolled or working toward the following courses:
+94791,926,2,true,,• 2.000 GPA in all INTL ST courses and courses approved for the major
+94793,926,2,true,,"• 2.000 GPA on 15 Upper-Level major credits, taken in residence"
+94794,926,2,true,,"• 15 credits in the major, taken on the UW–Madison campus"
 94796,926,2,true,,Students may declare Honors in the International Studies Major in
 94797,926,2,false,,consultation with the International Studies advisor(s). They must declare
 94798,926,2,false,,prior to enrollment in their Senior Honors Thesis (typically second
@@ -8167,6 +8536,10 @@ line,page,column,start,name,text
 98649,961,2,false,,"courses in fields such as anthropology, business, economics, geography,"
 98650,961,2,false,,"history, journalism, music, political science, sociology, Spanish and"
 98651,961,2,false,,"Portuguese, and indigenous languages such as Yucatec Maya or Quechua."
+99081,965,2,true,,• 2.000 GPA in all LACIS and major courses
+99082,965,2,true,,• 2.000 GPA on at least 15 credits of upper-level work (courses with
+99083,965,2,false,,"intermediate or advanced designation) in the major, in residence"
+99084,965,2,true,,"• 15 credits in LACIS, taken on the UW–Madison campus"
 99086,965,2,true,,Students may declare Honors in the Major in consultation with the LACIS
 99087,965,2,false,,undergraduate advisor.
 99091,965,2,true,,"To earn Honors in the Major, students must satisfy both the requirements"
@@ -8182,6 +8555,10 @@ line,page,column,start,name,text
 99316,968,1,false,,"courses in fields such as anthropology, business, economics, geography,"
 99317,968,1,false,,"history, journalism, music, political science, sociology, Spanish and"
 99318,968,1,false,,"Portuguese, and indigenous languages such as Yucatec Maya or Quechua."
+99746,972,1,true,,• 2.000 GPA in all LACIS and major courses
+99747,972,1,true,,• 2.000 GPA on at least 15 credits of upper-level work (courses with
+99748,972,1,false,,"intermediate or advanced designation) in the major, in residence"
+99749,972,1,true,,"• 15 credits in LACIS, taken on the UW–Madison campus"
 99751,972,1,true,,Students may declare Honors in the Major in consultation with the LACIS
 99752,972,1,false,,undergraduate advisor.
 99756,972,1,true,,"To earn Honors in the Major, students must satisfy both the requirements"
@@ -8211,6 +8588,8 @@ line,page,column,start,name,text
 100040,975,1,true,,One course required from:
 100125,975,2,true,,"Additional course work from the categories above, or the following may be"
 100127,975,2,false,,used to meet reach the minimum 18 credits required.
+100158,976,1,true,,• At least 9 certificate credits must be completed in residence.
+100159,976,1,true,,• Minimum 2.000 GPA on all certificate courses.
 100243,977,1,true,,"The Certificate in Russian, East European, and Central Asian studies"
 100244,977,1,false,,provides students with knowledge of the societies and cultures of the
 100245,977,1,false,,"peoples of Eastern Europe and Eurasia, drawing on the disciplines of"
@@ -8231,6 +8610,8 @@ line,page,column,start,name,text
 100268,977,1,true,,Complete at least one course:
 100280,977,1,true,,Complete at least one course from any of these areas:
 100343,978,1,true,,Complete at least one course from any of these areas:
+100509,979,2,true,,• Minimum 2.500 GPA on all certificate courses
+100510,979,2,true,,• At least 11 certificate credits must be completed in residence
 100591,980,2,true,,Undergraduates interested in cross-disciplinary study of South Asia—
 100592,980,2,false,,"generally defined as the countries of Afghanistan, Bangladesh, Bhutan,"
 100593,980,2,false,,"India, Nepal, Pakistan, Sri Lanka, and the Tibetan region—may earn a"
@@ -8251,6 +8632,8 @@ line,page,column,start,name,text
 100624,980,2,true,,Select 9 credits from these courses:
 100735,981,2,true,,Select 6 credits from these courses:
 100805,982,2,true,,Select 3 credits from these courses:
+100834,982,2,true,,• Minimum 2.750 GPA on all certificate courses.
+100835,982,2,true,,• At least 11 certificate credits must be completed in residence.
 100916,983,2,true,,The Southeast Asian Studies certificate meets the needs of students
 100917,983,2,false,,"choosing to focus on the Southeast Asia region—Brunei, Cambodia, East"
 100918,983,2,false,,"Timor, Indonesia, Laos, Malaysia, Myanmar/Burma, Philippines, Singapore,"
@@ -8269,6 +8652,8 @@ line,page,column,start,name,text
 100931,983,2,false,,"can consider the Russian, East European, and Central Asian Studies"
 100932,983,2,false,,certificate (p. 977).
 100942,984,1,true,,"Complete 15 credits, as follows:"
+101025,984,2,true,,• Minimum 2.000 GPA on all certificate courses
+101026,984,2,true,,• At least 8 certificate credits must be completed in residence
 101129,985,2,true,,"The humanities are about the human experience, and this certificate"
 101130,985,2,false,,"will give you exposure to a range of historical, cultural, and philosophical"
 101131,985,2,false,,reasons why people make decisions about their health care. Everyone who
@@ -8298,6 +8683,8 @@ line,page,column,start,name,text
 101337,987,2,true,,Complete additional coursework to reach 15 credits from any of the
 101338,987,2,false,,courses listed above or ENGL/HIST SCI/MED HIST 599 Directed Study in
 101339,987,2,false,,Health and the Humanities
+101342,988,1,true,,• Minimum 2.000 GPA on all Certificate courses
+101343,988,1,true,,• At least 8 Certificate credits in residence
 101392,988,2,true,,The mission of Integrated Liberal Studies (https://ils.wisc.edu/) (ILS) is to
 101393,988,2,false,,provide an integrated and interdisciplinary exploration of human inquiry
 101394,988,2,false,,"and expression in scientific, literary, political, economic, historical and"
@@ -8324,6 +8711,8 @@ line,page,column,start,name,text
 101429,988,2,true,,"A total of 15 credits are required, of which 6 are in Core ILS courses, 3"
 101430,988,2,false,,"in Integrative Breadth, 3 in Integrative Diversity, and 3 in the Capstone"
 101431,988,2,false,,Integration Seminar.
+101876,993,1,true,,• 2.000 GPA with all courses taken on graded basis
+101877,993,1,true,,"• 8 credits in the certificate, in residence"
 102028,994,2,true,,The Biology major is designed for students with broad interests in the
 102029,994,2,false,,biological sciences. It is intended primarily to:
 102030,994,2,true,,• prepare undergraduates for graduate studies in diverse areas of
@@ -8365,6 +8754,10 @@ line,page,column,start,name,text
 102602,999,2,true,,To have Directed Study count for the Additional Lab/Field Research
 102603,999,2,false,,"requirement, students must first complete an Introductory Biology"
 102604,999,2,false,,sequence.
+102723,1001,1,true,,• 2.000 GPA in all BIOLOGY and major courses
+102724,1001,1,true,,"• 2.000 GPA on at least 15 credits of Upper-Level work in the major, in"
+102726,1001,1,true,,Residence
+102727,1001,1,true,,"• 15 credits in the major, taken on the UW–Madison campus"
 102901,1002,2,true,,The Evolutionary Biology Named Option allows Biology majors to
 102902,1002,2,false,,concentrate their studies in evolution and to have this reflected on their
 102903,1002,2,false,,transcript. Since there is no evolutionary biology major available at UW–
@@ -8409,6 +8802,10 @@ line,page,column,start,name,text
 103386,1007,1,true,,To have Directed Study count for the Additional Lab/Field Research
 103387,1007,1,false,,requirement students must first complete an Introductory Biology
 103388,1007,1,false,,sequence.
+103503,1008,1,true,,• 2.000 GPA in all BIOLOGY and major courses
+103504,1008,1,true,,• 2.000 GPA on at least 15 credits of Upper-Level work in the
+103506,1008,1,false,,"major, in Residence"
+103507,1008,1,true,,"• 15 credits in the major, taken on the UW–Madison campus"
 103579,1008,2,true,,The Biology major is designed for students with broad interests in the
 103580,1008,2,false,,biological sciences. It is intended primarily to:
 103581,1008,2,true,,• prepare undergraduates for graduate studies in diverse areas of
@@ -8450,6 +8847,10 @@ line,page,column,start,name,text
 104151,1014,1,true,,To have Directed Study count for the Additional Lab/Field Research
 104152,1014,1,false,,"requirement, students must first complete an Introductory Biology"
 104153,1014,1,false,,sequence.
+104272,1015,1,true,,• 2.000 GPA in all BIOLOGY and major courses
+104273,1015,1,true,,"• 2.000 GPA on at least 15 credits of Upper-Level work in the major, in"
+104275,1015,1,true,,Residence
+104276,1015,1,true,,"• 15 credits in the major, taken on the UW–Madison campus"
 104450,1017,1,true,,The Evolutionary Biology Named Option allows Biology majors to
 104451,1017,1,false,,concentrate their studies in evolution and to have this reflected on their
 104452,1017,1,false,,transcript. Since there is no evolutionary biology major available at UW–
@@ -8494,6 +8895,10 @@ line,page,column,start,name,text
 104935,1021,1,true,,To have Directed Study count for the Additional Lab/Field Research
 104936,1021,1,false,,requirement students must first complete an Introductory Biology
 104937,1021,1,false,,sequence.
+105052,1022,1,true,,• 2.000 GPA in all BIOLOGY and major courses
+105053,1022,1,true,,• 2.000 GPA on at least 15 credits of Upper-Level work in the
+105055,1022,1,false,,"major, in Residence"
+105056,1022,1,true,,"• 15 credits in the major, taken on the UW–Madison campus"
 105129,1023,1,true,,Freshwater and marine ecosystems are vital to human well-being.
 105130,1023,1,false,,"They support vast biodiversity and provide drinking water, protein, and"
 105131,1023,1,false,,livelihoods to people worldwide. Both freshwater and marine systems are
@@ -8520,6 +8925,8 @@ line,page,column,start,name,text
 105159,1023,1,true,,The certificate requires a minimum of 15 credits. Students must complete
 105160,1023,1,false,,distinct courses in each requirement; they may not reuse courses to meet
 105161,1023,1,false,,multiple requirements.
+105211,1023,2,true,,• Minimum 2.000 GPA on all certificate courses
+105212,1023,2,true,,• At least 8 credits must be taken in residence at UW-Madison
 105260,1024,1,true,,Molecular and cell biology is the basic science that seeks an understanding
 105261,1024,1,false,,of biological processes in terms of the properties and functions of the
 105262,1024,1,false,,molecules that make up living cells. The scope of questions addressed
@@ -8561,6 +8968,11 @@ line,page,column,start,name,text
 105607,1027,2,true,,Students who complete at least 4 credits of Directed/Independent study
 105608,1027,2,false,,fulfill both the Laboratory Course and Directed/Independent Study
 105609,1027,2,false,,requirements
+105622,1027,2,true,,• 2.000 GPA in all Molecular and Cell Biology major courses
+105623,1027,2,true,,"• 2.000 GPA on at least 15 credits of upper-level in the major, taken in"
+105625,1027,2,false,,residence
+105626,1027,2,true,,"• 15 credits in Molecular and Cell Biology major courses, taken on the"
+105627,1027,2,false,,UW–Madison campus
 105629,1028,1,true,,Students may declare Honors in the Molecular and Cell Biology major in
 105630,1028,1,false,,consultation with the Molecular and Cell Biology undergraduate advisor.
 105633,1028,1,true,,"To earn Honors in the Major in Molecular and Cell Biology, students must"
@@ -8618,6 +9030,11 @@ line,page,column,start,name,text
 106186,1033,1,true,,Students who complete at least 4 credits of Directed/Independent study
 106187,1033,1,false,,fulfill both the Laboratory Course and Directed/Independent Study
 106188,1033,1,false,,requirements
+106201,1033,2,true,,• 2.000 GPA in all Molecular and Cell Biology major courses
+106202,1033,2,true,,"• 2.000 GPA on at least 15 credits of upper-level in the major, taken in"
+106204,1033,2,false,,residence
+106205,1033,2,true,,"• 15 credits in Molecular and Cell Biology major courses, taken on the"
+106206,1033,2,false,,UW–Madison campus
 106208,1033,2,true,,Students may declare Honors in the Molecular and Cell Biology major in
 106209,1033,2,false,,consultation with the Molecular and Cell Biology undergraduate advisor.
 106212,1033,2,true,,"To earn Honors in the Major in Molecular and Cell Biology, students must"
@@ -8655,6 +9072,9 @@ line,page,column,start,name,text
 106795,1039,1,true,,Students may take additional credits from the list of Distributed
 106796,1039,1,false,,"Neuroscience Coursework, Independent/Directed study, or the following"
 106797,1039,1,false,,"list, to attain 30 credits in the major:"
+106893,1040,1,true,,• 2.000 GPA in all major courses
+106895,1040,1,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence"
+106896,1040,1,true,,"• 15 credits in in the major, taken on the UW–Madison campus"
 106898,1040,1,true,,Students may declare Honors in the Neurobiology Major in consultation
 106899,1040,1,false,,with their Neurobiology undergraduate advisor.
 106901,1040,1,true,,"To earn Honors in the Major in Neurobiology, students must satisfy both"
@@ -8691,6 +9111,9 @@ line,page,column,start,name,text
 107467,1045,2,true,,Students may take additional credits from the list of Distributed
 107468,1045,2,false,,"Neuroscience Coursework, Independent/Directed study, or the following"
 107469,1045,2,false,,"list, to attain 30 credits in the major:"
+107565,1046,2,true,,• 2.000 GPA in all major courses
+107567,1046,2,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence"
+107568,1046,2,true,,"• 15 credits in in the major, taken on the UW–Madison campus"
 107570,1046,2,true,,Students may declare Honors in the Neurobiology Major in consultation
 107571,1046,2,false,,with their Neurobiology undergraduate advisor.
 107573,1046,2,true,,"To earn Honors in the Major in Neurobiology, students must satisfy both"
@@ -8748,6 +9171,13 @@ line,page,column,start,name,text
 108072,1051,1,false,,requirement is recommended for students who complete this sequence.
 108074,1051,2,true,,Only 3 credits of ANAT&PHY 335 Physiology count toward the 6 credits
 108075,1051,2,false,,of approved non-ZOOLOGY subject courses.
+108078,1051,2,true,,• 2.000 GPA in all ZOOLOGY and major courses
+108080,1051,2,true,,"• 2.000 GPA on 15 Upper Level major credits, taken in Residence"
+108081,1051,2,true,,"• 15 credits in ZOOLOGY, or courses that count for the major, taken on"
+108082,1051,2,false,,the UW–Madison campus
+108084,1051,2,true,,"ZOOLOGY 299–699, intermediate/advanced BIOCORE, and courses"
+108085,1051,2,false,,that count toward the major that have an intermediate/advanced
+108086,1051,2,false,,designation are considered Upper Level in the major.
 108251,1053,1,true,,The Zoology major is a gateway to the diverse areas of modern biology
 108252,1053,1,false,,with a focus on animal biology. The major can be tailored to prepare
 108253,1053,1,false,,students for advanced study and careers in many different areas:
@@ -8790,6 +9220,13 @@ line,page,column,start,name,text
 108556,1056,1,false,,requirement is recommended for students who complete this sequence.
 108558,1056,1,true,,Only 3 credits of ANAT&PHY 335 Physiology count toward the 6 credits
 108559,1056,1,false,,of approved non-ZOOLOGY subject courses.
+108562,1056,1,true,,• 2.000 GPA in all ZOOLOGY and major courses
+108564,1056,1,true,,"• 2.000 GPA on 15 Upper Level major credits, taken in Residence"
+108565,1056,1,true,,"• 15 credits in ZOOLOGY, or courses that count for the major, taken on"
+108566,1056,1,false,,the UW–Madison campus
+108568,1056,1,true,,"ZOOLOGY 299–699, intermediate/advanced BIOCORE, and courses"
+108569,1056,1,false,,that count toward the major that have an intermediate/advanced
+108570,1056,1,false,,designation are considered Upper Level in the major.
 108745,1058,1,true,,The certificate in Health Policy offered through the La Follette School of
 108746,1058,1,false,,Public Affairs prepares undergraduate students to navigate and shape
 108747,1058,1,false,,health policy in Wisconsin and in the United States. Coursework covers key
@@ -8808,6 +9245,8 @@ line,page,column,start,name,text
 108760,1058,1,false,,experience will deepen learning in a professional setting.
 108774,1058,2,true,,"Students must complete a minimum of four courses, one from each area"
 108775,1058,2,false,,"listed below, and a minimum of 12 total credits."
+108904,1059,2,true,,• At least 6 certificate credits must be completed in residence.
+108905,1059,2,true,,• Minimum 2.000 GPA on all certificate courses.
 109056,1061,1,true,,The certificate in Public Policy complements majors across campus and
 109057,1061,1,false,,extends the La Follette School of Public Affairs’ mission to training and
 109058,1061,1,false,,mentoring the next generation of leaders in their careers and communities.
@@ -8821,6 +9260,10 @@ line,page,column,start,name,text
 109066,1061,1,false,,"education, energy, environmental studies, finance, transportation, and"
 109067,1061,1,false,,"poverty. It also prepares students to be engaged citizens, ready to use"
 109068,1061,1,false,,their talents to improve the world around them.
+109239,1063,1,true,,• At least 6 credits must be completed in residence
+109240,1063,1,true,,• Minimum 2.000 GPA on all certificate courses
+109242,1063,1,true,,Courses taken Pass/Fail do not meet certificate requirements or
+109243,1063,1,false,,calculate in the GPA.
 109344,1064,1,true,,Language Sciences is an interdisciplinary hub for research (https://
 109345,1064,1,false,,langsci.wisc.edu/research/) and collaboration that offers the Linguistics
 109346,1064,1,false,,major.
@@ -8961,6 +9404,9 @@ line,page,column,start,name,text
 110364,1074,2,false,,Quantitative Reasoning A may not also be used to meet
 110365,1074,2,false,,Breadth Requirements.
 110400,1074,2,true,,Complete 30 credits from the following:
+110448,1075,1,true,,• 2.000 GPA in all major courses
+110450,1075,1,true,,"• 15 upper-level credits, taken in residence"
+110451,1075,1,true,,"• 15 credit in the major, taken on campus"
 110521,1076,1,true,,Biochemistry is a very broad science that studies the molecules and
 110522,1076,1,false,,"chemistry of life. Biochemistry focuses on the structure, properties, and"
 110523,1076,1,false,,"interactions of molecules such as proteins, nucleic acids, sugars and lipids."
@@ -8985,12 +9431,6 @@ line,page,column,start,name,text
 110674,1077,2,false,,"biology), or Option B (biocore), for 16 total credits of biological science"
 110675,1077,2,false,,coursework.
 110677,1077,2,true,,Option A Introductory Biology
-110695,1077,2,true,,may be required if introductory biology totals less than 10
-110696,1077,2,false,,credits due to transfer credits). Select from the course
-110697,1077,2,false,,list below. To see courses offered in specific upcoming
-110698,1077,2,false,,"semesters, please see the biochemistry website (https://"
-110699,1078,1,false,,biochem.wisc.edu/undergraduate_program/advanced-
-110700,1078,1,false,,biology-courses-undergraduate-program/).
 110701,1078,1,true,,"Important: A course may not double count in both the ""upper-"
 110702,1078,1,false,,"level biology"" and the ""biochemistry"" requirements for the"
 110703,1078,1,false,,major. Biochemistry courses on this list can count only for
@@ -9007,6 +9447,15 @@ line,page,column,start,name,text
 111030,1081,1,false,,BIOCORE classes.
 111054,1081,1,true,,"One set of introductory coursework and the capstone course are required,"
 111055,1081,1,false,,for a total of three BIOCHEM courses.
+111096,1081,2,true,,• 2.000 GPA in all BIOCHEM and major courses
+111097,1081,2,true,,• 2.000 GPA on at least 15 upper-level major credits in Residence.
+111099,1081,2,true,,"• 15 credits in BIOCHEM, taken on campus"
+111101,1081,2,true,,Students should consult with their advisor to discuss options if they have
+111102,1081,2,false,,credit for PHYSICS 103 (http://guide.wisc.edu/search/?P=PHYSICS
+111103,1081,2,false,,%20103) and PHYSICS 104 (http://guide.wisc.edu/search/?P=PHYSICS
+111104,1081,2,false,,%20104).
+111106,1081,2,true,,Major courses numbered 300-699 are considered Upper-Level in the
+111107,1081,2,false,,major for purposes of this requirement.
 111109,1081,2,true,,Students may declare Honors in the Biochemistry Major in consultation
 111110,1081,2,false,,with their Biochemistry undergraduate advisor. To be admitted to Honors
 111111,1081,2,false,,"in the Major in Biochemistry, students must have declared a major in"
@@ -9060,12 +9509,6 @@ line,page,column,start,name,text
 111505,1085,2,false,,"biology), or Option B (biocore), for 16 total credits of biological science"
 111506,1085,2,false,,coursework.
 111508,1085,2,true,,Option A Introductory Biology
-111526,1085,2,true,,may be required if introductory biology totals less than 10
-111527,1085,2,false,,credits due to transfer credits). Select from the course
-111528,1085,2,false,,list below. To see courses offered in specific upcoming
-111529,1085,2,false,,"semesters, please see the biochemistry website (https://"
-111530,1085,2,false,,biochem.wisc.edu/undergraduate_program/advanced-
-111531,1085,2,false,,biology-courses-undergraduate-program/).
 111532,1085,2,true,,"Important: A course may not double count in both the ""upper-"
 111533,1085,2,false,,"level biology"" and the ""biochemistry"" requirements for the"
 111534,1085,2,false,,major. Biochemistry courses on this list can count only for
@@ -9082,6 +9525,15 @@ line,page,column,start,name,text
 111861,1088,2,false,,BIOCORE classes.
 111885,1089,1,true,,"One set of introductory coursework and the capstone course are required,"
 111886,1089,1,false,,for a total of three BIOCHEM courses.
+111927,1089,2,true,,• 2.000 GPA in all BIOCHEM and major courses
+111928,1089,2,true,,• 2.000 GPA on at least 15 upper-level major credits in Residence.
+111930,1089,2,true,,"• 15 credits in BIOCHEM, taken on campus"
+111932,1089,2,true,,Students should consult with their advisor to discuss options if they have
+111933,1089,2,false,,credit for PHYSICS 103 (http://guide.wisc.edu/search/?P=PHYSICS
+111934,1089,2,false,,%20103) and PHYSICS 104 (http://guide.wisc.edu/search/?P=PHYSICS
+111935,1089,2,false,,%20104).
+111937,1089,2,true,,Major courses numbered 300-699 are considered Upper-Level in the
+111938,1089,2,false,,major for purposes of this requirement.
 111940,1089,2,true,,Students may declare Honors in the Biochemistry Major in consultation
 111941,1089,2,false,,with their Biochemistry undergraduate advisor. To be admitted to Honors
 111942,1089,2,false,,"in the Major in Biochemistry, students must have declared a major in"
@@ -9222,6 +9674,15 @@ line,page,column,start,name,text
 112877,1099,1,false,,public health laboratories. Exposure to the scientific process as well as
 112878,1099,1,false,,training in microbiology allows microbiology graduates to enter fields as
 112879,1099,1,false,,"diverse as business, technical service, sales, and technical writing."
+113107,1101,1,true,,• 2.000 GPA in all MICROBIO courses and courses approved for
+113108,1101,1,false,,the major
+113110,1101,1,true,,"• 2.000 GPA on 15 upper-level major credits, in residence"
+113111,1101,1,true,,"• 15 credits of MICROBIO or courses counting toward the major,"
+113112,1101,1,false,,taken on campus
+113114,1101,1,true,,"MICROBIO 300 through 699 count as upper level in the major,"
+113115,1101,1,false,,excluding MICROBIO 303 and MICROBIO 304. Intermediate- and
+113116,1101,1,false,,advanced-level courses outside of MICROBIO that count for the major
+113117,1101,1,false,,are also considered upper level.
 113119,1101,1,true,,Students may declare Honors in the Microbiology Major in consultation
 113120,1101,1,false,,with the Microbiology undergraduate advisor.
 113122,1101,1,true,,"To earn Honors in the Major in Microbiology, students must satisfy both"
@@ -9273,6 +9734,15 @@ line,page,column,start,name,text
 113310,1103,1,false,,public health laboratories. Exposure to the scientific process as well as
 113311,1103,1,false,,training in microbiology allows microbiology graduates to enter fields as
 113312,1103,1,false,,"diverse as business, technical service, sales, and technical writing."
+113538,1105,2,true,,• 2.000 GPA in all MICROBIO courses and courses approved for
+113539,1105,2,false,,the major
+113541,1105,2,true,,"• 2.000 GPA on 15 upper-level major credits, in residence"
+113542,1105,2,true,,"• 15 credits of MICROBIO or courses counting toward the major,"
+113543,1105,2,false,,taken on campus
+113545,1105,2,true,,"MICROBIO 300 through 699 count as upper level in the major,"
+113546,1105,2,false,,excluding MICROBIO 303 and MICROBIO 304. Intermediate- and
+113547,1105,2,false,,advanced-level courses outside of MICROBIO that count for the major
+113548,1105,2,false,,are also considered upper level.
 113550,1105,2,true,,Students may declare Honors in the Microbiology Major in consultation
 113551,1105,2,false,,with the Microbiology undergraduate advisor.
 113553,1105,2,true,,"To earn Honors in the Major in Microbiology, students must satisfy both"
@@ -9299,6 +9769,11 @@ line,page,column,start,name,text
 113842,1108,2,false,,Requirements and Electives.
 113896,1109,1,true,,Complete at least six courses for 18 credits.
 113953,1109,2,true,,Complete at least five courses for 15 credits.
+114018,1110,1,true,,• Minimum 2.000 GPA in AMEP program courses.
+114019,1110,1,true,,"• Minimum 2.000 GPA and 15 upper-level AMEP program credits,"
+114021,1110,1,false,,taken in residence.
+114022,1110,1,true,,"• 15 credits in AMEP program courses, taken on the UW–Madison"
+114024,1110,1,false,,campus.
 114179,1111,2,true,,"Mathematics is about understanding the world through studies of quantity,"
 114180,1111,2,false,,"structure, pattern, and change to create logical solutions that make life"
 114181,1111,2,false,,more meaningful and more beautiful. Mathematics bridges the humanities
@@ -9330,6 +9805,9 @@ line,page,column,start,name,text
 114298,1113,1,false,,(MATH/STAT 309 or MATH/STAT 431).
 114299,1113,1,true,,At least seven MATH courses for at least 21 credits are required for
 114301,1113,1,false,,the major as follows :
+114464,1114,2,true,,• 2.000 GPA in all MATH and major courses.
+114466,1114,2,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence."
+114467,1114,2,true,,"• 15 credits in MATH, taken on the UW–Madison campus."
 114492,1114,2,true,,Students may declare Honors in the Major in consultation with the
 114493,1114,2,false,,Mathematics Honors advisor (https://www.math.wisc.edu/undergraduate/
 114494,1115,1,false,,advising/); this should be done by the start of the junior year. Honors in
@@ -9415,6 +9893,9 @@ line,page,column,start,name,text
 114859,1118,1,false,,"(MATH 320, MATH 340, MATH 341, MATH 375), Intro Differential"
 114860,1118,1,false,,"Equations (MATH 319, MATH 320 or MATH 376), and and Intro Probability"
 114861,1118,1,false,,(MATH/STAT 309 or MATH/STAT 431).
+114997,1119,2,true,,• 2.000 GPA on all MATH courses and courses eligible for the major.
+114999,1119,2,true,,• 2.000 GPA on at least 15 credits of upper level credit in the major.
+115001,1119,2,true,,• 15 credits in MATH in the major taken on the UW-Madison campus.
 115086,1120,1,true,,The Mathematics major’s named options allow students to develop a deep
 115087,1120,1,false,,understanding of how the subject relates to other areas of human inquiry.
 115088,1120,1,false,,The requirements for these options feature mathematics courses with
@@ -9436,6 +9917,9 @@ line,page,column,start,name,text
 115106,1120,2,false,,"Linear Algebra (MATH 320, MATH 340, MATH 341, MATH 375), Intro"
 115107,1120,2,false,,"Differential Equations (MATH 319, MATH 320 or MATH 376), and Intro"
 115108,1120,2,false,,Probability (MATH/STAT 309 or MATH/STAT 431).
+115252,1121,2,true,,• 2.000 GPA on all MATH courses and courses eligible for the major.
+115254,1121,2,true,,• 2.000 GPA on at least 15 credits of upper level credit in the major.
+115256,1121,2,true,,• 15 credits in MATH in the major taken on the UW-Madison campus.
 115357,1122,2,true,,The Mathematics major’s named options allow students to develop a deep
 115358,1122,2,false,,understanding of how the subject relates to other areas of human inquiry.
 115359,1122,2,false,,The requirements for these options feature mathematics courses with
@@ -9456,6 +9940,9 @@ line,page,column,start,name,text
 115376,1123,1,false,,"30 credits): Intro Linear Algebra (MATH 320, MATH 340, MATH 341,"
 115377,1123,1,false,,"MATH 375), Intro Differential Equations (MATH 319, MATH 320 or"
 115378,1123,1,false,,"MATH 376), and Intro Probability (MATH/STAT 309 or MATH/STAT 431)."
+115529,1124,2,true,,• 2.000 GPA on all MATH courses and courses eligible for the major.
+115531,1124,2,true,,• 2.000 GPA on at least 15 credits of upper level credit in the major.
+115533,1124,2,true,,• 15 credits in MATH in the major taken on the UW-Madison campus.
 115622,1125,1,true,,The Mathematics major’s named options allow students to develop a deep
 115623,1125,1,false,,understanding of how the subject relates to other areas of human inquiry.
 115624,1125,1,false,,The requirements for these options feature mathematics courses with
@@ -9477,6 +9964,9 @@ line,page,column,start,name,text
 115642,1125,2,false,,"(MATH 320, MATH 340, MATH 341, MATH 375), Intro Differential"
 115643,1125,2,false,,"Equations (MATH 319, MATH 320 or MATH 376), and Intro Probability"
 115644,1125,2,false,,(MATH/STAT 309 or MATH/STAT 431).
+115730,1126,1,true,,• 2.000 GPA on all MATH courses and courses eligible for the major.
+115732,1126,1,true,,• 2.000 GPA on at least 15 credits of upper level credit in the major.
+115734,1126,1,true,,• 15 credits in MATH in the major taken on the UW-Madison campus.
 115827,1127,1,true,,The Mathematics major’s named options allow students to develop a deep
 115828,1127,1,false,,understanding of how the subject relates to other areas of human inquiry.
 115829,1127,1,false,,The requirements for these options feature mathematics courses with
@@ -9499,6 +9989,10 @@ line,page,column,start,name,text
 115848,1127,2,false,,"(MATH 320, MATH 340, MATH 341, MATH 375), Intro Differential"
 115849,1127,2,false,,"Equations (MATH 319, MATH 320 or MATH 376), and Intro Probability"
 115850,1127,2,false,,(MATH/STAT 309 or MATH/STAT 431).
+116003,1128,2,true,,• 2.000 GPA on all MATH courses and courses eligible for the major.
+116005,1128,2,true,,• 2.000 GPA on at least 15 credits of upper level credit in the major.
+116006,1128,2,true,,• 7
+116007,1128,2,false,,15 credits in MATH in the major taken on the UW-Madison campus.
 116106,1129,2,true,,The Mathematics major’s named options allow students to develop a deep
 116107,1129,2,false,,understanding of how the subject relates to other areas of human inquiry.
 116108,1129,2,false,,The requirements for these options feature mathematics courses with
@@ -9520,6 +10014,9 @@ line,page,column,start,name,text
 116126,1130,1,false,,"(MATH 320, MATH 340, MATH 341, MATH 375), Intro Differential"
 116127,1130,1,false,,"Equations (MATH 319, MATH 320 or MATH 376), and Intro Probability"
 116128,1130,1,false,,(MATH/STAT 309 or MATH/STAT 431).
+116448,1132,2,true,,• 2.000 GPA for all MATH courses and courses eligible for the major.
+116450,1132,2,true,,• 2.000 GPA on at least 15 credits of upper level credit in the major.
+116452,1132,2,true,,• 15 credits in MATH in the major taken on the UW-Madison campus.
 116537,1133,2,true,,"Mathematics is about understanding the world through studies of quantity,"
 116538,1133,2,false,,"structure, pattern, and change to create logical solutions that make life"
 116539,1133,2,false,,more meaningful and more beautiful. Mathematics bridges the humanities
@@ -9551,6 +10048,9 @@ line,page,column,start,name,text
 116654,1134,2,false,,(MATH/STAT 309 or MATH/STAT 431).
 116655,1134,2,true,,At least seven MATH courses for at least 21 credits are required for
 116657,1134,2,false,,the major as follows :
+116820,1136,1,true,,• 2.000 GPA in all MATH and major courses.
+116822,1136,1,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence."
+116823,1136,1,true,,"• 15 credits in MATH, taken on the UW–Madison campus."
 116848,1136,2,true,,Students may declare Honors in the Major in consultation with the
 116849,1136,2,false,,Mathematics Honors advisor (https://www.math.wisc.edu/undergraduate/
 116850,1136,2,false,,advising/); this should be done by the start of the junior year. Honors in
@@ -9636,6 +10136,9 @@ line,page,column,start,name,text
 117215,1140,1,false,,"(MATH 320, MATH 340, MATH 341, MATH 375), Intro Differential"
 117216,1140,1,false,,"Equations (MATH 319, MATH 320 or MATH 376), and and Intro Probability"
 117217,1140,1,false,,(MATH/STAT 309 or MATH/STAT 431).
+117353,1141,1,true,,• 2.000 GPA on all MATH courses and courses eligible for the major.
+117355,1141,1,true,,• 2.000 GPA on at least 15 credits of upper level credit in the major.
+117357,1141,1,true,,• 15 credits in MATH in the major taken on the UW-Madison campus.
 117442,1142,1,true,,The Mathematics major’s named options allow students to develop a deep
 117443,1142,1,false,,understanding of how the subject relates to other areas of human inquiry.
 117444,1142,1,false,,The requirements for these options feature mathematics courses with
@@ -9657,6 +10160,9 @@ line,page,column,start,name,text
 117462,1142,1,false,,"Linear Algebra (MATH 320, MATH 340, MATH 341, MATH 375), Intro"
 117463,1142,1,false,,"Differential Equations (MATH 319, MATH 320 or MATH 376), and Intro"
 117464,1142,1,false,,Probability (MATH/STAT 309 or MATH/STAT 431).
+117608,1143,2,true,,• 2.000 GPA on all MATH courses and courses eligible for the major.
+117610,1143,2,true,,• 2.000 GPA on at least 15 credits of upper level credit in the major.
+117612,1143,2,true,,• 15 credits in MATH in the major taken on the UW-Madison campus.
 117713,1144,2,true,,The Mathematics major’s named options allow students to develop a deep
 117714,1144,2,false,,understanding of how the subject relates to other areas of human inquiry.
 117715,1144,2,false,,The requirements for these options feature mathematics courses with
@@ -9677,6 +10183,9 @@ line,page,column,start,name,text
 117732,1144,2,false,,"30 credits): Intro Linear Algebra (MATH 320, MATH 340, MATH 341,"
 117733,1144,2,false,,"MATH 375), Intro Differential Equations (MATH 319, MATH 320 or"
 117734,1144,2,false,,"MATH 376), and Intro Probability (MATH/STAT 309 or MATH/STAT 431)."
+117885,1146,1,true,,• 2.000 GPA on all MATH courses and courses eligible for the major.
+117887,1146,1,true,,• 2.000 GPA on at least 15 credits of upper level credit in the major.
+117889,1146,1,true,,• 15 credits in MATH in the major taken on the UW-Madison campus.
 117978,1147,1,true,,The Mathematics major’s named options allow students to develop a deep
 117979,1147,1,false,,understanding of how the subject relates to other areas of human inquiry.
 117980,1147,1,false,,The requirements for these options feature mathematics courses with
@@ -9698,6 +10207,9 @@ line,page,column,start,name,text
 117998,1147,1,false,,"(MATH 320, MATH 340, MATH 341, MATH 375), Intro Differential"
 117999,1147,1,false,,"Equations (MATH 319, MATH 320 or MATH 376), and Intro Probability"
 118000,1147,1,false,,(MATH/STAT 309 or MATH/STAT 431).
+118086,1148,1,true,,• 2.000 GPA on all MATH courses and courses eligible for the major.
+118088,1148,1,true,,• 2.000 GPA on at least 15 credits of upper level credit in the major.
+118090,1148,1,true,,• 15 credits in MATH in the major taken on the UW-Madison campus.
 118183,1148,2,true,,The Mathematics major’s named options allow students to develop a deep
 118184,1148,2,false,,understanding of how the subject relates to other areas of human inquiry.
 118185,1148,2,false,,The requirements for these options feature mathematics courses with
@@ -9720,6 +10232,10 @@ line,page,column,start,name,text
 118204,1149,1,false,,"(MATH 320, MATH 340, MATH 341, MATH 375), Intro Differential"
 118205,1149,1,false,,"Equations (MATH 319, MATH 320 or MATH 376), and Intro Probability"
 118206,1149,1,false,,(MATH/STAT 309 or MATH/STAT 431).
+118359,1150,2,true,,• 2.000 GPA on all MATH courses and courses eligible for the major.
+118361,1150,2,true,,• 2.000 GPA on at least 15 credits of upper level credit in the major.
+118362,1150,2,true,,• 7
+118363,1150,2,false,,15 credits in MATH in the major taken on the UW-Madison campus.
 118462,1151,2,true,,The Mathematics major’s named options allow students to develop a deep
 118463,1151,2,false,,understanding of how the subject relates to other areas of human inquiry.
 118464,1151,2,false,,The requirements for these options feature mathematics courses with
@@ -9741,6 +10257,9 @@ line,page,column,start,name,text
 118482,1151,2,false,,"(MATH 320, MATH 340, MATH 341, MATH 375), Intro Differential"
 118483,1151,2,false,,"Equations (MATH 319, MATH 320 or MATH 376), and Intro Probability"
 118484,1151,2,false,,(MATH/STAT 309 or MATH/STAT 431).
+118804,1154,2,true,,• 2.000 GPA for all MATH courses and courses eligible for the major.
+118806,1154,2,true,,• 2.000 GPA on at least 15 credits of upper level credit in the major.
+118808,1154,2,true,,• 15 credits in MATH in the major taken on the UW-Madison campus.
 118893,1155,2,true,,The primary purpose of the Mathematics certificate is to serve those
 118894,1155,2,false,,students who wish to enhance their content knowledge in mathematics
 118895,1155,2,false,,but are unable to complete the requirements of a second major.
@@ -9754,6 +10273,8 @@ line,page,column,start,name,text
 118915,1155,2,true,,The above groups are not required for the certificate. If you choose to take
 118916,1155,2,false,,"a course in a group, only that one from the group will count toward the"
 118917,1155,2,false,,certificate requirements.
+118936,1156,1,true,,• At least 9 certificate credits must be completed in residence.
+118937,1156,1,true,,• Minimum 2.000 GPA on all certificate courses.
 119106,1157,2,true,,The Mead Witter School of Music offers the Music major for students
 119107,1157,2,false,,earning a Bachelor of Arts or Bachelor of Science degree and want to
 119108,1157,2,false,,study music in addition to another major. This program has the fewest
@@ -10170,6 +10691,12 @@ line,page,column,start,name,text
 124536,1211,2,true,,With prior consent of the undergraduate advisor in Jewish studies and
 124537,1211,2,false,,"the relevant instructor, students may use one Directed Study course"
 124538,1211,2,false,,(JEWISH 699) to satisfy a requirement for the major.
+124541,1211,2,true,,• 2.000 GPA in all JEWISH courses and all courses accepted in the
+124542,1211,2,false,,major
+124543,1211,2,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence. Upper-"
+124544,1211,2,false,,level work includes all Intermediate or Advanced level courses in the
+124545,1211,2,false,,Jewish Studies major.
+124546,1211,2,true,,"• 15 credits in JEWISH, taken on campus"
 124692,1213,1,true,,"From history to political science, sociology to music and the arts, Jewish"
 124693,1213,1,false,,"Studies is a vibrant, interdisciplinary program that allows you to explore"
 124694,1213,1,false,,Jewish civilization from a variety of perspectives. We encourage all
@@ -10212,6 +10739,12 @@ line,page,column,start,name,text
 124950,1215,2,true,,With prior consent of the undergraduate advisor in Jewish studies and
 124951,1215,2,false,,"the relevant instructor, students may use one Directed Study course"
 124952,1215,2,false,,(JEWISH 699) to satisfy a requirement for the major.
+124955,1215,2,true,,• 2.000 GPA in all JEWISH courses and all courses accepted in the
+124956,1215,2,false,,major
+124957,1215,2,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence. Upper-"
+124958,1215,2,false,,level work includes all Intermediate or Advanced level courses in the
+124959,1215,2,false,,Jewish Studies major.
+124960,1215,2,true,,"• 15 credits in JEWISH, taken on campus"
 125107,1217,1,true,,"From history to political science, sociology to music and the arts, Jewish"
 125108,1217,1,false,,"Studies is a vibrant, interdisciplinary program that allows you to explore"
 125109,1217,1,false,,Jewish civilization from a variety of perspectives. We encourage all
@@ -10280,6 +10813,11 @@ line,page,column,start,name,text
 125550,1221,2,false,,('Metaphysics and Epistemology' and 'Value Theory'):
 125552,1221,2,true,,Complete one course:
 125570,1221,2,true,,Complete one course:
+125580,1222,1,true,,• 2.000 GPA in all PHILOS courses and courses that count for the
+125581,1222,1,false,,major
+125582,1222,1,true,,"• 2.000 GPA on 15 upper-level credits in the major, taken in"
+125584,1222,1,false,,residence
+125585,1222,1,true,,"• 15 credits in PHILOS, taken on campus"
 125760,1223,2,true,,Philosophy involves reflection upon and understanding of all phases
 125761,1223,2,false,,of human activity. Philosophy especially directs itself to the nature of
 125762,1223,2,false,,knowledge and the most basic concepts of human understanding and
@@ -10305,6 +10843,11 @@ line,page,column,start,name,text
 125920,1225,2,false,,('Metaphysics and Epistemology' and 'Value Theory'):
 125922,1225,2,true,,Complete one course:
 125940,1225,2,true,,Complete one course:
+125950,1225,2,true,,• 2.000 GPA in all PHILOS courses and courses that count for the
+125951,1225,2,false,,major
+125952,1225,2,true,,"• 2.000 GPA on 15 upper-level credits in the major, taken in"
+125954,1225,2,false,,residence
+125955,1225,2,true,,"• 15 credits in PHILOS, taken on campus"
 126137,1227,2,true,,"Physics is the most fundamental of the sciences, interested in the"
 126138,1227,2,false,,"properties of matter, radiation, and energy in all forms. It provides the"
 126139,1227,2,false,,underlying framework for other physical sciences and engineering and
@@ -10372,6 +10915,12 @@ line,page,column,start,name,text
 126380,1230,1,true,,All four credits for each course count toward 35-credit total.
 126382,1230,1,true,,"For non-PHYSICS courses, students will receive only the credit applied"
 126383,1230,1,false,,as lab toward the 35-credit requirement.
+126429,1230,2,true,,• 2.000 GPA in all PHYSICS and all major courses
+126430,1230,2,true,,"• 2.000 on at least 15 credits in Upper Level work, taken in"
+126432,1230,2,false,,residence
+126433,1230,2,true,,"• 15 credits in PHYSICS, taken on campus"
+126435,1230,2,true,,"Courses that meet the Core and Laboratory requirements, and"
+126436,1230,2,false,,"Advanced level PHYSICS courses, count as upper-level in the major."
 126820,1234,2,true,,"Physics is the most fundamental of the sciences, interested in the"
 126821,1234,2,false,,"properties of matter, radiation, and energy in all forms. It provides the"
 126822,1234,2,false,,underlying framework for other physical sciences and engineering and
@@ -10439,6 +10988,12 @@ line,page,column,start,name,text
 127061,1236,2,true,,All four credits for each course count toward 35-credit total.
 127063,1236,2,true,,"For non-PHYSICS courses, students will receive only the credit applied"
 127064,1236,2,false,,as lab toward the 35-credit requirement.
+127110,1237,1,true,,• 2.000 GPA in all PHYSICS and all major courses
+127111,1237,1,true,,"• 2.000 on at least 15 credits in Upper Level work, taken in"
+127113,1237,1,false,,residence
+127114,1237,1,true,,"• 15 credits in PHYSICS, taken on campus"
+127116,1237,1,true,,"Courses that meet the Core and Laboratory requirements, and"
+127117,1237,1,false,,"Advanced level PHYSICS courses, count as upper-level in the major."
 127501,1241,1,true,,An understanding of the physical universe informs many disciplines. The
 127502,1241,1,false,,study of physics is essential to understanding nature and to advancing
 127503,1241,1,false,,technology. A certificate in Physics increases the opportunities for
@@ -10483,6 +11038,8 @@ line,page,column,start,name,text
 127706,1243,1,false,,"introductory course, one methods and applications course, and elective"
 127707,1243,1,false,,courses.
 127791,1244,1,true,,Courses taken on a pass/fail basis will not count toward the certificate.
+127794,1244,1,true,,• At least 8 certificate credits must be completed in residence
+127795,1244,1,true,,• Minimum 3.000 GPA on all certificate courses
 127846,1244,2,true,,Are you interested in climate justice? Are you interested in inclusive
 127847,1244,2,false,,economic development and social justice? Do you want to preserve the
 127848,1244,2,false,,beauty in cities and create ecologically sustainable cities? Those are some
@@ -10510,6 +11067,11 @@ line,page,column,start,name,text
 127957,1245,2,false,,tab for recommended focused elective sets).
 127958,1245,2,true,,Landscape and Urban Studies majors must complete at least 48 credits in
 127959,1245,2,false,,"the major, including the following:"
+128153,1247,2,true,,• 2.000 GPA in all LAND ARC and URB R PL courses and courses
+128154,1247,2,false,,that count toward the major
+128155,1247,2,true,,"• 2.000 GPA on 15 upper-level credits, taken in Residence"
+128156,1247,2,true,,"• 15 combined credits in LAND ARC and URB PL, taken on the"
+128157,1247,2,false,,UW–Madison campus
 128354,1249,2,true,,Are you interested in climate justice? Are you interested in inclusive
 128355,1249,2,false,,economic development and social justice? Do you want to preserve the
 128356,1249,2,false,,beauty in cities and create ecologically sustainable cities? Those are some
@@ -10537,6 +11099,11 @@ line,page,column,start,name,text
 128463,1250,2,false,,tab for recommended focused elective sets).
 128464,1250,2,true,,Landscape and Urban Studies majors must complete at least 48 credits in
 128465,1250,2,false,,"the major, including the following:"
+128659,1252,2,true,,• 2.000 GPA in all LAND ARC and URB R PL courses and courses
+128660,1252,2,false,,that count toward the major
+128661,1252,2,true,,"• 2.000 GPA on 15 upper-level credits, taken in Residence"
+128662,1252,2,true,,"• 15 combined credits in LAND ARC and URB PL, taken on the"
+128663,1252,2,false,,UW–Madison campus
 128860,1254,2,true,,"Students who enjoy art, science, technology, problem-solving, and design"
 128861,1254,2,false,,should consider a career in landscape architecture. Graduates with the
 128862,1254,2,false,,Bachelor of Landscape Architecture (BLA) influence the design and
@@ -10561,6 +11128,10 @@ line,page,column,start,name,text
 128881,1254,2,false,,landscape architect.
 128882,1254,2,true,,Please note that students in the BLA degree program cannot pursue an
 128883,1254,2,false,,"additional major; however, they may declare and complete certificates."
+129061,1256,2,true,,• 2.000 GPA in all LAND ARC courses and courses that count toward
+129062,1256,2,false,,the BLA program
+129064,1256,2,true,,"• 2.000 GPA on 15 Upper Level credits, taken in Residence"
+129065,1256,2,true,,"• 15 credits in LAND ARC, taken on the UW–Madison campus"
 129246,1258,2,true,,"The Political Economy, Philosophy, and Politics certificate is rooted in a"
 129247,1258,2,false,,"core insight: social, economic, and political problems have ethical, political,"
 129248,1258,2,false,,and economic dimensions.
@@ -10584,6 +11155,8 @@ line,page,column,start,name,text
 129274,1258,2,true,,"Four courses for 12 credits, one course each from these areas:"
 129322,1259,1,true,,Take one (1) additional course (3 credits) from the list of courses above in
 129323,1259,1,false,,either Economics (p. 1259) or Philosophy (p. 1259).
+129332,1259,2,true,,• Minimum 2.000 GPA in all certificate courses
+129333,1259,2,true,,• At least 9 certificate credits must be completed in residence
 129374,1260,1,true,,There are many definitions of political science. But whether a definition
 129375,1260,1,false,,"focuses on the analysis of governmental structures, or influences on"
 129376,1260,1,false,,"voter choice, or the relationship between national governments, or the"
@@ -10637,6 +11210,11 @@ line,page,column,start,name,text
 129426,1260,2,false,,"explore the interaction between law, politics, and society."
 129517,1261,1,true,,30 credits are required in the following areas:
 129727,1263,1,true,,Additional POLI SCI courses to attain 30 credits in the major.
+129730,1263,1,true,,• 2.000 GPA in all POLI SCI courses and courses that count
+129731,1263,1,false,,toward the major
+129732,1263,1,true,,"• 2.000 GPA on 15 upper-level credits in the major, taken in"
+129734,1263,1,true,,residence
+129735,1263,1,true,,"• 15 credits in POLI SCI, taken on campus"
 129737,1263,2,true,,"To declare Honors in the Major, students must have at least one POLI SCI"
 129738,1263,2,false,,"course for Honors, at least a 3.300 University GPA, and meet with the"
 129739,1263,2,false,,major advisor to discuss the requirements.
@@ -10698,6 +11276,11 @@ line,page,column,start,name,text
 130058,1266,2,false,,"explore the interaction between law, politics, and society."
 130147,1267,2,true,,30 credits are required in the following areas:
 130357,1269,1,true,,Additional POLI SCI courses to attain 30 credits in the major.
+130360,1269,2,true,,• 2.000 GPA in all POLI SCI courses and courses that count
+130361,1269,2,false,,toward the major
+130362,1269,2,true,,"• 2.000 GPA on 15 upper-level credits in the major, taken in"
+130364,1269,2,true,,residence
+130365,1269,2,true,,"• 15 credits in POLI SCI, taken on campus"
 130367,1269,2,true,,"To declare Honors in the Major, students must have at least one POLI SCI"
 130368,1269,2,false,,"course for Honors, at least a 3.300 University GPA, and meet with the"
 130369,1269,2,false,,major advisor to discuss the requirements.
@@ -10725,6 +11308,8 @@ line,page,column,start,name,text
 130663,1272,1,false,,additional Reading and Writing in Political Science courses after the first
 130664,1272,2,false,,count toward the required Intermediate and Advanced level Elective
 130665,1272,2,false,,courses.
+130806,1273,2,true,,• Minimum 2.000 GPA in all certificate courses
+130807,1273,2,true,,• At least 12 certificate credits must be completed on campus
 130884,1274,2,true,,The Psychology major focuses on several areas in the field of
 130885,1274,2,false,,"psychological science: biological, clinical, cognition and cognitive"
 130886,1274,2,false,,"neuroscience, perception, developmental, and social and personality."
@@ -10773,6 +11358,10 @@ line,page,column,start,name,text
 131096,1276,2,false,,"complete any additional PSYCH course(s), including courses from: the"
 131097,1276,2,false,,"Breadth, Depth, or Capstone areas, or directed/independent study and"
 131098,1276,2,false,,mentored research.
+131101,1276,2,true,,• 2.000 GPA in all PSYCH and major courses
+131102,1276,2,true,,• 3
+131103,1276,2,false,,"2.000 GPA on 15 upper-level major credits, taken in residence"
+131104,1276,2,true,,"• 15 credits in PSYCH, taken on the UW–Madison campus"
 131303,1278,2,true,,The Psychology major focuses on several areas in the field of
 131304,1278,2,false,,"psychological science: biological, clinical, cognition and cognitive"
 131305,1278,2,false,,"neuroscience, perception, developmental, and social and personality."
@@ -10821,6 +11410,10 @@ line,page,column,start,name,text
 131513,1280,2,false,,"complete any additional PSYCH course(s), including courses from: the"
 131514,1281,1,false,,"Breadth, Depth, or Capstone areas, or directed/independent study and"
 131515,1281,1,false,,mentored research.
+131518,1281,1,true,,• 2.000 GPA in all PSYCH and major courses
+131519,1281,1,true,,• 3
+131520,1281,1,false,,"2.000 GPA on 15 upper-level major credits, taken in residence"
+131521,1281,1,true,,"• 15 credits in PSYCH, taken on the UW–Madison campus"
 131727,1283,1,true,,Religious Studies is an academic discipline that looks at religious
 131728,1283,1,false,,phenomena worldwide from different perspectives to understand the
 131729,1283,1,false,,"many roles that religion plays in human life. To this end, students of religion"
@@ -10847,6 +11440,12 @@ line,page,column,start,name,text
 131750,1283,1,false,,multidimensional world.
 131841,1284,1,true,,"Students must complete 30 credits in Religious Studies course work, to"
 131842,1284,1,false,,include:
+131959,1285,1,true,,• 2.000 GPA in all RELIG ST and major courses
+131960,1285,1,true,,"• 2.000 GPA on 15 Upper-Level credits for the major, taken in"
+131962,1285,1,false,,residence
+131963,1285,1,true,,"• 15 credits in RELIG ST or the major, taken on campus"
+131965,1285,1,true,,Courses counting as upper-level in the major are any RELIG ST courses
+131966,1285,1,false,,at the Intermediate or Advanced level.
 132124,1287,1,true,,Religious Studies is an academic discipline that looks at religious
 132125,1287,1,false,,phenomena worldwide from different perspectives to understand the
 132126,1287,1,false,,"many roles that religion plays in human life. To this end, students of religion"
@@ -10873,6 +11472,12 @@ line,page,column,start,name,text
 132147,1287,1,false,,multidimensional world.
 132236,1288,1,true,,"Students must complete 30 credits in Religious Studies course work, to"
 132237,1288,1,false,,include:
+132354,1289,1,true,,• 2.000 GPA in all RELIG ST and major courses
+132355,1289,1,true,,"• 2.000 GPA on 15 Upper-Level credits for the major, taken in"
+132357,1289,1,false,,residence
+132358,1289,1,true,,"• 15 credits in RELIG ST or the major, taken on campus"
+132360,1289,1,true,,Courses counting as upper-level in the major are any RELIG ST courses
+132361,1289,1,false,,at the Intermediate or Advanced level.
 132520,1290,2,true,,Religious Studies is an academic discipline that looks at religious
 132521,1290,2,false,,phenomena worldwide from different perspectives to understand the
 132522,1291,1,false,,"many roles that religion plays in human life. To this end, students of religion"
@@ -10909,6 +11514,8 @@ line,page,column,start,name,text
 132716,1292,2,false,,"degree programs, the certificate offers an interdisciplinary approach,"
 132717,1293,1,false,,allowing students to tailor their studies to their career interests with
 132718,1293,1,false,,guidance from academic advisors.
+132788,1293,2,true,,• Minimum 2.000 GPA in all certificate courses
+132789,1293,2,true,,• At least 6 certificate credits must be completed in residence
 132839,1294,1,true,,The Sandra Rosenbaum School of Social Work core mission is to enhance
 132840,1294,1,false,,human well-being and promote human rights and social and economic
 132841,1294,1,false,,"justice for people who are disadvantaged to achieve an equitable, healthy,"
@@ -10962,6 +11569,9 @@ line,page,column,start,name,text
 133414,1299,2,true,,Complete two Intermediate or Advanced level SOC WORK courses and
 133415,1299,2,false,,at least 6 total credits of Social Work electives. Not all courses in the list
 133416,1299,2,false,,below are offered in each semester or year.
+133457,1300,1,true,,• 2.000 GPA in all SOC WORK and all major courses
+133459,1300,1,true,,• 2.000 GPA on 15 upper-level major credits taken in residence
+133460,1300,1,true,,"• 15 credits in SOC WORK, taken on the UW–Madison campus"
 133639,1301,2,true,,The Sandra Rosenbaum School of Social Work core mission is to enhance
 133640,1301,2,false,,human well-being and promote human rights and social and economic
 133641,1301,2,false,,"justice for people who are disadvantaged to achieve an equitable, healthy,"
@@ -11015,6 +11625,9 @@ line,page,column,start,name,text
 134212,1307,1,true,,Complete two Intermediate or Advanced level SOC WORK courses and
 134213,1307,1,false,,at least 6 total credits of Social Work electives. Not all courses in the list
 134214,1307,1,false,,below are offered in each semester or year.
+134255,1307,2,true,,• 2.000 GPA in all SOC WORK and all major courses
+134257,1307,2,true,,• 2.000 GPA on 15 upper-level major credits taken in residence
+134258,1307,2,true,,"• 15 credits in SOC WORK, taken on the UW–Madison campus"
 134437,1309,1,true,,Undergraduates in the Sandra Rosenbaum School of Social Work receive
 134438,1309,1,false,,a liberal arts education in the social and behavioral sciences and their
 134439,1309,1,false,,application to human problems that prepares them to be informed
@@ -11067,6 +11680,11 @@ line,page,column,start,name,text
 135075,1315,1,true,,Complete two Intermediate or Advanced level SOC WORK courses and
 135076,1315,1,false,,at least 6 total credits of Social Work electives. Not all courses in the list
 135077,1315,1,false,,below are offered in each semester or year.
+135118,1315,2,true,,• 2.000 GPA in all SOC WORK courses and all major courses
+135119,1315,2,false,,(cumulative)
+135120,1315,2,true,,"• Minimum 2.000 GPA on 15 upper-level major credits, taken in"
+135122,1315,2,false,,residence
+135123,1315,2,true,,"• 15 credits in SOC WORK, taken on campus"
 135593,1320,1,true,,Develop data-analysis skills and gain a theoretical understanding of
 135594,1320,1,false,,"how digital media function in contemporary society, particularly within"
 135595,1320,1,false,,"journalism, strategic communication, and mass media contexts."
@@ -11082,6 +11700,8 @@ line,page,column,start,name,text
 135605,1320,2,false,,"public relations, communication campaigns), and data-informed sports"
 135606,1320,2,false,,communication.
 135616,1320,2,true,,The certificate requires a minimum of 12 credits.
+135666,1321,1,true,,• At least 7 certificate credits must be completed in residence.
+135667,1321,1,true,,• Minimum 2.000 GPA on all certificate courses.
 135716,1321,2,true,,The Journalism bachelor’s degree in the School of Journalism and Mass
 135717,1321,2,false,,"Communication (SJMC) provides you with a connected, collaborative, and"
 135718,1321,2,false,,inclusive community of passionate communicators and prepares you for
@@ -11116,6 +11736,10 @@ line,page,column,start,name,text
 135954,1324,1,true,,Students planning to complete both concentrations should consult
 135955,1324,1,false,,with the undergraduate academic advisor about course availability and
 135956,1324,1,false,,planning.
+135959,1324,1,true,,• 2.000 GPA in all JOURN and all major courses
+135961,1324,1,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence"
+135962,1324,1,true,,"• 15 credits in JOURN, taken on the UW–Madison campus"
+135964,1324,1,true,,JOURN 400–699 are upper-level in the major.
 136109,1325,2,true,,The Journalism bachelor’s degree in the School of Journalism and Mass
 136110,1325,2,false,,"Communication (SJMC) provides you with a connected, collaborative, and"
 136111,1325,2,false,,inclusive community of passionate communicators and prepares you for
@@ -11150,6 +11774,10 @@ line,page,column,start,name,text
 136347,1327,2,true,,Students planning to complete both concentrations should consult
 136348,1327,2,false,,with the undergraduate academic advisor about course availability and
 136349,1327,2,false,,planning.
+136352,1328,1,true,,• 2.000 GPA in all JOURN and all major courses
+136354,1328,1,true,,"• 2.000 GPA on 15 upper-level major credits, taken in residence"
+136355,1328,1,true,,"• 15 credits in JOURN, taken on the UW–Madison campus"
+136357,1328,1,true,,JOURN 400–699 are upper-level in the major.
 136503,1329,2,true,,"Sports sit at the heart of UW–Madison culture, and communication"
 136504,1329,2,false,,plays a central role in the business of sports. The Sports Communication
 136505,1329,2,false,,"Certificate prepares students with real-world skills, hands-on training, and"
@@ -11168,6 +11796,10 @@ line,page,column,start,name,text
 136518,1329,2,false,,"the summer, making this a flexible option that fits with many academic"
 136519,1329,2,false,,plans.
 136528,1329,2,true,,The certificate requires 12 credits as follows:
+136563,1330,1,true,,• Minimum 2.000 GPA on all certificate courses.
+136564,1330,1,true,,• At least 6 credits in the certificate must be completed in residence.
+136566,1330,1,true,,Courses taken on a Pass/Fail basis do meet requirements of the
+136567,1330,1,false,,certificate.
 136623,1330,2,true,,The Certificate in Applied Social Research is designed for students
 136624,1330,2,false,,who are interested in answering questions about the social world with
 136625,1330,2,false,,qualitative and quantitative data and scientific research methods. This
@@ -11187,6 +11819,8 @@ line,page,column,start,name,text
 136641,1331,1,false,,be arranged via email or in Starfish.
 136677,1331,1,true,,The Applied Social Research certificate requires a minimum of 15 credits.
 136678,1331,1,false,,Students must complete a separate course for each requirement below.
+136744,1332,1,true,,• At least 8 certificate credits must be completed in residence.
+136745,1332,1,true,,• Minimum 3.000 GPA on all certificate courses.
 136806,1332,2,true,,"The certificate in Integrated Studies in Science, Engineering, and Society"
 136807,1332,2,false,,(ISSuES) offers students an opportunity to explore the social sciences
 136808,1332,2,false,,and humanities in a way that emphasizes the relationship between
@@ -11205,6 +11839,9 @@ line,page,column,start,name,text
 136989,1334,1,true,,Courses taken with the pass/fail grade option do not apply to the
 136990,1334,1,false,,certificate.
 136992,1334,1,true,,Courses used for the Focus area cannot also count for Capstone.
+136995,1334,1,true,,• 2.000 GPA on all courses counting toward the certificate and
+136996,1334,1,false,,certificate approved courses
+136997,1334,1,true,,"• 8 credits in the certificate, in residence"
 137051,1335,1,true,,Sociology applies the methods of science to explain social behavior. The
 137052,1335,1,false,,"interactions of individuals in families, groups, or organizations, and the"
 137053,1335,1,false,,"institutions, social class, or shared beliefs of a common culture are all"
@@ -11232,6 +11869,13 @@ line,page,column,start,name,text
 137294,1337,2,true,,Additional SOC courses to achieve the required 30 credits for the major.
 137296,1337,2,true,,"A maximum one introductory course (SOC 181, SOC/C&E SOC 210,"
 137297,1337,2,false,,SOC/C&E SOC 211) may count toward the 30 required for the major.
+137300,1337,2,true,,• 2.000 GPA in all SOC courses and courses that count toward the
+137301,1337,2,false,,major
+137303,1337,2,true,,"• 2.000 GPA on 15 upper-level major credits, taken in Residence"
+137304,1337,2,true,,"• 15 credits in SOC, taken on the UW–Madison campus"
+137306,1337,2,true,,"SOC courses numbered 300–699 are upper level, except for:"
+137307,1337,2,false,,"C&E SOC/SOC 357, C&E SOC/SOC 360, PSYCH/SOC 453, and"
+137308,1337,2,false,,SOC 497.
 137317,1337,2,true,,Students may declare Honors in the Sociology Major in consultation with
 137318,1337,2,false,,the Sociology undergraduate advisor.
 137321,1337,2,true,,"To earn Honors in the Major in Sociology, students must satisfy the"
@@ -11263,6 +11907,8 @@ line,page,column,start,name,text
 137551,1340,1,true,,"• at least 36 credits of coursework in the SOC subject, and"
 137552,1340,1,true,,• the Concentration in Analysis and Research requirements detailed
 137553,1340,1,false,,below.
+137604,1340,2,true,,• A minimum 3.000 GPA on all CAR-specific courses is required at the
+137605,1340,2,false,,time of graduation.
 137653,1341,1,true,,Sociology applies the methods of science to explain social behavior. The
 137654,1341,1,false,,"interactions of individuals in families, groups, or organizations, and the"
 137655,1341,1,false,,"institutions, social class, or shared beliefs of a common culture are all"
@@ -11290,6 +11936,13 @@ line,page,column,start,name,text
 137894,1343,2,true,,Additional SOC courses to achieve the required 30 credits for the major.
 137896,1343,2,true,,"A maximum one introductory course (SOC 181, SOC/C&E SOC 210,"
 137897,1343,2,false,,SOC/C&E SOC 211) may count toward the 30 required for the major.
+137900,1343,2,true,,• 2.000 GPA in all SOC courses and courses that count toward the
+137901,1343,2,false,,major
+137903,1343,2,true,,"• 2.000 GPA on 15 upper-level major credits, taken in Residence"
+137904,1343,2,true,,"• 15 credits in SOC, taken on the UW–Madison campus"
+137906,1343,2,true,,"SOC courses numbered 300–699 are upper level, except for:"
+137907,1343,2,false,,"C&E SOC/SOC 357, C&E SOC/SOC 360, PSYCH/SOC 453, and"
+137908,1343,2,false,,SOC 497.
 137917,1343,2,true,,Students may declare Honors in the Sociology Major in consultation with
 137918,1343,2,false,,the Sociology undergraduate advisor.
 137921,1343,2,true,,"To earn Honors in the Major in Sociology, students must satisfy the"
@@ -11321,6 +11974,8 @@ line,page,column,start,name,text
 138150,1346,1,true,,"• at least 36 credits of coursework in the SOC subject, and"
 138151,1346,1,true,,• the Concentration in Analysis and Research requirements detailed
 138152,1346,1,false,,below.
+138203,1346,2,true,,• A minimum 3.000 GPA on all CAR-specific courses is required at the
+138204,1346,2,false,,time of graduation.
 138273,1347,1,true,,"Spanish is the official or co-official language of 21 countries, and with"
 138274,1347,1,false,,more than 400 million speakers worldwide (projected to be 530 million
 138275,1347,1,false,,"by 2050), it is the third most widely spoken language on the planet after"
@@ -11335,6 +11990,9 @@ line,page,column,start,name,text
 138286,1347,1,false,,one of the introductory Spanish courses and SPANISH 311 Advanced
 138287,1347,1,false,,Language Practice. Students declared in the Spanish major are not eligible
 138288,1347,1,false,,to declare the Certificate in Business Spanish.
+138332,1347,2,true,,• At least 9 certificate credits must be completed in residence
+138333,1347,2,true,,• At least 6 certificate credits must be complete on campus
+138334,1347,2,true,,• Minimum 2.000 GPA on all certificate courses.
 138384,1348,1,true,,There are many reasons to learn Portuguese:
 138385,1348,2,true,,• Close to 250 million people speak Portuguese. Brazil alone has a
 138386,1348,2,false,,population of 205 million.
@@ -11363,6 +12021,10 @@ line,page,column,start,name,text
 138409,1348,2,true,,"• Last but not least, Brazil is the only country that has won the FIFA"
 138410,1348,2,false,,World Soccer Cup five times.
 138498,1349,2,true,,"25 credits from PORTUG 202-699, to include:"
+138534,1349,2,true,,• 2.000 GPA in PORTUG and all major courses
+138535,1349,2,true,,• 2
+138536,1349,2,false,,2.000 GPA on 15 upper-level major credits in residence
+138537,1349,2,true,,"• 15 credits in PORTUG, taken at UW–Madison"
 138685,1351,1,true,,There are many reasons to learn Portuguese:
 138686,1351,2,true,,• Close to 250 million people speak Portuguese. Brazil alone has a
 138687,1351,2,false,,population of 205 million.
@@ -11391,6 +12053,10 @@ line,page,column,start,name,text
 138710,1351,2,true,,"• Last but not least, Brazil is the only country that has won the FIFA"
 138711,1351,2,false,,World Soccer Cup five times.
 138797,1352,2,true,,"25 credits from PORTUG 202-699, to include:"
+138833,1352,2,true,,• 2.000 GPA in PORTUG and all major courses
+138834,1352,2,true,,• 2
+138835,1352,2,false,,2.000 GPA on 15 upper-level major credits in residence
+138836,1352,2,true,,"• 15 credits in PORTUG, taken at UW–Madison"
 138986,1354,2,true,,Admissions to the Spanish Studies for Business Students
 138987,1354,2,false,,Certificate have been suspended as of fall 2025 and will be
 138988,1354,2,false,,"discontinued as of fall 2029. If you have any questions, please"
@@ -11406,6 +12072,9 @@ line,page,column,start,name,text
 138998,1354,2,false,,This combination is a good fit for any student who wants the ability to
 138999,1354,2,false,,communicate effectively in both written and spoken Spanish and work with
 139000,1354,2,false,,other Spanish speakers in their future professional careers.
+139083,1355,2,true,,• Minimum 3.000 GPA in all Certificate courses
+139084,1355,2,true,,• 8 SPANISH credits in residence
+139085,1355,2,true,,"• 6 SPANISH credits, taken at UW–Madison"
 139130,1356,1,true,,Did you know that by 2050 the United States could have more Spanish
 139131,1356,1,false,,speakers than any other country (http://qz.com/441174/by-2050-united-
 139132,1356,1,false,,states-will-have-more-spanish-speakers-than-any-other-country/)?
@@ -11429,6 +12098,10 @@ line,page,column,start,name,text
 139150,1356,1,true,,• Foreign service
 139314,1357,2,true,,At least 6 credits of SPANISH numbered 400 or above must be taken
 139315,1357,2,false,,while physically on the UW-Madison campus.
+139318,1358,1,true,,• 2.000 GPA in SPANISH and all major courses
+139319,1358,1,true,,"• 2.000 GPA on at least 15 credits of upper-level work in the major,"
+139321,1358,1,false,,taken in residence
+139322,1358,1,true,,"• 15 credits in SPANISH, taken on the UW–Madison campus"
 139473,1359,2,true,,Did you know that by 2050 the United States could have more Spanish
 139474,1359,2,false,,speakers than any other country (http://qz.com/441174/by-2050-united-
 139475,1359,2,false,,states-will-have-more-spanish-speakers-than-any-other-country/)?
@@ -11452,6 +12125,10 @@ line,page,column,start,name,text
 139493,1359,2,true,,• Foreign service
 139655,1361,1,true,,At least 6 credits of SPANISH numbered 400 or above must be taken
 139656,1361,1,false,,while physically on the UW-Madison campus.
+139659,1361,1,true,,• 2.000 GPA in SPANISH and all major courses
+139660,1361,1,true,,"• 2.000 GPA on at least 15 credits of upper-level work in the major,"
+139662,1361,1,false,,taken in residence
+139663,1361,1,true,,"• 15 credits in SPANISH, taken on the UW–Madison campus"
 139840,1363,1,true,,"Students in the Data Science major will be able to apply computational,"
 139841,1363,1,false,,"mathematical, and statistical thinking to data-rich problems in a wide"
 139842,1363,1,false,,variety of fields in a responsible and ethical manner. This includes the
@@ -11473,6 +12150,9 @@ line,page,column,start,name,text
 139974,1364,2,false,,"MATH 431), inference (STAT/MATH 310 or STAT 312), and linear"
 139975,1364,2,false,,"algebra (MATH 320, MATH 340, MATH 341, MATH 345, or"
 139976,1364,2,false,,MATH 375) towards the major.
+140143,1366,1,true,,• 2.000 GPA in all major courses
+140145,1366,1,true,,• 2.000 GPA in all upper level work in the major
+140146,1366,1,true,,"• 15 credits in the major, taken on the UW-Madison campus"
 140348,1368,1,true,,"Students in the Data Science major will be able to apply computational,"
 140349,1368,1,false,,"mathematical, and statistical thinking to data-rich problems in a wide"
 140350,1368,1,false,,variety of fields in a responsible and ethical manner. This includes the
@@ -11494,6 +12174,9 @@ line,page,column,start,name,text
 140480,1369,2,false,,"MATH 431), inference (STAT/MATH 310 or STAT 312), and linear"
 140481,1369,2,false,,"algebra (MATH 320, MATH 340, MATH 341, MATH 345, or"
 140482,1369,2,false,,MATH 375) towards the major.
+140649,1371,1,true,,• 2.000 GPA in all major courses
+140651,1371,1,true,,• 2.000 GPA in all upper level work in the major
+140652,1371,1,true,,"• 15 credits in the major, taken on the UW-Madison campus"
 140854,1373,1,true,,Students in the Data Science certificate will develop abilities such as
 140855,1373,1,false,,"data management, reproducibility, modeling strategies, and ethical"
 140856,1373,1,false,,considerations of data science to be paired with their knowledge gained
@@ -11505,6 +12188,8 @@ line,page,column,start,name,text
 140862,1373,1,false,,cutting-edge ways to engage in the “continual sifting and winnowing by
 140863,1373,1,false,,which alone the truth can be found.”
 140875,1373,2,true,,The certificate requires a minimum of 16 credits.
+140975,1374,2,true,,• Minimum 2.000 GPA on all certificate courses
+140976,1374,2,true,,• At least 9 credits must be taken in residence at UW-Madison
 141035,1375,1,true,,Modern statistics is an exciting subject that affects most aspects of
 141036,1375,1,false,,modern living. It has been developed to deal rationally and objectively
 141037,1375,1,false,,with the uncertainty that accompanies variation in phenomena as highly
@@ -11521,6 +12206,10 @@ line,page,column,start,name,text
 141048,1375,1,false,,data in order to draw inferences. This process most often involves planning
 141049,1375,1,false,,experiments or designing studies to ensure that valid answers to questions
 141050,1375,1,false,,are obtained from the sample.
+141262,1377,1,true,,• 2.000 GPA in all STAT and major courses
+141263,1377,1,true,,"• 2.000 GPA on 15 Upper-Level Major credits, taken In"
+141265,1377,1,false,,Residence
+141266,1377,1,true,,"• 15 credits in STAT courses, taken on the UW-Madison campus"
 141407,1378,2,true,,This Sample Three-Year Plan is a tool to assist students and their
 141408,1378,2,false,,"advisor(s). Students should use it —along with their DARS report, the"
 141409,1378,2,false,,"Degree Planner, and Course Search & Enroll tools — to make their own"
@@ -11553,6 +12242,10 @@ line,page,column,start,name,text
 141525,1380,1,false,,data in order to draw inferences. This process most often involves planning
 141526,1380,1,false,,experiments or designing studies to ensure that valid answers to questions
 141527,1380,1,false,,are obtained from the sample.
+141737,1382,1,true,,• 2.000 GPA in all STAT and major courses
+141738,1382,1,true,,"• 2.000 GPA on 15 Upper-Level Major credits, taken In"
+141740,1382,1,false,,Residence
+141741,1382,1,true,,"• 15 credits in STAT courses, taken on the UW-Madison campus"
 141882,1383,1,true,,This Sample Three-Year Plan is a tool to assist students and their
 141883,1383,1,false,,"advisor(s). Students should use it —along with their DARS report, the"
 141884,1383,1,false,,"Degree Planner, and Course Search & Enroll tools — to make their own"
@@ -11586,6 +12279,8 @@ line,page,column,start,name,text
 142023,1384,2,true,,Students declared in the Statistics major or Data Science major are not
 142024,1384,2,false,,eligible to declare this certificate.
 142027,1384,2,true,,The certificate requires a minimum of 13 credits.
+142092,1385,2,true,,• At least 7 certificate credits must be completed in residence
+142093,1385,2,true,,• Minimum 2.000 GPA on all certificate courses
 142206,1386,2,true,,Students are required to take five courses/15 credits to include two
 142207,1386,2,false,,courses in the Foundation section and three courses in the thematic
 142208,1386,2,false,,areas. A minimum of 6 credits overall must be intermediate or advanced
@@ -11598,6 +12293,9 @@ line,page,column,start,name,text
 142283,1387,2,true,,• Certificate students may enroll in a capstone course after the majors
 142284,1387,2,false,,"have enrolled, and the capstone course will be allowed to count in the"
 142285,1387,2,false,,thematic requirement. Junior standing is required for enrollment.
+142867,1393,1,true,,• A minimum of 8 credits must be taken in residence.
+142868,1393,1,true,,• A minimum GPA of 2.0 is required in certificate courses.
+142869,1393,1,true,,• Courses taken on a pass/fail basis will not count toward the certificate.
 142927,1393,2,true,,The certificate requires 15 credits of coursework:
 142928,1393,2,true,,1. at least 2 credits from each of the four main categories:
 142929,1393,2,false,,a. Environmental Dimension
@@ -11618,6 +12316,9 @@ line,page,column,start,name,text
 143055,1394,2,true,,Complete a minimum of 2 credits from this list.
 143066,1395,1,true,,Courses from this list may be completed to meet the minimum credits
 143067,1395,1,false,,"required to complete the certificate, but are not required."
+143112,1395,1,true,,• A 2.00 GPA in all coursework that counts toward the certificate
+143113,1395,1,true,,• Courses taken on a pass/fail basis will not count toward the certificate.
+143114,1395,1,true,,• A minimum of 8 credits must be taken in residence.
 143136,1395,2,true,,"The School of Business (https://business.wisc.edu/) attracts talented,"
 143137,1395,2,false,,"energetic, creative students who are known for their strong work"
 143138,1395,2,false,,ethic and technical capabilities. Students in the School of Business
@@ -11842,8 +12543,6 @@ line,page,column,start,name,text
 146177,1426,2,false,,situation may affect their academic performance.
 146198,1426,2,true,,In preparation for completing the major requirements for the Finance
 146199,1426,2,false,,"major, taking these courses early will help you graduate in a timely fashion."
-146240,1427,1,true,,may opt for a different Business Analytics course. The approved list are
-146241,1427,1,false,,detailed on the School of Business Requirements (p. 1408) page.
 146243,1427,1,true,,"Finance is the integration of time, returns and risk and how they are"
 146244,1427,1,false,,interrelated. Two pressing questions in finance are:
 146245,1427,1,true,,• What do I invest in?
@@ -13341,8 +14040,6 @@ line,page,column,start,name,text
 160206,1566,1,true,,"Discipline-related course work is also required, but not calculated into the"
 160207,1566,1,false,,minor credits or GPA.
 160227,1566,2,true,,Select one of the following options:
-160248,1566,2,true,,campus must complete both BIOLOGY/BOTANY/ZOOLOGY 151 and
-160249,1566,2,false,,BIOLOGY/BOTANY/ZOOLOGY 152 to complete the 151–152 sequence.
 160254,1566,2,true,,Complete biology elective coursework from the approved lists to reach a
 160255,1566,2,false,,minimum of 24 credits. The courses must be numbered 300 and above
 160256,1566,2,false,,and include at least one course from two of the following three areas:
@@ -13545,8 +14242,6 @@ line,page,column,start,name,text
 161933,1583,1,false,,"must be taken during specified semesters, while the scheduling of other"
 161934,1583,1,false,,requirements is more flexible; some may be completed prior to beginning
 161935,1583,1,false,,the sequence.
-161984,1583,2,true,,including prior to program admission. Enrollment in either ED POL 300
-161985,1583,2,false,,or ED POL/HISTORY 412 can follow this schedule.
 161987,1583,2,true,,The professional sequence includes 3 credits selected from the following
 161988,1583,2,false,,options. Additional courses that expand a student's skill set or further a
 161989,1583,2,false,,student's knowledge as a future teacher may also be considered to meet
@@ -14176,6 +14871,8 @@ line,page,column,start,name,text
 165693,1618,2,false,,classroom.
 165708,1619,1,true,,The Certificate in Dance Education requires the following course
 165709,1619,1,false,,distribution for a minimum of 14 credits.
+165721,1619,1,true,,• At least 7 credits must be completed in residence.
+165722,1619,1,true,,• Minimum 2.000 GPA on all certificate courses.
 165759,1619,2,true,,The Dance Studies Certificate is for any undergraduate student interested
 165760,1619,2,false,,"in the exploration of dance from an interdisciplinary, academic approach —"
 165761,1619,2,false,,"to understand its political, social, and historical significance. The certificate"
@@ -14260,10 +14957,6 @@ line,page,column,start,name,text
 166149,1623,2,false,,Select a minimum of 18 credits from the following; 9 credits must be
 166150,1623,2,false,,numbered DANCE 311 Contemporary Dance Technique and Theory V
 166151,1623,2,false,,or higher:
-166167,1623,2,true,,Select a minimum of 14 credits from the following; 10 credits must be
-166168,1623,2,false,,numbered DANCE 225 Ballet Technique II or higher:
-166180,1623,2,true,,Topics in Dance: Workshop. Jazz and Ballroom courses do not count
-166181,1623,2,false,,toward this requirement.
 166250,1624,2,true,,BFA students must create one solo and one group piece (trio or larger)
 166251,1624,2,false,,after the completion of DANCE 255 Movement Composition for the
 166252,1624,2,false,,Performing and Visual Arts. These works must be submitted for faculty
@@ -14357,8 +15050,6 @@ line,page,column,start,name,text
 166805,1630,1,true,,Contemporary Dance Technique and Theory
 166806,1630,1,false,,Select a minimum of 14 credits from the following; 6 credits must be
 166807,1630,1,false,,numbered 211 or higher.
-166823,1630,1,true,,Select a minimum of 8 credits from the following; 4 credits must be
-166824,1630,1,false,,numbered 225 or higher:
 166902,1630,2,true,,Requirements below are based on UW–Madison coursework.
 166903,1630,2,true,,• 2.75 minimum cumulative grade point average. This may be
 166904,1630,2,false,,modified by the Last 60 Credits Rule (p. 1503).
@@ -14870,8 +15561,6 @@ line,page,column,start,name,text
 170088,1662,1,false,,students will generally be expected to take CURRIC 240 Critical Aspects
 170089,1662,1,false,,"of Teaching, Schooling, and Education first, followed by the two remaining"
 170090,1662,1,false,,Foundation courses and then the two Focus courses.
-170189,1663,1,true,,of Education departments may be considered; contact an advisor in the
-170190,1663,1,false,,School of Education Student Services office.
 170262,1664,1,true,,This minor allows Physical Education majors to obtain an additional
 170263,1664,1,false,,teacher certification in Adapted Physical Education. Courses and field
 170264,1664,1,false,,"placements provide the knowledge, skills, and dispositions to teach"
@@ -15103,16 +15792,6 @@ line,page,column,start,name,text
 171166,1673,1,false,,below.
 171168,1673,1,true,,• Complete the following prerequisite coursework by the end of
 171169,1673,1,false,,the spring semester of the declaration year:
-171203,1673,1,true,,GPA based on the Last 60 Credits Rule by the end of the fall
-171205,1673,1,false,,semester of the declaration year.
-171207,1673,1,true,,Last 60 Credits Rule - Two grade point averages may be calculated to
-171208,1673,1,false,,determine a candidate's eligibility to declare Kinesiology. A GPA may be
-171209,1673,1,false,,calculated using (1) UW-Madison and all other all transferable college
-171210,1673,1,false,,level coursework attempted and (2) the last 60 credits attempted.
-171211,1673,1,false,,The higher GPA of these two calculations will be used for determining
-171212,1673,1,false,,"eligibility. Once declared, students must earn a semester GPA of"
-171213,1673,1,false,,2.75 each semester after declaration. More information on this rule is
-171214,1673,1,false,,available here (p. 1503).
 171215,1673,1,true,,"Students will be provisionally admitted in the spring, pending the"
 171216,1673,1,false,,completion of all prerequisite courses and GPA requirements by the end of
 171217,1673,1,false,,the spring semester.
@@ -15829,6 +16508,12 @@ line,page,column,start,name,text
 176417,1724,2,false,,"organizations, community involvement, research, and scholarship."
 176418,1724,2,true,,Learn more about Human Ecology and its majors at
 176419,1724,2,false,,humanecology.wisc.edu (https://humanecology.wisc.edu/).
+176636,1726,2,true,,School of Human Ecology undergraduate students must earn a minimum
+176637,1726,2,false,,of 30-degree credits in residence at UW–Madison. Credits are considered
+176638,1726,2,false,,"""in residence"" if they are earned through UW–Madison course work,"
+176639,1726,2,false,,including courses taken on a UW–Madison administered study abroad
+176640,1726,2,false,,"program. Retroactive credits, transfer credits, AP credits, and credits"
+176641,1726,2,false,,"granted by examination are not considered ""in residence."""
 176886,1729,1,true,,Seven undergraduate majors are available in the school. There are
 176887,1729,1,false,,"common general education requirements for all Human Ecology majors,"
 176888,1729,1,false,,but these are reflected differently in each program. Please review each
@@ -16320,6 +17005,9 @@ line,page,column,start,name,text
 182682,1787,1,false,,courses in general education and in nursing permit students to pursue
 182683,1787,1,false,,individual interests.
 182805,1788,2,true,,Note: This program requires a minimum of 124 credits to earn the degree.
+182906,1789,2,true,,• A cumulative GPA of 2.5 is required for graduation.
+182907,1789,2,true,,• Students must earn a C or better in all nursing coursework.
+182908,1789,2,true,,• 30 credits of coursework must be completed in-residence
 183168,1792,1,true,,Students who already have a bachelor’s degree or higher and are
 183169,1792,1,false,,interested in making a career change to nursing can apply to enter this
 183170,1792,1,false,,fast-track professional program to earn the Bachelor of Science in Nursing
@@ -16332,6 +17020,9 @@ line,page,column,start,name,text
 183329,1794,1,false,,"of required nursing coursework, including classroom-based active learning"
 183330,1794,1,false,,courses and experiential learning courses in the clinical environment. This
 183331,1794,1,false,,nursing coursework will include Pathology and Pharmacology.
+183374,1794,2,true,,• A cumulative GPA of 2.5 is required for graduation.
+183375,1794,2,true,,• Students must earn a C or better in all nursing coursework.
+183376,1794,2,true,,• 30 credits of coursework must be completed in-residence
 183614,1797,1,true,,"The RN to BSN program, called the BSN@Home (http://bsnathome.com/)"
 183615,1797,1,false,,"program, is for Registered Nurses who already have an associate's degree"
 183616,1797,1,false,,or diploma in nursing and wish to earn the bachelor of science in nursing
@@ -16359,6 +17050,9 @@ line,page,column,start,name,text
 183772,1798,2,true,,Transcripted as NURSINGX02 and NURSINGX28.
 183774,1798,2,true,,Transcripted as NURSINGX02 and NURSINGX22.
 183776,1798,2,true,,Complete additional coursework to reach 120 credits.
+183779,1799,1,true,,• A cumulative GPA of 2.5 is required for graduation.
+183780,1799,1,true,,• Students must earn a C or better in all nursing coursework.
+183781,1799,1,true,,• 30 credits of coursework must be completed in-residence.
 184147,1802,2,true,,"The BS in Pharmaceutical Sciences is not a major, but is a milestone"
 184148,1802,2,false,,degree granted to current Doctor of Pharmacy (PharmD) students while
 184149,1802,2,false,,working toward the PharmD degree. In order to qualify for the BS in
@@ -16454,9 +17148,6 @@ line,page,column,start,name,text
 184511,1806,2,false,,"research, library or literature-based research, or clinical research."
 184512,1806,2,false,,"Experiences such as peer mentoring or teaching assistance, even if a"
 184513,1806,2,false,,"699 course is used for credit, cannot fulfill this requirement."
-184562,1807,1,true,,Students who have taken BIOCORE for introductory biology will have
-184563,1807,1,false,,typically also completed the genetics requirement via BIOCORE courses
-184564,1807,1,false,,taken sophomore/second year.
 184607,1807,2,true,,Students must complete at least 5 elective credits in the Pharmacology
 184608,1807,2,false,,"and Toxicology major from the below list, in any subject. Another option"
 184609,1807,2,false,,for fulfilling a portion or all of these 5 credits are additional directed/
@@ -16465,3 +17156,10 @@ line,page,column,start,name,text
 184612,1807,2,false,,program to count towards the elective requirement if they are not done
 184613,1807,2,false,,under the same principle investigator that was approved for the original
 184614,1807,2,false,,two credits required.
+184686,1808,1,true,,Students must have a 2.000 cumulative grade point average at the time of
+184687,1808,1,false,,graduation in order to earn a Pharmacology and Toxicology BS degree.
+184688,1808,1,true,,No course that is used for Pharmacology and Toxicology degree
+184689,1808,1,false,,requirements may be taken as pass/fail and must be taken for a letter
+184690,1808,1,false,,"grade (AP, IB, or other test credits or placement exemptions are excluded"
+184691,1808,2,false,,"from this requirement). This includes all prerequisite coursework, major"
+184692,1808,2,false,,"requirements, and university general education requirements."

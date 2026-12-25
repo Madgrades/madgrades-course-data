@@ -11,20 +11,20 @@ Requisites read fully have every phrase in the tree; partly read ones keep the p
 | 2018-19.2 | 9220 | 9217 | 7968 | 8705 | 6140 | 5691 (92.7%) | 90 | 359 | 72 |
 | 2019-20.1 | 9119 | 9116 | 7878 | 8562 | 6347 | 5911 (93.1%) | 88 | 348 | 178 |
 | 2019-20.2 | 9194 | 9191 | 7954 | 8658 | 6760 | 6330 (93.6%) | 87 | 343 | 187 |
-| 2020-21.1 | 9302 | 9299 | 8145 | 8649 | 7008 | 6555 (93.5%) | 99 | 354 | 187 |
-| 2020-21.2 | 9267 | 9264 | 8125 | 8684 | 7113 | 6687 (94.0%) | 87 | 339 | 191 |
-| 2021-22.1 | 9185 | 9182 | 8061 | 8592 | 7162 | 6767 (94.5%) | 85 | 310 | 198 |
-| 2021-22.2 | 9148 | 9147 | 8018 | 8608 | 7558 | 7305 (96.7%) | 68 | 185 | 187 |
-| 2022-23.1 | 9128 | 9128 | 8004 | 8565 | 8110 | 7949 (98.0%) | 36 | 125 | 178 |
-| 2022-23.2 | 9171 | 9110 | 8046 | 8664 | 8137 | 7977 (98.0%) | 34 | 126 | 179 |
-| 2023-24.1 | 9165 | 9104 | 8006 | 8629 | 8121 | 7969 (98.1%) | 30 | 122 | 177 |
-| 2023-24.2 | 9198 | 9138 | 8036 | 8720 | 8143 | 8002 (98.3%) | 25 | 116 | 176 |
-| 2024-25.1 | 9278 | 9219 | 8104 | 8725 | 8194 | 8068 (98.5%) | 18 | 108 | 169 |
-| 2024-25.2 | 9267 | 9208 | 8109 | 8789 | 8173 | 8052 (98.5%) | 16 | 105 | 170 |
-| 2025-26.1 | 8935 | 8879 | 7817 | 8369 | 7842 | 7734 (98.6%) | 15 | 93 | 162 |
-| 2025-26.2 | 8885 | 8829 | 7792 | 8385 | 7785 | 7678 (98.6%) | 15 | 92 | 166 |
-| 2026-27.1 | 8952 | 8902 | 8224 | 8380 | 7819 | 7706 (98.6%) | 15 | 98 | 199 |
-| 2026-27.2 | 8930 | 8881 | 8207 | 8448 | 7792 | 7704 (98.9%) | 12 | 76 | 103 |
+| 2020-21.1 | 9302 | 9299 | 8145 | 8649 | 7008 | 6553 (93.5%) | 99 | 356 | 187 |
+| 2020-21.2 | 9267 | 9264 | 8125 | 8684 | 7113 | 6685 (94.0%) | 87 | 341 | 191 |
+| 2021-22.1 | 9185 | 9182 | 8061 | 8592 | 7162 | 6765 (94.5%) | 85 | 312 | 198 |
+| 2021-22.2 | 9148 | 9147 | 8018 | 8608 | 7558 | 7303 (96.6%) | 68 | 187 | 187 |
+| 2022-23.1 | 9128 | 9128 | 8004 | 8565 | 8110 | 7947 (98.0%) | 36 | 127 | 178 |
+| 2022-23.2 | 9171 | 9110 | 8046 | 8664 | 8137 | 7975 (98.0%) | 34 | 128 | 179 |
+| 2023-24.1 | 9165 | 9104 | 8006 | 8629 | 8121 | 7967 (98.1%) | 30 | 124 | 177 |
+| 2023-24.2 | 9198 | 9138 | 8036 | 8720 | 8143 | 8000 (98.2%) | 25 | 118 | 176 |
+| 2024-25.1 | 9278 | 9219 | 8104 | 8725 | 8194 | 8066 (98.4%) | 18 | 110 | 169 |
+| 2024-25.2 | 9267 | 9208 | 8109 | 8789 | 8173 | 8050 (98.5%) | 16 | 107 | 170 |
+| 2025-26.1 | 8935 | 8879 | 7817 | 8369 | 7842 | 7732 (98.6%) | 15 | 95 | 162 |
+| 2025-26.2 | 8885 | 8829 | 7792 | 8385 | 7785 | 7676 (98.6%) | 15 | 94 | 166 |
+| 2026-27.1 | 8952 | 8902 | 8224 | 8380 | 7819 | 7704 (98.5%) | 15 | 100 | 199 |
+| 2026-27.2 | 8930 | 8881 | 8207 | 8448 | 7792 | 7702 (98.8%) | 12 | 78 | 103 |
 
 ## 2017-18.1: most common unread phrases
 
@@ -2986,7 +2986,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - 1: `(Graduate/professional standing) or junior standing and satisfied Quantitative R`
 - 1: `(LINGUIS N or N), ENGL N, ASIAN N, GERMAN N, PORTUG/FRENCH/ITALIAN/SPANISH N, or`
 - 1: `(M E N or E M A N) and (M E N, B M E N, or concurrent enrollment or declared in `
-- 1: `(M S & E N, N, or N) or (declared in Biological Systems Engineering: Machinery S`
+- 1: `(M E N or concurrent enrollment), (M E N, E M A N, PHYSICS N, N, or N), and decl`
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
@@ -3188,10 +3188,10 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - 1: `(Graduate/professional standing) or junior standing and satisfied Quantitative R`
 - 1: `(LINGUIS N or N), ENGL N, ASIAN N, GERMAN N, PORTUG/FRENCH/ITALIAN/SPANISH N, or`
 - 1: `(M E N or E M A N) and (M E N, B M E N, or concurrent enrollment or declared in `
+- 1: `(M E N or concurrent enrollment), (M E N, E M A N, PHYSICS N, N, or N), and decl`
 - 1: `(M S & E N, N, or N) or (declared in Biological Systems Engineering: Machinery S`
 - 1: `(MARKETNG N and OTM N) or (MARKETNG N and OTM N) and graduate/professional stand`
 - 1: `(MATH N and N), (MATH N and N), or MATH N and (PHYSICS N or N), graduate/profess`
-- 1: `(MATH N and N), (MATH N, N, N, or N), graduate/professional standing, or member `
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
@@ -3394,10 +3394,10 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - 1: `(Graduate/professional standing) or junior standing and satisfied Quantitative R`
 - 1: `(LINGUIS N or N), ENGL N, ASIAN N, GERMAN N, PORTUG/FRENCH/ITALIAN/SPANISH N, or`
 - 1: `(M E N or E M A N) and (M E N, B M E N, or concurrent enrollment or declared in `
+- 1: `(M E N or concurrent enrollment), (M E N, E M A N, PHYSICS N, N, or N), and decl`
 - 1: `(M S & E N, N, or N) or (declared in Biological Systems Engineering: Machinery S`
 - 1: `(MARKETNG N and OTM N) or (MARKETNG N and OTM N) and graduate/professional stand`
 - 1: `(MATH N and N), (MATH N and N), or MATH N and (PHYSICS N or N), graduate/profess`
-- 1: `(MATH N and N), (MATH N, N, N, or N), graduate/professional standing, or member `
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
@@ -3613,9 +3613,9 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - 1: `(Graduate/professional standing) or junior standing and satisfied Quantitative R`
 - 1: `(LINGUIS N or N), ENGL N, ASIAN N, GERMAN N, PORTUG/FRENCH/ITALIAN/SPANISH N, or`
 - 1: `(M E N or E M A N) and (M E N, B M E N, or concurrent enrollment or declared in `
+- 1: `(M E N or concurrent enrollment), (M E N, E M A N, PHYSICS N, N, or N), and decl`
 - 1: `(MARKETNG N and OTM N) or (MARKETNG N and OTM N) and graduate/professional stand`
 - 1: `(MATH N and N), (MATH N and N), or MATH N and (PHYSICS N or N), graduate/profess`
-- 1: `(MATH N and N), (MATH N, N, N, or N), graduate/professional standing, or member `
 
 Subjects whose entry count moved by more than 10% and 5 entries since the edition before (departments merge and retire courses, so this is for review, not a failure):
 
@@ -3758,7 +3758,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - LCA LANG 571, in ASIALANG 340
 - LCA LANG 601, in ASIALANG 422
 - M E 160, in CIV ENGR 392
-- M E 240, in ASTRON/E M A 550, BSE/M E 475, BSE/M E 476, CBE 310, CIV ENGR 310, E M A 521, E M A 542, E M A 545, M E 331, M E 340, M E 451
+- M E 240, in ASTRON/E M A 550, BSE/M E 475, CBE 310, CIV ENGR 310, E M A 521, E M A 542, E M A 545, M E 331, M E 340, M E 451
 - M E 306, in B M E 315, B M E/M E 516, B M E/M E 615, CIV ENGR/G L E 330, CIV ENGR 340, CIV ENGR/E M A 395, CIV ENGR/E M A/M E 508, E M A/M E 307, E M A 405, E M A 469, E M A 506, E M A 519, E M A/M S & E 541, E M A/M E 570, E M A 605, E M A/E P 615, E M A 630, M E 310, M E 311, M E 331, M E 368, M E 440, M E 444, M E 449, M E 460, M E 548
 - M E 313, in M E 437, M E 449, M E 514
 - M E 346, in E C E/M E 577, M E 447
@@ -3991,7 +3991,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - LCA LANG 601, in ASIALANG 422
 - LEGAL ST 473, in INTER-AG 494
 - M E 160, in CIV ENGR 392
-- M E 240, in BSE/M E 475, BSE/M E 476, CBE 310, CIV ENGR 310, E M A 351, E M A 421, E M A/M E 440, E M A 442, E M A 450, M E 331, M E 340, M E 451
+- M E 240, in BSE/M E 475, CBE 310, CIV ENGR 310, E M A 351, E M A 421, E M A/M E 440, E M A 442, E M A 450, M E 331, M E 340, M E 451
 - M E 306, in B M E 315, B M E/M E 516, B M E/M E 615, CIV ENGR/G L E 330, CIV ENGR 340, CIV ENGR/E M A 395, CIV ENGR/E M A/M E 508, E M A/M E 307, E M A 405, E M A 406, E M A/M E 440, E M A 519, E M A/M S & E 541, E M A/M E 570, E M A 605, E M A/E P 615, E M A 630, M E 310, M E 311, M E 331, M E 368, M E 444, M E 449, M E 460, M E 548
 - M E 313, in M E 437, M E 449, M E 514
 - M E 346, in M E 447
@@ -4064,8 +4064,8 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - 1: `(Graduate/professional standing) or junior standing and satisfied Quantitative R`
 - 1: `(LINGUIS N or N), ENGL N, ASIAN N, GERMAN N, PORTUG/FRENCH/ITALIAN/SPANISH N, or`
 - 1: `(M E N or E M A N) and (M E N, B M E N, or concurrent enrollment or declared in `
+- 1: `(M E N or concurrent enrollment), (M E N, E M A N, PHYSICS N, N, or N), and decl`
 - 1: `(MARKETNG N and OTM N) or (MARKETNG N and OTM N) and graduate/professional stand`
-- 1: `(MATH N and N), (MATH N and N), or MATH N and (PHYSICS N or N), graduate/profess`
 
 Cross-listed copies that disagree (the fuller copy is kept):
 
@@ -4133,7 +4133,7 @@ Requisite courses in neither this edition nor Madgrades' offerings:
 - KINES 337, in KINES 618
 - LATIN 302, in LATIN 519, LATIN 520, LATIN 523, LATIN 539, LATIN 549, LATIN 559
 - LEGAL ST 473, in INTER-AG 494
-- M E 240, in BSE/M E 475, BSE/M E 476, CBE 310, CIV ENGR 310, E M A 351, E M A 421, E M A/M E 440, E M A 442, E M A 450, M E 331, M E 340, M E 451
+- M E 240, in BSE/M E 475, CBE 310, CIV ENGR 310, E M A 351, E M A 421, E M A/M E 440, E M A 442, E M A 450, M E 331, M E 340, M E 451
 - M E 306, in B M E 315, B M E/M E 516, B M E/M E 615, CIV ENGR/G L E 330, CIV ENGR 340, CIV ENGR/E M A 395, CIV ENGR/E M A/M E 508, E M A/M E 307, E M A 405, E M A 406, E M A/M E 440, E M A 519, E M A/M S E 541, E M A/M E 570, E M A 605, E M A/E P 615, E M A 630, M E 310, M E 311, M E 331, M E 368, M E 444, M E 449, M E 460, M E 548
 - M E 313, in M E 437, M E 449, M E 514
 - M E 346, in M E 447
