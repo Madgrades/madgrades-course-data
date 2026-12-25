@@ -1360,29 +1360,29 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 20,15,4,1,PHYSICS 115,Energy and Climate,3,3,137,1
 20,15,5,1,PHYSICS 201,General Physics,5,5,137,1
 20,15,6,1,PHYSICS 207,General Physics,5,5,137,1
-20,16,1,1,ENTOM/ZOOLOGY 302,Introduction to Entomology,4,4,137,2
-20,19,1,1,ENTOM 331,Taxonomy of Mature Insects,4,4,137,2
-20,19,2,1,ENTOM 432,Taxonomy and Bionomics of Immature Insects,4,4,137,2
-20,19,3,1,ENTOM 450,Basic and Applied Insect Ecology,3,3,137,2
-20,19,4,1,ENTOM 468,Studies in Field Entomology,3,3,137,2
-20,19,5,1,ENTOM/BOTANY/ZOOLOGY 473,Plant-Insect Interactions,3,3,137,2
-20,19,6,1,ENTOM 490,Biodiversity and Global Change,3,3,137,2
-20,20,1,1,ENTOM 321,Physiology of Insects,3,3,137,2
-20,20,2,1,ENTOM/ZOOLOGY 371,Medical Entomology: Biology of Vector and Vector-borne Diseases,3,4,137,2
-20,20,3,1,ENTOM/BOTANY/PL PATH 505,Plant-Microbe Interactions: Molecular and Ecological Aspects,3,3,137,2
-20,20,4,1,ENTOM/GENETICS/ZOOLOGY 624,Molecular Ecology,3,3,137,2
-20,21,1,1,ENTOM 344,From Flowers to Food: Pollinator Ecology and Conservation,3,3,137,2
-20,21,2,1,ENTOM/M M & I/PATH-BIO/ZOOLOGY 350,Parasitology,3,3,137,2
-20,21,3,1,ENTOM 351,Principles of Economic Entomology,3,3,137,2
-20,21,4,1,ENTOM/ZOOLOGY 371,Medical Entomology: Biology of Vector and Vector-borne Diseases,3,3,137,2
-20,21,5,1,ENTOM 450,Basic and Applied Insect Ecology,3,3,137,2
-20,22,1,1,ENTOM 375,Special Topics,1,4,138,1
-20,22,2,1,ENTOM 399,Coordinative Internship/ Cooperative Education,1,8,138,1
-20,22,3,1,ENTOM 681,Senior Honors Thesis,2,4,138,1
-20,22,4,1,ENTOM 682,Senior Honors Thesis,2,4,138,1
-20,22,5,1,ENTOM 691,Senior Thesis,2,2,138,1
-20,22,6,1,ENTOM 699,Special Problems,1,4,138,1
-20,23,1,1,ENTOM 468,Studies in Field Entomology,3,3,138,1
+20,17,1,1,ENTOM/ZOOLOGY 302,Introduction to Entomology,4,4,137,2
+20,20,1,1,ENTOM 331,Taxonomy of Mature Insects,4,4,137,2
+20,20,2,1,ENTOM 432,Taxonomy and Bionomics of Immature Insects,4,4,137,2
+20,20,3,1,ENTOM 450,Basic and Applied Insect Ecology,3,3,137,2
+20,20,4,1,ENTOM 468,Studies in Field Entomology,3,3,137,2
+20,20,5,1,ENTOM/BOTANY/ZOOLOGY 473,Plant-Insect Interactions,3,3,137,2
+20,20,6,1,ENTOM 490,Biodiversity and Global Change,3,3,137,2
+20,21,1,1,ENTOM 321,Physiology of Insects,3,3,137,2
+20,21,2,1,ENTOM/ZOOLOGY 371,Medical Entomology: Biology of Vector and Vector-borne Diseases,3,4,137,2
+20,21,3,1,ENTOM/BOTANY/PL PATH 505,Plant-Microbe Interactions: Molecular and Ecological Aspects,3,3,137,2
+20,21,4,1,ENTOM/GENETICS/ZOOLOGY 624,Molecular Ecology,3,3,137,2
+20,22,1,1,ENTOM 344,From Flowers to Food: Pollinator Ecology and Conservation,3,3,137,2
+20,22,2,1,ENTOM/M M & I/PATH-BIO/ZOOLOGY 350,Parasitology,3,3,137,2
+20,22,3,1,ENTOM 351,Principles of Economic Entomology,3,3,137,2
+20,22,4,1,ENTOM/ZOOLOGY 371,Medical Entomology: Biology of Vector and Vector-borne Diseases,3,3,137,2
+20,22,5,1,ENTOM 450,Basic and Applied Insect Ecology,3,3,137,2
+20,23,1,1,ENTOM 375,Special Topics,1,4,138,1
+20,23,2,1,ENTOM 399,Coordinative Internship/ Cooperative Education,1,8,138,1
+20,23,3,1,ENTOM 681,Senior Honors Thesis,2,4,138,1
+20,23,4,1,ENTOM 682,Senior Honors Thesis,2,4,138,1
+20,23,5,1,ENTOM 691,Senior Thesis,2,2,138,1
+20,23,6,1,ENTOM 699,Special Problems,1,4,138,1
+20,24,1,1,ENTOM 468,Studies in Field Entomology,3,3,138,1
 21,7,1,1,MATH 112 & MATH 113,College Algebra and Trigonometry,,,142,1
 21,7,2,1,MATH 114,Precalculus,,,142,1
 21,7,3,1,MATH 171 & MATH 217,Calculus with Algebra and Trigonometry I and Calculus with Algebra and Trigonometry II,,,142,1
@@ -3748,18 +3748,18 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 46,32,1,1,CIV ENGR 573,Geometric Design of Transport Facilities,,,279,1
 46,32,2,1,CIV ENGR 574,Traffic Control,,,279,1
 46,32,3,1,CIV ENGR 576,Advanced Pavement Design,,,279,1
-46,34,1,1,ENGL 100,Introduction to College Composition,,,279,2
-46,34,2,1,LSC 100,Science and Storytelling,,,279,2
-46,34,3,1,COM ARTS 100,Introduction to Speech Composition,,,279,2
-46,34,4,1,ESL 118,Academic Writing II,,,279,2
-46,35,1,1,INTEREGR 275,Technical Presentations (was EPD 275),,,279,2
-46,35,2,1,COM ARTS 181,Elements of Speech-Honors Course,,,279,2
-46,35,3,1,COM ARTS 262,Argumentation and Debate,,,279,2
-46,35,4,1,COM ARTS 266,Theory and Practice of Group Discussion,,,279,2
-46,36,1,1,INTEREGR 397,Engineering Communication,,,279,2
-46,40,1,1,ECON 101,Principles of Microeconomics,,,279,2
-46,40,2,1,ECON 102,Principles of Macroeconomics,,,279,2
-46,40,3,1,ECON 111,Principles of Economics- Accelerated Treatment,,,279,2
+46,35,1,1,ENGL 100,Introduction to College Composition,,,279,2
+46,35,2,1,LSC 100,Science and Storytelling,,,279,2
+46,35,3,1,COM ARTS 100,Introduction to Speech Composition,,,279,2
+46,35,4,1,ESL 118,Academic Writing II,,,279,2
+46,36,1,1,INTEREGR 275,Technical Presentations (was EPD 275),,,279,2
+46,36,2,1,COM ARTS 181,Elements of Speech-Honors Course,,,279,2
+46,36,3,1,COM ARTS 262,Argumentation and Debate,,,279,2
+46,36,4,1,COM ARTS 266,Theory and Practice of Group Discussion,,,279,2
+46,37,1,1,INTEREGR 397,Engineering Communication,,,279,2
+46,41,1,1,ECON 101,Principles of Microeconomics,,,279,2
+46,41,2,1,ECON 102,Principles of Macroeconomics,,,279,2
+46,41,3,1,ECON 111,Principles of Economics- Accelerated Treatment,,,279,2
 47,1,1,1,CIV ENGR 445,Steel Structures I,,,282,1
 47,1,2,1,CIV ENGR 447,Concrete Structures I,,,282,1
 47,2,1,1,CIV ENGR 578,Senior Capstone Design,4,4,282,1
@@ -3846,18 +3846,18 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 48,32,3,1,CIV ENGR/G L E 421,Environmental Sustainability Engineering,,,286,2
 48,32,4,1,CIV ENGR/G L E 535,Wind Energy Balance-of-Plant Design,,,286,2
 48,32,5,1,GEOSCI/ENVIR ST 411,Energy Resources,,,286,2
-48,33,1,1,ENGL 100,Introduction to College Composition,,,287,1
-48,33,2,1,LSC 100,Science and Storytelling,,,287,1
-48,33,3,1,COM ARTS 100,Introduction to Speech Composition,,,287,1
-48,33,4,1,ESL 118,Academic Writing II,,,287,1
-48,34,1,1,INTEREGR 275,Technical Presentations (was EPD 275),,,287,1
-48,34,2,1,COM ARTS 181,Elements of Speech-Honors Course,,,287,1
-48,34,3,1,COM ARTS 262,Argumentation and Debate,,,287,1
-48,34,4,1,COM ARTS 266,Theory and Practice of Group Discussion,,,287,1
-48,35,1,1,INTEREGR 397,Engineering Communication,,,287,1
-48,39,1,1,ECON 101,Principles of Microeconomics,,,287,1
-48,39,2,1,ECON 102,Principles of Macroeconomics,,,287,1
-48,39,3,1,ECON 111,Principles of Economics- Accelerated Treatment,,,287,1
+48,34,1,1,ENGL 100,Introduction to College Composition,,,287,1
+48,34,2,1,LSC 100,Science and Storytelling,,,287,1
+48,34,3,1,COM ARTS 100,Introduction to Speech Composition,,,287,1
+48,34,4,1,ESL 118,Academic Writing II,,,287,1
+48,35,1,1,INTEREGR 275,Technical Presentations (was EPD 275),,,287,1
+48,35,2,1,COM ARTS 181,Elements of Speech-Honors Course,,,287,1
+48,35,3,1,COM ARTS 262,Argumentation and Debate,,,287,1
+48,35,4,1,COM ARTS 266,Theory and Practice of Group Discussion,,,287,1
+48,36,1,1,INTEREGR 397,Engineering Communication,,,287,1
+48,40,1,1,ECON 101,Principles of Microeconomics,,,287,1
+48,40,2,1,ECON 102,Principles of Macroeconomics,,,287,1
+48,40,3,1,ECON 111,Principles of Economics- Accelerated Treatment,,,287,1
 49,10,1,1,MATH 221,Calculus and Analytic Geometry 1,5,5,291,1
 49,10,1,2,MATH 217,Calculus with Algebra and Trigonometry II,,,291,1
 49,10,2,1,MATH 222,Calculus and Analytic Geometry 2,4,4,291,1
@@ -4988,68 +4988,68 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 70,12,8,1,M E 364,Elementary Heat Transfer,3,3,353,2
 70,12,8,2,M S & E 331,Transport Phenomena in Materials,,,353,2
 70,12,9,1,N E 231,Introduction to Nuclear Engineering,3,3,353,2
-70,13,1,1,E P 468,Introduction to Engineering Research,1,1,354,1
-70,13,2,1,E P 469,Research Proposal in Engineering Physics,1,1,354,1
-70,13,3,1,E P 568,Research Practicum in Engineering Physics I,3,3,354,1
-70,13,4,1,E P 569,Research Practicum in Engineering Physics II,3,3,354,1
-70,14,1,1,PHYSICS 551,Solid State Physics,3,3,354,1
-70,15,1,1,E P/E M A 615,Micro- and Nanoscale Mechanics,,,354,1
-70,15,2,1,M S & E 553,Nanomaterials & Nanotechnology,,,354,1
-70,16,1,1,E M A 506,Advanced Mechanics of Materials I,,,354,1
-70,16,2,1,E M A 519,Fracture Mechanics,,,354,1
-70,17,1,1,M S & E 448,Crystallography and X-Ray Diffraction,,,354,1
-70,17,2,1,E M A 611,Advanced Mechanical Testing of Materials,,,354,1
-70,17,3,1,M E 601,Special Topics in Mechanical Engineering (Micro & Nano Fabrication),,,354,2
-70,17,4,1,N E 602,Special Topics in Reactor Engineering (Vacuum Technology Lab),,,354,2
-70,17,5,1,PHYSICS 623,Electronic Aids to Measurement,,,354,2
-70,17,6,1,PHYSICS 625,Applied Optics,,,354,2
-70,17,7,1,M S & E 748,Structural Analysis of Materials,,,354,2
-70,18,1,1,M S & E 333,Microprocessing of Materials,,,354,2
-70,18,2,1,E C E 335,Microelectronic Devices,,,354,2
-70,18,3,1,M S & E 434,Introduction to Thin-Film Deposition Processes,,,354,2
-70,18,4,1,M S & E 441,Deformation of Solids,,,354,2
-70,18,5,1,E C E 445,Semiconductor Physics and Devices,,,354,2
-70,18,6,1,M S & E 451,Introduction to Ceramic Materials,,,354,2
-70,18,7,1,E M A/M S & E 541,Heterogeneous and Multiphase Materials,,,354,2
-70,18,8,1,M S & E 570,Properties of Solid Surfaces,,,354,2
-70,18,9,1,CHEM 630,Selected Topics in Analytical Chemistry,,,354,2
-70,18,10,1,M S & E 756,Structure and Properties of Advanced Electronic Materials,,,354,2
-70,19,1,1,N E/E C E/PHYSICS 525,Introduction to Plasmas,3,3,354,2
-70,19,2,1,N E 526,Laboratory Course in Plasmas,3,3,354,2
-70,20,1,1,N E/E C E/PHYSICS 527,Plasma Confinement and Heating,,,354,2
-70,20,2,1,N E/E C E 528,Plasma Processing and Technology,,,354,2
-70,21,1,1,N E 408,Ionizing Radiation,,,354,2
-70,21,2,1,N E 536,Feasibility of Fusion Power Plants based on Controlled Nuclear Fusion,,,354,2
-70,21,3,1,PHYSICS 415,Thermal Physics,,,354,2
-70,21,4,1,PHYSICS 623,Electronic Aids to Measurement,,,354,2
-70,21,5,1,PHYSICS 625,Applied Optics,,,354,2
-70,21,6,1,N E/E C E/PHYSICS 724,Waves and Instabilities in Plasmas,,,354,2
-70,21,7,1,N E/E C E/PHYSICS 725,Plasma Kinetic Theory and Radiation Processes,,,354,2
-70,21,8,1,N E/E C E/PHYSICS 726,Plasma Magnetohydrodynamics,,,354,2
-70,23,1,1,N E/MED PHYS 506,Monte Carlo Radiation Transport,,,355,1
-70,23,2,1,M E 573,Computational Fluid Dynamics,,,355,1
-70,23,3,1,E M A 605,Introduction to Finite Elements,,,355,1
-70,23,4,1,E C E 742,Computational Methods in Electromagnetics,,,355,1
-70,25,1,1,E P/E M A 476,Introduction to Scientific Computing for Engineering Physics,,,355,1
-70,25,2,1,COMP SCI 300,Programming II,,,355,1
-70,25,3,1,COMP SCI/MATH 513,Numerical Linear Algebra,,,355,1
-70,25,4,1,COMP SCI/MATH 514,Numerical Analysis,,,355,1
-70,25,5,1,COMP SCI/I SY E/MATH/STAT 525,Linear Optimization,,,355,1
-70,25,6,1,COMP SCI/E C E/M E 532,Matrix Methods in Machine Learning,,,355,1
-70,25,7,1,COMP SCI/E C E/M E 539,Introduction to Artificial Neural Networks,,,355,1
-70,25,8,1,COMP SCI 540,Introduction to Artificial Intelligence,,,355,1
-70,25,9,1,COMP SCI/E C E 561,Probability and Information Theory in Machine Learning,,,355,1
-70,25,10,1,COMP SCI 577,Introduction to Algorithms,,,355,1
-70,25,11,1,COMP SCI/MATH 714,Methods of Computational Mathematics I,,,355,1
-70,25,12,1,COMP SCI/MATH 715,Methods of Computational Mathematics II,,,355,1
-70,25,13,1,M E 459,Computing Concepts for Applications in Engineering,,,355,1
-70,25,14,1,M E/COMP SCI/E C E/E M A/E P 759,High Performance Computing for Applications in Engineering,,,355,1
-70,32,1,1,ENGL 100,Introduction to College Composition,,,355,2
-70,32,1,2,COM ARTS 100,Introduction to Speech Composition,,,355,2
-70,32,1,3,LSC 100,Science and Storytelling,,,355,2
-70,32,1,4,ESL 118,Academic Writing II,,,355,2
-70,32,2,1,INTEREGR 275,Technical Presentations (was EPD 275),,,355,2
-70,32,3,1,INTEREGR 397,Engineering Communication,,,355,2
+70,15,1,1,E P 468,Introduction to Engineering Research,1,1,354,1
+70,15,2,1,E P 469,Research Proposal in Engineering Physics,1,1,354,1
+70,15,3,1,E P 568,Research Practicum in Engineering Physics I,3,3,354,1
+70,15,4,1,E P 569,Research Practicum in Engineering Physics II,3,3,354,1
+70,16,1,1,PHYSICS 551,Solid State Physics,3,3,354,1
+70,17,1,1,E P/E M A 615,Micro- and Nanoscale Mechanics,,,354,1
+70,17,2,1,M S & E 553,Nanomaterials & Nanotechnology,,,354,1
+70,18,1,1,E M A 506,Advanced Mechanics of Materials I,,,354,1
+70,18,2,1,E M A 519,Fracture Mechanics,,,354,1
+70,19,1,1,M S & E 448,Crystallography and X-Ray Diffraction,,,354,1
+70,19,2,1,E M A 611,Advanced Mechanical Testing of Materials,,,354,1
+70,19,3,1,M E 601,Special Topics in Mechanical Engineering (Micro & Nano Fabrication),,,354,2
+70,19,4,1,N E 602,Special Topics in Reactor Engineering (Vacuum Technology Lab),,,354,2
+70,19,5,1,PHYSICS 623,Electronic Aids to Measurement,,,354,2
+70,19,6,1,PHYSICS 625,Applied Optics,,,354,2
+70,19,7,1,M S & E 748,Structural Analysis of Materials,,,354,2
+70,20,1,1,M S & E 333,Microprocessing of Materials,,,354,2
+70,20,2,1,E C E 335,Microelectronic Devices,,,354,2
+70,20,3,1,M S & E 434,Introduction to Thin-Film Deposition Processes,,,354,2
+70,20,4,1,M S & E 441,Deformation of Solids,,,354,2
+70,20,5,1,E C E 445,Semiconductor Physics and Devices,,,354,2
+70,20,6,1,M S & E 451,Introduction to Ceramic Materials,,,354,2
+70,20,7,1,E M A/M S & E 541,Heterogeneous and Multiphase Materials,,,354,2
+70,20,8,1,M S & E 570,Properties of Solid Surfaces,,,354,2
+70,20,9,1,CHEM 630,Selected Topics in Analytical Chemistry,,,354,2
+70,20,10,1,M S & E 756,Structure and Properties of Advanced Electronic Materials,,,354,2
+70,21,1,1,N E/E C E/PHYSICS 525,Introduction to Plasmas,3,3,354,2
+70,21,2,1,N E 526,Laboratory Course in Plasmas,3,3,354,2
+70,22,1,1,N E/E C E/PHYSICS 527,Plasma Confinement and Heating,,,354,2
+70,22,2,1,N E/E C E 528,Plasma Processing and Technology,,,354,2
+70,23,1,1,N E 408,Ionizing Radiation,,,354,2
+70,23,2,1,N E 536,Feasibility of Fusion Power Plants based on Controlled Nuclear Fusion,,,354,2
+70,23,3,1,PHYSICS 415,Thermal Physics,,,354,2
+70,23,4,1,PHYSICS 623,Electronic Aids to Measurement,,,354,2
+70,23,5,1,PHYSICS 625,Applied Optics,,,354,2
+70,23,6,1,N E/E C E/PHYSICS 724,Waves and Instabilities in Plasmas,,,354,2
+70,23,7,1,N E/E C E/PHYSICS 725,Plasma Kinetic Theory and Radiation Processes,,,354,2
+70,23,8,1,N E/E C E/PHYSICS 726,Plasma Magnetohydrodynamics,,,354,2
+70,25,1,1,N E/MED PHYS 506,Monte Carlo Radiation Transport,,,355,1
+70,25,2,1,M E 573,Computational Fluid Dynamics,,,355,1
+70,25,3,1,E M A 605,Introduction to Finite Elements,,,355,1
+70,25,4,1,E C E 742,Computational Methods in Electromagnetics,,,355,1
+70,27,1,1,E P/E M A 476,Introduction to Scientific Computing for Engineering Physics,,,355,1
+70,27,2,1,COMP SCI 300,Programming II,,,355,1
+70,27,3,1,COMP SCI/MATH 513,Numerical Linear Algebra,,,355,1
+70,27,4,1,COMP SCI/MATH 514,Numerical Analysis,,,355,1
+70,27,5,1,COMP SCI/I SY E/MATH/STAT 525,Linear Optimization,,,355,1
+70,27,6,1,COMP SCI/E C E/M E 532,Matrix Methods in Machine Learning,,,355,1
+70,27,7,1,COMP SCI/E C E/M E 539,Introduction to Artificial Neural Networks,,,355,1
+70,27,8,1,COMP SCI 540,Introduction to Artificial Intelligence,,,355,1
+70,27,9,1,COMP SCI/E C E 561,Probability and Information Theory in Machine Learning,,,355,1
+70,27,10,1,COMP SCI 577,Introduction to Algorithms,,,355,1
+70,27,11,1,COMP SCI/MATH 714,Methods of Computational Mathematics I,,,355,1
+70,27,12,1,COMP SCI/MATH 715,Methods of Computational Mathematics II,,,355,1
+70,27,13,1,M E 459,Computing Concepts for Applications in Engineering,,,355,1
+70,27,14,1,M E/COMP SCI/E C E/E M A/E P 759,High Performance Computing for Applications in Engineering,,,355,1
+70,34,1,1,ENGL 100,Introduction to College Composition,,,355,2
+70,34,1,2,COM ARTS 100,Introduction to Speech Composition,,,355,2
+70,34,1,3,LSC 100,Science and Storytelling,,,355,2
+70,34,1,4,ESL 118,Academic Writing II,,,355,2
+70,34,2,1,INTEREGR 275,Technical Presentations (was EPD 275),,,355,2
+70,34,3,1,INTEREGR 397,Engineering Communication,,,355,2
 71,1,1,1,N E/M S & E 423,Nuclear Engineering Materials,3,3,357,2
 71,1,2,1,N E 424,Nuclear Materials Laboratory,1,1,357,2
 71,4,1,1,CIV ENGR 445,Steel Structures I,3,3,358,1
@@ -5616,442 +5616,442 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 83,5,1,1,ANTHRO 370,Field Course in Archaeology,3,6,412,1
 83,6,1,1,ANTHRO 352,Ancient Technology and Invention,,,412,1
 83,6,2,1,ANTHRO 490,Undergraduate Seminar,,,412,1
-84,1,1,1,ART HIST 102,Seeing Through Conspiracy Theories,,,414,1
-84,1,2,1,ART HIST 104,The Art of Diversity: Race and Representation in the Art and Visual Culture of the United States,,,414,2
-84,1,3,1,ART HIST 106,"Have Brush, Will Travel: The Italian Renaissance from Florence to Rome",,,414,2
-84,1,4,1,ART HIST 107,"The Body, Sex, & Health in Art",,,414,2
-84,1,5,1,ART HIST/RELIG ST 115,Religion and Art,,,414,2
-84,1,6,1,ART HIST 130,Seeing Race: Anti-Racism and Visual Culture,,,414,2
-84,1,7,1,ART HIST/ASIAN 179,Passage Through India: South Asia's Global Architectural Histories,,,414,2
-84,1,8,1,ART HIST 201,History of Western Art I: From Pyramids to Cathedrals,,,414,2
-84,1,9,1,ART HIST 202,History of Western Art II: From Renaissance to Contemporary,,,414,2
-84,1,10,1,ART HIST 205,Global Arts,,,414,2
-84,1,11,1,ART HIST 206,Survey of Photography: 1839 to 1989,,,414,2
-84,1,12,1,ART HIST 210,A History of the World in 20 Buildings,,,414,2
-84,1,13,1,ART HIST 227,The Modernist Revolution,,,414,2
-84,1,14,1,ART HIST/ENVIR ST/GEOG/HISTORY/LAND ARC 239,Making the American Landscape,,,414,2
-84,1,15,1,ART HIST/AFROAMER 241,Introduction to African Art and Architecture,,,414,2
-84,1,16,1,ART HIST/AFROAMER 242,Introduction to Afro-American Art,,,414,2
-84,1,17,1,ART HIST/ANTHRO/DS/HISTORY/LAND ARC 264,Dimensions of Material Culture,,,414,2
-84,2,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,414,2
-84,2,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,414,2
-84,2,3,1,ART HIST 302,Greek Sculpture,,,414,2
-84,2,4,1,ART HIST 303,Topics in Art History,,,414,2
-84,2,5,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,414,2
-84,2,6,1,ART HIST 305,History of Islamic Art and Architecture,,,414,2
-84,2,7,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,414,2
-84,2,8,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,414,2
-84,2,9,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,414,2
-84,2,10,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,415,1
-84,2,11,1,ART HIST 320,Italian Renaissance Art,,,415,1
-84,2,12,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,415,1
-84,2,13,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,415,1
-84,2,14,1,ART HIST 336,Study Abroad in Renaissance/ Baroque/Northern Art,,,415,1
-84,2,15,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,415,1
-84,2,16,1,ART HIST 338,Study Abroad in African/Asian Art,,,415,1
-84,2,17,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,415,1
-84,2,18,1,ART HIST 350,19th Century Painting in Europe,,,415,1
-84,2,19,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,415,1
-84,2,20,1,ART HIST 355,History of Photography,,,415,1
-84,2,21,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,415,1
-84,2,22,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,415,1
-84,2,23,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,415,1
-84,2,24,1,ART HIST 365,The Concept of Contemporary Art,,,415,1
-84,2,25,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,415,1
-84,2,26,1,ART HIST/ASIAN 379,Cities of Asia,,,415,1
-84,3,1,1,ART HIST 403,Topics in Art History,,,415,1
-84,3,2,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,415,1
-84,3,3,1,ART HIST 407,Topics in Nineteenth Century Art,,,415,1
-84,3,4,1,ART HIST 408,Topics in Twentieth-Century Art,,,415,1
-84,3,5,1,ART HIST 409,Topics in Contemporary Art,,,415,1
-84,3,6,1,ART HIST 411,Topics in Asian Art,,,415,1
-84,3,7,1,ART HIST 412,Topics in African and African Diaspora Art History,,,415,1
-84,3,8,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,415,1
-84,3,9,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,415,1
-84,3,10,1,ART HIST 420,Topics in Italian Renaissance Art,,,415,1
-84,3,11,1,ART HIST/ASIAN 428,Visual Cultures of India,,,415,1
-84,3,12,1,ART HIST 430,Topics in Visual Culture,,,415,1
-84,3,13,1,ART HIST 431,Topics in Theory,,,415,1
-84,3,14,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,415,1
-84,3,15,1,ART HIST 436,Study Abroad in Renaissance/ Baroque/Northern Art,,,415,1
-84,3,16,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,415,2
-84,3,17,1,ART HIST 438,Study Abroad in African/Asian Art,,,415,2
-84,3,18,1,ART HIST 440,Art and Power in the Arab World,,,415,2
-84,3,19,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,415,2
-84,3,20,1,ART HIST 468,Frank Lloyd Wright,,,415,2
-84,3,21,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,415,2
-84,3,22,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,415,2
-84,3,23,1,ART HIST 480,Global Modernisms,,,415,2
-84,3,24,1,ART HIST 481,The Art of Our Time,,,415,2
-84,3,25,1,ART HIST 601,Introduction to Museum Studies I,,,415,2
-84,3,26,1,ART HIST 602,Introduction to Museum Studies II,,,415,2
-84,3,27,1,ART HIST 603,Curatorial Studies Colloquium,,,415,2
-84,4,1,1,ART HIST 500,Proseminar: Special Topics in Art History,,,415,2
-84,4,2,1,ART HIST 505,Proseminar in Ancient Art,,,415,2
-84,4,3,1,ART HIST 506,Curatorial Studies Exhibition Practice,,,415,2
-84,4,4,1,ART HIST 510,Proseminar in Islamic Art and Architecture,,,415,2
-84,4,5,1,ART HIST 515,Proseminar in Medieval Art,,,415,2
-84,4,6,1,ART HIST 535,Proseminar in Northern European Painting,,,415,2
-84,4,7,1,ART HIST 555,Proseminar in 19th Century European Art,,,415,2
-84,4,8,1,ART HIST 556,Proseminar in 20th Century European Art,,,415,2
-84,4,9,1,ART HIST 563,Proseminar in Material Culture,,,415,2
-84,4,10,1,ART HIST 567,Proseminar in American Architecture,,,415,2
-84,4,11,1,ART HIST 575,Proseminar in Japanese Art,,,415,2
-84,4,12,1,ART HIST 576,Proseminar in Chinese Art,,,415,2
-84,4,13,1,ART HIST/ASIAN 621,"Mapping, Making, and Representing Colonial Spaces",,,415,2
-84,7,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,415,2
-84,7,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,415,2
-84,7,3,1,ART HIST 302,Greek Sculpture,,,415,2
-84,7,4,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,415,2
-84,7,5,1,ART HIST 305,History of Islamic Art and Architecture,,,416,1
-84,7,6,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,416,1
-84,7,7,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,416,1
-84,7,8,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,416,1
-84,7,9,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,416,1
-84,7,10,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,416,1
-84,7,11,1,ART HIST/ASIAN 379,Cities of Asia,,,416,1
-84,7,12,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,416,1
-84,7,13,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,416,1
-84,7,14,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,416,1
-84,7,15,1,ART HIST/ASIAN 428,Visual Cultures of India,,,416,1
-84,7,16,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,416,1
-84,7,17,1,ART HIST 440,Art and Power in the Arab World,,,416,1
-84,7,18,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,416,1
-84,7,19,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,416,1
-84,8,1,1,ART HIST 305,History of Islamic Art and Architecture,,,416,1
-84,8,2,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,416,1
-84,8,3,1,ART HIST 320,Italian Renaissance Art,,,416,1
-84,8,4,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,416,1
-84,8,5,1,ART HIST 336,Study Abroad in Renaissance/ Baroque/Northern Art,,,416,1
-84,8,6,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,416,1
-84,8,7,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,416,1
-84,8,8,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,416,1
-84,8,9,1,ART HIST/ASIAN 379,Cities of Asia,,,416,1
-84,8,10,1,ART HIST 420,Topics in Italian Renaissance Art,,,416,1
-84,8,11,1,ART HIST 436,Study Abroad in Renaissance/ Baroque/Northern Art,,,416,1
-84,8,12,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,416,1
-84,9,1,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,416,2
-84,9,2,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,416,2
-84,9,3,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,416,2
-84,9,4,1,ART HIST 350,19th Century Painting in Europe,,,416,2
-84,9,5,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,416,2
-84,9,6,1,ART HIST 355,History of Photography,,,416,2
-84,9,7,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,416,2
-84,9,8,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,416,2
-84,9,9,1,ART HIST/ASIAN 379,Cities of Asia,,,416,2
-84,9,10,1,ART HIST 407,Topics in Nineteenth Century Art,,,416,2
-84,9,11,1,ART HIST 408,Topics in Twentieth-Century Art,,,416,2
-84,9,12,1,ART HIST/ASIAN 428,Visual Cultures of India,,,416,2
-84,9,13,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,416,2
-84,9,14,1,ART HIST 440,Art and Power in the Arab World,,,416,2
-84,9,15,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,416,2
-84,9,16,1,ART HIST 468,Frank Lloyd Wright,,,416,2
-84,9,17,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,416,2
-84,10,1,1,ART HIST 480,Global Modernisms,3,3,416,2
-84,11,1,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,416,2
-84,11,2,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,416,2
-84,11,3,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,416,2
-84,11,4,1,ART HIST 355,History of Photography,,,416,2
-84,11,5,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,416,2
-84,11,6,1,ART HIST 365,The Concept of Contemporary Art,,,416,2
-84,11,7,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,416,2
-84,11,8,1,ART HIST/ASIAN 379,Cities of Asia,,,416,2
-84,11,9,1,ART HIST 408,Topics in Twentieth-Century Art,,,416,2
-84,11,10,1,ART HIST 409,Topics in Contemporary Art,,,416,2
-84,11,11,1,ART HIST/ASIAN 428,Visual Cultures of India,,,416,2
-84,11,12,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,416,2
-84,11,13,1,ART HIST 440,Art and Power in the Arab World,,,417,1
-84,11,14,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,417,1
-84,11,15,1,ART HIST 468,Frank Lloyd Wright,,,417,1
-84,11,16,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,417,1
-84,11,17,1,ART HIST 480,Global Modernisms,,,417,1
-84,11,18,1,ART HIST 481,The Art of Our Time,,,417,1
-84,13,1,1,ART HIST/AFROAMER 242,Introduction to Afro-American Art,,,417,1
-84,13,2,1,ART HIST 305,History of Islamic Art and Architecture,,,417,1
-84,13,3,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,417,1
-84,13,4,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,417,1
-84,13,5,1,ART HIST/ASIAN 379,Cities of Asia,,,417,1
-84,13,6,1,ART HIST 412,Topics in African and African Diaspora Art History,,,417,1
-84,13,7,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,417,1
-84,13,8,1,ART HIST 481,The Art of Our Time,,,417,1
-84,14,1,1,ART HIST 305,History of Islamic Art and Architecture,,,417,1
-84,14,2,1,ART HIST 338,Study Abroad in African/Asian Art,,,417,1
-84,14,3,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,417,1
-84,14,4,1,ART HIST/ASIAN 379,Cities of Asia,,,417,1
-84,14,5,1,ART HIST 412,Topics in African and African Diaspora Art History,,,417,1
-84,14,6,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,417,1
-84,14,7,1,ART HIST 440,Art and Power in the Arab World,,,417,1
-84,14,8,1,ART HIST 480,Global Modernisms,,,417,1
-84,15,1,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,417,1
-84,15,2,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,417,1
-84,15,3,1,ART HIST 338,Study Abroad in African/Asian Art,,,417,1
+84,2,1,1,ART HIST 102,Seeing Through Conspiracy Theories,,,414,1
+84,2,2,1,ART HIST 104,The Art of Diversity: Race and Representation in the Art and Visual Culture of the United States,,,414,2
+84,2,3,1,ART HIST 106,"Have Brush, Will Travel: The Italian Renaissance from Florence to Rome",,,414,2
+84,2,4,1,ART HIST 107,"The Body, Sex, & Health in Art",,,414,2
+84,2,5,1,ART HIST/RELIG ST 115,Religion and Art,,,414,2
+84,2,6,1,ART HIST 130,Seeing Race: Anti-Racism and Visual Culture,,,414,2
+84,2,7,1,ART HIST/ASIAN 179,Passage Through India: South Asia's Global Architectural Histories,,,414,2
+84,2,8,1,ART HIST 201,History of Western Art I: From Pyramids to Cathedrals,,,414,2
+84,2,9,1,ART HIST 202,History of Western Art II: From Renaissance to Contemporary,,,414,2
+84,2,10,1,ART HIST 205,Global Arts,,,414,2
+84,2,11,1,ART HIST 206,Survey of Photography: 1839 to 1989,,,414,2
+84,2,12,1,ART HIST 210,A History of the World in 20 Buildings,,,414,2
+84,2,13,1,ART HIST 227,The Modernist Revolution,,,414,2
+84,2,14,1,ART HIST/ENVIR ST/GEOG/HISTORY/LAND ARC 239,Making the American Landscape,,,414,2
+84,2,15,1,ART HIST/AFROAMER 241,Introduction to African Art and Architecture,,,414,2
+84,2,16,1,ART HIST/AFROAMER 242,Introduction to Afro-American Art,,,414,2
+84,2,17,1,ART HIST/ANTHRO/DS/HISTORY/LAND ARC 264,Dimensions of Material Culture,,,414,2
+84,3,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,414,2
+84,3,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,414,2
+84,3,3,1,ART HIST 302,Greek Sculpture,,,414,2
+84,3,4,1,ART HIST 303,Topics in Art History,,,414,2
+84,3,5,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,414,2
+84,3,6,1,ART HIST 305,History of Islamic Art and Architecture,,,414,2
+84,3,7,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,414,2
+84,3,8,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,414,2
+84,3,9,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,414,2
+84,3,10,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,415,1
+84,3,11,1,ART HIST 320,Italian Renaissance Art,,,415,1
+84,3,12,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,415,1
+84,3,13,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,415,1
+84,3,14,1,ART HIST 336,Study Abroad in Renaissance/ Baroque/Northern Art,,,415,1
+84,3,15,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,415,1
+84,3,16,1,ART HIST 338,Study Abroad in African/Asian Art,,,415,1
+84,3,17,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,415,1
+84,3,18,1,ART HIST 350,19th Century Painting in Europe,,,415,1
+84,3,19,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,415,1
+84,3,20,1,ART HIST 355,History of Photography,,,415,1
+84,3,21,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,415,1
+84,3,22,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,415,1
+84,3,23,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,415,1
+84,3,24,1,ART HIST 365,The Concept of Contemporary Art,,,415,1
+84,3,25,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,415,1
+84,3,26,1,ART HIST/ASIAN 379,Cities of Asia,,,415,1
+84,4,1,1,ART HIST 403,Topics in Art History,,,415,1
+84,4,2,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,415,1
+84,4,3,1,ART HIST 407,Topics in Nineteenth Century Art,,,415,1
+84,4,4,1,ART HIST 408,Topics in Twentieth-Century Art,,,415,1
+84,4,5,1,ART HIST 409,Topics in Contemporary Art,,,415,1
+84,4,6,1,ART HIST 411,Topics in Asian Art,,,415,1
+84,4,7,1,ART HIST 412,Topics in African and African Diaspora Art History,,,415,1
+84,4,8,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,415,1
+84,4,9,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,415,1
+84,4,10,1,ART HIST 420,Topics in Italian Renaissance Art,,,415,1
+84,4,11,1,ART HIST/ASIAN 428,Visual Cultures of India,,,415,1
+84,4,12,1,ART HIST 430,Topics in Visual Culture,,,415,1
+84,4,13,1,ART HIST 431,Topics in Theory,,,415,1
+84,4,14,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,415,1
+84,4,15,1,ART HIST 436,Study Abroad in Renaissance/ Baroque/Northern Art,,,415,1
+84,4,16,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,415,2
+84,4,17,1,ART HIST 438,Study Abroad in African/Asian Art,,,415,2
+84,4,18,1,ART HIST 440,Art and Power in the Arab World,,,415,2
+84,4,19,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,415,2
+84,4,20,1,ART HIST 468,Frank Lloyd Wright,,,415,2
+84,4,21,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,415,2
+84,4,22,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,415,2
+84,4,23,1,ART HIST 480,Global Modernisms,,,415,2
+84,4,24,1,ART HIST 481,The Art of Our Time,,,415,2
+84,4,25,1,ART HIST 601,Introduction to Museum Studies I,,,415,2
+84,4,26,1,ART HIST 602,Introduction to Museum Studies II,,,415,2
+84,4,27,1,ART HIST 603,Curatorial Studies Colloquium,,,415,2
+84,5,1,1,ART HIST 500,Proseminar: Special Topics in Art History,,,415,2
+84,5,2,1,ART HIST 505,Proseminar in Ancient Art,,,415,2
+84,5,3,1,ART HIST 506,Curatorial Studies Exhibition Practice,,,415,2
+84,5,4,1,ART HIST 510,Proseminar in Islamic Art and Architecture,,,415,2
+84,5,5,1,ART HIST 515,Proseminar in Medieval Art,,,415,2
+84,5,6,1,ART HIST 535,Proseminar in Northern European Painting,,,415,2
+84,5,7,1,ART HIST 555,Proseminar in 19th Century European Art,,,415,2
+84,5,8,1,ART HIST 556,Proseminar in 20th Century European Art,,,415,2
+84,5,9,1,ART HIST 563,Proseminar in Material Culture,,,415,2
+84,5,10,1,ART HIST 567,Proseminar in American Architecture,,,415,2
+84,5,11,1,ART HIST 575,Proseminar in Japanese Art,,,415,2
+84,5,12,1,ART HIST 576,Proseminar in Chinese Art,,,415,2
+84,5,13,1,ART HIST/ASIAN 621,"Mapping, Making, and Representing Colonial Spaces",,,415,2
+84,8,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,415,2
+84,8,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,415,2
+84,8,3,1,ART HIST 302,Greek Sculpture,,,415,2
+84,8,4,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,415,2
+84,8,5,1,ART HIST 305,History of Islamic Art and Architecture,,,416,1
+84,8,6,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,416,1
+84,8,7,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,416,1
+84,8,8,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,416,1
+84,8,9,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,416,1
+84,8,10,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,416,1
+84,8,11,1,ART HIST/ASIAN 379,Cities of Asia,,,416,1
+84,8,12,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,416,1
+84,8,13,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,416,1
+84,8,14,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,416,1
+84,8,15,1,ART HIST/ASIAN 428,Visual Cultures of India,,,416,1
+84,8,16,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,416,1
+84,8,17,1,ART HIST 440,Art and Power in the Arab World,,,416,1
+84,8,18,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,416,1
+84,8,19,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,416,1
+84,9,1,1,ART HIST 305,History of Islamic Art and Architecture,,,416,1
+84,9,2,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,416,1
+84,9,3,1,ART HIST 320,Italian Renaissance Art,,,416,1
+84,9,4,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,416,1
+84,9,5,1,ART HIST 336,Study Abroad in Renaissance/ Baroque/Northern Art,,,416,1
+84,9,6,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,416,1
+84,9,7,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,416,1
+84,9,8,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,416,1
+84,9,9,1,ART HIST/ASIAN 379,Cities of Asia,,,416,1
+84,9,10,1,ART HIST 420,Topics in Italian Renaissance Art,,,416,1
+84,9,11,1,ART HIST 436,Study Abroad in Renaissance/ Baroque/Northern Art,,,416,1
+84,9,12,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,416,1
+84,10,1,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,416,2
+84,10,2,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,416,2
+84,10,3,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,416,2
+84,10,4,1,ART HIST 350,19th Century Painting in Europe,,,416,2
+84,10,5,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,416,2
+84,10,6,1,ART HIST 355,History of Photography,,,416,2
+84,10,7,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,416,2
+84,10,8,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,416,2
+84,10,9,1,ART HIST/ASIAN 379,Cities of Asia,,,416,2
+84,10,10,1,ART HIST 407,Topics in Nineteenth Century Art,,,416,2
+84,10,11,1,ART HIST 408,Topics in Twentieth-Century Art,,,416,2
+84,10,12,1,ART HIST/ASIAN 428,Visual Cultures of India,,,416,2
+84,10,13,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,416,2
+84,10,14,1,ART HIST 440,Art and Power in the Arab World,,,416,2
+84,10,15,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,416,2
+84,10,16,1,ART HIST 468,Frank Lloyd Wright,,,416,2
+84,10,17,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,416,2
+84,11,1,1,ART HIST 480,Global Modernisms,3,3,416,2
+84,12,1,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,416,2
+84,12,2,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,416,2
+84,12,3,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,416,2
+84,12,4,1,ART HIST 355,History of Photography,,,416,2
+84,12,5,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,416,2
+84,12,6,1,ART HIST 365,The Concept of Contemporary Art,,,416,2
+84,12,7,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,416,2
+84,12,8,1,ART HIST/ASIAN 379,Cities of Asia,,,416,2
+84,12,9,1,ART HIST 408,Topics in Twentieth-Century Art,,,416,2
+84,12,10,1,ART HIST 409,Topics in Contemporary Art,,,416,2
+84,12,11,1,ART HIST/ASIAN 428,Visual Cultures of India,,,416,2
+84,12,12,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,416,2
+84,12,13,1,ART HIST 440,Art and Power in the Arab World,,,417,1
+84,12,14,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,417,1
+84,12,15,1,ART HIST 468,Frank Lloyd Wright,,,417,1
+84,12,16,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,417,1
+84,12,17,1,ART HIST 480,Global Modernisms,,,417,1
+84,12,18,1,ART HIST 481,The Art of Our Time,,,417,1
+84,14,1,1,ART HIST/AFROAMER 242,Introduction to Afro-American Art,,,417,1
+84,14,2,1,ART HIST 305,History of Islamic Art and Architecture,,,417,1
+84,14,3,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,417,1
+84,14,4,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,417,1
+84,14,5,1,ART HIST/ASIAN 379,Cities of Asia,,,417,1
+84,14,6,1,ART HIST 412,Topics in African and African Diaspora Art History,,,417,1
+84,14,7,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,417,1
+84,14,8,1,ART HIST 481,The Art of Our Time,,,417,1
+84,15,1,1,ART HIST 305,History of Islamic Art and Architecture,,,417,1
+84,15,2,1,ART HIST 338,Study Abroad in African/Asian Art,,,417,1
+84,15,3,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,417,1
 84,15,4,1,ART HIST/ASIAN 379,Cities of Asia,,,417,1
-84,15,5,1,ART HIST 411,Topics in Asian Art,,,417,2
-84,15,6,1,ART HIST/ASIAN 428,Visual Cultures of India,,,417,2
-84,15,7,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,417,2
-84,15,8,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,417,2
-84,15,9,1,ART HIST 480,Global Modernisms,,,417,2
-84,16,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,417,2
-84,16,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,417,2
-84,16,3,1,ART HIST 302,Greek Sculpture,,,417,2
-84,16,4,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,417,2
-84,16,5,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,417,2
-84,16,6,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,417,2
-84,16,7,1,ART HIST 320,Italian Renaissance Art,,,417,2
-84,16,8,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,417,2
-84,16,9,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,417,2
-84,16,10,1,ART HIST 350,19th Century Painting in Europe,,,417,2
-84,16,11,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,417,2
-84,16,12,1,ART HIST 355,History of Photography,,,417,2
-84,16,13,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,417,2
-84,16,14,1,ART HIST 365,The Concept of Contemporary Art,,,417,2
-84,16,15,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,417,2
-84,16,16,1,ART HIST 407,Topics in Nineteenth Century Art,,,417,2
-84,16,17,1,ART HIST 408,Topics in Twentieth-Century Art,,,417,2
-84,16,18,1,ART HIST 409,Topics in Contemporary Art,,,417,2
-84,16,19,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,417,2
-84,16,20,1,ART HIST 420,Topics in Italian Renaissance Art,,,417,2
-84,16,21,1,ART HIST 481,The Art of Our Time,,,417,2
-84,17,1,1,ART HIST 355,History of Photography,,,417,2
-84,17,2,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,417,2
-84,17,3,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,417,2
-84,17,4,1,ART HIST 365,The Concept of Contemporary Art,,,417,2
-84,17,5,1,ART HIST 409,Topics in Contemporary Art,,,417,2
-84,17,6,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,417,2
-84,17,7,1,ART HIST 468,Frank Lloyd Wright,,,418,1
-84,17,8,1,ART HIST 480,Global Modernisms,,,418,1
-84,17,9,1,ART HIST 481,The Art of Our Time,,,418,1
-84,18,1,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,418,1
-84,18,2,1,ART HIST 355,History of Photography,,,418,1
-84,18,3,1,ART HIST 365,The Concept of Contemporary Art,,,418,1
-84,18,4,1,ART HIST 409,Topics in Contemporary Art,,,418,1
-84,18,5,1,ART HIST/ASIAN 428,Visual Cultures of India,,,418,1
-84,18,6,1,ART HIST 430,Topics in Visual Culture,,,418,1
-84,18,7,1,ART HIST 431,Topics in Theory,,,418,1
-84,18,8,1,ART HIST 481,The Art of Our Time,,,418,1
-84,18,9,1,ART HIST 601,Introduction to Museum Studies I,,,418,1
-84,18,10,1,ART HIST 602,Introduction to Museum Studies II,,,418,1
-84,18,11,1,ART HIST 603,Curatorial Studies Colloquium,,,418,1
-84,18,12,1,ART HIST/ASIAN 621,"Mapping, Making, and Representing Colonial Spaces",,,418,1
-84,18,13,1,ART HIST/HISTORY/JOURN/L I S 650,History of Books and Print Culture in Europe and North America,,,418,1
-85,1,1,1,ART HIST 102,Seeing Through Conspiracy Theories,,,421,1
-85,1,2,1,ART HIST 104,The Art of Diversity: Race and Representation in the Art and Visual Culture of the United States,,,421,1
-85,1,3,1,ART HIST 106,"Have Brush, Will Travel: The Italian Renaissance from Florence to Rome",,,421,1
-85,1,4,1,ART HIST 107,"The Body, Sex, & Health in Art",,,421,1
-85,1,5,1,ART HIST/RELIG ST 115,Religion and Art,,,421,1
-85,1,6,1,ART HIST 130,Seeing Race: Anti-Racism and Visual Culture,,,421,1
-85,1,7,1,ART HIST/ASIAN 179,Passage Through India: South Asia's Global Architectural Histories,,,421,1
-85,1,8,1,ART HIST 201,History of Western Art I: From Pyramids to Cathedrals,,,421,1
-85,1,9,1,ART HIST 202,History of Western Art II: From Renaissance to Contemporary,,,421,1
-85,1,10,1,ART HIST 205,Global Arts,,,421,1
-85,1,11,1,ART HIST 206,Survey of Photography: 1839 to 1989,,,421,1
-85,1,12,1,ART HIST 210,A History of the World in 20 Buildings,,,421,1
-85,1,13,1,ART HIST 227,The Modernist Revolution,,,421,2
-85,1,14,1,ART HIST/ENVIR ST/GEOG/HISTORY/LAND ARC 239,Making the American Landscape,,,421,2
-85,1,15,1,ART HIST/AFROAMER 241,Introduction to African Art and Architecture,,,421,2
-85,1,16,1,ART HIST/AFROAMER 242,Introduction to Afro-American Art,,,421,2
-85,1,17,1,ART HIST/ANTHRO/DS/HISTORY/LAND ARC 264,Dimensions of Material Culture,,,421,2
-85,2,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,421,2
-85,2,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,421,2
-85,2,3,1,ART HIST 302,Greek Sculpture,,,421,2
-85,2,4,1,ART HIST 303,Topics in Art History,,,421,2
-85,2,5,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,421,2
-85,2,6,1,ART HIST 305,History of Islamic Art and Architecture,,,421,2
-85,2,7,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,421,2
-85,2,8,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,421,2
-85,2,9,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,421,2
-85,2,10,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,421,2
-85,2,11,1,ART HIST 320,Italian Renaissance Art,,,421,2
-85,2,12,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,421,2
-85,2,13,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,421,2
-85,2,14,1,ART HIST 336,Study Abroad in Renaissance/ Baroque/Northern Art,,,421,2
-85,2,15,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,421,2
-85,2,16,1,ART HIST 338,Study Abroad in African/Asian Art,,,421,2
-85,2,17,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,421,2
-85,2,18,1,ART HIST 350,19th Century Painting in Europe,,,421,2
-85,2,19,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,421,2
-85,2,20,1,ART HIST 355,History of Photography,,,421,2
-85,2,21,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,421,2
-85,2,22,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,421,2
-85,2,23,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,422,1
-85,2,24,1,ART HIST 365,The Concept of Contemporary Art,,,422,1
-85,2,25,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,422,1
-85,2,26,1,ART HIST/ASIAN 379,Cities of Asia,,,422,1
-85,3,1,1,ART HIST 403,Topics in Art History,,,422,1
-85,3,2,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,422,1
-85,3,3,1,ART HIST 407,Topics in Nineteenth Century Art,,,422,1
-85,3,4,1,ART HIST 408,Topics in Twentieth-Century Art,,,422,1
-85,3,5,1,ART HIST 409,Topics in Contemporary Art,,,422,1
-85,3,6,1,ART HIST 411,Topics in Asian Art,,,422,1
-85,3,7,1,ART HIST 412,Topics in African and African Diaspora Art History,,,422,1
-85,3,8,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,422,1
-85,3,9,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,422,1
-85,3,10,1,ART HIST 420,Topics in Italian Renaissance Art,,,422,1
-85,3,11,1,ART HIST/ASIAN 428,Visual Cultures of India,,,422,1
-85,3,12,1,ART HIST 430,Topics in Visual Culture,,,422,1
-85,3,13,1,ART HIST 431,Topics in Theory,,,422,1
-85,3,14,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,422,1
-85,3,15,1,ART HIST 436,Study Abroad in Renaissance/ Baroque/Northern Art,,,422,1
-85,3,16,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,422,1
-85,3,17,1,ART HIST 438,Study Abroad in African/Asian Art,,,422,1
-85,3,18,1,ART HIST 440,Art and Power in the Arab World,,,422,1
-85,3,19,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,422,1
-85,3,20,1,ART HIST 468,Frank Lloyd Wright,,,422,1
-85,3,21,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,422,1
-85,3,22,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,422,1
-85,3,23,1,ART HIST 480,Global Modernisms,,,422,1
-85,3,24,1,ART HIST 481,The Art of Our Time,,,422,1
-85,3,25,1,ART HIST 601,Introduction to Museum Studies I,,,422,1
-85,3,26,1,ART HIST 602,Introduction to Museum Studies II,,,422,1
-85,3,27,1,ART HIST 603,Curatorial Studies Colloquium,,,422,1
-85,4,1,1,ART HIST 500,Proseminar: Special Topics in Art History,,,422,1
-85,4,2,1,ART HIST 505,Proseminar in Ancient Art,,,422,1
-85,4,3,1,ART HIST 506,Curatorial Studies Exhibition Practice,,,422,1
-85,4,4,1,ART HIST 510,Proseminar in Islamic Art and Architecture,,,422,2
-85,4,5,1,ART HIST 515,Proseminar in Medieval Art,,,422,2
-85,4,6,1,ART HIST 535,Proseminar in Northern European Painting,,,422,2
-85,4,7,1,ART HIST 555,Proseminar in 19th Century European Art,,,422,2
-85,4,8,1,ART HIST 556,Proseminar in 20th Century European Art,,,422,2
-85,4,9,1,ART HIST 563,Proseminar in Material Culture,,,422,2
-85,4,10,1,ART HIST 567,Proseminar in American Architecture,,,422,2
-85,4,11,1,ART HIST 575,Proseminar in Japanese Art,,,422,2
-85,4,12,1,ART HIST 576,Proseminar in Chinese Art,,,422,2
-85,4,13,1,ART HIST/ASIAN 621,"Mapping, Making, and Representing Colonial Spaces",,,422,2
-85,7,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,422,2
-85,7,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,422,2
-85,7,3,1,ART HIST 302,Greek Sculpture,,,422,2
-85,7,4,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,422,2
-85,7,5,1,ART HIST 305,History of Islamic Art and Architecture,,,422,2
-85,7,6,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,422,2
-85,7,7,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,422,2
-85,7,8,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,422,2
-85,7,9,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,422,2
-85,7,10,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,422,2
-85,7,11,1,ART HIST/ASIAN 379,Cities of Asia,,,422,2
-85,7,12,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,422,2
-85,7,13,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,422,2
-85,7,14,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,422,2
-85,7,15,1,ART HIST/ASIAN 428,Visual Cultures of India,,,422,2
-85,7,16,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,423,1
-85,7,17,1,ART HIST 440,Art and Power in the Arab World,,,423,1
-85,7,18,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,423,1
-85,7,19,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,423,1
-85,8,1,1,ART HIST 305,History of Islamic Art and Architecture,,,423,1
-85,8,2,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,423,1
-85,8,3,1,ART HIST 320,Italian Renaissance Art,,,423,1
-85,8,4,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,423,1
-85,8,5,1,ART HIST 336,Study Abroad in Renaissance/ Baroque/Northern Art,,,423,1
-85,8,6,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,423,1
-85,8,7,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,423,1
-85,8,8,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,423,1
-85,8,9,1,ART HIST/ASIAN 379,Cities of Asia,,,423,1
-85,8,10,1,ART HIST 420,Topics in Italian Renaissance Art,,,423,1
-85,8,11,1,ART HIST 436,Study Abroad in Renaissance/ Baroque/Northern Art,,,423,1
-85,8,12,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,423,1
-85,9,1,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,423,1
-85,9,2,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,423,1
-85,9,3,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,423,1
-85,9,4,1,ART HIST 350,19th Century Painting in Europe,,,423,1
-85,9,5,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,423,1
-85,9,6,1,ART HIST 355,History of Photography,,,423,1
-85,9,7,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,423,1
-85,9,8,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,423,1
+84,15,5,1,ART HIST 412,Topics in African and African Diaspora Art History,,,417,1
+84,15,6,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,417,1
+84,15,7,1,ART HIST 440,Art and Power in the Arab World,,,417,1
+84,15,8,1,ART HIST 480,Global Modernisms,,,417,1
+84,16,1,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,417,1
+84,16,2,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,417,1
+84,16,3,1,ART HIST 338,Study Abroad in African/Asian Art,,,417,1
+84,16,4,1,ART HIST/ASIAN 379,Cities of Asia,,,417,1
+84,16,5,1,ART HIST 411,Topics in Asian Art,,,417,2
+84,16,6,1,ART HIST/ASIAN 428,Visual Cultures of India,,,417,2
+84,16,7,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,417,2
+84,16,8,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,417,2
+84,16,9,1,ART HIST 480,Global Modernisms,,,417,2
+84,17,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,417,2
+84,17,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,417,2
+84,17,3,1,ART HIST 302,Greek Sculpture,,,417,2
+84,17,4,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,417,2
+84,17,5,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,417,2
+84,17,6,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,417,2
+84,17,7,1,ART HIST 320,Italian Renaissance Art,,,417,2
+84,17,8,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,417,2
+84,17,9,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,417,2
+84,17,10,1,ART HIST 350,19th Century Painting in Europe,,,417,2
+84,17,11,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,417,2
+84,17,12,1,ART HIST 355,History of Photography,,,417,2
+84,17,13,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,417,2
+84,17,14,1,ART HIST 365,The Concept of Contemporary Art,,,417,2
+84,17,15,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,417,2
+84,17,16,1,ART HIST 407,Topics in Nineteenth Century Art,,,417,2
+84,17,17,1,ART HIST 408,Topics in Twentieth-Century Art,,,417,2
+84,17,18,1,ART HIST 409,Topics in Contemporary Art,,,417,2
+84,17,19,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,417,2
+84,17,20,1,ART HIST 420,Topics in Italian Renaissance Art,,,417,2
+84,17,21,1,ART HIST 481,The Art of Our Time,,,417,2
+84,18,1,1,ART HIST 355,History of Photography,,,417,2
+84,18,2,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,417,2
+84,18,3,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,417,2
+84,18,4,1,ART HIST 365,The Concept of Contemporary Art,,,417,2
+84,18,5,1,ART HIST 409,Topics in Contemporary Art,,,417,2
+84,18,6,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,417,2
+84,18,7,1,ART HIST 468,Frank Lloyd Wright,,,418,1
+84,18,8,1,ART HIST 480,Global Modernisms,,,418,1
+84,18,9,1,ART HIST 481,The Art of Our Time,,,418,1
+84,19,1,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,418,1
+84,19,2,1,ART HIST 355,History of Photography,,,418,1
+84,19,3,1,ART HIST 365,The Concept of Contemporary Art,,,418,1
+84,19,4,1,ART HIST 409,Topics in Contemporary Art,,,418,1
+84,19,5,1,ART HIST/ASIAN 428,Visual Cultures of India,,,418,1
+84,19,6,1,ART HIST 430,Topics in Visual Culture,,,418,1
+84,19,7,1,ART HIST 431,Topics in Theory,,,418,1
+84,19,8,1,ART HIST 481,The Art of Our Time,,,418,1
+84,19,9,1,ART HIST 601,Introduction to Museum Studies I,,,418,1
+84,19,10,1,ART HIST 602,Introduction to Museum Studies II,,,418,1
+84,19,11,1,ART HIST 603,Curatorial Studies Colloquium,,,418,1
+84,19,12,1,ART HIST/ASIAN 621,"Mapping, Making, and Representing Colonial Spaces",,,418,1
+84,19,13,1,ART HIST/HISTORY/JOURN/L I S 650,History of Books and Print Culture in Europe and North America,,,418,1
+85,2,1,1,ART HIST 102,Seeing Through Conspiracy Theories,,,421,1
+85,2,2,1,ART HIST 104,The Art of Diversity: Race and Representation in the Art and Visual Culture of the United States,,,421,1
+85,2,3,1,ART HIST 106,"Have Brush, Will Travel: The Italian Renaissance from Florence to Rome",,,421,1
+85,2,4,1,ART HIST 107,"The Body, Sex, & Health in Art",,,421,1
+85,2,5,1,ART HIST/RELIG ST 115,Religion and Art,,,421,1
+85,2,6,1,ART HIST 130,Seeing Race: Anti-Racism and Visual Culture,,,421,1
+85,2,7,1,ART HIST/ASIAN 179,Passage Through India: South Asia's Global Architectural Histories,,,421,1
+85,2,8,1,ART HIST 201,History of Western Art I: From Pyramids to Cathedrals,,,421,1
+85,2,9,1,ART HIST 202,History of Western Art II: From Renaissance to Contemporary,,,421,1
+85,2,10,1,ART HIST 205,Global Arts,,,421,1
+85,2,11,1,ART HIST 206,Survey of Photography: 1839 to 1989,,,421,1
+85,2,12,1,ART HIST 210,A History of the World in 20 Buildings,,,421,1
+85,2,13,1,ART HIST 227,The Modernist Revolution,,,421,2
+85,2,14,1,ART HIST/ENVIR ST/GEOG/HISTORY/LAND ARC 239,Making the American Landscape,,,421,2
+85,2,15,1,ART HIST/AFROAMER 241,Introduction to African Art and Architecture,,,421,2
+85,2,16,1,ART HIST/AFROAMER 242,Introduction to Afro-American Art,,,421,2
+85,2,17,1,ART HIST/ANTHRO/DS/HISTORY/LAND ARC 264,Dimensions of Material Culture,,,421,2
+85,3,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,421,2
+85,3,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,421,2
+85,3,3,1,ART HIST 302,Greek Sculpture,,,421,2
+85,3,4,1,ART HIST 303,Topics in Art History,,,421,2
+85,3,5,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,421,2
+85,3,6,1,ART HIST 305,History of Islamic Art and Architecture,,,421,2
+85,3,7,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,421,2
+85,3,8,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,421,2
+85,3,9,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,421,2
+85,3,10,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,421,2
+85,3,11,1,ART HIST 320,Italian Renaissance Art,,,421,2
+85,3,12,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,421,2
+85,3,13,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,421,2
+85,3,14,1,ART HIST 336,Study Abroad in Renaissance/ Baroque/Northern Art,,,421,2
+85,3,15,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,421,2
+85,3,16,1,ART HIST 338,Study Abroad in African/Asian Art,,,421,2
+85,3,17,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,421,2
+85,3,18,1,ART HIST 350,19th Century Painting in Europe,,,421,2
+85,3,19,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,421,2
+85,3,20,1,ART HIST 355,History of Photography,,,421,2
+85,3,21,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,421,2
+85,3,22,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,421,2
+85,3,23,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,422,1
+85,3,24,1,ART HIST 365,The Concept of Contemporary Art,,,422,1
+85,3,25,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,422,1
+85,3,26,1,ART HIST/ASIAN 379,Cities of Asia,,,422,1
+85,4,1,1,ART HIST 403,Topics in Art History,,,422,1
+85,4,2,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,422,1
+85,4,3,1,ART HIST 407,Topics in Nineteenth Century Art,,,422,1
+85,4,4,1,ART HIST 408,Topics in Twentieth-Century Art,,,422,1
+85,4,5,1,ART HIST 409,Topics in Contemporary Art,,,422,1
+85,4,6,1,ART HIST 411,Topics in Asian Art,,,422,1
+85,4,7,1,ART HIST 412,Topics in African and African Diaspora Art History,,,422,1
+85,4,8,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,422,1
+85,4,9,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,422,1
+85,4,10,1,ART HIST 420,Topics in Italian Renaissance Art,,,422,1
+85,4,11,1,ART HIST/ASIAN 428,Visual Cultures of India,,,422,1
+85,4,12,1,ART HIST 430,Topics in Visual Culture,,,422,1
+85,4,13,1,ART HIST 431,Topics in Theory,,,422,1
+85,4,14,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,422,1
+85,4,15,1,ART HIST 436,Study Abroad in Renaissance/ Baroque/Northern Art,,,422,1
+85,4,16,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,422,1
+85,4,17,1,ART HIST 438,Study Abroad in African/Asian Art,,,422,1
+85,4,18,1,ART HIST 440,Art and Power in the Arab World,,,422,1
+85,4,19,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,422,1
+85,4,20,1,ART HIST 468,Frank Lloyd Wright,,,422,1
+85,4,21,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,422,1
+85,4,22,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,422,1
+85,4,23,1,ART HIST 480,Global Modernisms,,,422,1
+85,4,24,1,ART HIST 481,The Art of Our Time,,,422,1
+85,4,25,1,ART HIST 601,Introduction to Museum Studies I,,,422,1
+85,4,26,1,ART HIST 602,Introduction to Museum Studies II,,,422,1
+85,4,27,1,ART HIST 603,Curatorial Studies Colloquium,,,422,1
+85,5,1,1,ART HIST 500,Proseminar: Special Topics in Art History,,,422,1
+85,5,2,1,ART HIST 505,Proseminar in Ancient Art,,,422,1
+85,5,3,1,ART HIST 506,Curatorial Studies Exhibition Practice,,,422,1
+85,5,4,1,ART HIST 510,Proseminar in Islamic Art and Architecture,,,422,2
+85,5,5,1,ART HIST 515,Proseminar in Medieval Art,,,422,2
+85,5,6,1,ART HIST 535,Proseminar in Northern European Painting,,,422,2
+85,5,7,1,ART HIST 555,Proseminar in 19th Century European Art,,,422,2
+85,5,8,1,ART HIST 556,Proseminar in 20th Century European Art,,,422,2
+85,5,9,1,ART HIST 563,Proseminar in Material Culture,,,422,2
+85,5,10,1,ART HIST 567,Proseminar in American Architecture,,,422,2
+85,5,11,1,ART HIST 575,Proseminar in Japanese Art,,,422,2
+85,5,12,1,ART HIST 576,Proseminar in Chinese Art,,,422,2
+85,5,13,1,ART HIST/ASIAN 621,"Mapping, Making, and Representing Colonial Spaces",,,422,2
+85,8,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,422,2
+85,8,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,422,2
+85,8,3,1,ART HIST 302,Greek Sculpture,,,422,2
+85,8,4,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,422,2
+85,8,5,1,ART HIST 305,History of Islamic Art and Architecture,,,422,2
+85,8,6,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,422,2
+85,8,7,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,422,2
+85,8,8,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,422,2
+85,8,9,1,ART HIST 335,Study Abroad in Ancient/Medieval Art,,,422,2
+85,8,10,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,422,2
+85,8,11,1,ART HIST/ASIAN 379,Cities of Asia,,,422,2
+85,8,12,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,422,2
+85,8,13,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,422,2
+85,8,14,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,422,2
+85,8,15,1,ART HIST/ASIAN 428,Visual Cultures of India,,,422,2
+85,8,16,1,ART HIST 435,Study Abroad in Ancient/Medieval Art,,,423,1
+85,8,17,1,ART HIST 440,Art and Power in the Arab World,,,423,1
+85,8,18,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,423,1
+85,8,19,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,423,1
+85,9,1,1,ART HIST 305,History of Islamic Art and Architecture,,,423,1
+85,9,2,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,423,1
+85,9,3,1,ART HIST 320,Italian Renaissance Art,,,423,1
+85,9,4,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,423,1
+85,9,5,1,ART HIST 336,Study Abroad in Renaissance/ Baroque/Northern Art,,,423,1
+85,9,6,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,423,1
+85,9,7,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,423,1
+85,9,8,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,423,1
 85,9,9,1,ART HIST/ASIAN 379,Cities of Asia,,,423,1
-85,9,10,1,ART HIST 407,Topics in Nineteenth Century Art,,,423,1
-85,9,11,1,ART HIST 408,Topics in Twentieth-Century Art,,,423,1
-85,9,12,1,ART HIST/ASIAN 428,Visual Cultures of India,,,423,1
-85,9,13,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,423,2
-85,9,14,1,ART HIST 440,Art and Power in the Arab World,,,423,2
-85,9,15,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,423,2
-85,9,16,1,ART HIST 468,Frank Lloyd Wright,,,423,2
-85,9,17,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,423,2
-85,10,1,1,ART HIST 480,Global Modernisms,3,3,423,2
-85,11,1,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,423,2
-85,11,2,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,423,2
-85,11,3,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,423,2
-85,11,4,1,ART HIST 355,History of Photography,,,423,2
-85,11,5,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,423,2
-85,11,6,1,ART HIST 365,The Concept of Contemporary Art,,,423,2
-85,11,7,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,423,2
-85,11,8,1,ART HIST/ASIAN 379,Cities of Asia,,,423,2
-85,11,9,1,ART HIST 408,Topics in Twentieth-Century Art,,,423,2
-85,11,10,1,ART HIST 409,Topics in Contemporary Art,,,423,2
-85,11,11,1,ART HIST/ASIAN 428,Visual Cultures of India,,,423,2
-85,11,12,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,423,2
-85,11,13,1,ART HIST 440,Art and Power in the Arab World,,,423,2
-85,11,14,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,423,2
-85,11,15,1,ART HIST 468,Frank Lloyd Wright,,,423,2
-85,11,16,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,423,2
-85,11,17,1,ART HIST 480,Global Modernisms,,,423,2
-85,11,18,1,ART HIST 481,The Art of Our Time,,,423,2
-85,13,1,1,ART HIST/AFROAMER 242,Introduction to Afro-American Art,,,423,2
-85,13,2,1,ART HIST 305,History of Islamic Art and Architecture,,,423,2
-85,13,3,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,423,2
-85,13,4,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,423,2
-85,13,5,1,ART HIST/ASIAN 379,Cities of Asia,,,423,2
-85,13,6,1,ART HIST 412,Topics in African and African Diaspora Art History,,,424,1
-85,13,7,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,424,1
-85,13,8,1,ART HIST 481,The Art of Our Time,,,424,1
-85,14,1,1,ART HIST 305,History of Islamic Art and Architecture,,,424,1
-85,14,2,1,ART HIST 338,Study Abroad in African/Asian Art,,,424,1
-85,14,3,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,424,1
-85,14,4,1,ART HIST/ASIAN 379,Cities of Asia,,,424,1
-85,14,5,1,ART HIST 412,Topics in African and African Diaspora Art History,,,424,1
-85,14,6,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,424,1
-85,14,7,1,ART HIST 440,Art and Power in the Arab World,,,424,1
-85,14,8,1,ART HIST 480,Global Modernisms,,,424,1
-85,15,1,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,424,1
-85,15,2,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,424,1
-85,15,3,1,ART HIST 338,Study Abroad in African/Asian Art,,,424,1
+85,9,10,1,ART HIST 420,Topics in Italian Renaissance Art,,,423,1
+85,9,11,1,ART HIST 436,Study Abroad in Renaissance/ Baroque/Northern Art,,,423,1
+85,9,12,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,423,1
+85,10,1,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,423,1
+85,10,2,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,423,1
+85,10,3,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,423,1
+85,10,4,1,ART HIST 350,19th Century Painting in Europe,,,423,1
+85,10,5,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,423,1
+85,10,6,1,ART HIST 355,History of Photography,,,423,1
+85,10,7,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,423,1
+85,10,8,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,423,1
+85,10,9,1,ART HIST/ASIAN 379,Cities of Asia,,,423,1
+85,10,10,1,ART HIST 407,Topics in Nineteenth Century Art,,,423,1
+85,10,11,1,ART HIST 408,Topics in Twentieth-Century Art,,,423,1
+85,10,12,1,ART HIST/ASIAN 428,Visual Cultures of India,,,423,1
+85,10,13,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,423,2
+85,10,14,1,ART HIST 440,Art and Power in the Arab World,,,423,2
+85,10,15,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,423,2
+85,10,16,1,ART HIST 468,Frank Lloyd Wright,,,423,2
+85,10,17,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,423,2
+85,11,1,1,ART HIST 480,Global Modernisms,3,3,423,2
+85,12,1,1,ART HIST 337,Study Abroad in 18th-20th Century Art,,,423,2
+85,12,2,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,423,2
+85,12,3,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,423,2
+85,12,4,1,ART HIST 355,History of Photography,,,423,2
+85,12,5,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,423,2
+85,12,6,1,ART HIST 365,The Concept of Contemporary Art,,,423,2
+85,12,7,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,423,2
+85,12,8,1,ART HIST/ASIAN 379,Cities of Asia,,,423,2
+85,12,9,1,ART HIST 408,Topics in Twentieth-Century Art,,,423,2
+85,12,10,1,ART HIST 409,Topics in Contemporary Art,,,423,2
+85,12,11,1,ART HIST/ASIAN 428,Visual Cultures of India,,,423,2
+85,12,12,1,ART HIST 437,Study Abroad in 18th-20th Century Art,,,423,2
+85,12,13,1,ART HIST 440,Art and Power in the Arab World,,,423,2
+85,12,14,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,423,2
+85,12,15,1,ART HIST 468,Frank Lloyd Wright,,,423,2
+85,12,16,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,423,2
+85,12,17,1,ART HIST 480,Global Modernisms,,,423,2
+85,12,18,1,ART HIST 481,The Art of Our Time,,,423,2
+85,14,1,1,ART HIST/AFROAMER 242,Introduction to Afro-American Art,,,423,2
+85,14,2,1,ART HIST 305,History of Islamic Art and Architecture,,,423,2
+85,14,3,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,423,2
+85,14,4,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,423,2
+85,14,5,1,ART HIST/ASIAN 379,Cities of Asia,,,423,2
+85,14,6,1,ART HIST 412,Topics in African and African Diaspora Art History,,,424,1
+85,14,7,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,424,1
+85,14,8,1,ART HIST 481,The Art of Our Time,,,424,1
+85,15,1,1,ART HIST 305,History of Islamic Art and Architecture,,,424,1
+85,15,2,1,ART HIST 338,Study Abroad in African/Asian Art,,,424,1
+85,15,3,1,ART HIST/RELIG ST 373,"Mecca, Cairo, Istanbul, Delhi: Great Cities of Islam",,,424,1
 85,15,4,1,ART HIST/ASIAN 379,Cities of Asia,,,424,1
-85,15,5,1,ART HIST 411,Topics in Asian Art,,,424,1
-85,15,6,1,ART HIST/ASIAN 428,Visual Cultures of India,,,424,1
-85,15,7,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,424,1
-85,15,8,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,424,1
-85,15,9,1,ART HIST 480,Global Modernisms,,,424,1
-85,16,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,424,1
-85,16,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,424,1
-85,16,3,1,ART HIST 302,Greek Sculpture,,,424,1
-85,16,4,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,424,1
-85,16,5,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,424,1
-85,16,6,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,424,1
-85,16,7,1,ART HIST 320,Italian Renaissance Art,,,424,1
-85,16,8,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,424,2
-85,16,9,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,424,2
-85,16,10,1,ART HIST 350,19th Century Painting in Europe,,,424,2
-85,16,11,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,424,2
-85,16,12,1,ART HIST 355,History of Photography,,,424,2
-85,16,13,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,424,2
-85,16,14,1,ART HIST 365,The Concept of Contemporary Art,,,424,2
-85,16,15,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,424,2
-85,16,16,1,ART HIST 407,Topics in Nineteenth Century Art,,,424,2
-85,16,17,1,ART HIST 408,Topics in Twentieth-Century Art,,,424,2
-85,16,18,1,ART HIST 409,Topics in Contemporary Art,,,424,2
-85,16,19,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,424,2
-85,16,20,1,ART HIST 420,Topics in Italian Renaissance Art,,,424,2
-85,16,21,1,ART HIST 481,The Art of Our Time,,,424,2
-85,17,1,1,ART HIST 355,History of Photography,,,424,2
-85,17,2,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,424,2
-85,17,3,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,424,2
-85,17,4,1,ART HIST 365,The Concept of Contemporary Art,,,424,2
-85,17,5,1,ART HIST 409,Topics in Contemporary Art,,,424,2
-85,17,6,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,424,2
-85,17,7,1,ART HIST 468,Frank Lloyd Wright,,,424,2
-85,17,8,1,ART HIST 480,Global Modernisms,,,424,2
-85,17,9,1,ART HIST 481,The Art of Our Time,,,424,2
-85,18,1,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,424,2
-85,18,2,1,ART HIST 355,History of Photography,,,424,2
-85,18,3,1,ART HIST 365,The Concept of Contemporary Art,,,424,2
-85,18,4,1,ART HIST 409,Topics in Contemporary Art,,,424,2
-85,18,5,1,ART HIST/ASIAN 428,Visual Cultures of India,,,424,2
-85,18,6,1,ART HIST 430,Topics in Visual Culture,,,424,2
-85,18,7,1,ART HIST 431,Topics in Theory,,,424,2
-85,18,8,1,ART HIST 481,The Art of Our Time,,,424,2
-85,18,9,1,ART HIST 601,Introduction to Museum Studies I,,,424,2
-85,18,10,1,ART HIST 602,Introduction to Museum Studies II,,,424,2
-85,18,11,1,ART HIST 603,Curatorial Studies Colloquium,,,424,2
-85,18,12,1,ART HIST/ASIAN 621,"Mapping, Making, and Representing Colonial Spaces",,,425,1
-85,18,13,1,ART HIST/HISTORY/JOURN/L I S 650,History of Books and Print Culture in Europe and North America,,,425,1
+85,15,5,1,ART HIST 412,Topics in African and African Diaspora Art History,,,424,1
+85,15,6,1,ART HIST 413,Art and Architecture in the Age of the Caliphs,,,424,1
+85,15,7,1,ART HIST 440,Art and Power in the Arab World,,,424,1
+85,15,8,1,ART HIST 480,Global Modernisms,,,424,1
+85,16,1,1,ART HIST 307,From Tomb to Temple: Ancient Chinese Art and Religion in Transition,,,424,1
+85,16,2,1,ART HIST 308,The Tastes of Scholars and Emperors: Chinese Art in the Later Periods,,,424,1
+85,16,3,1,ART HIST 338,Study Abroad in African/Asian Art,,,424,1
+85,16,4,1,ART HIST/ASIAN 379,Cities of Asia,,,424,1
+85,16,5,1,ART HIST 411,Topics in Asian Art,,,424,1
+85,16,6,1,ART HIST/ASIAN 428,Visual Cultures of India,,,424,1
+85,16,7,1,ART HIST 475,Japanese Ceramics and Allied Arts,,,424,1
+85,16,8,1,ART HIST/RELIG ST 478,Art and Religious Practice in Medieval Japan,,,424,1
+85,16,9,1,ART HIST 480,Global Modernisms,,,424,1
+85,17,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,,,424,1
+85,17,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",,,424,1
+85,17,3,1,ART HIST 302,Greek Sculpture,,,424,1
+85,17,4,1,ART HIST/CLASSICS 304,The Art and Archaeology of Ancient Rome,,,424,1
+85,17,5,1,ART HIST 310,"Icons, Religion, and Empire: Early Christian and Byzantine Art, ca. 200-1453",,,424,1
+85,17,6,1,ART HIST 318,Romanesque and Gothic Art and Architecture,,,424,1
+85,17,7,1,ART HIST 320,Italian Renaissance Art,,,424,1
+85,17,8,1,ART HIST 323,From Michelangelo & Raphael to Titian: The Arts in 16th Century Italy,,,424,2
+85,17,9,1,ART HIST 346,British Art and Society from the Eighteenth Century to the Present,,,424,2
+85,17,10,1,ART HIST 350,19th Century Painting in Europe,,,424,2
+85,17,11,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,424,2
+85,17,12,1,ART HIST 355,History of Photography,,,424,2
+85,17,13,1,ART HIST 360,Gore Luxury Identity Mimesis: Northern Renaissance,,,424,2
+85,17,14,1,ART HIST 365,The Concept of Contemporary Art,,,424,2
+85,17,15,1,ART HIST 405,Cities and Sanctuaries of Ancient Greece,,,424,2
+85,17,16,1,ART HIST 407,Topics in Nineteenth Century Art,,,424,2
+85,17,17,1,ART HIST 408,Topics in Twentieth-Century Art,,,424,2
+85,17,18,1,ART HIST 409,Topics in Contemporary Art,,,424,2
+85,17,19,1,ART HIST/MEDIEVAL 415,Topics in Medieval Art,,,424,2
+85,17,20,1,ART HIST 420,Topics in Italian Renaissance Art,,,424,2
+85,17,21,1,ART HIST 481,The Art of Our Time,,,424,2
+85,18,1,1,ART HIST 355,History of Photography,,,424,2
+85,18,2,1,ART HIST 357,"History of Wisconsin Architecture, 1800-present",,,424,2
+85,18,3,1,ART HIST 364,"History of American Art: Art, Material Culture, and Constructions of Identity, 1607-present",,,424,2
+85,18,4,1,ART HIST 365,The Concept of Contemporary Art,,,424,2
+85,18,5,1,ART HIST 409,Topics in Contemporary Art,,,424,2
+85,18,6,1,ART HIST 457,History of American Vernacular Architecture and Landscapes,,,424,2
+85,18,7,1,ART HIST 468,Frank Lloyd Wright,,,424,2
+85,18,8,1,ART HIST 480,Global Modernisms,,,424,2
+85,18,9,1,ART HIST 481,The Art of Our Time,,,424,2
+85,19,1,1,ART HIST 354,Cross-Cultural Arts Around the Atlantic Rim: 1800 to the Present,,,424,2
+85,19,2,1,ART HIST 355,History of Photography,,,424,2
+85,19,3,1,ART HIST 365,The Concept of Contemporary Art,,,424,2
+85,19,4,1,ART HIST 409,Topics in Contemporary Art,,,424,2
+85,19,5,1,ART HIST/ASIAN 428,Visual Cultures of India,,,424,2
+85,19,6,1,ART HIST 430,Topics in Visual Culture,,,424,2
+85,19,7,1,ART HIST 431,Topics in Theory,,,424,2
+85,19,8,1,ART HIST 481,The Art of Our Time,,,424,2
+85,19,9,1,ART HIST 601,Introduction to Museum Studies I,,,424,2
+85,19,10,1,ART HIST 602,Introduction to Museum Studies II,,,424,2
+85,19,11,1,ART HIST 603,Curatorial Studies Colloquium,,,424,2
+85,19,12,1,ART HIST/ASIAN 621,"Mapping, Making, and Representing Colonial Spaces",,,425,1
+85,19,13,1,ART HIST/HISTORY/JOURN/L I S 650,History of Books and Print Culture in Europe and North America,,,425,1
 86,2,1,1,ART HIST/CLASSICS 300,The Art and Archaeology of Ancient Greece,3,4,427,1
 86,2,2,1,ART HIST 301,"Myths, Loves, and Lives in Greek Vases",3,4,427,1
 86,2,3,1,ART HIST 302,Greek Sculpture,3,4,427,1
@@ -6938,8 +6938,6 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 97,7,7,1,ASIAN 682,Senior Honors Thesis,,,465,2
 97,7,8,1,ASIAN 692,Senior Thesis,,,465,2
 97,7,9,1,ASIAN 699,Directed Study,,,465,2
-97,8,1,1,INTL ST 523,International Internship ( For International Internship),,,468,1
-97,8,2,1,ASIAN 699,Directed Study,,,468,1
 98,1,1,1,ASIALANG 101,First Semester Chinese,4,4,471,2
 98,1,2,1,ASIALANG 102,Second Semester Chinese,4,4,471,2
 98,1,3,1,ASIALANG 201,Third Semester Chinese,4,4,471,2
@@ -6987,8 +6985,6 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 98,7,7,1,ASIAN 682,Senior Honors Thesis,,,472,1
 98,7,8,1,ASIAN 692,Senior Thesis,,,472,1
 98,7,9,1,ASIAN 699,Directed Study,,,472,1
-98,8,1,1,INTL ST 523,International Internship ( For International Internship),,,474,2
-98,8,2,1,ASIAN 699,Directed Study,,,474,2
 99,3,1,1,ASIALANG 377,Business Japanese Communication,3,3,477,1
 99,5,1,1,ASIALANG 303,Fifth Semester Japanese,,,477,1
 99,5,2,1,ASIALANG 375,Advanced Japanese: Solidifying the Foundations,,,477,1
@@ -8195,59 +8191,60 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 111,19,38,1,ZOOLOGY/ENVIR ST 315,Limnology-Conservation of Aquatic Resources,,,538,2
 111,19,39,1,ZOOLOGY 316,Laboratory for Limnology- Conservation of Aquatic Resources,,,538,2
 111,19,40,1,ZOOLOGY 430,Comparative Anatomy of Vertebrates,,,538,2
-111,21,1,1,A A E 101,Introduction to Agricultural and Applied Economics,,,539,1
-111,21,2,1,A A E/ENVIR ST 244,The Environment and the Global Economy,,,539,1
-111,21,3,1,BOTANY/AMER IND/ANTHRO 474,Ethnobotany,,,539,1
-111,21,4,1,C&E SOC/SOC 140,Introduction to Community and Environmental Sociology,,,539,1
-111,21,5,1,C&E SOC/F&W ECOL/SOC 248,"Environment, Natural Resources, and Society",,,539,1
-111,21,6,1,ECON 101,Principles of Microeconomics,,,539,1
-111,21,7,1,ENVIR ST/GEOG 139,Global Environmental Issues,,,539,1
-111,21,8,1,ENVIR ST/AMER IND 306,Indigenous Peoples and the Environment,,,539,1
-111,21,9,1,ENVIR ST 308,Outdoors For All: Inequities in Environmentalism,,,539,1
-111,21,10,1,ENVIR ST/GEOG 339,Environmental Conservation,,,539,1
-111,21,11,1,ENVIR ST/PHILOS 441,Environmental Ethics,,,539,1
-111,21,12,1,ENVIR ST/GEOG/HISTORY 460,American Environmental History,,,539,1
-111,21,13,1,GEOG 344,Changing Landscapes of the American West,,,539,1
-111,21,14,1,GEOG 359,Australia: Environment and Society,,,539,1
-111,21,15,1,GEOG 538,"The Humid Tropics: Ecology, Subsistence, and Development",,,539,1
-111,21,16,1,LAND ARC 363,Earth Partnership: Restoration Education for Equity and Resilience,,,539,1
-111,22,1,1,ANTHRO 405,Introduction to Museum Studies in Anthropology,,,539,1
-111,22,2,1,ATM OCN 100,Weather and Climate,,,539,1
-111,22,3,1,BOTANY/PL PATH 123,"Plants, Parasites, and People",,,539,1
-111,22,4,1,BOTANY/ENVIR ST/ZOOLOGY 260,Introductory Ecology,,,539,1
-111,22,5,1,BOTANY 300,Plant Anatomy,,,539,1
-111,22,6,1,BOTANY 305,Plant Morphology and Evolution,,,539,1
-111,22,7,1,BOTANY/ZOOLOGY 450,Midwestern Ecological Issues: A Case Study Approach,,,539,1
-111,22,8,1,ENTOM/ENVIR ST 201,Insects and Human Culture-a Survey Course in Entomology,,,539,1
-111,22,9,1,ENTOM/ZOOLOGY 540,Theoretical Ecology,,,539,2
-111,22,10,1,ENTOM 699,Special Problems,,,539,2
-111,22,11,1,ENVIR ST/ILS 126,Principles of Environmental Science,,,539,2
-111,22,12,1,ENVIR ST/GEOG/SOIL SCI 230,Soil: Ecosystem and Resource,,,539,2
-111,22,13,1,ENVIR ST 307,Literature of the Environment: Speaking for Nature,,,539,2
-111,22,14,1,ENVIR ST/SOIL SCI 324,Soils and Environmental Quality,,,539,2
-111,22,15,1,ENVIR ST/CIV ENGR/GEOG 377,An Introduction to Geographic Information Systems,,,539,2
-111,22,16,1,ENVIR ST/POP HLTH 471,Introduction to Environmental Health,,,539,2
-111,22,17,1,ENVIR ST/F&W ECOL 515,Natural Resources Policy,,,539,2
-111,22,18,1,ENVIR ST/GEOG 537,Culture and Environment,,,539,2
-111,22,19,1,ENVIR ST/SOIL SCI 575,Assessment of Environmental Impact,,,539,2
-111,22,20,1,F&W ECOL/ZOOLOGY 335,Human/Animal Relationships: Biological and Philosophical Issues,,,539,2
-111,22,21,1,F&W ECOL 375,Special Topics (Freshwater Conservation),,,539,2
-111,22,22,1,F&W ECOL 395,Data and GIS Tools for Ecology,,,539,2
-111,22,23,1,F&W ECOL 561,Wildlife Management Techniques,,,539,2
-111,22,24,1,F&W ECOL/LAND ARC/ZOOLOGY 565,Principles of Landscape Ecology,,,539,2
-111,22,25,1,F&W ECOL 699,Special Problems,,,539,2
-111,22,26,1,GENETICS 466,Principles of Genetics,,,539,2
-111,22,27,1,GENETICS 467,General Genetics 1,,,539,2
-111,22,28,1,GENETICS 527,Developmental Genetics for Conservation and Regeneration,,,539,2
-111,22,29,1,GEOG/GEOSCI 420,Glacial and Pleistocene Geology,,,539,2
-111,22,30,1,LAND ARC 211,Shaping the Built Environment,,,539,2
-111,22,31,1,MICROBIO 101,General Microbiology,,,539,2
-111,22,32,1,MICROBIO 102,General Microbiology Laboratory,,,539,2
-111,22,33,1,PL PATH 300,Introduction to Plant Pathology,,,539,2
-111,22,34,1,PL PATH 315,Plant Microbiomes,,,539,2
-111,22,35,1,PLANTSCI 376,Tropical Horticultural Systems,,,539,2
-111,22,36,1,SOIL SCI 301,General Soil Science,,,539,2
-111,22,37,1,ZOOLOGY 405,Introduction to Museum Studies in the Natural Sciences,,,539,2
+111,20,1,1,BOTANY/ENVIR ST/F&W ECOL/ZOOLOGY 516,Conservation Biology,,,539,1
+111,22,1,1,A A E 101,Introduction to Agricultural and Applied Economics,,,539,1
+111,22,2,1,A A E/ENVIR ST 244,The Environment and the Global Economy,,,539,1
+111,22,3,1,BOTANY/AMER IND/ANTHRO 474,Ethnobotany,,,539,1
+111,22,4,1,C&E SOC/SOC 140,Introduction to Community and Environmental Sociology,,,539,1
+111,22,5,1,C&E SOC/F&W ECOL/SOC 248,"Environment, Natural Resources, and Society",,,539,1
+111,22,6,1,ECON 101,Principles of Microeconomics,,,539,1
+111,22,7,1,ENVIR ST/GEOG 139,Global Environmental Issues,,,539,1
+111,22,8,1,ENVIR ST/AMER IND 306,Indigenous Peoples and the Environment,,,539,1
+111,22,9,1,ENVIR ST 308,Outdoors For All: Inequities in Environmentalism,,,539,1
+111,22,10,1,ENVIR ST/GEOG 339,Environmental Conservation,,,539,1
+111,22,11,1,ENVIR ST/PHILOS 441,Environmental Ethics,,,539,1
+111,22,12,1,ENVIR ST/GEOG/HISTORY 460,American Environmental History,,,539,1
+111,22,13,1,GEOG 344,Changing Landscapes of the American West,,,539,1
+111,22,14,1,GEOG 359,Australia: Environment and Society,,,539,1
+111,22,15,1,GEOG 538,"The Humid Tropics: Ecology, Subsistence, and Development",,,539,1
+111,22,16,1,LAND ARC 363,Earth Partnership: Restoration Education for Equity and Resilience,,,539,1
+111,23,1,1,ANTHRO 405,Introduction to Museum Studies in Anthropology,,,539,1
+111,23,2,1,ATM OCN 100,Weather and Climate,,,539,1
+111,23,3,1,BOTANY/PL PATH 123,"Plants, Parasites, and People",,,539,1
+111,23,4,1,BOTANY/ENVIR ST/ZOOLOGY 260,Introductory Ecology,,,539,1
+111,23,5,1,BOTANY 300,Plant Anatomy,,,539,1
+111,23,6,1,BOTANY 305,Plant Morphology and Evolution,,,539,1
+111,23,7,1,BOTANY/ZOOLOGY 450,Midwestern Ecological Issues: A Case Study Approach,,,539,1
+111,23,8,1,ENTOM/ENVIR ST 201,Insects and Human Culture-a Survey Course in Entomology,,,539,1
+111,23,9,1,ENTOM/ZOOLOGY 540,Theoretical Ecology,,,539,2
+111,23,10,1,ENTOM 699,Special Problems,,,539,2
+111,23,11,1,ENVIR ST/ILS 126,Principles of Environmental Science,,,539,2
+111,23,12,1,ENVIR ST/GEOG/SOIL SCI 230,Soil: Ecosystem and Resource,,,539,2
+111,23,13,1,ENVIR ST 307,Literature of the Environment: Speaking for Nature,,,539,2
+111,23,14,1,ENVIR ST/SOIL SCI 324,Soils and Environmental Quality,,,539,2
+111,23,15,1,ENVIR ST/CIV ENGR/GEOG 377,An Introduction to Geographic Information Systems,,,539,2
+111,23,16,1,ENVIR ST/POP HLTH 471,Introduction to Environmental Health,,,539,2
+111,23,17,1,ENVIR ST/F&W ECOL 515,Natural Resources Policy,,,539,2
+111,23,18,1,ENVIR ST/GEOG 537,Culture and Environment,,,539,2
+111,23,19,1,ENVIR ST/SOIL SCI 575,Assessment of Environmental Impact,,,539,2
+111,23,20,1,F&W ECOL/ZOOLOGY 335,Human/Animal Relationships: Biological and Philosophical Issues,,,539,2
+111,23,21,1,F&W ECOL 375,Special Topics (Freshwater Conservation),,,539,2
+111,23,22,1,F&W ECOL 395,Data and GIS Tools for Ecology,,,539,2
+111,23,23,1,F&W ECOL 561,Wildlife Management Techniques,,,539,2
+111,23,24,1,F&W ECOL/LAND ARC/ZOOLOGY 565,Principles of Landscape Ecology,,,539,2
+111,23,25,1,F&W ECOL 699,Special Problems,,,539,2
+111,23,26,1,GENETICS 466,Principles of Genetics,,,539,2
+111,23,27,1,GENETICS 467,General Genetics 1,,,539,2
+111,23,28,1,GENETICS 527,Developmental Genetics for Conservation and Regeneration,,,539,2
+111,23,29,1,GEOG/GEOSCI 420,Glacial and Pleistocene Geology,,,539,2
+111,23,30,1,LAND ARC 211,Shaping the Built Environment,,,539,2
+111,23,31,1,MICROBIO 101,General Microbiology,,,539,2
+111,23,32,1,MICROBIO 102,General Microbiology Laboratory,,,539,2
+111,23,33,1,PL PATH 300,Introduction to Plant Pathology,,,539,2
+111,23,34,1,PL PATH 315,Plant Microbiomes,,,539,2
+111,23,35,1,PLANTSCI 376,Tropical Horticultural Systems,,,539,2
+111,23,36,1,SOIL SCI 301,General Soil Science,,,539,2
+111,23,37,1,ZOOLOGY 405,Introduction to Museum Studies in the Natural Sciences,,,539,2
 112,4,1,1,BIOLOGY/ZOOLOGY 101,Animal Biology,,,543,2
 112,4,2,1,BIOLOGY/ZOOLOGY 102,Animal Biology Laboratory,,,543,2
 112,4,3,1,BIOLOGY/BOTANY 130,General Botany,,,543,2
@@ -8316,59 +8313,60 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 112,19,38,1,ZOOLOGY/ENVIR ST 315,Limnology-Conservation of Aquatic Resources,,,545,1
 112,19,39,1,ZOOLOGY 316,Laboratory for Limnology- Conservation of Aquatic Resources,,,545,1
 112,19,40,1,ZOOLOGY 430,Comparative Anatomy of Vertebrates,,,545,1
-112,21,1,1,A A E 101,Introduction to Agricultural and Applied Economics,,,545,1
-112,21,2,1,A A E/ENVIR ST 244,The Environment and the Global Economy,,,545,1
-112,21,3,1,BOTANY/AMER IND/ANTHRO 474,Ethnobotany,,,545,1
-112,21,4,1,C&E SOC/SOC 140,Introduction to Community and Environmental Sociology,,,545,1
-112,21,5,1,C&E SOC/F&W ECOL/SOC 248,"Environment, Natural Resources, and Society",,,545,1
-112,21,6,1,ECON 101,Principles of Microeconomics,,,545,1
-112,21,7,1,ENVIR ST/GEOG 139,Global Environmental Issues,,,545,1
-112,21,8,1,ENVIR ST/AMER IND 306,Indigenous Peoples and the Environment,,,545,1
-112,21,9,1,ENVIR ST 308,Outdoors For All: Inequities in Environmentalism,,,545,1
-112,21,10,1,ENVIR ST/GEOG 339,Environmental Conservation,,,545,1
-112,21,11,1,ENVIR ST/PHILOS 441,Environmental Ethics,,,545,1
-112,21,12,1,ENVIR ST/GEOG/HISTORY 460,American Environmental History,,,545,1
-112,21,13,1,GEOG 344,Changing Landscapes of the American West,,,545,1
-112,21,14,1,GEOG 359,Australia: Environment and Society,,,545,1
-112,21,15,1,GEOG 538,"The Humid Tropics: Ecology, Subsistence, and Development",,,545,1
-112,21,16,1,LAND ARC 363,Earth Partnership: Restoration Education for Equity and Resilience,,,545,1
-112,22,1,1,ANTHRO 405,Introduction to Museum Studies in Anthropology,,,545,1
-112,22,2,1,ATM OCN 100,Weather and Climate,,,545,1
-112,22,3,1,BOTANY/PL PATH 123,"Plants, Parasites, and People",,,545,1
-112,22,4,1,BOTANY/ENVIR ST/ZOOLOGY 260,Introductory Ecology,,,545,2
-112,22,5,1,BOTANY 300,Plant Anatomy,,,545,2
-112,22,6,1,BOTANY 305,Plant Morphology and Evolution,,,545,2
-112,22,7,1,BOTANY/ZOOLOGY 450,Midwestern Ecological Issues: A Case Study Approach,,,545,2
-112,22,8,1,ENTOM/ENVIR ST 201,Insects and Human Culture-a Survey Course in Entomology,,,545,2
-112,22,9,1,ENTOM/ZOOLOGY 540,Theoretical Ecology,,,545,2
-112,22,10,1,ENTOM 699,Special Problems,,,545,2
-112,22,11,1,ENVIR ST/ILS 126,Principles of Environmental Science,,,545,2
-112,22,12,1,ENVIR ST/GEOG/SOIL SCI 230,Soil: Ecosystem and Resource,,,545,2
-112,22,13,1,ENVIR ST 307,Literature of the Environment: Speaking for Nature,,,545,2
-112,22,14,1,ENVIR ST/SOIL SCI 324,Soils and Environmental Quality,,,545,2
-112,22,15,1,ENVIR ST/CIV ENGR/GEOG 377,An Introduction to Geographic Information Systems,,,545,2
-112,22,16,1,ENVIR ST/POP HLTH 471,Introduction to Environmental Health,,,545,2
-112,22,17,1,ENVIR ST/F&W ECOL 515,Natural Resources Policy,,,545,2
-112,22,18,1,ENVIR ST/GEOG 537,Culture and Environment,,,545,2
-112,22,19,1,ENVIR ST/SOIL SCI 575,Assessment of Environmental Impact,,,545,2
-112,22,20,1,F&W ECOL/ZOOLOGY 335,Human/Animal Relationships: Biological and Philosophical Issues,,,545,2
-112,22,21,1,F&W ECOL 375,Special Topics (Freshwater Conservation),,,545,2
-112,22,22,1,F&W ECOL 395,Data and GIS Tools for Ecology,,,545,2
-112,22,23,1,F&W ECOL 561,Wildlife Management Techniques,,,545,2
-112,22,24,1,F&W ECOL/LAND ARC/ZOOLOGY 565,Principles of Landscape Ecology,,,545,2
-112,22,25,1,F&W ECOL 699,Special Problems,,,545,2
-112,22,26,1,GENETICS 466,Principles of Genetics,,,545,2
-112,22,27,1,GENETICS 467,General Genetics 1,,,545,2
-112,22,28,1,GENETICS 527,Developmental Genetics for Conservation and Regeneration,,,545,2
-112,22,29,1,GEOG/GEOSCI 420,Glacial and Pleistocene Geology,,,545,2
-112,22,30,1,LAND ARC 211,Shaping the Built Environment,,,545,2
-112,22,31,1,MICROBIO 101,General Microbiology,,,545,2
-112,22,32,1,MICROBIO 102,General Microbiology Laboratory,,,545,2
-112,22,33,1,PL PATH 300,Introduction to Plant Pathology,,,545,2
-112,22,34,1,PL PATH 315,Plant Microbiomes,,,545,2
-112,22,35,1,PLANTSCI 376,Tropical Horticultural Systems,,,545,2
-112,22,36,1,SOIL SCI 301,General Soil Science,,,545,2
-112,22,37,1,ZOOLOGY 405,Introduction to Museum Studies in the Natural Sciences,,,545,2
+112,20,1,1,BOTANY/ENVIR ST/F&W ECOL/ZOOLOGY 516,Conservation Biology,,,545,1
+112,22,1,1,A A E 101,Introduction to Agricultural and Applied Economics,,,545,1
+112,22,2,1,A A E/ENVIR ST 244,The Environment and the Global Economy,,,545,1
+112,22,3,1,BOTANY/AMER IND/ANTHRO 474,Ethnobotany,,,545,1
+112,22,4,1,C&E SOC/SOC 140,Introduction to Community and Environmental Sociology,,,545,1
+112,22,5,1,C&E SOC/F&W ECOL/SOC 248,"Environment, Natural Resources, and Society",,,545,1
+112,22,6,1,ECON 101,Principles of Microeconomics,,,545,1
+112,22,7,1,ENVIR ST/GEOG 139,Global Environmental Issues,,,545,1
+112,22,8,1,ENVIR ST/AMER IND 306,Indigenous Peoples and the Environment,,,545,1
+112,22,9,1,ENVIR ST 308,Outdoors For All: Inequities in Environmentalism,,,545,1
+112,22,10,1,ENVIR ST/GEOG 339,Environmental Conservation,,,545,1
+112,22,11,1,ENVIR ST/PHILOS 441,Environmental Ethics,,,545,1
+112,22,12,1,ENVIR ST/GEOG/HISTORY 460,American Environmental History,,,545,1
+112,22,13,1,GEOG 344,Changing Landscapes of the American West,,,545,1
+112,22,14,1,GEOG 359,Australia: Environment and Society,,,545,1
+112,22,15,1,GEOG 538,"The Humid Tropics: Ecology, Subsistence, and Development",,,545,1
+112,22,16,1,LAND ARC 363,Earth Partnership: Restoration Education for Equity and Resilience,,,545,1
+112,23,1,1,ANTHRO 405,Introduction to Museum Studies in Anthropology,,,545,1
+112,23,2,1,ATM OCN 100,Weather and Climate,,,545,1
+112,23,3,1,BOTANY/PL PATH 123,"Plants, Parasites, and People",,,545,1
+112,23,4,1,BOTANY/ENVIR ST/ZOOLOGY 260,Introductory Ecology,,,545,2
+112,23,5,1,BOTANY 300,Plant Anatomy,,,545,2
+112,23,6,1,BOTANY 305,Plant Morphology and Evolution,,,545,2
+112,23,7,1,BOTANY/ZOOLOGY 450,Midwestern Ecological Issues: A Case Study Approach,,,545,2
+112,23,8,1,ENTOM/ENVIR ST 201,Insects and Human Culture-a Survey Course in Entomology,,,545,2
+112,23,9,1,ENTOM/ZOOLOGY 540,Theoretical Ecology,,,545,2
+112,23,10,1,ENTOM 699,Special Problems,,,545,2
+112,23,11,1,ENVIR ST/ILS 126,Principles of Environmental Science,,,545,2
+112,23,12,1,ENVIR ST/GEOG/SOIL SCI 230,Soil: Ecosystem and Resource,,,545,2
+112,23,13,1,ENVIR ST 307,Literature of the Environment: Speaking for Nature,,,545,2
+112,23,14,1,ENVIR ST/SOIL SCI 324,Soils and Environmental Quality,,,545,2
+112,23,15,1,ENVIR ST/CIV ENGR/GEOG 377,An Introduction to Geographic Information Systems,,,545,2
+112,23,16,1,ENVIR ST/POP HLTH 471,Introduction to Environmental Health,,,545,2
+112,23,17,1,ENVIR ST/F&W ECOL 515,Natural Resources Policy,,,545,2
+112,23,18,1,ENVIR ST/GEOG 537,Culture and Environment,,,545,2
+112,23,19,1,ENVIR ST/SOIL SCI 575,Assessment of Environmental Impact,,,545,2
+112,23,20,1,F&W ECOL/ZOOLOGY 335,Human/Animal Relationships: Biological and Philosophical Issues,,,545,2
+112,23,21,1,F&W ECOL 375,Special Topics (Freshwater Conservation),,,545,2
+112,23,22,1,F&W ECOL 395,Data and GIS Tools for Ecology,,,545,2
+112,23,23,1,F&W ECOL 561,Wildlife Management Techniques,,,545,2
+112,23,24,1,F&W ECOL/LAND ARC/ZOOLOGY 565,Principles of Landscape Ecology,,,545,2
+112,23,25,1,F&W ECOL 699,Special Problems,,,545,2
+112,23,26,1,GENETICS 466,Principles of Genetics,,,545,2
+112,23,27,1,GENETICS 467,General Genetics 1,,,545,2
+112,23,28,1,GENETICS 527,Developmental Genetics for Conservation and Regeneration,,,545,2
+112,23,29,1,GEOG/GEOSCI 420,Glacial and Pleistocene Geology,,,545,2
+112,23,30,1,LAND ARC 211,Shaping the Built Environment,,,545,2
+112,23,31,1,MICROBIO 101,General Microbiology,,,545,2
+112,23,32,1,MICROBIO 102,General Microbiology Laboratory,,,545,2
+112,23,33,1,PL PATH 300,Introduction to Plant Pathology,,,545,2
+112,23,34,1,PL PATH 315,Plant Microbiomes,,,545,2
+112,23,35,1,PLANTSCI 376,Tropical Horticultural Systems,,,545,2
+112,23,36,1,SOIL SCI 301,General Soil Science,,,545,2
+112,23,37,1,ZOOLOGY 405,Introduction to Museum Studies in the Natural Sciences,,,545,2
 113,2,1,1,LEGAL ST/SOC 131,Criminal Justice in America,3,4,549,1
 113,3,1,1,AFROAMER/GEN&WS 625,"Gender, Race and the Civil Rights Movement",3,3,549,1
 113,3,2,1,HDFS 474,Racial Ethnic Families in the U.S.,3,3,549,1
@@ -24269,178 +24267,178 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 253,10,114,1,MED PHYS 563,Radionuclides in Medicine and Biology,,,1146,1
 253,10,115,1,MED PHYS/B M E 567,The Physics of Diagnostic Radiology,,,1146,1
 253,10,116,1,MED PHYS/N E 569,Health Physics and Biological Effects,,,1146,1
-255,4,1,1,MUS PERF 237,Elementary/Intermediate Double Bass,2,2,1150,2
-255,4,1,2,MUS PERF 437,Advanced Double Bass,,,1151,1
-255,5,1,1,MUS PERF 215,Elementary/Intermediate Bassoon,2,2,1151,1
-255,5,1,2,MUS PERF 415,Advanced Bassoon,,,1151,1
-255,6,1,1,MUS PERF 235,Elementary/Intermediate Cello,2,2,1151,1
-255,6,1,2,MUS PERF 435,Advanced Cello,,,1151,1
-255,7,1,1,MUS PERF 211,Elementary/Intermediate Clarinet,2,2,1151,1
-255,7,1,2,MUS PERF 411,Advanced Clarinet,,,1151,1
-255,8,1,1,MUS PERF 223,Elementary/Intermediate Euphonium,2,2,1151,1
-255,8,1,2,MUS PERF 423,Advanced Euphonium,,,1151,1
-255,9,1,1,MUS PERF 207,Elementary/Intermediate Flute,2,2,1151,1
-255,9,1,2,MUS PERF 407,Advanced Flute,,,1151,1
-255,10,1,1,MUS PERF 240,Elementary/Intermediate Guitar,2,2,1151,1
-255,10,1,2,MUS PERF 440,Advanced Guitar,,,1151,1
-255,11,1,1,MUS PERF 239,Elementary/Intermediate Harp,2,2,1151,1
-255,11,1,2,MUS PERF 439,Advanced Harp,,,1151,1
-255,12,1,1,MUS PERF 217,Elementary/Intermediate Horn,2,2,1151,1
-255,12,1,2,MUS PERF 417,Advanced Horn,,,1151,1
-255,13,1,1,MUS PERF 241,Elementary/Intermediate Jazz Studio Instruction,2,2,1151,1
-255,13,1,2,MUS PERF 441,Advanced Jazz Studio Instruction,,,1151,1
-255,14,1,1,MUS PERF 227,Elementary/Intermediate Percussion,2,2,1151,1
-255,14,1,2,MUS PERF 427,Advanced Percussion,,,1151,1
-255,15,1,1,MUS PERF 201,Elementary/Intermediate Piano,2,2,1151,1
-255,15,1,2,MUS PERF 401,Advanced Piano,,,1151,1
-255,16,1,1,MUS PERF 209,Elementary/Intermediate Oboe,2,2,1151,1
-255,16,1,2,MUS PERF 409,Advanced Oboe,,,1151,1
-255,17,1,1,MUS PERF 213,Elementary/Intermediate Saxophone,2,2,1151,1
-255,17,1,2,MUS PERF 413,Advanced Saxophone,,,1151,1
-255,18,1,1,MUS PERF 221,Elementary/Intermediate Trombone,2,2,1151,1
-255,18,1,2,MUS PERF 421,Advanced Trombone,,,1151,1
-255,19,1,1,MUS PERF 219,Elementary/Intermediate Trumpet,2,2,1151,1
-255,19,1,2,MUS PERF 419,Advanced Trumpet,,,1151,1
-255,20,1,1,MUS PERF 225,Elementary/Intermediate Tuba,2,2,1151,1
-255,20,1,2,MUS PERF 425,Advanced Tuba,,,1151,1
-255,21,1,1,MUS PERF 233,Elementary/Intermediate Viola,2,2,1151,2
-255,21,1,2,MUS PERF 433,Advanced Viola,,,1151,2
-255,22,1,1,MUS PERF 231,Elementary/Intermediate Violin,2,2,1151,2
-255,22,1,2,MUS PERF 231,Elementary/Intermediate Violin,,,1151,2
-255,23,1,1,MUS PERF 205,Elementary/Intermediate Voice,2,2,1151,2
-255,23,1,2,MUS PERF 405,Advanced Voice,,,1151,2
-255,25,1,1,MUSIC 121 & MUSIC 171,Musica Practica 1 and Musica Practica: Aural Skills 1,4,4,1151,2
-255,25,2,1,MUSIC 122 & MUSIC 172,Musica Practica 2 and Musica Practica: Aural Skills 2,4,4,1151,2
-255,25,3,1,MUSIC 211,Survey of the History of Western Music,3,3,1151,2
-255,25,4,1,MUSIC 212,Survey of the History of Western Music,3,3,1151,2
-255,25,5,1,MUS PERF 102,Beginning Class Piano (Students who enroll in MUS PERF 201 or MUS PERF 203 are exempt from this course requirement.),2,2,1151,2
-255,26,1,1,MUSIC 221 & MUSIC 271,Musica Practica 3 and Musica Practica: Aural Skills 3,,,1151,2
-255,26,1,2,MUSIC 229 & MUSIC 331,Jazz Theory & Composition and Jazz Improvisation,,,1151,2
-255,27,1,1,MUSIC 411,Survey of Music in the Middle Ages,,,1151,2
-255,27,2,1,MUSIC 412,Survey of Music in the Renaissance,,,1151,2
-255,27,3,1,MUSIC 413,Survey of Music in the Baroque Era,,,1151,2
-255,27,4,1,MUSIC 414,Survey of Music in the Classic Era,,,1151,2
-255,27,5,1,MUSIC 415,Survey of Music in the Romantic Era,,,1151,2
-255,27,6,1,MUSIC 416,Survey of Music in the Twentieth Century,,,1151,2
-255,27,7,1,MUSIC 417,Jazz Histories,,,1151,2
-255,27,8,1,MUSIC 419,Music in the United States,,,1151,2
-255,27,9,1,MUSIC 511,Historical Performance Practices,,,1151,2
-255,27,10,1,MUSIC 513,Survey of Opera,,,1151,2
-255,28,1,1,MUSIC 40,Wind Ensemble,1,1,1152,1
-255,28,2,1,MUSIC 41,Concert Band,1,1,1152,1
-255,28,3,1,MUSIC 50,Concert Choir,1,1,1152,1
-255,28,4,1,MUSIC 52,Treble Choir,1,1,1152,1
-255,28,5,1,MUSIC 56,Chorale,1,1,1152,1
-255,28,6,1,MUSIC 58,Madrigal Singers,1,1,1152,1
-255,28,7,1,MUSIC 62,University Symphony Orchestra,1,1,1152,1
-255,28,8,1,MUSIC 102,Jazz in 20th-Century America,3,3,1152,1
-255,28,9,1,MUSIC 107,Music & Film,3,3,1152,1
-255,28,10,1,MUSIC 201,Music and Society,2,2,1152,1
-255,28,11,1,MUSIC 221,Musica Practica 3,3,3,1152,1
-255,28,12,1,MUSIC 222,Musica Practica 4,3,3,1152,1
-255,28,13,1,MUSIC 229,Jazz Theory & Composition,3,3,1152,1
-255,28,14,1,MUSIC 252,Introduction to Conducting and Pedagogy,2,2,1152,1
-255,28,15,1,MUSIC 253,Conducting,2,2,1152,1
-255,28,16,1,MUSIC 254,Conducting,2,2,1152,1
-255,28,17,1,MUSIC 256,University Opera,1,2,1152,1
-255,28,18,1,MUSIC 257,Opera Workshop,2,2,1152,1
-255,28,19,1,MUSIC 262,Jazz Ensemble,1,1,1152,1
-255,28,20,1,MUSIC 265,Ensemble-Woodwind,1,1,1152,1
-255,28,21,1,MUSIC 266,Resistance Music Ensemble,1,1,1152,1
-255,28,22,1,MUSIC 267,Ensemble-Brass,1,1,1152,1
-255,28,23,1,MUSIC 268,Ensemble-Percussion,1,1,1152,1
-255,28,24,1,MUSIC 269,Ensemble-String,1,1,1152,1
-255,28,25,1,MUSIC 270,Ensemble-Guitar,1,1,1152,1
-255,28,26,1,MUSIC 271,Musica Practica: Aural Skills 3,1,1,1152,1
-255,28,27,1,MUSIC 272,Musica Practica: Aural Skills 4,1,1,1152,1
-255,28,28,1,MUSIC/AFROAMER/DANCE 318,Cultural Cross Currents: West African Dance/Music in the Americas,3,3,1152,1
-255,28,29,1,MUSIC 319,Topics in Music and Ethnicity in the United States,3,3,1152,1
-255,28,30,1,MUSIC 331,Jazz Improvisation,3,3,1152,1
-255,28,31,1,MUSIC 332,Jazz Improvisation,3,3,1152,1
-255,28,32,1,MUSIC 340,Pedagogy,1,2,1152,1
-255,28,33,1,MUSIC 346,Repertoire,1,2,1152,1
-255,28,34,1,MUSIC 405,Seminar: Cultural Study of Music,3,3,1152,1
-255,28,35,1,MUSIC 411,Survey of Music in the Middle Ages,3,3,1152,1
-255,28,36,1,MUSIC 412,Survey of Music in the Renaissance,3,3,1152,1
-255,28,37,1,MUSIC 413,Survey of Music in the Baroque Era,3,3,1152,1
-255,28,38,1,MUSIC 414,Survey of Music in the Classic Era,3,3,1152,1
-255,28,39,1,MUSIC 415,Survey of Music in the Romantic Era,3,3,1152,1
-255,28,40,1,MUSIC 416,Survey of Music in the Twentieth Century,3,3,1152,1
-255,28,41,1,MUSIC 417,Jazz Histories,3,3,1152,1
-255,28,42,1,MUSIC 419,Music in the United States,3,3,1152,1
-255,28,43,1,MUSIC 461,Collegium Musicum,1,1,1152,1
-255,28,44,1,MUSIC 466,Diction for Singers,2,2,1152,1
-255,28,45,1,MUSIC 467,Language Diction for Singing I,2,2,1152,1
-255,28,46,1,MUSIC 468,Language Diction for Singing II,2,2,1152,1
-255,28,47,1,MUSIC 497,Special Topics in Music,1,3,1152,1
-255,28,48,1,MUSIC 499,Directed Study,1,3,1152,2
-255,28,49,1,MUSIC 502,Figured Bass and Basso Continuo,3,3,1152,2
-255,28,50,1,MUSIC 511,Historical Performance Practices,3,3,1152,2
-255,28,51,1,MUSIC 513,Survey of Opera,3,3,1152,2
-255,28,52,1,MUSIC 523,Orchestration I,3,3,1152,2
-255,28,53,1,MUS PERF 101,Beginning Class Piano,2,2,1152,2
-255,28,54,1,MUS PERF 102,Beginning Class Piano,2,2,1152,2
-255,28,55,1,MUS PERF 103,Elementary Class Piano,2,2,1152,2
-255,28,56,1,MUS PERF 104,Intermediate Class Piano,2,2,1152,2
-255,28,57,1,MUS PERF 108,Jazz Class Piano,2,2,1152,2
-255,28,58,1,MUS PERF 143,Introduction to Performance: Voice,1,1,1152,2
-255,28,59,1,MUS PERF 144,Vocal Instruction for Non-Voice Majors,1,2,1152,2
-255,28,60,1,MUS PERF 148,First Year Composition,3,3,1152,2
-255,28,61,1,MUS PERF 200,Elementary/Intermediate Piano for Non-Piano Majors,2,2,1152,2
-255,28,62,1,MUS PERF 201,Elementary/Intermediate Piano,2,4,1152,2
-255,28,63,1,MUS PERF 205,Elementary/Intermediate Voice,2,4,1152,2
-255,28,64,1,MUS PERF 207,Elementary/Intermediate Flute,2,4,1152,2
-255,28,65,1,MUS PERF 209,Elementary/Intermediate Oboe,2,4,1152,2
-255,28,66,1,MUS PERF 211,Elementary/Intermediate Clarinet,2,4,1152,2
-255,28,67,1,MUS PERF 213,Elementary/Intermediate Saxophone,2,4,1152,2
-255,28,68,1,MUS PERF 215,Elementary/Intermediate Bassoon,2,4,1152,2
-255,28,69,1,MUS PERF 217,Elementary/Intermediate Horn,2,4,1152,2
-255,28,70,1,MUS PERF 219,Elementary/Intermediate Trumpet,2,4,1152,2
-255,28,71,1,MUS PERF 221,Elementary/Intermediate Trombone,2,4,1152,2
-255,28,72,1,MUS PERF 223,Elementary/Intermediate Euphonium,2,4,1152,2
-255,28,73,1,MUS PERF 225,Elementary/Intermediate Tuba,2,4,1152,2
-255,28,74,1,MUS PERF 227,Elementary/Intermediate Percussion,2,4,1152,2
-255,28,75,1,MUS PERF 231,Elementary/Intermediate Violin,2,4,1152,2
-255,28,76,1,MUS PERF 233,Elementary/Intermediate Viola,2,4,1152,2
-255,28,77,1,MUS PERF 235,Elementary/Intermediate Cello,2,4,1152,2
-255,28,78,1,MUS PERF 237,Elementary/Intermediate Double Bass,2,4,1152,2
-255,28,79,1,MUS PERF 239,Elementary/Intermediate Harp,2,4,1152,2
-255,28,80,1,MUS PERF 240,Elementary/Intermediate Guitar,2,4,1152,2
-255,28,81,1,MUS PERF 241,Elementary/Intermediate Jazz Studio Instruction,2,4,1152,2
-255,28,82,1,MUS PERF 242,Accompanying,2,2,1152,2
-255,28,83,1,MUS PERF 247,Second Year Composition,3,3,1152,2
-255,28,84,1,MUS PERF 248,Second Year Composition,3,3,1152,2
-255,28,85,1,MUS PERF 251,Keyboard Skills,2,2,1152,2
-255,28,86,1,MUS PERF 311,Advanced Techniques: Clarinet,1,2,1152,2
-255,28,87,1,MUS PERF 333,Advanced Techniques: Viola,1,2,1152,2
-255,28,88,1,MUS PERF 339,Advanced Techniques: Harp,1,2,1152,2
-255,28,89,1,MUS PERF 342,Piano Accompanying Lab,1,1,1152,2
-255,28,90,1,MUS PERF 347,Third Year Composition,3,3,1152,2
-255,28,91,1,MUS PERF 348,Third Year Composition,3,3,1152,2
-255,28,92,1,MUS PERF 401,Advanced Piano,2,4,1152,2
-255,28,93,1,MUS PERF 405,Advanced Voice,2,4,1152,2
-255,28,94,1,MUS PERF 407,Advanced Flute,2,4,1152,2
-255,28,95,1,MUS PERF 409,Advanced Oboe,2,4,1153,1
-255,28,96,1,MUS PERF 411,Advanced Clarinet,2,4,1153,1
-255,28,97,1,MUS PERF 413,Advanced Saxophone,2,4,1153,1
-255,28,98,1,MUS PERF 415,Advanced Bassoon,2,4,1153,1
-255,28,99,1,MUS PERF 417,Advanced Horn,2,4,1153,1
-255,28,100,1,MUS PERF 419,Advanced Trumpet,2,4,1153,1
-255,28,101,1,MUS PERF 421,Advanced Trombone,2,4,1153,1
-255,28,102,1,MUS PERF 423,Advanced Euphonium,2,4,1153,1
-255,28,103,1,MUS PERF 425,Advanced Tuba,2,4,1153,1
-255,28,104,1,MUS PERF 427,Advanced Percussion,2,4,1153,1
-255,28,105,1,MUS PERF 431,Advanced Violin,2,4,1153,1
-255,28,106,1,MUS PERF 433,Advanced Viola,2,4,1153,1
-255,28,107,1,MUS PERF 435,Advanced Cello,2,4,1153,1
-255,28,108,1,MUS PERF 437,Advanced Double Bass,2,4,1153,1
-255,28,109,1,MUS PERF 439,Advanced Harp,2,4,1153,1
-255,28,110,1,MUS PERF 440,Advanced Guitar,2,4,1153,1
-255,28,111,1,MUS PERF 441,Advanced Jazz Studio Instruction,2,4,1153,1
-255,28,112,1,MUS PERF 447,Fourth Year Composition,3,3,1153,1
-255,28,113,1,MUS PERF 448,Fourth Year Composition,3,3,1153,1
-255,28,114,1,MUS PERF 457,Jazz Composition and Arranging,3,3,1153,1
-255,28,115,1,MUS PERF 458,Jazz Composition and Arranging,3,3,1153,1
+255,5,1,1,MUS PERF 237,Elementary/Intermediate Double Bass,2,2,1150,2
+255,5,1,2,MUS PERF 437,Advanced Double Bass,,,1151,1
+255,6,1,1,MUS PERF 215,Elementary/Intermediate Bassoon,2,2,1151,1
+255,6,1,2,MUS PERF 415,Advanced Bassoon,,,1151,1
+255,7,1,1,MUS PERF 235,Elementary/Intermediate Cello,2,2,1151,1
+255,7,1,2,MUS PERF 435,Advanced Cello,,,1151,1
+255,8,1,1,MUS PERF 211,Elementary/Intermediate Clarinet,2,2,1151,1
+255,8,1,2,MUS PERF 411,Advanced Clarinet,,,1151,1
+255,9,1,1,MUS PERF 223,Elementary/Intermediate Euphonium,2,2,1151,1
+255,9,1,2,MUS PERF 423,Advanced Euphonium,,,1151,1
+255,10,1,1,MUS PERF 207,Elementary/Intermediate Flute,2,2,1151,1
+255,10,1,2,MUS PERF 407,Advanced Flute,,,1151,1
+255,11,1,1,MUS PERF 240,Elementary/Intermediate Guitar,2,2,1151,1
+255,11,1,2,MUS PERF 440,Advanced Guitar,,,1151,1
+255,12,1,1,MUS PERF 239,Elementary/Intermediate Harp,2,2,1151,1
+255,12,1,2,MUS PERF 439,Advanced Harp,,,1151,1
+255,13,1,1,MUS PERF 217,Elementary/Intermediate Horn,2,2,1151,1
+255,13,1,2,MUS PERF 417,Advanced Horn,,,1151,1
+255,14,1,1,MUS PERF 241,Elementary/Intermediate Jazz Studio Instruction,2,2,1151,1
+255,14,1,2,MUS PERF 441,Advanced Jazz Studio Instruction,,,1151,1
+255,15,1,1,MUS PERF 227,Elementary/Intermediate Percussion,2,2,1151,1
+255,15,1,2,MUS PERF 427,Advanced Percussion,,,1151,1
+255,16,1,1,MUS PERF 201,Elementary/Intermediate Piano,2,2,1151,1
+255,16,1,2,MUS PERF 401,Advanced Piano,,,1151,1
+255,17,1,1,MUS PERF 209,Elementary/Intermediate Oboe,2,2,1151,1
+255,17,1,2,MUS PERF 409,Advanced Oboe,,,1151,1
+255,18,1,1,MUS PERF 213,Elementary/Intermediate Saxophone,2,2,1151,1
+255,18,1,2,MUS PERF 413,Advanced Saxophone,,,1151,1
+255,19,1,1,MUS PERF 221,Elementary/Intermediate Trombone,2,2,1151,1
+255,19,1,2,MUS PERF 421,Advanced Trombone,,,1151,1
+255,20,1,1,MUS PERF 219,Elementary/Intermediate Trumpet,2,2,1151,1
+255,20,1,2,MUS PERF 419,Advanced Trumpet,,,1151,1
+255,21,1,1,MUS PERF 225,Elementary/Intermediate Tuba,2,2,1151,1
+255,21,1,2,MUS PERF 425,Advanced Tuba,,,1151,1
+255,22,1,1,MUS PERF 233,Elementary/Intermediate Viola,2,2,1151,2
+255,22,1,2,MUS PERF 433,Advanced Viola,,,1151,2
+255,23,1,1,MUS PERF 231,Elementary/Intermediate Violin,2,2,1151,2
+255,23,1,2,MUS PERF 231,Elementary/Intermediate Violin,,,1151,2
+255,24,1,1,MUS PERF 205,Elementary/Intermediate Voice,2,2,1151,2
+255,24,1,2,MUS PERF 405,Advanced Voice,,,1151,2
+255,26,1,1,MUSIC 121 & MUSIC 171,Musica Practica 1 and Musica Practica: Aural Skills 1,4,4,1151,2
+255,26,2,1,MUSIC 122 & MUSIC 172,Musica Practica 2 and Musica Practica: Aural Skills 2,4,4,1151,2
+255,26,3,1,MUSIC 211,Survey of the History of Western Music,3,3,1151,2
+255,26,4,1,MUSIC 212,Survey of the History of Western Music,3,3,1151,2
+255,26,5,1,MUS PERF 102,Beginning Class Piano (Students who enroll in MUS PERF 201 or MUS PERF 203 are exempt from this course requirement.),2,2,1151,2
+255,27,1,1,MUSIC 221 & MUSIC 271,Musica Practica 3 and Musica Practica: Aural Skills 3,,,1151,2
+255,27,1,2,MUSIC 229 & MUSIC 331,Jazz Theory & Composition and Jazz Improvisation,,,1151,2
+255,28,1,1,MUSIC 411,Survey of Music in the Middle Ages,,,1151,2
+255,28,2,1,MUSIC 412,Survey of Music in the Renaissance,,,1151,2
+255,28,3,1,MUSIC 413,Survey of Music in the Baroque Era,,,1151,2
+255,28,4,1,MUSIC 414,Survey of Music in the Classic Era,,,1151,2
+255,28,5,1,MUSIC 415,Survey of Music in the Romantic Era,,,1151,2
+255,28,6,1,MUSIC 416,Survey of Music in the Twentieth Century,,,1151,2
+255,28,7,1,MUSIC 417,Jazz Histories,,,1151,2
+255,28,8,1,MUSIC 419,Music in the United States,,,1151,2
+255,28,9,1,MUSIC 511,Historical Performance Practices,,,1151,2
+255,28,10,1,MUSIC 513,Survey of Opera,,,1151,2
+255,29,1,1,MUSIC 40,Wind Ensemble,1,1,1152,1
+255,29,2,1,MUSIC 41,Concert Band,1,1,1152,1
+255,29,3,1,MUSIC 50,Concert Choir,1,1,1152,1
+255,29,4,1,MUSIC 52,Treble Choir,1,1,1152,1
+255,29,5,1,MUSIC 56,Chorale,1,1,1152,1
+255,29,6,1,MUSIC 58,Madrigal Singers,1,1,1152,1
+255,29,7,1,MUSIC 62,University Symphony Orchestra,1,1,1152,1
+255,29,8,1,MUSIC 102,Jazz in 20th-Century America,3,3,1152,1
+255,29,9,1,MUSIC 107,Music & Film,3,3,1152,1
+255,29,10,1,MUSIC 201,Music and Society,2,2,1152,1
+255,29,11,1,MUSIC 221,Musica Practica 3,3,3,1152,1
+255,29,12,1,MUSIC 222,Musica Practica 4,3,3,1152,1
+255,29,13,1,MUSIC 229,Jazz Theory & Composition,3,3,1152,1
+255,29,14,1,MUSIC 252,Introduction to Conducting and Pedagogy,2,2,1152,1
+255,29,15,1,MUSIC 253,Conducting,2,2,1152,1
+255,29,16,1,MUSIC 254,Conducting,2,2,1152,1
+255,29,17,1,MUSIC 256,University Opera,1,2,1152,1
+255,29,18,1,MUSIC 257,Opera Workshop,2,2,1152,1
+255,29,19,1,MUSIC 262,Jazz Ensemble,1,1,1152,1
+255,29,20,1,MUSIC 265,Ensemble-Woodwind,1,1,1152,1
+255,29,21,1,MUSIC 266,Resistance Music Ensemble,1,1,1152,1
+255,29,22,1,MUSIC 267,Ensemble-Brass,1,1,1152,1
+255,29,23,1,MUSIC 268,Ensemble-Percussion,1,1,1152,1
+255,29,24,1,MUSIC 269,Ensemble-String,1,1,1152,1
+255,29,25,1,MUSIC 270,Ensemble-Guitar,1,1,1152,1
+255,29,26,1,MUSIC 271,Musica Practica: Aural Skills 3,1,1,1152,1
+255,29,27,1,MUSIC 272,Musica Practica: Aural Skills 4,1,1,1152,1
+255,29,28,1,MUSIC/AFROAMER/DANCE 318,Cultural Cross Currents: West African Dance/Music in the Americas,3,3,1152,1
+255,29,29,1,MUSIC 319,Topics in Music and Ethnicity in the United States,3,3,1152,1
+255,29,30,1,MUSIC 331,Jazz Improvisation,3,3,1152,1
+255,29,31,1,MUSIC 332,Jazz Improvisation,3,3,1152,1
+255,29,32,1,MUSIC 340,Pedagogy,1,2,1152,1
+255,29,33,1,MUSIC 346,Repertoire,1,2,1152,1
+255,29,34,1,MUSIC 405,Seminar: Cultural Study of Music,3,3,1152,1
+255,29,35,1,MUSIC 411,Survey of Music in the Middle Ages,3,3,1152,1
+255,29,36,1,MUSIC 412,Survey of Music in the Renaissance,3,3,1152,1
+255,29,37,1,MUSIC 413,Survey of Music in the Baroque Era,3,3,1152,1
+255,29,38,1,MUSIC 414,Survey of Music in the Classic Era,3,3,1152,1
+255,29,39,1,MUSIC 415,Survey of Music in the Romantic Era,3,3,1152,1
+255,29,40,1,MUSIC 416,Survey of Music in the Twentieth Century,3,3,1152,1
+255,29,41,1,MUSIC 417,Jazz Histories,3,3,1152,1
+255,29,42,1,MUSIC 419,Music in the United States,3,3,1152,1
+255,29,43,1,MUSIC 461,Collegium Musicum,1,1,1152,1
+255,29,44,1,MUSIC 466,Diction for Singers,2,2,1152,1
+255,29,45,1,MUSIC 467,Language Diction for Singing I,2,2,1152,1
+255,29,46,1,MUSIC 468,Language Diction for Singing II,2,2,1152,1
+255,29,47,1,MUSIC 497,Special Topics in Music,1,3,1152,1
+255,29,48,1,MUSIC 499,Directed Study,1,3,1152,2
+255,29,49,1,MUSIC 502,Figured Bass and Basso Continuo,3,3,1152,2
+255,29,50,1,MUSIC 511,Historical Performance Practices,3,3,1152,2
+255,29,51,1,MUSIC 513,Survey of Opera,3,3,1152,2
+255,29,52,1,MUSIC 523,Orchestration I,3,3,1152,2
+255,29,53,1,MUS PERF 101,Beginning Class Piano,2,2,1152,2
+255,29,54,1,MUS PERF 102,Beginning Class Piano,2,2,1152,2
+255,29,55,1,MUS PERF 103,Elementary Class Piano,2,2,1152,2
+255,29,56,1,MUS PERF 104,Intermediate Class Piano,2,2,1152,2
+255,29,57,1,MUS PERF 108,Jazz Class Piano,2,2,1152,2
+255,29,58,1,MUS PERF 143,Introduction to Performance: Voice,1,1,1152,2
+255,29,59,1,MUS PERF 144,Vocal Instruction for Non-Voice Majors,1,2,1152,2
+255,29,60,1,MUS PERF 148,First Year Composition,3,3,1152,2
+255,29,61,1,MUS PERF 200,Elementary/Intermediate Piano for Non-Piano Majors,2,2,1152,2
+255,29,62,1,MUS PERF 201,Elementary/Intermediate Piano,2,4,1152,2
+255,29,63,1,MUS PERF 205,Elementary/Intermediate Voice,2,4,1152,2
+255,29,64,1,MUS PERF 207,Elementary/Intermediate Flute,2,4,1152,2
+255,29,65,1,MUS PERF 209,Elementary/Intermediate Oboe,2,4,1152,2
+255,29,66,1,MUS PERF 211,Elementary/Intermediate Clarinet,2,4,1152,2
+255,29,67,1,MUS PERF 213,Elementary/Intermediate Saxophone,2,4,1152,2
+255,29,68,1,MUS PERF 215,Elementary/Intermediate Bassoon,2,4,1152,2
+255,29,69,1,MUS PERF 217,Elementary/Intermediate Horn,2,4,1152,2
+255,29,70,1,MUS PERF 219,Elementary/Intermediate Trumpet,2,4,1152,2
+255,29,71,1,MUS PERF 221,Elementary/Intermediate Trombone,2,4,1152,2
+255,29,72,1,MUS PERF 223,Elementary/Intermediate Euphonium,2,4,1152,2
+255,29,73,1,MUS PERF 225,Elementary/Intermediate Tuba,2,4,1152,2
+255,29,74,1,MUS PERF 227,Elementary/Intermediate Percussion,2,4,1152,2
+255,29,75,1,MUS PERF 231,Elementary/Intermediate Violin,2,4,1152,2
+255,29,76,1,MUS PERF 233,Elementary/Intermediate Viola,2,4,1152,2
+255,29,77,1,MUS PERF 235,Elementary/Intermediate Cello,2,4,1152,2
+255,29,78,1,MUS PERF 237,Elementary/Intermediate Double Bass,2,4,1152,2
+255,29,79,1,MUS PERF 239,Elementary/Intermediate Harp,2,4,1152,2
+255,29,80,1,MUS PERF 240,Elementary/Intermediate Guitar,2,4,1152,2
+255,29,81,1,MUS PERF 241,Elementary/Intermediate Jazz Studio Instruction,2,4,1152,2
+255,29,82,1,MUS PERF 242,Accompanying,2,2,1152,2
+255,29,83,1,MUS PERF 247,Second Year Composition,3,3,1152,2
+255,29,84,1,MUS PERF 248,Second Year Composition,3,3,1152,2
+255,29,85,1,MUS PERF 251,Keyboard Skills,2,2,1152,2
+255,29,86,1,MUS PERF 311,Advanced Techniques: Clarinet,1,2,1152,2
+255,29,87,1,MUS PERF 333,Advanced Techniques: Viola,1,2,1152,2
+255,29,88,1,MUS PERF 339,Advanced Techniques: Harp,1,2,1152,2
+255,29,89,1,MUS PERF 342,Piano Accompanying Lab,1,1,1152,2
+255,29,90,1,MUS PERF 347,Third Year Composition,3,3,1152,2
+255,29,91,1,MUS PERF 348,Third Year Composition,3,3,1152,2
+255,29,92,1,MUS PERF 401,Advanced Piano,2,4,1152,2
+255,29,93,1,MUS PERF 405,Advanced Voice,2,4,1152,2
+255,29,94,1,MUS PERF 407,Advanced Flute,2,4,1152,2
+255,29,95,1,MUS PERF 409,Advanced Oboe,2,4,1153,1
+255,29,96,1,MUS PERF 411,Advanced Clarinet,2,4,1153,1
+255,29,97,1,MUS PERF 413,Advanced Saxophone,2,4,1153,1
+255,29,98,1,MUS PERF 415,Advanced Bassoon,2,4,1153,1
+255,29,99,1,MUS PERF 417,Advanced Horn,2,4,1153,1
+255,29,100,1,MUS PERF 419,Advanced Trumpet,2,4,1153,1
+255,29,101,1,MUS PERF 421,Advanced Trombone,2,4,1153,1
+255,29,102,1,MUS PERF 423,Advanced Euphonium,2,4,1153,1
+255,29,103,1,MUS PERF 425,Advanced Tuba,2,4,1153,1
+255,29,104,1,MUS PERF 427,Advanced Percussion,2,4,1153,1
+255,29,105,1,MUS PERF 431,Advanced Violin,2,4,1153,1
+255,29,106,1,MUS PERF 433,Advanced Viola,2,4,1153,1
+255,29,107,1,MUS PERF 435,Advanced Cello,2,4,1153,1
+255,29,108,1,MUS PERF 437,Advanced Double Bass,2,4,1153,1
+255,29,109,1,MUS PERF 439,Advanced Harp,2,4,1153,1
+255,29,110,1,MUS PERF 440,Advanced Guitar,2,4,1153,1
+255,29,111,1,MUS PERF 441,Advanced Jazz Studio Instruction,2,4,1153,1
+255,29,112,1,MUS PERF 447,Fourth Year Composition,3,3,1153,1
+255,29,113,1,MUS PERF 448,Fourth Year Composition,3,3,1153,1
+255,29,114,1,MUS PERF 457,Jazz Composition and Arranging,3,3,1153,1
+255,29,115,1,MUS PERF 458,Jazz Composition and Arranging,3,3,1153,1
 256,2,1,1,MUS PERF 249,Elementary/Intermediate Composition,2,4,1158,1
 256,2,1,2,MUS PERF 449,Advanced Composition,,,1158,1
 256,3,1,1,MUSIC 121 & MUSIC 171,Musica Practica 1 and Musica Practica: Aural Skills 1,4,4,1158,1
@@ -24655,178 +24653,178 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 257,29,106,1,MUS PERF 448,Fourth Year Composition,3,3,1161,2
 257,29,107,1,MUS PERF 457,Jazz Composition and Arranging,3,3,1161,2
 257,29,108,1,MUS PERF 458,Jazz Composition and Arranging,3,3,1161,2
-258,4,1,1,MUS PERF 237,Elementary/Intermediate Double Bass,2,2,1164,1
-258,4,1,2,MUS PERF 437,Advanced Double Bass,,,1164,1
-258,5,1,1,MUS PERF 215,Elementary/Intermediate Bassoon,2,2,1164,1
-258,5,1,2,MUS PERF 415,Advanced Bassoon,,,1164,1
-258,6,1,1,MUS PERF 235,Elementary/Intermediate Cello,2,2,1164,1
-258,6,1,2,MUS PERF 435,Advanced Cello,,,1164,1
-258,7,1,1,MUS PERF 211,Elementary/Intermediate Clarinet,2,2,1164,1
-258,7,1,2,MUS PERF 411,Advanced Clarinet,,,1164,1
-258,8,1,1,MUS PERF 223,Elementary/Intermediate Euphonium,2,2,1164,1
-258,8,1,2,MUS PERF 423,Advanced Euphonium,,,1164,1
-258,9,1,1,MUS PERF 207,Elementary/Intermediate Flute,2,2,1164,1
-258,9,1,2,MUS PERF 407,Advanced Flute,,,1164,1
-258,10,1,1,MUS PERF 240,Elementary/Intermediate Guitar,2,2,1164,1
-258,10,1,2,MUS PERF 440,Advanced Guitar,,,1164,1
-258,11,1,1,MUS PERF 239,Elementary/Intermediate Harp,2,2,1164,1
-258,11,1,2,MUS PERF 439,Advanced Harp,,,1164,1
-258,12,1,1,MUS PERF 217,Elementary/Intermediate Horn,2,2,1164,1
-258,12,1,2,MUS PERF 417,Advanced Horn,,,1164,1
-258,13,1,1,MUS PERF 241,Elementary/Intermediate Jazz Studio Instruction,2,2,1164,1
-258,13,1,2,MUS PERF 441,Advanced Jazz Studio Instruction,,,1164,1
-258,14,1,1,MUS PERF 227,Elementary/Intermediate Percussion,2,2,1164,1
-258,14,1,2,MUS PERF 427,Advanced Percussion,,,1164,1
-258,15,1,1,MUS PERF 201,Elementary/Intermediate Piano,2,2,1164,1
-258,15,1,2,MUS PERF 401,Advanced Piano,,,1164,1
-258,16,1,1,MUS PERF 209,Elementary/Intermediate Oboe,2,2,1164,1
-258,16,1,2,MUS PERF 409,Advanced Oboe,,,1164,1
-258,17,1,1,MUS PERF 213,Elementary/Intermediate Saxophone,2,2,1164,2
-258,17,1,2,MUS PERF 413,Advanced Saxophone,,,1164,2
-258,18,1,1,MUS PERF 221,Elementary/Intermediate Trombone,2,2,1164,2
-258,18,1,2,MUS PERF 421,Advanced Trombone,,,1164,2
-258,19,1,1,MUS PERF 219,Elementary/Intermediate Trumpet,2,2,1164,2
-258,19,1,2,MUS PERF 419,Advanced Trumpet,,,1164,2
-258,20,1,1,MUS PERF 225,Elementary/Intermediate Tuba,2,2,1164,2
-258,20,1,2,MUS PERF 425,Advanced Tuba,,,1164,2
-258,21,1,1,MUS PERF 233,Elementary/Intermediate Viola,2,2,1164,2
-258,21,1,2,MUS PERF 433,Advanced Viola,,,1164,2
-258,22,1,1,MUS PERF 231,Elementary/Intermediate Violin,2,2,1164,2
-258,22,1,2,MUS PERF 231,Elementary/Intermediate Violin,,,1164,2
-258,23,1,1,MUS PERF 205,Elementary/Intermediate Voice,2,2,1164,2
-258,23,1,2,MUS PERF 405,Advanced Voice,,,1164,2
-258,25,1,1,MUSIC 121 & MUSIC 171,Musica Practica 1 and Musica Practica: Aural Skills 1,4,4,1164,2
-258,25,2,1,MUSIC 122 & MUSIC 172,Musica Practica 2 and Musica Practica: Aural Skills 2,4,4,1164,2
-258,25,3,1,MUSIC 211,Survey of the History of Western Music,3,3,1164,2
-258,25,4,1,MUSIC 212,Survey of the History of Western Music,3,3,1164,2
-258,25,5,1,MUS PERF 102,Beginning Class Piano (Students who enroll in MUS PERF 201 or MUS PERF 203 are exempt from this course requirement.),2,2,1164,2
-258,26,1,1,MUSIC 221 & MUSIC 271,Musica Practica 3 and Musica Practica: Aural Skills 3,,,1164,2
-258,26,1,2,MUSIC 229 & MUSIC 331,Jazz Theory & Composition and Jazz Improvisation,,,1164,2
-258,27,1,1,MUSIC 411,Survey of Music in the Middle Ages,,,1164,2
-258,27,2,1,MUSIC 412,Survey of Music in the Renaissance,,,1164,2
-258,27,3,1,MUSIC 413,Survey of Music in the Baroque Era,,,1164,2
-258,27,4,1,MUSIC 414,Survey of Music in the Classic Era,,,1164,2
-258,27,5,1,MUSIC 415,Survey of Music in the Romantic Era,,,1164,2
-258,27,6,1,MUSIC 416,Survey of Music in the Twentieth Century,,,1164,2
-258,27,7,1,MUSIC 417,Jazz Histories,,,1165,1
-258,27,8,1,MUSIC 419,Music in the United States,,,1165,1
-258,27,9,1,MUSIC 511,Historical Performance Practices,,,1165,1
-258,27,10,1,MUSIC 513,Survey of Opera,,,1165,1
-258,28,1,1,MUSIC 40,Wind Ensemble,1,1,1165,1
-258,28,2,1,MUSIC 41,Concert Band,1,1,1165,1
-258,28,3,1,MUSIC 50,Concert Choir,1,1,1165,1
-258,28,4,1,MUSIC 52,Treble Choir,1,1,1165,1
-258,28,5,1,MUSIC 56,Chorale,1,1,1165,1
-258,28,6,1,MUSIC 58,Madrigal Singers,1,1,1165,1
-258,28,7,1,MUSIC 62,University Symphony Orchestra,1,1,1165,1
-258,28,8,1,MUSIC 102,Jazz in 20th-Century America,3,3,1165,1
-258,28,9,1,MUSIC 107,Music & Film,3,3,1165,1
-258,28,10,1,MUSIC 201,Music and Society,2,2,1165,1
-258,28,11,1,MUSIC 221,Musica Practica 3,3,3,1165,1
-258,28,12,1,MUSIC 222,Musica Practica 4,3,3,1165,1
-258,28,13,1,MUSIC 229,Jazz Theory & Composition,3,3,1165,1
-258,28,14,1,MUSIC 252,Introduction to Conducting and Pedagogy,2,2,1165,1
-258,28,15,1,MUSIC 253,Conducting,2,2,1165,1
-258,28,16,1,MUSIC 254,Conducting,2,2,1165,1
-258,28,17,1,MUSIC 256,University Opera,1,2,1165,1
-258,28,18,1,MUSIC 257,Opera Workshop,2,2,1165,1
-258,28,19,1,MUSIC 262,Jazz Ensemble,1,1,1165,1
-258,28,20,1,MUSIC 265,Ensemble-Woodwind,1,1,1165,1
-258,28,21,1,MUSIC 266,Resistance Music Ensemble,1,1,1165,1
-258,28,22,1,MUSIC 267,Ensemble-Brass,1,1,1165,1
-258,28,23,1,MUSIC 268,Ensemble-Percussion,1,1,1165,1
-258,28,24,1,MUSIC 269,Ensemble-String,1,1,1165,1
-258,28,25,1,MUSIC 270,Ensemble-Guitar,1,1,1165,1
-258,28,26,1,MUSIC 271,Musica Practica: Aural Skills 3,1,1,1165,1
-258,28,27,1,MUSIC 272,Musica Practica: Aural Skills 4,1,1,1165,1
-258,28,28,1,MUSIC/AFROAMER/DANCE 318,Cultural Cross Currents: West African Dance/Music in the Americas,3,3,1165,1
-258,28,29,1,MUSIC 319,Topics in Music and Ethnicity in the United States,3,3,1165,1
-258,28,30,1,MUSIC 331,Jazz Improvisation,3,3,1165,1
-258,28,31,1,MUSIC 332,Jazz Improvisation,3,3,1165,1
-258,28,32,1,MUSIC 340,Pedagogy,1,2,1165,1
-258,28,33,1,MUSIC 346,Repertoire,1,2,1165,1
-258,28,34,1,MUSIC 405,Seminar: Cultural Study of Music,3,3,1165,1
-258,28,35,1,MUSIC 411,Survey of Music in the Middle Ages,3,3,1165,1
-258,28,36,1,MUSIC 412,Survey of Music in the Renaissance,3,3,1165,1
-258,28,37,1,MUSIC 413,Survey of Music in the Baroque Era,3,3,1165,2
-258,28,38,1,MUSIC 414,Survey of Music in the Classic Era,3,3,1165,2
-258,28,39,1,MUSIC 415,Survey of Music in the Romantic Era,3,3,1165,2
-258,28,40,1,MUSIC 416,Survey of Music in the Twentieth Century,3,3,1165,2
-258,28,41,1,MUSIC 417,Jazz Histories,3,3,1165,2
-258,28,42,1,MUSIC 419,Music in the United States,3,3,1165,2
-258,28,43,1,MUSIC 461,Collegium Musicum,1,1,1165,2
-258,28,44,1,MUSIC 466,Diction for Singers,2,2,1165,2
-258,28,45,1,MUSIC 467,Language Diction for Singing I,2,2,1165,2
-258,28,46,1,MUSIC 468,Language Diction for Singing II,2,2,1165,2
-258,28,47,1,MUSIC 497,Special Topics in Music,1,3,1165,2
-258,28,48,1,MUSIC 499,Directed Study,1,3,1165,2
-258,28,49,1,MUSIC 502,Figured Bass and Basso Continuo,3,3,1165,2
-258,28,50,1,MUSIC 511,Historical Performance Practices,3,3,1165,2
-258,28,51,1,MUSIC 513,Survey of Opera,3,3,1165,2
-258,28,52,1,MUSIC 523,Orchestration I,3,3,1165,2
-258,28,53,1,MUS PERF 101,Beginning Class Piano,2,2,1165,2
-258,28,54,1,MUS PERF 102,Beginning Class Piano,2,2,1165,2
-258,28,55,1,MUS PERF 103,Elementary Class Piano,2,2,1165,2
-258,28,56,1,MUS PERF 104,Intermediate Class Piano,2,2,1165,2
-258,28,57,1,MUS PERF 108,Jazz Class Piano,2,2,1165,2
-258,28,58,1,MUS PERF 143,Introduction to Performance: Voice,1,1,1165,2
-258,28,59,1,MUS PERF 144,Vocal Instruction for Non-Voice Majors,1,2,1165,2
-258,28,60,1,MUS PERF 148,First Year Composition,3,3,1165,2
-258,28,61,1,MUS PERF 200,Elementary/Intermediate Piano for Non-Piano Majors,2,2,1165,2
-258,28,62,1,MUS PERF 201,Elementary/Intermediate Piano,2,4,1165,2
-258,28,63,1,MUS PERF 205,Elementary/Intermediate Voice,2,4,1165,2
-258,28,64,1,MUS PERF 207,Elementary/Intermediate Flute,2,4,1165,2
-258,28,65,1,MUS PERF 209,Elementary/Intermediate Oboe,2,4,1165,2
-258,28,66,1,MUS PERF 211,Elementary/Intermediate Clarinet,2,4,1165,2
-258,28,67,1,MUS PERF 213,Elementary/Intermediate Saxophone,2,4,1165,2
-258,28,68,1,MUS PERF 215,Elementary/Intermediate Bassoon,2,4,1165,2
-258,28,69,1,MUS PERF 217,Elementary/Intermediate Horn,2,4,1165,2
-258,28,70,1,MUS PERF 219,Elementary/Intermediate Trumpet,2,4,1165,2
-258,28,71,1,MUS PERF 221,Elementary/Intermediate Trombone,2,4,1165,2
-258,28,72,1,MUS PERF 223,Elementary/Intermediate Euphonium,2,4,1165,2
-258,28,73,1,MUS PERF 225,Elementary/Intermediate Tuba,2,4,1165,2
-258,28,74,1,MUS PERF 227,Elementary/Intermediate Percussion,2,4,1165,2
-258,28,75,1,MUS PERF 231,Elementary/Intermediate Violin,2,4,1165,2
-258,28,76,1,MUS PERF 233,Elementary/Intermediate Viola,2,4,1165,2
-258,28,77,1,MUS PERF 235,Elementary/Intermediate Cello,2,4,1165,2
-258,28,78,1,MUS PERF 237,Elementary/Intermediate Double Bass,2,4,1165,2
-258,28,79,1,MUS PERF 239,Elementary/Intermediate Harp,2,4,1165,2
-258,28,80,1,MUS PERF 240,Elementary/Intermediate Guitar,2,4,1165,2
-258,28,81,1,MUS PERF 241,Elementary/Intermediate Jazz Studio Instruction,2,4,1165,2
-258,28,82,1,MUS PERF 242,Accompanying,2,2,1165,2
-258,28,83,1,MUS PERF 247,Second Year Composition,3,3,1166,1
-258,28,84,1,MUS PERF 248,Second Year Composition,3,3,1166,1
-258,28,85,1,MUS PERF 251,Keyboard Skills,2,2,1166,1
-258,28,86,1,MUS PERF 311,Advanced Techniques: Clarinet,1,2,1166,1
-258,28,87,1,MUS PERF 333,Advanced Techniques: Viola,1,2,1166,1
-258,28,88,1,MUS PERF 339,Advanced Techniques: Harp,1,2,1166,1
-258,28,89,1,MUS PERF 342,Piano Accompanying Lab,1,1,1166,1
-258,28,90,1,MUS PERF 347,Third Year Composition,3,3,1166,1
-258,28,91,1,MUS PERF 348,Third Year Composition,3,3,1166,1
-258,28,92,1,MUS PERF 401,Advanced Piano,2,4,1166,1
-258,28,93,1,MUS PERF 405,Advanced Voice,2,4,1166,1
-258,28,94,1,MUS PERF 407,Advanced Flute,2,4,1166,1
-258,28,95,1,MUS PERF 409,Advanced Oboe,2,4,1166,1
-258,28,96,1,MUS PERF 411,Advanced Clarinet,2,4,1166,1
-258,28,97,1,MUS PERF 413,Advanced Saxophone,2,4,1166,1
-258,28,98,1,MUS PERF 415,Advanced Bassoon,2,4,1166,1
-258,28,99,1,MUS PERF 417,Advanced Horn,2,4,1166,1
-258,28,100,1,MUS PERF 419,Advanced Trumpet,2,4,1166,1
-258,28,101,1,MUS PERF 421,Advanced Trombone,2,4,1166,1
-258,28,102,1,MUS PERF 423,Advanced Euphonium,2,4,1166,1
-258,28,103,1,MUS PERF 425,Advanced Tuba,2,4,1166,1
-258,28,104,1,MUS PERF 427,Advanced Percussion,2,4,1166,1
-258,28,105,1,MUS PERF 431,Advanced Violin,2,4,1166,1
-258,28,106,1,MUS PERF 433,Advanced Viola,2,4,1166,1
-258,28,107,1,MUS PERF 435,Advanced Cello,2,4,1166,1
-258,28,108,1,MUS PERF 437,Advanced Double Bass,2,4,1166,1
-258,28,109,1,MUS PERF 439,Advanced Harp,2,4,1166,1
-258,28,110,1,MUS PERF 440,Advanced Guitar,2,4,1166,1
-258,28,111,1,MUS PERF 441,Advanced Jazz Studio Instruction,2,4,1166,1
-258,28,112,1,MUS PERF 447,Fourth Year Composition,3,3,1166,1
-258,28,113,1,MUS PERF 448,Fourth Year Composition,3,3,1166,1
-258,28,114,1,MUS PERF 457,Jazz Composition and Arranging,3,3,1166,1
-258,28,115,1,MUS PERF 458,Jazz Composition and Arranging,3,3,1166,1
+258,5,1,1,MUS PERF 237,Elementary/Intermediate Double Bass,2,2,1164,1
+258,5,1,2,MUS PERF 437,Advanced Double Bass,,,1164,1
+258,6,1,1,MUS PERF 215,Elementary/Intermediate Bassoon,2,2,1164,1
+258,6,1,2,MUS PERF 415,Advanced Bassoon,,,1164,1
+258,7,1,1,MUS PERF 235,Elementary/Intermediate Cello,2,2,1164,1
+258,7,1,2,MUS PERF 435,Advanced Cello,,,1164,1
+258,8,1,1,MUS PERF 211,Elementary/Intermediate Clarinet,2,2,1164,1
+258,8,1,2,MUS PERF 411,Advanced Clarinet,,,1164,1
+258,9,1,1,MUS PERF 223,Elementary/Intermediate Euphonium,2,2,1164,1
+258,9,1,2,MUS PERF 423,Advanced Euphonium,,,1164,1
+258,10,1,1,MUS PERF 207,Elementary/Intermediate Flute,2,2,1164,1
+258,10,1,2,MUS PERF 407,Advanced Flute,,,1164,1
+258,11,1,1,MUS PERF 240,Elementary/Intermediate Guitar,2,2,1164,1
+258,11,1,2,MUS PERF 440,Advanced Guitar,,,1164,1
+258,12,1,1,MUS PERF 239,Elementary/Intermediate Harp,2,2,1164,1
+258,12,1,2,MUS PERF 439,Advanced Harp,,,1164,1
+258,13,1,1,MUS PERF 217,Elementary/Intermediate Horn,2,2,1164,1
+258,13,1,2,MUS PERF 417,Advanced Horn,,,1164,1
+258,14,1,1,MUS PERF 241,Elementary/Intermediate Jazz Studio Instruction,2,2,1164,1
+258,14,1,2,MUS PERF 441,Advanced Jazz Studio Instruction,,,1164,1
+258,15,1,1,MUS PERF 227,Elementary/Intermediate Percussion,2,2,1164,1
+258,15,1,2,MUS PERF 427,Advanced Percussion,,,1164,1
+258,16,1,1,MUS PERF 201,Elementary/Intermediate Piano,2,2,1164,1
+258,16,1,2,MUS PERF 401,Advanced Piano,,,1164,1
+258,17,1,1,MUS PERF 209,Elementary/Intermediate Oboe,2,2,1164,1
+258,17,1,2,MUS PERF 409,Advanced Oboe,,,1164,1
+258,18,1,1,MUS PERF 213,Elementary/Intermediate Saxophone,2,2,1164,2
+258,18,1,2,MUS PERF 413,Advanced Saxophone,,,1164,2
+258,19,1,1,MUS PERF 221,Elementary/Intermediate Trombone,2,2,1164,2
+258,19,1,2,MUS PERF 421,Advanced Trombone,,,1164,2
+258,20,1,1,MUS PERF 219,Elementary/Intermediate Trumpet,2,2,1164,2
+258,20,1,2,MUS PERF 419,Advanced Trumpet,,,1164,2
+258,21,1,1,MUS PERF 225,Elementary/Intermediate Tuba,2,2,1164,2
+258,21,1,2,MUS PERF 425,Advanced Tuba,,,1164,2
+258,22,1,1,MUS PERF 233,Elementary/Intermediate Viola,2,2,1164,2
+258,22,1,2,MUS PERF 433,Advanced Viola,,,1164,2
+258,23,1,1,MUS PERF 231,Elementary/Intermediate Violin,2,2,1164,2
+258,23,1,2,MUS PERF 231,Elementary/Intermediate Violin,,,1164,2
+258,24,1,1,MUS PERF 205,Elementary/Intermediate Voice,2,2,1164,2
+258,24,1,2,MUS PERF 405,Advanced Voice,,,1164,2
+258,26,1,1,MUSIC 121 & MUSIC 171,Musica Practica 1 and Musica Practica: Aural Skills 1,4,4,1164,2
+258,26,2,1,MUSIC 122 & MUSIC 172,Musica Practica 2 and Musica Practica: Aural Skills 2,4,4,1164,2
+258,26,3,1,MUSIC 211,Survey of the History of Western Music,3,3,1164,2
+258,26,4,1,MUSIC 212,Survey of the History of Western Music,3,3,1164,2
+258,26,5,1,MUS PERF 102,Beginning Class Piano (Students who enroll in MUS PERF 201 or MUS PERF 203 are exempt from this course requirement.),2,2,1164,2
+258,27,1,1,MUSIC 221 & MUSIC 271,Musica Practica 3 and Musica Practica: Aural Skills 3,,,1164,2
+258,27,1,2,MUSIC 229 & MUSIC 331,Jazz Theory & Composition and Jazz Improvisation,,,1164,2
+258,28,1,1,MUSIC 411,Survey of Music in the Middle Ages,,,1164,2
+258,28,2,1,MUSIC 412,Survey of Music in the Renaissance,,,1164,2
+258,28,3,1,MUSIC 413,Survey of Music in the Baroque Era,,,1164,2
+258,28,4,1,MUSIC 414,Survey of Music in the Classic Era,,,1164,2
+258,28,5,1,MUSIC 415,Survey of Music in the Romantic Era,,,1164,2
+258,28,6,1,MUSIC 416,Survey of Music in the Twentieth Century,,,1164,2
+258,28,7,1,MUSIC 417,Jazz Histories,,,1165,1
+258,28,8,1,MUSIC 419,Music in the United States,,,1165,1
+258,28,9,1,MUSIC 511,Historical Performance Practices,,,1165,1
+258,28,10,1,MUSIC 513,Survey of Opera,,,1165,1
+258,29,1,1,MUSIC 40,Wind Ensemble,1,1,1165,1
+258,29,2,1,MUSIC 41,Concert Band,1,1,1165,1
+258,29,3,1,MUSIC 50,Concert Choir,1,1,1165,1
+258,29,4,1,MUSIC 52,Treble Choir,1,1,1165,1
+258,29,5,1,MUSIC 56,Chorale,1,1,1165,1
+258,29,6,1,MUSIC 58,Madrigal Singers,1,1,1165,1
+258,29,7,1,MUSIC 62,University Symphony Orchestra,1,1,1165,1
+258,29,8,1,MUSIC 102,Jazz in 20th-Century America,3,3,1165,1
+258,29,9,1,MUSIC 107,Music & Film,3,3,1165,1
+258,29,10,1,MUSIC 201,Music and Society,2,2,1165,1
+258,29,11,1,MUSIC 221,Musica Practica 3,3,3,1165,1
+258,29,12,1,MUSIC 222,Musica Practica 4,3,3,1165,1
+258,29,13,1,MUSIC 229,Jazz Theory & Composition,3,3,1165,1
+258,29,14,1,MUSIC 252,Introduction to Conducting and Pedagogy,2,2,1165,1
+258,29,15,1,MUSIC 253,Conducting,2,2,1165,1
+258,29,16,1,MUSIC 254,Conducting,2,2,1165,1
+258,29,17,1,MUSIC 256,University Opera,1,2,1165,1
+258,29,18,1,MUSIC 257,Opera Workshop,2,2,1165,1
+258,29,19,1,MUSIC 262,Jazz Ensemble,1,1,1165,1
+258,29,20,1,MUSIC 265,Ensemble-Woodwind,1,1,1165,1
+258,29,21,1,MUSIC 266,Resistance Music Ensemble,1,1,1165,1
+258,29,22,1,MUSIC 267,Ensemble-Brass,1,1,1165,1
+258,29,23,1,MUSIC 268,Ensemble-Percussion,1,1,1165,1
+258,29,24,1,MUSIC 269,Ensemble-String,1,1,1165,1
+258,29,25,1,MUSIC 270,Ensemble-Guitar,1,1,1165,1
+258,29,26,1,MUSIC 271,Musica Practica: Aural Skills 3,1,1,1165,1
+258,29,27,1,MUSIC 272,Musica Practica: Aural Skills 4,1,1,1165,1
+258,29,28,1,MUSIC/AFROAMER/DANCE 318,Cultural Cross Currents: West African Dance/Music in the Americas,3,3,1165,1
+258,29,29,1,MUSIC 319,Topics in Music and Ethnicity in the United States,3,3,1165,1
+258,29,30,1,MUSIC 331,Jazz Improvisation,3,3,1165,1
+258,29,31,1,MUSIC 332,Jazz Improvisation,3,3,1165,1
+258,29,32,1,MUSIC 340,Pedagogy,1,2,1165,1
+258,29,33,1,MUSIC 346,Repertoire,1,2,1165,1
+258,29,34,1,MUSIC 405,Seminar: Cultural Study of Music,3,3,1165,1
+258,29,35,1,MUSIC 411,Survey of Music in the Middle Ages,3,3,1165,1
+258,29,36,1,MUSIC 412,Survey of Music in the Renaissance,3,3,1165,1
+258,29,37,1,MUSIC 413,Survey of Music in the Baroque Era,3,3,1165,2
+258,29,38,1,MUSIC 414,Survey of Music in the Classic Era,3,3,1165,2
+258,29,39,1,MUSIC 415,Survey of Music in the Romantic Era,3,3,1165,2
+258,29,40,1,MUSIC 416,Survey of Music in the Twentieth Century,3,3,1165,2
+258,29,41,1,MUSIC 417,Jazz Histories,3,3,1165,2
+258,29,42,1,MUSIC 419,Music in the United States,3,3,1165,2
+258,29,43,1,MUSIC 461,Collegium Musicum,1,1,1165,2
+258,29,44,1,MUSIC 466,Diction for Singers,2,2,1165,2
+258,29,45,1,MUSIC 467,Language Diction for Singing I,2,2,1165,2
+258,29,46,1,MUSIC 468,Language Diction for Singing II,2,2,1165,2
+258,29,47,1,MUSIC 497,Special Topics in Music,1,3,1165,2
+258,29,48,1,MUSIC 499,Directed Study,1,3,1165,2
+258,29,49,1,MUSIC 502,Figured Bass and Basso Continuo,3,3,1165,2
+258,29,50,1,MUSIC 511,Historical Performance Practices,3,3,1165,2
+258,29,51,1,MUSIC 513,Survey of Opera,3,3,1165,2
+258,29,52,1,MUSIC 523,Orchestration I,3,3,1165,2
+258,29,53,1,MUS PERF 101,Beginning Class Piano,2,2,1165,2
+258,29,54,1,MUS PERF 102,Beginning Class Piano,2,2,1165,2
+258,29,55,1,MUS PERF 103,Elementary Class Piano,2,2,1165,2
+258,29,56,1,MUS PERF 104,Intermediate Class Piano,2,2,1165,2
+258,29,57,1,MUS PERF 108,Jazz Class Piano,2,2,1165,2
+258,29,58,1,MUS PERF 143,Introduction to Performance: Voice,1,1,1165,2
+258,29,59,1,MUS PERF 144,Vocal Instruction for Non-Voice Majors,1,2,1165,2
+258,29,60,1,MUS PERF 148,First Year Composition,3,3,1165,2
+258,29,61,1,MUS PERF 200,Elementary/Intermediate Piano for Non-Piano Majors,2,2,1165,2
+258,29,62,1,MUS PERF 201,Elementary/Intermediate Piano,2,4,1165,2
+258,29,63,1,MUS PERF 205,Elementary/Intermediate Voice,2,4,1165,2
+258,29,64,1,MUS PERF 207,Elementary/Intermediate Flute,2,4,1165,2
+258,29,65,1,MUS PERF 209,Elementary/Intermediate Oboe,2,4,1165,2
+258,29,66,1,MUS PERF 211,Elementary/Intermediate Clarinet,2,4,1165,2
+258,29,67,1,MUS PERF 213,Elementary/Intermediate Saxophone,2,4,1165,2
+258,29,68,1,MUS PERF 215,Elementary/Intermediate Bassoon,2,4,1165,2
+258,29,69,1,MUS PERF 217,Elementary/Intermediate Horn,2,4,1165,2
+258,29,70,1,MUS PERF 219,Elementary/Intermediate Trumpet,2,4,1165,2
+258,29,71,1,MUS PERF 221,Elementary/Intermediate Trombone,2,4,1165,2
+258,29,72,1,MUS PERF 223,Elementary/Intermediate Euphonium,2,4,1165,2
+258,29,73,1,MUS PERF 225,Elementary/Intermediate Tuba,2,4,1165,2
+258,29,74,1,MUS PERF 227,Elementary/Intermediate Percussion,2,4,1165,2
+258,29,75,1,MUS PERF 231,Elementary/Intermediate Violin,2,4,1165,2
+258,29,76,1,MUS PERF 233,Elementary/Intermediate Viola,2,4,1165,2
+258,29,77,1,MUS PERF 235,Elementary/Intermediate Cello,2,4,1165,2
+258,29,78,1,MUS PERF 237,Elementary/Intermediate Double Bass,2,4,1165,2
+258,29,79,1,MUS PERF 239,Elementary/Intermediate Harp,2,4,1165,2
+258,29,80,1,MUS PERF 240,Elementary/Intermediate Guitar,2,4,1165,2
+258,29,81,1,MUS PERF 241,Elementary/Intermediate Jazz Studio Instruction,2,4,1165,2
+258,29,82,1,MUS PERF 242,Accompanying,2,2,1165,2
+258,29,83,1,MUS PERF 247,Second Year Composition,3,3,1166,1
+258,29,84,1,MUS PERF 248,Second Year Composition,3,3,1166,1
+258,29,85,1,MUS PERF 251,Keyboard Skills,2,2,1166,1
+258,29,86,1,MUS PERF 311,Advanced Techniques: Clarinet,1,2,1166,1
+258,29,87,1,MUS PERF 333,Advanced Techniques: Viola,1,2,1166,1
+258,29,88,1,MUS PERF 339,Advanced Techniques: Harp,1,2,1166,1
+258,29,89,1,MUS PERF 342,Piano Accompanying Lab,1,1,1166,1
+258,29,90,1,MUS PERF 347,Third Year Composition,3,3,1166,1
+258,29,91,1,MUS PERF 348,Third Year Composition,3,3,1166,1
+258,29,92,1,MUS PERF 401,Advanced Piano,2,4,1166,1
+258,29,93,1,MUS PERF 405,Advanced Voice,2,4,1166,1
+258,29,94,1,MUS PERF 407,Advanced Flute,2,4,1166,1
+258,29,95,1,MUS PERF 409,Advanced Oboe,2,4,1166,1
+258,29,96,1,MUS PERF 411,Advanced Clarinet,2,4,1166,1
+258,29,97,1,MUS PERF 413,Advanced Saxophone,2,4,1166,1
+258,29,98,1,MUS PERF 415,Advanced Bassoon,2,4,1166,1
+258,29,99,1,MUS PERF 417,Advanced Horn,2,4,1166,1
+258,29,100,1,MUS PERF 419,Advanced Trumpet,2,4,1166,1
+258,29,101,1,MUS PERF 421,Advanced Trombone,2,4,1166,1
+258,29,102,1,MUS PERF 423,Advanced Euphonium,2,4,1166,1
+258,29,103,1,MUS PERF 425,Advanced Tuba,2,4,1166,1
+258,29,104,1,MUS PERF 427,Advanced Percussion,2,4,1166,1
+258,29,105,1,MUS PERF 431,Advanced Violin,2,4,1166,1
+258,29,106,1,MUS PERF 433,Advanced Viola,2,4,1166,1
+258,29,107,1,MUS PERF 435,Advanced Cello,2,4,1166,1
+258,29,108,1,MUS PERF 437,Advanced Double Bass,2,4,1166,1
+258,29,109,1,MUS PERF 439,Advanced Harp,2,4,1166,1
+258,29,110,1,MUS PERF 440,Advanced Guitar,2,4,1166,1
+258,29,111,1,MUS PERF 441,Advanced Jazz Studio Instruction,2,4,1166,1
+258,29,112,1,MUS PERF 447,Fourth Year Composition,3,3,1166,1
+258,29,113,1,MUS PERF 448,Fourth Year Composition,3,3,1166,1
+258,29,114,1,MUS PERF 457,Jazz Composition and Arranging,3,3,1166,1
+258,29,115,1,MUS PERF 458,Jazz Composition and Arranging,3,3,1166,1
 259,2,1,1,MUS PERF 249,Elementary/Intermediate Composition,2,4,1171,1
 259,2,1,2,MUS PERF 449,Advanced Composition,,,1171,1
 259,3,1,1,MUSIC 121 & MUSIC 171,Musica Practica 1 and Musica Practica: Aural Skills 1,4,4,1171,1
@@ -28491,15 +28489,6 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 317,13,13,1,STAT/COMP SCI/I SY E/MATH 525,Linear Optimization,,,1368,2
 317,13,14,1,STAT/B M I 620,Statistics in Human Genetics,,,1368,2
 317,13,15,1,STAT/B M I 643,"Clinical Trial Design, Implementation, and Analysis",,,1368,2
-317,14,1,1,MATH 221,Calculus and Analytic Geometry 1,5,5,1370,2
-317,14,2,1,MATH 222,Calculus and Analytic Geometry 2,4,4,1370,2
-317,14,3,1,STAT 301,Introduction to Statistical Methods,3,3,1370,2
-317,14,3,2,STAT 324,Introduction to Statistics for Science and Engineering,,,1370,2
-317,14,3,3,STAT 371,Introductory Applied Statistics for the Life Sciences,,,1370,2
-317,14,3,4,STAT 240,Data Science Modeling I,,,1370,2
-317,18,1,1,MATH 234,4 STAT 303,1,1,1370,2
-317,26,1,1,STAT/MATH 309,3 STAT/MATH 310,3,3,1370,2
-317,26,2,1,STAT/M E 424,3 STAT Elective course,3,3,1370,2
 318,1,1,1,MATH 221,Calculus and Analytic Geometry 1,,,1372,1
 318,1,2,1,MATH 171 & MATH 217,Calculus with Algebra and Trigonometry I and Calculus with Algebra and Trigonometry II,,,1372,1
 318,2,1,1,MATH 222,Calculus and Analytic Geometry 2,4,4,1372,1
@@ -28566,15 +28555,6 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 318,13,13,1,STAT/COMP SCI/I SY E/MATH 525,Linear Optimization,,,1373,1
 318,13,14,1,STAT/B M I 620,Statistics in Human Genetics,,,1373,1
 318,13,15,1,STAT/B M I 643,"Clinical Trial Design, Implementation, and Analysis",,,1373,2
-318,14,1,1,MATH 221,Calculus and Analytic Geometry 1,5,5,1375,1
-318,14,2,1,MATH 222,Calculus and Analytic Geometry 2,4,4,1375,1
-318,14,3,1,STAT 301,Introduction to Statistical Methods,3,3,1375,1
-318,14,3,2,STAT 324,Introduction to Statistics for Science and Engineering,,,1375,1
-318,14,3,3,STAT 371,Introductory Applied Statistics for the Life Sciences,,,1375,1
-318,14,3,4,STAT 240,Data Science Modeling I,,,1375,1
-318,18,1,1,MATH 234,4 STAT 303,1,1,1375,1
-318,26,1,1,STAT/MATH 309,3 STAT/MATH 310,3,3,1375,1
-318,26,2,1,STAT/M E 424,3 STAT Elective course,3,3,1375,1
 319,2,1,1,B M E 325,Applied Statistics for Biomedical Engineers,,,1376,1
 319,2,2,1,ECON 310,Statistics: Measurement in Economics,,,1376,1
 319,2,3,1,I SY E 210,Introduction to Industrial Statistics,,,1376,1
@@ -31558,46 +31538,46 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 374,15,5,1,HISTORY/ASIAN 458,History of Southeast Asia Since 1800,3,4,1589,1
 374,15,6,1,HISTORY/GEN&WS 519,"Sexuality, Modernity and Social Change",3,3,1589,1
 374,15,7,1,HISTORY/AFROAMER 628,History of the Civil Rights Movement in the United States,3,3,1589,1
-375,1,1,1,ILS 153,Ways of Knowing in the Sciences,4,4,1590,1
-375,6,1,1,BIOLOGY/BOTANY/ZOOLOGY 152,Introductory Biology,5,5,1590,1
-375,7,1,1,BOTANY 100,"BOTANY/PL PATH 123 BOTANY/BIOLOGY 130 BOTANY/BIOLOGY/ZOOLOGY 151 Survey of Botany Plants, Parasites, and People General Botany Introductory Biology",,,1590,1
-375,7,2,1,BOTANY/BIOLOGY/ZOOLOGY 152,BOTANY/ENVIR ST/ZOOLOGY 260 Introductory Biology Introductory Ecology,,,1590,2
-375,9,1,1,ENTOM/ENVIR ST 201,Insects and Human Culture-a Survey Course in Entomology,3,3,1590,2
-375,15,1,1,MICROBIO 101,General Microbiology,3,3,1590,2
-375,15,2,1,MICROBIO 102,General Microbiology Laboratory,2,2,1590,2
-375,19,1,1,ZOOLOGY/BIOLOGY/BOTANY 152,ZOOLOGY/BOTANY/ENVIR ST 260 Introductory Biology Introductory Ecology,,,1590,2
-375,19,2,1,ZOOLOGY/ENTOM 302,Introduction to Entomology,4,4,1590,2
-375,19,3,1,ZOOLOGY/ENVIR ST 315,Limnology-Conservation of Aquatic Resources,2,2,1590,2
-375,19,4,1,ZOOLOGY 316,Laboratory for Limnology- Conservation of Aquatic Resources,2,3,1590,2
-375,23,1,1,CHEM 103,General Chemistry I,4,4,1590,2
-375,23,2,1,CHEM 104,General Chemistry II,5,5,1590,2
-375,23,3,1,CHEM 108,Chemistry in Our World,5,5,1590,2
-375,23,4,1,CHEM 109,Advanced General Chemistry,5,5,1590,2
-375,23,5,1,CHEM 115,Chemical Principles I,5,5,1590,2
-375,23,6,1,CHEM 116,Chemical Principles II,5,5,1591,1
-375,25,1,1,PHYSICS 103,General Physics,4,4,1591,1
-375,25,2,1,PHYSICS 104,General Physics,4,4,1591,1
-375,25,3,1,PHYSICS 107,The Ideas of Modern Physics,3,3,1591,1
-375,27,1,1,ASTRON 103,"The Evolving Universe: Stars, Galaxies, and Cosmology",3,3,1591,1
-375,27,2,1,ASTRON 104,Our Exploration of the Solar System,3,3,1591,1
-375,27,3,1,ASTRON 150,Topics in Astronomy,2,2,1591,1
-375,27,4,1,ASTRON 200,The Physical Universe,3,3,1591,1
-375,27,5,1,ASTRON 236,The History of Matter in the Universe,3,3,1591,1
-375,29,1,1,ATM OCN 100,Weather and Climate,3,3,1591,1
-375,29,2,1,ATM OCN 101,ATM OCN/ENVIR ST/GEOSCI 102 ATM OCN/GEOSCI 105 Weather and Climate Climate and Climate Change Survey of Oceanography,,,1591,1
-375,29,3,1,ATM OCN/ENVIR ST 171,Global Change: Atmospheric Issues and Problems,2,3,1591,1
-375,31,1,1,GEOG/ENVIR ST 127,Physical Systems of the Environment,4,4,1591,1
-375,33,1,1,GEOSCI 100,GEOSCI/ATM OCN/ENVIR ST 102 GEOSCI/ATM OCN 105 Introductory Geology: How the Earth Works Climate and Climate Change Survey of Oceanography,,,1591,1
-375,33,2,1,GEOSCI 110,Evolution and Extinction,4,4,1591,1
-375,33,3,1,GEOSCI 202,Introduction to Geologic Structures,4,4,1591,1
-375,33,4,1,GEOSCI 204,Geologic Evolution of the Earth,4,4,1591,1
-375,33,5,1,GEOSCI 304,Geobiology,3,3,1591,1
-375,33,6,1,GEOSCI/GEOG 320,Geomorphology,3,3,1591,1
-375,33,7,1,GEOSCI/G L E 370,Elementary Petrology,3,3,1591,1
-375,33,8,1,GEOSCI/GEOG 420,Glacial and Pleistocene Geology,3,3,1591,1
-375,33,9,1,GEOSCI 430,Sedimentology and Stratigraphy,3,3,1591,1
-375,33,10,1,GEOSCI/G L E 455,Structural Geology,4,4,1591,2
-375,33,11,1,GEOSCI 456,Geologic Field Methods,2,2,1591,2
+375,2,1,1,ILS 153,Ways of Knowing in the Sciences,4,4,1590,1
+375,7,1,1,BIOLOGY/BOTANY/ZOOLOGY 152,Introductory Biology,5,5,1590,1
+375,8,1,1,BOTANY 100,"BOTANY/PL PATH 123 BOTANY/BIOLOGY 130 BOTANY/BIOLOGY/ZOOLOGY 151 Survey of Botany Plants, Parasites, and People General Botany Introductory Biology",,,1590,1
+375,8,2,1,BOTANY/BIOLOGY/ZOOLOGY 152,BOTANY/ENVIR ST/ZOOLOGY 260 Introductory Biology Introductory Ecology,,,1590,2
+375,10,1,1,ENTOM/ENVIR ST 201,Insects and Human Culture-a Survey Course in Entomology,3,3,1590,2
+375,16,1,1,MICROBIO 101,General Microbiology,3,3,1590,2
+375,16,2,1,MICROBIO 102,General Microbiology Laboratory,2,2,1590,2
+375,20,1,1,ZOOLOGY/BIOLOGY/BOTANY 152,ZOOLOGY/BOTANY/ENVIR ST 260 Introductory Biology Introductory Ecology,,,1590,2
+375,20,2,1,ZOOLOGY/ENTOM 302,Introduction to Entomology,4,4,1590,2
+375,20,3,1,ZOOLOGY/ENVIR ST 315,Limnology-Conservation of Aquatic Resources,2,2,1590,2
+375,20,4,1,ZOOLOGY 316,Laboratory for Limnology- Conservation of Aquatic Resources,2,3,1590,2
+375,24,1,1,CHEM 103,General Chemistry I,4,4,1590,2
+375,24,2,1,CHEM 104,General Chemistry II,5,5,1590,2
+375,24,3,1,CHEM 108,Chemistry in Our World,5,5,1590,2
+375,24,4,1,CHEM 109,Advanced General Chemistry,5,5,1590,2
+375,24,5,1,CHEM 115,Chemical Principles I,5,5,1590,2
+375,24,6,1,CHEM 116,Chemical Principles II,5,5,1591,1
+375,26,1,1,PHYSICS 103,General Physics,4,4,1591,1
+375,26,2,1,PHYSICS 104,General Physics,4,4,1591,1
+375,26,3,1,PHYSICS 107,The Ideas of Modern Physics,3,3,1591,1
+375,28,1,1,ASTRON 103,"The Evolving Universe: Stars, Galaxies, and Cosmology",3,3,1591,1
+375,28,2,1,ASTRON 104,Our Exploration of the Solar System,3,3,1591,1
+375,28,3,1,ASTRON 150,Topics in Astronomy,2,2,1591,1
+375,28,4,1,ASTRON 200,The Physical Universe,3,3,1591,1
+375,28,5,1,ASTRON 236,The History of Matter in the Universe,3,3,1591,1
+375,30,1,1,ATM OCN 100,Weather and Climate,3,3,1591,1
+375,30,2,1,ATM OCN 101,ATM OCN/ENVIR ST/GEOSCI 102 ATM OCN/GEOSCI 105 Weather and Climate Climate and Climate Change Survey of Oceanography,,,1591,1
+375,30,3,1,ATM OCN/ENVIR ST 171,Global Change: Atmospheric Issues and Problems,2,3,1591,1
+375,32,1,1,GEOG/ENVIR ST 127,Physical Systems of the Environment,4,4,1591,1
+375,34,1,1,GEOSCI 100,GEOSCI/ATM OCN/ENVIR ST 102 GEOSCI/ATM OCN 105 Introductory Geology: How the Earth Works Climate and Climate Change Survey of Oceanography,,,1591,1
+375,34,2,1,GEOSCI 110,Evolution and Extinction,4,4,1591,1
+375,34,3,1,GEOSCI 202,Introduction to Geologic Structures,4,4,1591,1
+375,34,4,1,GEOSCI 204,Geologic Evolution of the Earth,4,4,1591,1
+375,34,5,1,GEOSCI 304,Geobiology,3,3,1591,1
+375,34,6,1,GEOSCI/GEOG 320,Geomorphology,3,3,1591,1
+375,34,7,1,GEOSCI/G L E 370,Elementary Petrology,3,3,1591,1
+375,34,8,1,GEOSCI/GEOG 420,Glacial and Pleistocene Geology,3,3,1591,1
+375,34,9,1,GEOSCI 430,Sedimentology and Stratigraphy,3,3,1591,1
+375,34,10,1,GEOSCI/G L E 455,Structural Geology,4,4,1591,2
+375,34,11,1,GEOSCI 456,Geologic Field Methods,2,2,1591,2
 376,2,1,1,MATH 221,Calculus and Analytic Geometry 1,5,5,1591,2
 376,2,2,1,MATH 222,Calculus and Analytic Geometry 2,4,4,1591,2
 376,2,3,1,STAT 301,Introduction to Statistical Methods,3,3,1591,2
@@ -33415,27 +33395,27 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 407,6,2,1,CURRIC 464,Student Teaching in the Elementary School,7,7,1685,1
 407,6,3,1,RP & SE 457,Elementary Student Teaching Seminar - Elementary/Special Education Dual Major,1,1,1685,1
 407,6,4,1,RP & SE 477,Special Education Student Teaching: Elementary (PK - Grade 9),7,7,1685,1
-408,1,1,1,RP & SE 125,Health and Rehabilitation Professions,3,3,1692,1
-408,1,2,1,RP & SE 316,Health Promotion for Individuals with Disability and Chronic Illness,3,3,1692,1
-408,1,3,1,RP & SE 325,Self Management of Chronic Illness and Disability,3,3,1692,1
-408,1,4,1,RP & SE 500,Rehabilitation-Counseling Psychology: Foundations,3,3,1692,1
-408,1,5,1,RP & SE 501,Rehabilitation-Counseling Psychology: Applications,3,3,1692,1
-408,1,6,1,RP & SE 505,"Biological, Psychosocial, and Vocational Aspects of Disabilities",3,3,1692,1
-408,1,7,1,COUN PSY 655,Clinical Communication Skills,3,3,1692,1
-408,3,1,1,RP & SE 121,Disability and Substance Abuse,3,3,1692,1
-408,3,2,1,RP & SE/LEGAL ST 135,Disability and the Criminal Justice System,3,3,1692,1
-408,3,3,1,RP & SE 300,Individuals with Disabilities,3,3,1692,1
-408,3,4,1,RP & SE 310,Positive Psychology and Well Being,3,3,1692,1
-408,3,5,1,RP & SE 311,International Perspectives on Disability in Australia,3,3,1692,1
-408,3,6,1,RP & SE 330,Behavior Analysis: Applications to Persons with Disabilities,3,3,1692,1
-408,3,7,1,RP & SE 335,Introduction to Sport Psychology,3,3,1692,1
-408,3,8,1,RP & SE 355,Remote Service Provision Strategies for Health and Rehabilitation Providers,3,3,1692,1
-408,3,9,1,RP & SE 390,Community Psychiatric Rehabilitation,3,3,1692,1
-408,3,10,1,RP & SE 405,Current Topics in Special Education (Related topics only - approval required),1,1,1692,1
-408,3,11,1,RP & SE 520,Case Management and Community Resources,3,3,1692,1
-408,3,12,1,RP & SE 535,Introduction to Forensic Rehabilitation,3,3,1692,1
-408,3,13,1,RP & SE 630,Internship in Rehabilitation or Special Education (Maximum 3 additional internship credits allowed in electives),2,3,1692,1
-408,3,14,1,RP & SE 660,Special Topics (Related topics only - approval required),3,3,1692,1
+408,3,1,1,RP & SE 125,Health and Rehabilitation Professions,3,3,1692,1
+408,3,2,1,RP & SE 316,Health Promotion for Individuals with Disability and Chronic Illness,3,3,1692,1
+408,3,3,1,RP & SE 325,Self Management of Chronic Illness and Disability,3,3,1692,1
+408,3,4,1,RP & SE 500,Rehabilitation-Counseling Psychology: Foundations,3,3,1692,1
+408,3,5,1,RP & SE 501,Rehabilitation-Counseling Psychology: Applications,3,3,1692,1
+408,3,6,1,RP & SE 505,"Biological, Psychosocial, and Vocational Aspects of Disabilities",3,3,1692,1
+408,3,7,1,COUN PSY 655,Clinical Communication Skills,3,3,1692,1
+408,5,1,1,RP & SE 121,Disability and Substance Abuse,3,3,1692,1
+408,5,2,1,RP & SE/LEGAL ST 135,Disability and the Criminal Justice System,3,3,1692,1
+408,5,3,1,RP & SE 300,Individuals with Disabilities,3,3,1692,1
+408,5,4,1,RP & SE 310,Positive Psychology and Well Being,3,3,1692,1
+408,5,5,1,RP & SE 311,International Perspectives on Disability in Australia,3,3,1692,1
+408,5,6,1,RP & SE 330,Behavior Analysis: Applications to Persons with Disabilities,3,3,1692,1
+408,5,7,1,RP & SE 335,Introduction to Sport Psychology,3,3,1692,1
+408,5,8,1,RP & SE 355,Remote Service Provision Strategies for Health and Rehabilitation Providers,3,3,1692,1
+408,5,9,1,RP & SE 390,Community Psychiatric Rehabilitation,3,3,1692,1
+408,5,10,1,RP & SE 405,Current Topics in Special Education (Related topics only - approval required),1,1,1692,1
+408,5,11,1,RP & SE 520,Case Management and Community Resources,3,3,1692,1
+408,5,12,1,RP & SE 535,Introduction to Forensic Rehabilitation,3,3,1692,1
+408,5,13,1,RP & SE 630,Internship in Rehabilitation or Special Education (Maximum 3 additional internship credits allowed in electives),2,3,1692,1
+408,5,14,1,RP & SE 660,Special Topics (Related topics only - approval required),3,3,1692,1
 410,1,1,1,RP & SE 300,Individuals with Disabilities,3,3,1701,2
 410,3,1,1,CURRIC 550,"Methods, Materials and Activities in Early Childhood Education",3,3,1701,2
 410,3,2,1,CURRIC 663,Learning Environments for Initial Education Programs,3,3,1702,1
@@ -34202,74 +34182,74 @@ program,group,item,alternative,courses,title,credits_min,credits_max,page,column
 436,4,1,1,BIOLOGY/BOTANY/ZOOLOGY 151 & BIOLOGY/BOTANY/ZOOLOGY 152,Introductory Biology and Introductory Biology,10,10,1798,1
 436,4,2,1,BIOLOGY/ZOOLOGY 101 & BIOLOGY/ZOOLOGY 102 & BOTANY/BIOLOGY 130,Animal Biology and Animal Biology Laboratory and General Botany,10,10,1798,1
 436,4,3,1,BIOCORE 381 & BIOCORE 382 & BIOCORE 383 & BIOCORE 384,"Evolution, Ecology, and Genetics and Evolution, Ecology, and Genetics Laboratory and Cellular Biology and Cellular Biology Laboratory",10,10,1798,1
-436,5,1,1,PHYSICS 103 & PHYSICS 104,General Physics and General Physics,8,8,1798,2
-436,5,2,1,PHYSICS 201 & PHYSICS 202,General Physics and General Physics,10,10,1798,2
-436,5,3,1,PHYSICS 207 & PHYSICS 208,General Physics and General Physics,10,10,1798,2
-436,6,1,1,STAT 240,Data Science Modeling I,4,4,1798,2
-436,6,2,1,STAT 301,Introduction to Statistical Methods,3,3,1799,1
-436,6,3,1,STAT 371,Introductory Applied Statistics for the Life Sciences (recommended),3,3,1799,1
-436,6,4,1,STAT 324,Introduction to Statistics for Science and Engineering,3,3,1799,1
-436,6,5,1,STAT/B M I 541,Introduction to Biostatistics,3,3,1799,1
-436,7,1,1,BIOCHEM 507 & BIOCHEM 508,General Biochemistry I and General Biochemistry II,6,6,1799,1
-436,8,1,1,ANAT&PHY 335,Physiology,5,5,1799,1
-436,8,2,1,BIOCORE 485 & BIOCORE 486,Principles of Physiology and Principles of Physiology Laboratory,5,5,1799,1
-436,9,1,1,GENETICS 466,Principles of Genetics,3,3,1799,1
-436,9,2,1,GENETICS 467 & GENETICS 468,General Genetics 1 and General Genetics 2,6,6,1799,1
-436,9,3,1,BIOCORE 381 & BIOCORE 382 & BIOCORE 383 & BIOCORE 384,"Evolution, Ecology, and Genetics and Evolution, Ecology, and Genetics Laboratory and Cellular Biology and Cellular Biology Laboratory",10,10,1799,1
-436,11,1,1,PATH 404,Pathophysiologic Principles of Human Diseases,3,3,1799,1
-436,12,1,1,PHM SCI 558,Laboratory Techniques in Pharmacology and Toxicology,2,2,1799,1
-436,12,2,1,PHM SCI 679,Pharmacology and Toxicology Seminar (taken twice),1,1,1799,1
-436,12,3,1,PHM SCI 510,Pharmacology Principles and Applications,2,2,1799,1
-436,12,4,1,PHM SCI/M&ENVTOX/ONCOLOGY/PHMCOL-M/POP HLTH 625,Toxicology I,3,3,1799,1
-436,12,5,1,PHM SCI/M&ENVTOX/PATH/PHMCOL-M/POP HLTH 626,Toxicology II,3,3,1799,2
-436,14,1,1,BIOCHEM/NUTR SCI 560,Principles of Human Disease and Biotechnology,2,2,1799,2
-436,14,2,1,BOTANY 575,Special Topics (Topic: Medical Botany),3,3,1799,2
-436,14,3,1,PATH-BIO 307,"Superbugs, Sex, & Drugs: Why Modern Medicine Needs Evolutionary Biology",2,2,1799,2
-436,14,4,1,PHM SCI 581,Molecular and Cellular Principles in Pharmacology,4,4,1799,2
-436,14,5,1,PHM SCI 680,Principles of Pharmaceutical Sciences,3,3,1799,2
-436,15,1,1,ANAT&PHY 337,Human Anatomy,3,3,1799,2
-436,15,2,1,ANAT&PHY 338,Human Anatomy Laboratory,2,2,1799,2
-436,15,3,1,AN SCI/DY SCI 434,Reproductive Physiology,3,3,1799,2
-436,15,4,1,BIOCHEM/NUTR SCI 510,Nutritional Biochemistry and Metabolism,3,3,1799,2
-436,15,5,1,BIOCHEM 551,Biochemical Methods,4,4,1799,2
-436,15,6,1,BIOCHEM/M M & I 575,Biology of Viruses,2,2,1799,2
-436,15,7,1,BIOCHEM 601,Protein and Enzyme Structure and Function,2,2,1799,2
-436,15,8,1,BIOCHEM/GENETICS/MICROBIO 612,Prokaryotic Molecular Biology,3,3,1799,2
-436,15,9,1,BIOCORE 587,Biological Interactions,3,3,1799,2
-436,15,10,1,BOTANY/AMER IND/ANTHRO 474,Ethnobotany,3,4,1799,2
-436,15,11,1,CHEM 547,Advanced Organic Chemistry,3,3,1799,2
-436,15,12,1,CHEM 561,Physical Chemistry I,3,3,1799,2
-436,15,13,1,CHEM 562,Physical Chemistry II,3,3,1799,2
-436,15,14,1,CHEM 563,Physical Chemistry Laboratory I,1,1,1799,2
-436,15,15,1,CHEM 564,Physical Chemistry Laboratory II,1,1,1799,2
-436,15,16,1,CHEM 665,Biophysical Chemistry,3,3,1799,2
-436,15,17,1,DERM 601,Skin Biology and Skin Diseases,3,3,1800,1
-436,15,18,1,ENVIR ST/POP HLTH 471,Introduction to Environmental Health,3,3,1800,1
-436,15,19,1,ENVIR ST/POP HLTH 502,Air Pollution and Human Health,3,3,1800,1
-436,15,20,1,FOOD SCI 550,Fermented Foods and Beverages,2,2,1800,1
-436,15,21,1,GENETICS 545,Genetics Laboratory,2,2,1800,1
-436,15,22,1,GENETICS 588,Immunogenetics,3,3,1800,1
-436,15,23,1,GENETICS/MD GENET 662,Cancer Genetics,3,3,1800,1
-436,15,24,1,M M & I 301,Pathogenic Bacteriology,2,2,1800,1
-436,15,25,1,M M & I 341,Immunology,3,3,1800,1
-436,15,26,1,M M & I/PATH-BIO 528,Immunology,3,3,1800,1
-436,15,27,1,MED PHYS/H ONCOL 410,Radiobiology,2,3,1800,1
-436,15,28,1,MICROBIO 303,Biology of Microorganisms,3,3,1800,1
-436,15,29,1,MICROBIO 304,Biology of Microorganisms Laboratory,2,2,1800,1
-436,15,30,1,MICROBIO 305,Critical Analyses in Microbiology,1,1,1800,1
-436,15,31,1,MICROBIO 357,General Bioinformatics for Microbiologists,3,3,1800,1
-436,15,32,1,MICROBIO 626,Microbial and Cellular Metabolomics,3,3,1800,1
-436,15,33,1,M&ENVTOX/CIV ENGR/SOIL SCI 631,"Toxicants in the Environment: Sources, Distribution, Fate, & Effects",3,3,1800,1
-436,15,34,1,ONCOLOGY 401,Introduction to Experimental Oncology,2,2,1800,1
-436,15,35,1,ONCOLOGY/M M & I/PL PATH 640,General Virology-Multiplication of Viruses,3,3,1800,1
-436,15,36,1,PHARMACY 632,Neuroscience of Psychedelics,3,3,1800,1
-436,15,37,1,PHM SCI/B M E 430,Biological Interactions with Materials,3,3,1800,1
-436,15,38,1,PSYCH 450,Primate Psychology: Insights into Human Behavior,3,4,1800,1
-436,15,39,1,PSYCH 454,Behavioral Neuroscience,3,4,1800,1
-436,15,40,1,PSYCH/ZOOLOGY 523,Neurobiology,3,3,1800,1
-436,15,41,1,SOC WORK 453,Substance Use Disorders,3,3,1800,1
-436,15,42,1,ZOOLOGY 425,Behavioral Ecology,3,3,1800,1
-436,15,43,1,ZOOLOGY 430,Comparative Anatomy of Vertebrates,5,5,1800,1
-436,15,44,1,ZOOLOGY 470,Introduction to Animal Development,3,3,1800,1
-436,15,45,1,ZOOLOGY 555,Laboratory in Developmental Biology,3,3,1800,1
-436,15,46,1,ZOOLOGY 570,Cell Biology,3,3,1800,1
+436,6,1,1,PHYSICS 103 & PHYSICS 104,General Physics and General Physics,8,8,1798,2
+436,6,2,1,PHYSICS 201 & PHYSICS 202,General Physics and General Physics,10,10,1798,2
+436,6,3,1,PHYSICS 207 & PHYSICS 208,General Physics and General Physics,10,10,1798,2
+436,7,1,1,STAT 240,Data Science Modeling I,4,4,1798,2
+436,7,2,1,STAT 301,Introduction to Statistical Methods,3,3,1799,1
+436,7,3,1,STAT 371,Introductory Applied Statistics for the Life Sciences (recommended),3,3,1799,1
+436,7,4,1,STAT 324,Introduction to Statistics for Science and Engineering,3,3,1799,1
+436,7,5,1,STAT/B M I 541,Introduction to Biostatistics,3,3,1799,1
+436,8,1,1,BIOCHEM 507 & BIOCHEM 508,General Biochemistry I and General Biochemistry II,6,6,1799,1
+436,9,1,1,ANAT&PHY 335,Physiology,5,5,1799,1
+436,9,2,1,BIOCORE 485 & BIOCORE 486,Principles of Physiology and Principles of Physiology Laboratory,5,5,1799,1
+436,10,1,1,GENETICS 466,Principles of Genetics,3,3,1799,1
+436,10,2,1,GENETICS 467 & GENETICS 468,General Genetics 1 and General Genetics 2,6,6,1799,1
+436,10,3,1,BIOCORE 381 & BIOCORE 382 & BIOCORE 383 & BIOCORE 384,"Evolution, Ecology, and Genetics and Evolution, Ecology, and Genetics Laboratory and Cellular Biology and Cellular Biology Laboratory",10,10,1799,1
+436,12,1,1,PATH 404,Pathophysiologic Principles of Human Diseases,3,3,1799,1
+436,13,1,1,PHM SCI 558,Laboratory Techniques in Pharmacology and Toxicology,2,2,1799,1
+436,13,2,1,PHM SCI 679,Pharmacology and Toxicology Seminar (taken twice),1,1,1799,1
+436,13,3,1,PHM SCI 510,Pharmacology Principles and Applications,2,2,1799,1
+436,13,4,1,PHM SCI/M&ENVTOX/ONCOLOGY/PHMCOL-M/POP HLTH 625,Toxicology I,3,3,1799,1
+436,13,5,1,PHM SCI/M&ENVTOX/PATH/PHMCOL-M/POP HLTH 626,Toxicology II,3,3,1799,2
+436,15,1,1,BIOCHEM/NUTR SCI 560,Principles of Human Disease and Biotechnology,2,2,1799,2
+436,15,2,1,BOTANY 575,Special Topics (Topic: Medical Botany),3,3,1799,2
+436,15,3,1,PATH-BIO 307,"Superbugs, Sex, & Drugs: Why Modern Medicine Needs Evolutionary Biology",2,2,1799,2
+436,15,4,1,PHM SCI 581,Molecular and Cellular Principles in Pharmacology,4,4,1799,2
+436,15,5,1,PHM SCI 680,Principles of Pharmaceutical Sciences,3,3,1799,2
+436,16,1,1,ANAT&PHY 337,Human Anatomy,3,3,1799,2
+436,16,2,1,ANAT&PHY 338,Human Anatomy Laboratory,2,2,1799,2
+436,16,3,1,AN SCI/DY SCI 434,Reproductive Physiology,3,3,1799,2
+436,16,4,1,BIOCHEM/NUTR SCI 510,Nutritional Biochemistry and Metabolism,3,3,1799,2
+436,16,5,1,BIOCHEM 551,Biochemical Methods,4,4,1799,2
+436,16,6,1,BIOCHEM/M M & I 575,Biology of Viruses,2,2,1799,2
+436,16,7,1,BIOCHEM 601,Protein and Enzyme Structure and Function,2,2,1799,2
+436,16,8,1,BIOCHEM/GENETICS/MICROBIO 612,Prokaryotic Molecular Biology,3,3,1799,2
+436,16,9,1,BIOCORE 587,Biological Interactions,3,3,1799,2
+436,16,10,1,BOTANY/AMER IND/ANTHRO 474,Ethnobotany,3,4,1799,2
+436,16,11,1,CHEM 547,Advanced Organic Chemistry,3,3,1799,2
+436,16,12,1,CHEM 561,Physical Chemistry I,3,3,1799,2
+436,16,13,1,CHEM 562,Physical Chemistry II,3,3,1799,2
+436,16,14,1,CHEM 563,Physical Chemistry Laboratory I,1,1,1799,2
+436,16,15,1,CHEM 564,Physical Chemistry Laboratory II,1,1,1799,2
+436,16,16,1,CHEM 665,Biophysical Chemistry,3,3,1799,2
+436,16,17,1,DERM 601,Skin Biology and Skin Diseases,3,3,1800,1
+436,16,18,1,ENVIR ST/POP HLTH 471,Introduction to Environmental Health,3,3,1800,1
+436,16,19,1,ENVIR ST/POP HLTH 502,Air Pollution and Human Health,3,3,1800,1
+436,16,20,1,FOOD SCI 550,Fermented Foods and Beverages,2,2,1800,1
+436,16,21,1,GENETICS 545,Genetics Laboratory,2,2,1800,1
+436,16,22,1,GENETICS 588,Immunogenetics,3,3,1800,1
+436,16,23,1,GENETICS/MD GENET 662,Cancer Genetics,3,3,1800,1
+436,16,24,1,M M & I 301,Pathogenic Bacteriology,2,2,1800,1
+436,16,25,1,M M & I 341,Immunology,3,3,1800,1
+436,16,26,1,M M & I/PATH-BIO 528,Immunology,3,3,1800,1
+436,16,27,1,MED PHYS/H ONCOL 410,Radiobiology,2,3,1800,1
+436,16,28,1,MICROBIO 303,Biology of Microorganisms,3,3,1800,1
+436,16,29,1,MICROBIO 304,Biology of Microorganisms Laboratory,2,2,1800,1
+436,16,30,1,MICROBIO 305,Critical Analyses in Microbiology,1,1,1800,1
+436,16,31,1,MICROBIO 357,General Bioinformatics for Microbiologists,3,3,1800,1
+436,16,32,1,MICROBIO 626,Microbial and Cellular Metabolomics,3,3,1800,1
+436,16,33,1,M&ENVTOX/CIV ENGR/SOIL SCI 631,"Toxicants in the Environment: Sources, Distribution, Fate, & Effects",3,3,1800,1
+436,16,34,1,ONCOLOGY 401,Introduction to Experimental Oncology,2,2,1800,1
+436,16,35,1,ONCOLOGY/M M & I/PL PATH 640,General Virology-Multiplication of Viruses,3,3,1800,1
+436,16,36,1,PHARMACY 632,Neuroscience of Psychedelics,3,3,1800,1
+436,16,37,1,PHM SCI/B M E 430,Biological Interactions with Materials,3,3,1800,1
+436,16,38,1,PSYCH 450,Primate Psychology: Insights into Human Behavior,3,4,1800,1
+436,16,39,1,PSYCH 454,Behavioral Neuroscience,3,4,1800,1
+436,16,40,1,PSYCH/ZOOLOGY 523,Neurobiology,3,3,1800,1
+436,16,41,1,SOC WORK 453,Substance Use Disorders,3,3,1800,1
+436,16,42,1,ZOOLOGY 425,Behavioral Ecology,3,3,1800,1
+436,16,43,1,ZOOLOGY 430,Comparative Anatomy of Vertebrates,5,5,1800,1
+436,16,44,1,ZOOLOGY 470,Introduction to Animal Development,3,3,1800,1
+436,16,45,1,ZOOLOGY 555,Laboratory in Developmental Biology,3,3,1800,1
+436,16,46,1,ZOOLOGY 570,Cell Biology,3,3,1800,1

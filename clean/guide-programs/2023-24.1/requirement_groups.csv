@@ -3,14 +3,14 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 1,2,MAJOR REQUIREMENTS,This major requires calculus. Prerequisites may need to be taken before enrollment in calculus.,,,,,53,1
 1,3,MAJOR REQUIREMENTS,Select one of the following:,courses,1,5,5,53,1
 1,4,MAJOR REQUIREMENTS,Select one of the following:,courses,1,3,6,53,1
-1,5,MAJOR REQUIREMENTS,Core,,,,,53,1
+1,5,MAJOR REQUIREMENTS,Core,all,,,,53,1
 1,6,MAJOR REQUIREMENTS,Concentrations within the Major,,,,,53,1
 1,7,MAJOR REQUIREMENTS,Students must complete 15 credits of AAE courses 200- level or above. Students may choose to focus their studies on an area of concentration as follows:,,,15,15,53,1
 1,8,MAJOR REQUIREMENTS,Applied Economics,,,,,53,2
 1,9,MAJOR REQUIREMENTS,Development Economics,,,,,53,2
 1,10,MAJOR REQUIREMENTS,Environmental Economics,,,,,53,2
 1,11,MAJOR REQUIREMENTS,Managerial Economics,,,,,53,2
-1,12,MAJOR REQUIREMENTS,Capstone,,,,,53,2
+1,12,MAJOR REQUIREMENTS,Capstone,all,,,,53,2
 1,13,APPLIED ECONOMICS,"AAE courses, 200 level and above",,,15,15,53,2
 1,14,DEVELOPMENT ECONOMICS,Select any of the following courses:,,,,,53,2
 1,15,DEVELOPMENT ECONOMICS,"AAE courses, 200 level and above",,,,,53,2
@@ -22,9 +22,9 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 2,2,MAJOR REQUIREMENTS,This major requires calculus. Prerequisites may need to be taken before enrollment in calculus.,,,,,57,2
 2,3,MAJOR REQUIREMENTS,Select one of the following:,courses,1,5,5,57,2
 2,4,MAJOR REQUIREMENTS,Select one of the following:,courses,1,3,4,57,2
-2,5,MAJOR REQUIREMENTS,Core,,,,,57,2
+2,5,MAJOR REQUIREMENTS,Core,all,,,,57,2
 2,6,MAJOR REQUIREMENTS,Select three of the following:,courses,3,9,9,57,2
-2,7,MAJOR REQUIREMENTS,Capstone,,,,,58,1
+2,7,MAJOR REQUIREMENTS,Capstone,all,,,,58,1
 3,1,REQUIREMENTS,Completion of the certificate requires a total of six courses.,,,,,60,1
 3,2,REQUIREMENTS,The following four courses are required:,courses,4,,,60,1
 3,3,REQUIREMENTS,Select two courses from the following:,courses,2,5,6,60,1
@@ -86,7 +86,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 7,18,MAJOR REQUIREMENTS,Capstone,,,,,75,1
 7,19,DEPTH COURSES,Select 12 credits from the following:,,,,,75,1
 7,20,DEPTH COURSES,Up to 3 credits from courses listed below can go toward the required 12 credits of depth:,,,3,3,75,1
-7,21,SCIENCE EMPHASIS,,,,,,75,2
+7,21,SCIENCE EMPHASIS,,all,,,,75,2
 7,22,SCIENCE EMPHASIS,Select 9 credits from the following:,credits,9,9,9,75,2
 7,23,BUSINESS EMPHASIS,Up to two courses may be applied to Certificate in Business Mgmt. for Ag. & Life Sciences.,,,,,75,2
 7,24,BUSINESS EMPHASIS,Select one of the following:,courses,1,3,3,75,2
@@ -115,7 +115,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 9,2,Mathematics and Statistics,Complete one of the following:,courses,1,5,10,85,2
 9,3,Mathematics and Statistics,Complete one of the following:,courses,1,3,4,85,2
 9,4,Chemistry,General Chemistry (Complete one of the following):,courses,1,5,10,85,2
-9,5,Chemistry,Organic Chemistry,,,,,85,2
+9,5,Chemistry,Organic Chemistry,all,,,,85,2
 9,6,Physics,First Semester Physics (complete one of the following):,courses,1,4,5,86,1
 9,7,Physics,Second Semester Physics (complete one of the following):,courses,1,4,5,86,1
 9,8,Introductory Biology,Select one of the following options:,,,10,13,86,1
@@ -134,7 +134,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 10,2,Mathematics and Statistics,Complete one of the following:,courses,1,5,10,93,2
 10,3,Mathematics and Statistics,Complete one of the following:,courses,1,3,4,93,2
 10,4,Chemistry,General Chemistry (Complete one of the following):,courses,1,5,10,93,2
-10,5,Chemistry,Organic Chemistry,,,,,93,2
+10,5,Chemistry,Organic Chemistry,all,,,,93,2
 10,6,Physics,First Semester Physics (Complete one of the following):,courses,1,4,5,93,2
 10,7,Physics,Second Semester Physics (complete one of the following):,courses,1,4,5,94,1
 10,8,Introductory Biology,Complete one of the following options:,,,10,13,94,1
@@ -155,7 +155,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 11,2,Mathematics and Statistics,Complete one of the following:,courses,1,5,10,99,1
 11,3,Mathematics and Statistics,Complete one of the following:,courses,1,3,4,99,1
 11,4,Chemistry,General Chemistry (Complete one of the following):,courses,1,5,10,99,1
-11,5,Chemistry,Organic Chemistry,,,,,99,1
+11,5,Chemistry,Organic Chemistry,all,,,,99,1
 11,6,Physics,First Semester Physics (complete one of the following):,courses,1,4,5,99,1
 11,7,Physics,Second Semester Physics (complete one of the following):,courses,1,4,5,99,1
 11,8,Introductory Biology,Select one of the following options:,,,10,13,99,1
@@ -187,14 +187,12 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 12,14,REQUIREMENTS FOR THE MAJOR,Complete one of the following:,courses,1,3,6,103,2
 12,15,REQUIREMENTS FOR THE MAJOR,Microbiology Courses,,,,,104,1
 12,16,REQUIREMENTS FOR THE MAJOR,Microbiology Core (all required):,,,,,104,1
-12,17,REQUIREMENTS FOR THE MAJOR,"Except where noted, all Microbiology Core courses are offered every fall and spring semester.",,,,,104,1
+12,17,REQUIREMENTS FOR THE MAJOR,"Except where noted, all Microbiology Core courses are offered every fall and spring semester.",all,,,,104,1
 12,18,REQUIREMENTS FOR THE MAJOR,Microbiology Capstone (required):,all,,,,104,1
 12,19,REQUIREMENTS FOR THE MAJOR,Microbiology Electives,,,,,104,1
 12,20,REQUIREMENTS FOR THE MAJOR,Complete at least 6 credits; at least 3 credits must come from Set A. Note that not all elective courses are offered every semester.,,,,,104,1
 12,21,REQUIREMENTS FOR THE MAJOR,Set A:,,,3,6,104,1
 12,22,REQUIREMENTS FOR THE MAJOR,Set B:,,,0,3,104,1
-12,23,THREE-YEAR PLAN,"• enter their freshman year with 20 advanced standing credits, including equivalency credit for MATH 221 • take two summer terms • enroll in at least 15-16 credits in the fall/spring semesters",,,,,106,2
-12,24,THREE-YEAR PLAN,Courses taken the summer before arriving on campus,,,,,106,2
 13,1,Mathematics Requirements,Complete one of the following options:,courses,1,,,110,1
 13,2,General Chemistry,Complete one of the following options:,courses,1,,,110,1
 13,3,Organic Chemistry,Complete ALL of the following courses:,all,,,,110,1
@@ -215,17 +213,17 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 14,3,MAJOR REQUIREMENTS,General Program Classes and Technical Electives,,,43,43,120,1
 14,4,MAJOR REQUIREMENTS,Capstone,,,5,5,120,1
 14,5,COMMON REQUIREMENTS,The Biological Systems Engineering program requires completion of a minimum of 125 credits to be eligible for graduation. Note that this is higher than the minimum for other CALS programs.,,,,,120,1
-14,6,COMMON REQUIREMENTS,Mathematics and Statistics,,,,,120,1
+14,6,COMMON REQUIREMENTS,Mathematics and Statistics,all,,,,120,1
 14,7,COMMON REQUIREMENTS,Chemistry,,,,,120,2
 14,8,COMMON REQUIREMENTS,Select one of the following:,courses,1,5,9,120,2
-14,9,COMMON REQUIREMENTS,Biology,,,,,120,2
+14,9,COMMON REQUIREMENTS,Biology,all,,,,120,2
 14,10,COMMON REQUIREMENTS,One additional Biological Science breadth Course; the following courses are preferred choices:,,,2,5,120,2
-14,11,COMMON REQUIREMENTS,Physics,,,,,120,2
-14,12,COMMON REQUIREMENTS,Foundation,,,,,120,2
-14,13,COMMON REQUIREMENTS,Core,,,,,120,2
-14,14,GENERAL PROGRAM REQUIREMENTS,,,,,,121,1
+14,11,COMMON REQUIREMENTS,Physics,all,,,,120,2
+14,12,COMMON REQUIREMENTS,Foundation,all,,,,120,2
+14,13,COMMON REQUIREMENTS,Core,all,,,,120,2
+14,14,GENERAL PROGRAM REQUIREMENTS,,all,,,,121,1
 14,15,GENERAL PROGRAM REQUIREMENTS,Select one of the following:,courses,1,3,4,121,1
-14,16,GENERAL PROGRAM REQUIREMENTS,,,,,,121,1
+14,16,GENERAL PROGRAM REQUIREMENTS,,all,,,,121,1
 14,17,GENERAL PROGRAM REQUIREMENTS,Select a minimum of three of the following:,courses,3,6,9,121,1
 14,18,GENERAL PROGRAM REQUIREMENTS,Select a minimum of 9 credits of 300 level or above non- BSE engineering courses,,,9,9,121,2
 14,19,TECHNICAL ELECTIVES,Select courses from one or more of the following four technical elective categories to bring the total number of credits in the General Program Area or in the selected specialization area to 43. See the BSE Undergraduate Student Handbook for a list of recommended technical electives for various areas of specialization.,,,,,121,2
@@ -239,31 +237,31 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 15,2,REQUIREMENTS,Common Requirements,,,53,53,124,2
 15,3,REQUIREMENTS,Specialization & Technical Electives,,,43,43,124,2
 15,4,REQUIREMENTS,Capstone,,,5,5,124,2
-15,5,FOOD & BIOPROCESS ENGINEERING SPECIALIZATION,,,,,,125,1
+15,5,FOOD & BIOPROCESS ENGINEERING SPECIALIZATION,,all,,,,125,1
 15,6,FOOD & BIOPROCESS ENGINEERING SPECIALIZATION,Select one of the following:,,,18,20,125,1
 15,7,FOOD & BIOPROCESS ENGINEERING SPECIALIZATION,Food Engineering Track,,,,,125,1
 15,8,FOOD & BIOPROCESS ENGINEERING SPECIALIZATION,Bioprocess Engineering Track,,,,,125,1
-15,9,FOOD ENGINEERING TRACK,,,,,,125,1
+15,9,FOOD ENGINEERING TRACK,,all,,,,125,1
 15,10,FOOD ENGINEERING TRACK,Select one of the following BSE breadth courses:,courses,1,2,3,125,1
-15,11,BIOPROCESS ENGINEERING TRACK,,,,,,125,1
+15,11,BIOPROCESS ENGINEERING TRACK,,all,,,,125,1
 15,12,BIOPROCESS ENGINEERING TRACK,Select one of the following BSE breadth courses:,courses,1,2,3,125,2
 16,1,REQUIREMENTS,Major Requirements,,,,,127,1
 16,2,REQUIREMENTS,Common Requirements,,,53,53,127,1
 16,3,REQUIREMENTS,Specialization & Technical Electives,,,43,43,127,1
 16,4,REQUIREMENTS,Capstone,,,5,5,127,1
-16,5,MACHINERY SYSTEMS ENGINEERING SPECIALIZATION,,,,,,127,1
+16,5,MACHINERY SYSTEMS ENGINEERING SPECIALIZATION,,all,,,,127,1
 16,6,MACHINERY SYSTEMS ENGINEERING SPECIALIZATION,Complete one of the following BSE breadth courses:,courses,1,2,3,127,1
 17,1,REQUIREMENTS,Major Requirements,,,,,128,1
 17,2,REQUIREMENTS,Common Requirements,,,53,53,128,1
 17,3,REQUIREMENTS,Specialization & Technical Electives,,,43,43,128,1
 17,4,REQUIREMENTS,Capstone,,,5,5,128,1
-17,5,NATURAL RESOURCES AND ENVIRONMENT SPECIALIZATION,,,,,,128,2
+17,5,NATURAL RESOURCES AND ENVIRONMENT SPECIALIZATION,,all,,,,128,2
 17,6,NATURAL RESOURCES AND ENVIRONMENT SPECIALIZATION,Complete one of the following BSE breadth courses:,courses,1,3,3,128,2
-18,1,MAJOR REQUIREMENTS,Core,,,,,131,2
+18,1,MAJOR REQUIREMENTS,Core,all,,,,131,2
 18,2,MAJOR REQUIREMENTS,Electives within the Major,,,15,15,131,2
 18,3,MAJOR REQUIREMENTS,Select 6-9 credits from the Community course set,,,,,131,2
 18,4,MAJOR REQUIREMENTS,Select 6-9 credits from the Environment course set,,,,,131,2
-18,5,MAJOR REQUIREMENTS,Capstone,,,,,131,2
+18,5,MAJOR REQUIREMENTS,Capstone,all,,,,131,2
 18,6,COMMUNITY COURSE SET,,,,,,131,2
 18,7,ENVIRONMENT COURSE SET,,,,,,132,1
 19,1,REQUIREMENTS,"The certificate in food systems requires that students take two highly interdisciplinary core courses (6 total credits), and at least one course in each of three thematic elective categories (for 9 total credits across electives), plus a one credit culminating activity such as an internship, independent study, or appropriate capstone. The course list below provides a complete list of courses that satisfy each requirement.",,,,,134,2
@@ -504,14 +502,14 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 28,32,ELECTIVE COURSES,Soil Science,,,,,182,1
 28,33,ELECTIVE COURSES,Weather and Climate Change,,,,,182,1
 29,1,MAJOR REQUIREMENTS,"Courses may not double count within the major (unless specifically noted otherwise), but courses counted toward the major requirements may also be used to satisfy a university requirement and/or a college requirement. Students must have a minimum of 15 credits within the LSC major that do not double count with CALS or university “general education” requirements.",,,,,187,1
-29,2,REQUIRED COURSES,Foundation Course,,,,,187,1
-29,3,REQUIRED COURSES,Core,,,,,187,1
+29,2,REQUIRED COURSES,Foundation Course,all,,,,187,1
+29,3,REQUIRED COURSES,Core,all,,,,187,1
 29,4,REQUIRED COURSES,Select two of the following:,courses,2,6,6,187,1
 29,5,REQUIRED COURSES,Concentration within the Major,,,,,187,1
 29,6,REQUIRED COURSES,Select 6 credits from one of the following concentrations:,,,6,6,187,1
 29,7,REQUIRED COURSES,Communication Strategy,,,,,187,1
 29,8,REQUIRED COURSES,Communication Skills and Technologies,,,,,187,1
-29,9,REQUIRED COURSES,Capstone,,,,,187,1
+29,9,REQUIRED COURSES,Capstone,all,,,,187,1
 29,10,CONCENTRATIONS WITHIN THE MAJOR COMMUNICATION STRATEGY,Select two of the following:,courses,2,6,6,187,2
 29,11,COMMUNICATION SKILLS AND TECHNOLOGIES,Select two of the following:,courses,2,6,6,187,2
 30,1,REQUIREMENTS,• At least 9 credits must be taken in residence at UW-Madison,,,,,191,2
@@ -558,9 +556,9 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 32,8,MAJOR REQUIREMENTS,Biology,,,,,201,1
 32,9,MAJOR REQUIREMENTS,Complete one of the following:,courses,1,5,5,201,1
 32,10,MAJOR REQUIREMENTS,Complete one of the following:,courses,1,5,5,201,1
-32,11,MAJOR REQUIREMENTS,Foundation,,,,,201,1
-32,12,MAJOR REQUIREMENTS,Core,,,,,201,2
-32,13,MAJOR REQUIREMENTS,Capstone,,,,,201,2
+32,11,MAJOR REQUIREMENTS,Foundation,all,,,,201,1
+32,12,MAJOR REQUIREMENTS,Core,all,,,,201,2
+32,13,MAJOR REQUIREMENTS,Capstone,all,,,,201,2
 33,1,REQUIREMENTS,• Minimum of 15 credits and successful completion of all course requirements,,,,,205,2
 33,2,REQUIREMENTS,Core Courses,,,,,205,2
 33,3,REQUIREMENTS,Electives (complete 6 credits from the following list - courses can be chosen from any topic area),,,6,6,205,2
@@ -603,8 +601,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 34,33,PLANT–MICROBE BIOLOGY TRACK,Plant-Microbe Electives,,,,,209,2
 34,34,PLANT–MICROBE BIOLOGY TRACK,Select 5 credits from the following:,,,5,5,209,2
 34,35,PLANT–MICROBE BIOLOGY TRACK,Any PL PATH course above 300,,,,,209,2
-34,36,PLANT HEALTH AND INDUSTRY TRACK,Biology,,,,,209,2
-34,37,PLANT HEALTH AND INDUSTRY TRACK,Core,,,,,209,2
+34,36,PLANT HEALTH AND INDUSTRY TRACK,Biology,all,,,,209,2
+34,37,PLANT HEALTH AND INDUSTRY TRACK,Core,all,,,,209,2
 34,38,PLANT HEALTH AND INDUSTRY TRACK,Plant Health and Industry Electives,,,,,209,2
 34,39,PLANT HEALTH AND INDUSTRY TRACK,Select 24 credits from at least two different departments from the following:,,,24,24,210,1
 34,40,PLANT HEALTH AND INDUSTRY TRACK,PL PATH any course above 300 not already taken for another category,,,,,210,2
@@ -613,7 +611,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 35,1,REQUIREMENTS FOR THE MAJOR,"Courses may not double count within the major (unless specifically noted otherwise), but courses counted toward the major requirements may also be used to satisfy a university requirement and/or a college requirement. A minimum of 15 credits must be completed in the major that are not used elsewhere.",,,,,215,2
 35,2,MATHEMATICS AND STATISTICS,Complete one of the following:,courses,1,5,10,215,2
 35,3,MATHEMATICS AND STATISTICS,Complete one of the following:,courses,1,3,3,215,2
-35,4,CHEMISTRY,,,,,,215,2
+35,4,CHEMISTRY,,all,,,,215,2
 35,5,CHEMISTRY,Complete one of the following:,courses,1,3,3,215,2
 35,6,BIOLOGY,Complete one of the following:,courses,1,10,10,215,2
 35,7,PHYSICS,Complete one of the following:,courses,1,4,5,216,1
@@ -623,7 +621,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 35,11,MAJOR CORE: Physical Environment,,,,,,216,2
 35,12,MAJOR CORE: Geospatial Sciences,,,,,,217,1
 35,13,MAJOR CORE: Environmental Policy & Social Perspectives,,,,,,217,2
-35,14,MAJOR ELECTIVES,"There are two ways to complete this requirement, either by distributing 12 credits across at least three categories, or by focusing",,,,,218,1
+35,14,MAJOR ELECTIVES,"There are two ways to complete this requirement, either by distributing 12 credits across at least three categories, or by focusing those credits in a single category.",,,,,218,1
 35,15,MAJOR ELECTIVES: DISTRIBUTED ELECTIVES,"Students choosing the Distributed Electives path must complete a total of 12 credits of Environmental Sciences Electives from the categories below, including at least one course from each category.",,,,,218,1
 35,16,MAJOR ELECTIVES: Ecology,,,,,,218,1
 35,17,MAJOR ELECTIVES: Physical Environment,,,,,,218,2
@@ -697,7 +695,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 37,3,GENERAL BIOLOGY: 5 CREDITS,choose 2 more credits from list below,,,,,242,2
 37,4,ADVANCED BIOLOGY: 5-CREDIT MINIMUM,"Advanced Biology (5 cr. minimum): Recommended to choose a lecture/lab combination as outlined below, but any combination of courses is acceptable",,,5,5,242,2
 37,5,BIOLOGY IN ENGINEERING: 3-CREDIT MINIMUM,Biology in Engineering (3 cr. minimum): Choose one,courses,1,3,3,243,1
-37,6,SEMINAR: 1 CREDIT,,,,,,243,2
+37,6,SEMINAR: 1 CREDIT,,all,,,,243,2
 38,1,SUMMARY OF REQUIREMENTS,Mathematics,,,19,19,246,1
 38,2,SUMMARY OF REQUIREMENTS,Science,,,32,32,246,1
 38,3,SUMMARY OF REQUIREMENTS,General Education,,,21,21,246,1
@@ -709,9 +707,9 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 38,9,SUMMARY OF REQUIREMENTS,Biomedical Advanced Technical Elective,,,3,3,246,1
 38,10,SUMMARY OF REQUIREMENTS,Engineering Technical Elective,,,2,2,246,1
 38,11,MATHEMATICS,,all,,,,246,1
-38,12,SCIENCE,,,,,,246,2
+38,12,SCIENCE,,all,,,,246,2
 38,13,SCIENCE,General Chemistry - select one option:,courses,1,5,9,246,2
-38,14,SCIENCE,,,,,,246,2
+38,14,SCIENCE,,all,,,,246,2
 38,15,SCIENCE,Biology - select one option:,courses,1,5,5,246,2
 38,16,SCIENCE,Human physiology/systems biology - select one option:,courses,1,5,5,246,2
 38,17,SCIENCE,Advanced Biology/Life Science elective - select one option:,courses,1,3,3,246,2
@@ -750,17 +748,17 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 39,6,SUMMARY OF REQUIREMENTS,Professional Breadth,,,6,6,254,1
 39,7,SUMMARY OF REQUIREMENTS,Communication Skills,,,6,6,254,1
 39,8,SUMMARY OF REQUIREMENTS,Liberal Studies Requirement,,,16,16,254,1
-39,9,MATHEMATICS REQUIREMENT,The calculus requirement must be met with a minimum of 12 credits to cover the three-course basic math sequence. Any deficiency in total math credits must be made up with electives in science or engineering.,,,,,254,1
-39,10,PHYSICS REQUIREMENT,Credit shortages caused by transfer physics courses at fewer than 6 credits for the required courses must be made up with another physics course.,,,,,254,2
+39,9,MATHEMATICS REQUIREMENT,The calculus requirement must be met with a minimum of 12 credits to cover the three-course basic math sequence. Any deficiency in total math credits must be made up with electives in science or engineering.,all,,,,254,1
+39,10,PHYSICS REQUIREMENT,Credit shortages caused by transfer physics courses at fewer than 6 credits for the required courses must be made up with another physics course.,all,,,,254,2
 39,11,CHEMISTRY REQUIREMENT,"Credit shortages cause by transfer of freshman chemistry courses at fewer than 9 credits must be made up with chemistry, biochemistry, or chemical engineering courses.",,,,,254,2
 39,12,CHEMISTRY REQUIREMENT,General Chemistry (choose one),courses,1,5,5,254,2
-39,13,CHEMISTRY REQUIREMENT,,,,,,254,2
-39,14,LIFE SCIENCE,are encouraged to take two advanced biology electives.,,,,,254,2
+39,13,CHEMISTRY REQUIREMENT,,all,,,,254,2
+39,14,LIFE SCIENCE,Students who meet the Introductory Biology requirement with an AP exam are encouraged to take two advanced biology electives.,,,,,254,2
 39,15,LIFE SCIENCE,Introductory Biology requirement (choose one),courses,1,3,3,254,2
 39,16,LIFE SCIENCE,Advanced Biology requirement (choose one),courses,1,3,3,254,2
-39,17,CORE ENGINEERING REQUIREMENT,,,,,,254,2
+39,17,CORE ENGINEERING REQUIREMENT,,all,,,,254,2
 39,18,CORE ENGINEERING REQUIREMENT,Select one of the following:,courses,1,3,3,255,1
-39,19,CORE ENGINEERING REQUIREMENT,,,,,,255,1
+39,19,CORE ENGINEERING REQUIREMENT,,all,,,,255,1
 39,20,CORE ENGINEERING REQUIREMENT,CBE Electives,,,6,6,255,1
 39,21,PROFESSIONAL BREADTH,Select 6 credits,,,,,255,1
 39,22,PROFESSIONAL BREADTH,Professional Breadth Credits,,,6,6,255,1
@@ -807,7 +805,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 41,10,SUMMARY OF REQUIREMENTS,Communications,,,8,8,262,1
 41,11,SUMMARY OF REQUIREMENTS,Liberal Studies,,,16,16,262,1
 41,12,INTRODUCTION TO ENGINEERING,,all,,,,262,1
-41,13,MATHEMATICS AND STATISTICS REQUIREMENT,,,,,,262,1
+41,13,MATHEMATICS AND STATISTICS REQUIREMENT,,all,,,,262,1
 41,14,MATHEMATICS AND STATISTICS REQUIREMENT,One of the following courses:,courses,1,3,3,262,2
 41,15,MATHEMATICS AND STATISTICS REQUIREMENT,One of the following advanced mathematics courses:,courses,1,3,3,262,2
 41,16,BASIC SCIENCE REQUIREMENT,One of the following:,courses,1,5,5,262,2
@@ -826,16 +824,17 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 41,29,CIVIL ENGINEERING DESIGN REQUIREMENT,Geological,,,,,263,1
 41,30,CIVIL ENGINEERING DESIGN REQUIREMENT,Transportation,,,,,263,1
 41,31,CIVIL ENGINEERING DESIGN REQUIREMENT,"Note: If a student takes three or more courses from the above list, two of those courses will count toward this civil engineering design requirement and the other classes will count towards the electives requirement (see section below).",,,,,263,2
-41,32,COMMUNICATIONS,Communications A (choose one),courses,1,3,3,263,2
-41,33,COMMUNICATIONS,Speech-Related Course (choose one),courses,1,2,2,263,2
-41,34,COMMUNICATIONS,Writing-Related Courses (choose one),courses,1,3,3,264,1
-41,35,LIBERAL STUDIES REQUIREMENTS,College of Engineering Liberal Studies Requirements,,,,,264,1
-41,36,LIBERAL STUDIES REQUIREMENTS,Complete Requirements (p. 237),,,16,16,264,1
-41,37,LIBERAL STUDIES REQUIREMENTS,Requirements specific to Civil Engineering:,,,,,264,1
-41,38,LIBERAL STUDIES REQUIREMENTS,An economics course must be selected from the following list:,,,,,264,1
-41,39,LIBERAL STUDIES REQUIREMENTS,"A minimum of three credits of environmental studies course that meets the breadth designations of humanities, literature, and/or social science. Courses that also carry breadth designations of Biological Sciences, Natural Sciences, or Physical Sciences will not count towards this requirement.",,,,,264,1
+41,32,ENGINEERING ELECTIVES REQUIREMENT,"1. Students must take at least 3 credits of coursework from an ABET- accredited degree-granting program outside of the Bachelor of Science in Civil Engineering program. INTEREGR and E P D courses do not qualify for meeting this requirement; any courses cross-listed with Civil Engineering (CIV ENGR) do not qualify for meeting this requirement. 2. Students must take at least 3 credits of CEE coursework in addition to the civil engineering design requirement. Note: Students in the Construction Engineering Management or Environmental Engineering option programs must select from a set of CIV ENGR courses approved for those options. 3. Students must take at least 7 credits of coursework that meets at least one of the following : a. Any course offered by an engineering department, including but not limited to CIV ENGR. b. Any Intermediate or Advanced level course with a breadth designation of Biological Sciences, Physical Sciences and/or Natural Sciences. These courses cannot also carry a breadth designation of Social Sciences, Humanities or Literature. c. Any of the following business courses: INTEREGR 303 Applied Leadership Competencies in Engineering, ACCT I S 300 Accounting Principles, FINANCE/ECON 300 Introduction to Finance, GEN BUS 301 Business Law, M H R 300 Managing Organizations, REAL EST/A A E/ECON/URB R PL 306 The Real Estate Process Total Credits: 13 Up to three credits of CIV ENGR 1 Cooperative Education Program may be used towards Item 2 or 3. Up to six credits of research work (CIV ENGR 299 Independent Study, CIV ENGR 489 Honors in Research, and/or CIV ENGR 699 Independent Study) may be used towards Item 2 or 3. CIV ENGR 150 Introduction to Architectural Theory, CIV ENGR 151 Architectural Making I, CIV ENGR 152 Architectural Making II, CIV ENGR 155 Architectural Thinking, and CIV ENGR 250 Architectural Visualization cannot be used in Items 2 or 3 above.",,,,,263,2
+41,33,COMMUNICATIONS,Communications A (choose one),courses,1,3,3,263,2
+41,34,COMMUNICATIONS,Speech-Related Course (choose one),courses,1,2,2,263,2
+41,35,COMMUNICATIONS,Writing-Related Courses (choose one),courses,1,3,3,264,1
+41,36,LIBERAL STUDIES REQUIREMENTS,College of Engineering Liberal Studies Requirements,,,,,264,1
+41,37,LIBERAL STUDIES REQUIREMENTS,Complete Requirements (p. 237),,,16,16,264,1
+41,38,LIBERAL STUDIES REQUIREMENTS,Requirements specific to Civil Engineering:,,,,,264,1
+41,39,LIBERAL STUDIES REQUIREMENTS,An economics course must be selected from the following list:,,,,,264,1
+41,40,LIBERAL STUDIES REQUIREMENTS,"A minimum of three credits of environmental studies course that meets the breadth designations of humanities, literature, and/or social science. Courses that also carry breadth designations of Biological Sciences, Natural Sciences, or Physical Sciences will not count towards this requirement.",,,,,264,1
 42,1,CIVIL ENGINEERING DESIGN REQUIREMENT FOR CEM OPTION,Choose one:,courses,1,3,3,266,2
-42,2,CIVIL ENGINEERING DESIGN REQUIREMENT FOR CEM OPTION,Must take:,,,,,266,2
+42,2,CIVIL ENGINEERING DESIGN REQUIREMENT FOR CEM OPTION,Must take:,all,,,,266,2
 42,3,CIVIL ENGINEERING DESIGN REQUIREMENT FOR CEM OPTION,Select one of the following:,courses,1,3,3,266,2
 42,4,CONSTRUCTION ENGINEERING AND MANAGEMENT DEPTH REQUIREMENT,,,,,,266,2
 42,5,ENGINEERING ELECTIVES REQUIREMENT FOR CEM OPTION,Select one of the following:,courses,1,3,3,267,1
@@ -848,14 +847,15 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 43,6,CIVIL ENGINEERING DESIGN REQUIREMENT,Geological,,,,,268,1
 43,7,CIVIL ENGINEERING DESIGN REQUIREMENT,Transportation,,,,,268,2
 43,8,CIVIL ENGINEERING DESIGN REQUIREMENT,"Note: If a student takes three or more courses from the above list, two of those courses will count toward this civil engineering design requirement and the other courses will count toward the electives requirement (see section below).",,,,,268,2
-43,9,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Courses selected to meet the design and electives requirement above must also be selected in a manner that meets this requirement. At least one CEE course must be selected from at least three of the specialty groups in the table below.,,,,,269,1
-43,10,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Water Resources,,,,,269,1
-43,11,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Environmental Fluid Mechanics,,,,,269,1
-43,12,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Environmental Chemistry & Biotechnology,,,,,269,1
-43,13,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Water & Wastewater Treatment,,,,,269,1
-43,14,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Geoenvironmental & Hazardous Wastes,,,,,269,1
-43,15,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Occupational & Public Health,,,,,269,1
-43,16,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Air Pollution Control,,,,,269,1
+43,9,ENGINEERING ELECTIVES REQUIREMENT,"1. Students must take at least 3 credits of coursework from an ABET- accredited degree-granting program outside of the bachelor of science in civil engineering program. InterEGR and EPD courses do not qualify for meeting this requirement; any courses cross-listed with Civil Engineering (CEE) do not qualify for meeting this requirement. 2. Select at least one of the following: CIV ENGR 322 Environmental Engineering Processes or CIV ENGR 410 Hydraulic Engineering. 3. Students must take at least 7 credits of coursework that meets at least one of the following : a. Any course offered by an engineering department, including but not limited to CEE. b. Any intermediate- or advanced-level course with a breadth designation of Biological Sciences, Physical Sciences, and/or Natural Sciences. These courses cannot also carry a breadth designation of Social Sciences, Humanities, or Literature. c. Any of the following business courses: INTEREGR 303 Applied Leadership Competencies in Engineering, ACCT I S 300 Accounting Principles, FINANCE/ECON 300 Introduction to Finance, GEN BUS 301 Business Law, M H R 300 Managing Organizations, REAL EST/A A E/ECON/URB R PL 306 The Real Estate Process. Total Credits: 13 Up to 3 credits of CIV ENGR 1 Cooperative Education Program may be used toward Item 3. Up to 6 credits of research work (CIV ENGR 299 Independent Study, CIV ENGR 489 Honors in Research, and/or CIV ENGR 699 Independent Study) may be used toward Item 3. Depending on their choice of courses, students may need to take some of these 7 credits to satisfy the breadth requirement below. CIV ENGR 150 Introduction to Architectural Theory, CIV ENGR 151 Architectural Making I, CIV ENGR 152 Architectural Making II, CIV ENGR 155 Architectural Thinking and CIV ENGR 250 Architectural Visualization cannot be used in Item 3.",,,,,268,2
+43,10,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Courses selected to meet the design and electives requirement above must also be selected in a manner that meets this requirement. At least one CEE course must be selected from at least three of the specialty groups in the table below.,,,,,269,1
+43,11,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Water Resources,,,,,269,1
+43,12,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Environmental Fluid Mechanics,,,,,269,1
+43,13,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Environmental Chemistry & Biotechnology,,,,,269,1
+43,14,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Water & Wastewater Treatment,,,,,269,1
+43,15,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Geoenvironmental & Hazardous Wastes,,,,,269,1
+43,16,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Occupational & Public Health,,,,,269,1
+43,17,ENVIRONMENTAL ENGINEERING BREADTH REQUIREMENT,Air Pollution Control,,,,,269,1
 44,1,SUMMARY OF REQUIREMENTS,Introduction to Engineering,,,3,3,271,2
 44,2,SUMMARY OF REQUIREMENTS,Mathematics and Statistics,,,19,19,271,2
 44,3,SUMMARY OF REQUIREMENTS,Basic Science,,,16,16,271,2
@@ -866,7 +866,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 44,8,SUMMARY OF REQUIREMENTS,Communications,,,8,8,271,2
 44,9,SUMMARY OF REQUIREMENTS,Liberal Studies,,,16,16,271,2
 44,10,INTRODUCTION TO ENGINEERING,,all,,,,271,2
-44,11,MATHEMATICS AND STATISTICS,,,,,,271,2
+44,11,MATHEMATICS AND STATISTICS,,all,,,,271,2
 44,12,MATHEMATICS AND STATISTICS,One of the following:,courses,1,3,3,272,1
 44,13,BASIC SCIENCE,One of the following:,courses,1,5,5,272,1
 44,14,BASIC SCIENCE,One of the following:,courses,1,5,5,272,1
@@ -887,14 +887,15 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 44,29,Environmental Engineering Experiments,Air Quality and Control,,,,,273,1
 44,30,Environmental Engineering Experiments,Solid and Hazardous Waste,,,,,273,1
 44,31,Environmental Engineering Experiments,Energy and Environment,,,,,273,1
-44,32,COMMUNICATIONS,Communications A (choose one),courses,1,3,3,273,2
-44,33,COMMUNICATIONS,Speech-Related Course (choose one),courses,1,2,2,273,2
-44,34,COMMUNICATIONS,Writing-Related Course (choose one),courses,1,3,3,273,2
-44,35,LIBERAL STUDIES,College of Engineering Liberal Studies Requirements,,,16,16,273,2
-44,36,LIBERAL STUDIES,Complete Requirements (p. 237),,,,,273,2
-44,37,LIBERAL STUDIES,Requirements specific to Environmental Engineering:,,,,,273,2
-44,38,LIBERAL STUDIES,An economics course must be selected from the following list:,,,,,273,2
-44,39,LIBERAL STUDIES,"A minimum of three credits of environmental studies course that meets the breadth designations of Humanities, Literature, and/or Social Studies. Courses that also carry breadth designations of Biological Sciences, Natural Sciences, or Physical Sciences will not count towards this requirement.",,,,,273,2
+44,32,ADVANCED PRINCIPLES AND PRACTICES: Professional Electives,"Note: Courses taken to meet this requirement may not be used to meet the environmental engineering breadth requirement. Select 14 credits of coursework that meets at least one of the following criteria: • Any engineering course numbered 300 or higher, excluding E P D and INTEREGR. Up to six credits of independent study (e.g. CIV ENGR 699 Independent Study and others) may be counted • Any intermediate or advanced-level course from atmospheric and oceanic sciences, botany, chemistry, geography, geoscience, mathematics , microbiology, molecular and environmental toxicology, physics, population health sciences, soil science, statistics , or zoology • Up to three credits of any intermediate or advanced-level course from agricultural and applied economics, economics, general business, management and human resources, or INTEREGR 303 Applied Leadership Competencies in Engineering • Up to three credits of CIV ENGR 1 Cooperative Education Program Courses with social science, humanities, or literature breadth (H, L, S, W, X, Y, Z) cannot be used Transfer/test math elective credits for calculus or STAT 301 Introduction to Statistical Methods may not be used to fulfill Professional Electives",,,,,273,1
+44,33,COMMUNICATIONS,Communications A (choose one),courses,1,3,3,273,2
+44,34,COMMUNICATIONS,Speech-Related Course (choose one),courses,1,2,2,273,2
+44,35,COMMUNICATIONS,Writing-Related Course (choose one),courses,1,3,3,273,2
+44,36,LIBERAL STUDIES,College of Engineering Liberal Studies Requirements,,,16,16,273,2
+44,37,LIBERAL STUDIES,Complete Requirements (p. 237),,,,,273,2
+44,38,LIBERAL STUDIES,Requirements specific to Environmental Engineering:,,,,,273,2
+44,39,LIBERAL STUDIES,An economics course must be selected from the following list:,,,,,273,2
+44,40,LIBERAL STUDIES,"A minimum of three credits of environmental studies course that meets the breadth designations of Humanities, Literature, and/or Social Studies. Courses that also carry breadth designations of Biological Sciences, Natural Sciences, or Physical Sciences will not count towards this requirement.",,,,,273,2
 45,1,SUMMARY OF REQUIREMENTS,Mathematics,,,13,13,277,1
 45,2,SUMMARY OF REQUIREMENTS,Engineering Principles and Professional Issues,,,11,14,277,1
 45,3,SUMMARY OF REQUIREMENTS,"Physical Science, Engineering Science, and Geoscience",,,44,44,277,1
@@ -905,22 +906,23 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 45,8,SUMMARY OF REQUIREMENTS,Liberal Studies Electives,,,16,16,277,1
 45,9,SUMMARY OF REQUIREMENTS,Fundamentals of Engineering Exam,,,,,277,1
 45,10,MATHEMATICS,,all,,,,277,1
-45,11,ENGINEERING PRINCIPLES AND PROFESSIONAL ISSUES,,,,,,277,2
+45,11,ENGINEERING PRINCIPLES AND PROFESSIONAL ISSUES,,all,,,,277,2
 45,12,ENGINEERING PRINCIPLES AND PROFESSIONAL ISSUES,Select one:,courses,1,1,4,277,2
 45,13,"PHYSICAL SCIENCE, ENGINEERING SCIENCE AND GEOSCIENCE",Select one of the following:,courses,1,5,9,277,2
-45,14,"PHYSICAL SCIENCE, ENGINEERING SCIENCE AND GEOSCIENCE",,,,,,277,2
+45,14,"PHYSICAL SCIENCE, ENGINEERING SCIENCE AND GEOSCIENCE",,all,,,,277,2
 45,15,REQUIRED GEOLOGICAL ENGINEERING COURSES,,all,,,,278,1
 45,16,TECHNICAL ELECTIVES (15 CREDITS),"The technical electives are organized into five tracks, described below. Students may select courses within these tracks to focus coursework in a particular area. However, students may complete the technical electives requirement using courses listed in multiple tracks. Suggested technical electives and associated design-focused credits (noted as ‘D’ in the tracks below) for each track are included below. One credit of G L E 1 Cooperative Education Program can be used as a technical elective.",,,,,278,1
 45,17,"Energy, Minerals & Mining","Within this track, the 16 credits of liberal studies can be framed to match those of the Energy Institute certificate in Energy Sustainability.",,,,,278,1
 45,18,"Energy, Minerals & Mining",Only certain G L E 401 topics count as design courses.,,,,,278,2
 45,19,Sustainability & Environment,,,,,,278,2
-45,20,Sustainability & Environment,Only certain G L E 401 Special Topics in Geological Engineering topics,,,,,279,1
+45,20,Sustainability & Environment,Only certain G L E 401 Special Topics in Geological Engineering topics count as design courses.,,,,,279,1
 45,21,Geohazards,,,,,,279,1
 45,22,Water,,,,,,279,1
 45,23,Infrastructure,,,,,,279,2
 45,24,Infrastructure,Only certain G L E 401 topics count as design courses.,,,,,279,2
 45,25,COMMUNICATION SKILLS,,all,,,,280,1
 45,26,LIBERAL STUDIES (16 CREDITS),Students must complete the 16 credits of College of Engineering Liberal Studies Requirements.,,,,,280,1
+45,27,FUNDAMENTALS OF ENGINEERING EXAM,All students must take the Fundamentals of Engineering exam.,,,,,280,1
 46,1,SUMMARY OF REQUIREMENTS,Mathematics,,,19,19,284,2
 46,2,SUMMARY OF REQUIREMENTS,Science,,,20,21,284,2
 46,3,SUMMARY OF REQUIREMENTS,Computer Engineering Core,,,34,34,284,2
@@ -929,9 +931,9 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 46,6,SUMMARY OF REQUIREMENTS,Communication Skills,,,6,6,284,2
 46,7,SUMMARY OF REQUIREMENTS,Liberal Studies,,,15,15,284,2
 46,8,SUMMARY OF REQUIREMENTS,Free Elective,,,1,1,284,2
-46,9,MATHEMATICS,,,,,,284,2
+46,9,MATHEMATICS,,all,,,,284,2
 46,10,MATHEMATICS,Probability/Statistics Elective (select one),courses,1,3,3,284,2
-46,11,SCIENCE,,,,,,285,1
+46,11,SCIENCE,,all,,,,285,1
 46,12,SCIENCE,Select one of the following:,courses,1,4,5,285,1
 46,13,COMPUTER ENGINEERING CORE,,all,,,,285,1
 46,14,COMPUTER ENGINEERING ADVANCED ELECTIVES,Electronic Circuits Elective,,,3,3,285,1
@@ -952,7 +954,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 46,29,PROFESSIONAL ELECTIVES,"Any natural science course that is designated as advanced level, except that math, computer sciences, and statistics courses must follow the above criteria",,,,,286,1
 46,30,PROFESSIONAL ELECTIVES,Engineering courses numbered 300 and higher that are not E C E or cross-listed with E C E,,,,,286,1
 46,31,PROFESSIONAL ELECTIVES,Up to six credits of Professional Electives can be taken from School of Business classes numbered 300 and higher.,,,,,286,1
-46,32,PROFESSIONAL ELECTIVES,Students may only earn degree credit for MATH 320 Linear Algebra,,,,,286,1
+46,32,PROFESSIONAL ELECTIVES,"Students may only earn degree credit for MATH 320 Linear Algebra and Differential Equations or MATH 340 Elementary Matrix and Linear Algebra, not both.",,,,,286,1
 46,33,COMMUNICATION SKILLS,,all,,,,286,1
 46,34,LIBERAL STUDIES ELECTIVES,College of Engineering Liberal Studies Requirements,,,,,286,2
 46,35,LIBERAL STUDIES ELECTIVES,Complete requirements (p. 237),,,15,15,286,2
@@ -965,9 +967,9 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 48,5,SUMMARY OF REQUIREMENTS,Professional Electives,,,9,9,290,2
 48,6,SUMMARY OF REQUIREMENTS,Communication Skills,,,6,6,290,2
 48,7,SUMMARY OF REQUIREMENTS,Liberal Studies,,,15,15,290,2
-48,8,MATHEMATICS,,,,,,290,2
+48,8,MATHEMATICS,,all,,,,290,2
 48,9,MATHEMATICS,Probability and Statistics Elective,,,3,3,290,2
-48,10,SCIENCE,,,,,,291,1
+48,10,SCIENCE,,all,,,,291,1
 48,11,SCIENCE,Select one of the following:,courses,1,4,5,291,1
 48,12,ELECTRICAL ENGINEERING CORE,,all,,,,291,1
 48,13,ELECTRICAL ENGINEERING ADVANCED ELECTIVES,"Students must take 22 credits in at least three of six areas and at least 2 credits in two laboratory courses. • At least 9 credits must be in E C E courses numbered 400 and above. • At least one course must be a capstone design course. • Students can count 1 credit of E C E 1 Cooperative Education Program toward advanced electives. • Students can count up to 6 credits of E C E 399 Independent Study , E C E 489 Honors in Research or E C E 699 Advanced Independent Study towards advanced electives. • Students can take E C E 379 Special Topics in Electrical and Computer Engineering and E C E 601 Special Topics in Electrical and Computer Engineering as advanced electives. • Students can count up to 5 credits of COMP SCI courses numbered 500 and above (not including independent study)",,,,,291,2
@@ -989,14 +991,18 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 48,29,PROFESSIONAL ELECTIVES,"Any natural science course that is designated as advanced except that Math, Computer Sciences, and Statistics courses must follow the above criteria",,,,,293,2
 48,30,PROFESSIONAL ELECTIVES,Engineering courses numbered 300 and higher that are not E C E or cross-listed with E C E,,,,,293,2
 48,31,PROFESSIONAL ELECTIVES,Up to six credits of Professional Electives can be taken from School of Business classes numbered 300 and higher.,,,,,293,2
-48,32,PROFESSIONAL ELECTIVES,Students may only earn degree credit for MATH 320 Linear Algebra,,,,,293,2
+48,32,PROFESSIONAL ELECTIVES,"Students may only earn degree credit for MATH 320 Linear Algebra and Differential Equations or MATH 340 Elementary Matrix and Linear Algebra, not both.",,,,,293,2
 48,33,COMMUNICATION SKILLS,,all,,,,293,2
 48,34,LIBERAL STUDIES ELECTIVES,College of Engineering Liberal Studies Requirements,,,,,293,2
 48,35,LIBERAL STUDIES ELECTIVES,Complete requirements (p. 237),,,15,15,293,2
 49,1,MACHINE LEARNING AND DATA SCIENCE REQUIRED COURSES,,all,,,,295,2
 49,2,MACHINE LEARNING AND DATA SCIENCE REQUIRED COURSES,Choose one:,courses,1,3,3,296,1
-49,3,MACHINE LEARNING AND DATA SCIENCE REQUIRED COURSES,,,,,,296,1
+49,3,MACHINE LEARNING AND DATA SCIENCE REQUIRED COURSES,,all,,,,296,1
 49,4,MACHINE LEARNING AND DATA SCIENCE ELECTIVE,Choose one as an Advanced or Professional Elective:,courses,1,3,4,296,1
+50,1,LANGUAGE COURSES (0-9 CREDITS),"Although not required, a maximum of 9 credits may be devoted to courses in a foreign language. Only foreign language courses beyond the initial 8 credits in that particular language may be used to satisfy this requirement. A maximum of 3 credits from Independent Study or Directed Study may be counted toward either the language requirement or the area studies requirement. Advanced Placement credits, foreign language retroactive credits, and transfer credits are accepted.",,,,,297,2
+50,2,AREA STUDIES COURSES (6-15 CREDITS),"A minimum of 6 credits must be devoted to courses with a major emphasis on the culture, history, geography, society, or institutions of one country or the countries in a geographically identifiable region of the world. These courses must be selected from at least two departments. A maximum of 3 credits from Independent Study or Directed Study may be counted toward either the language requirement or the area studies requirement. Advanced Placement credits, foreign language retroactive credits, and transfer credits are accepted.",,,,,297,2
+50,3,INTERNATIONAL EXPERIENCE,A documented stay of five weeks or longer for study or engineering- related volunteer or work (including internship and co-op) in the designated country or region is required.,,,,,298,1
+50,4,INTERNATIONAL ENGINEERING COURSE,"After one's international experience, successful completion of the 1- credit course INTEREGR 413 Current Issues in International Engineering is required. This course is offered during the fall semester only. Students may not elect the pass/fail option for any course that is used to satisfy the requirements for the certificate, with the exception of courses taken on a study abroad program through International Academic Programs in collaboration with the College of Engineering. Successful completion of certificate requirements will be noted on the student’s official transcript. For additional information, contact international@engr.wisc.edu.",,,,,298,1
 51,1,REQUIREMENTS,1. A total of 136 credits including no fewer than 100 credits of elected and required courses in one of the engineering curricula. Earning both the BNS degree and the B.S. in the field of engineering may require five years. Engineering students in an ROTC program may require four and one-half to five years to complete both degree and commissioning requirements.,,,,,298,2
 51,2,REQUIRED COURSES:,Naval Laboratory (1 cr each):,,,8,10,298,2
 51,3,REQUIRED COURSES:,,,,,,298,2
@@ -1047,7 +1053,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 54,11,MATHEMATICS AND BASIC SCIENCE,Basic Science,,,,,306,2
 54,12,MATHEMATICS AND BASIC SCIENCE,Mathematics,,,,,307,1
 54,13,PROBABILITY AND STATISTICS,,all,,,,307,1
-54,14,COMPUTER SCIENCES,,,,,,307,2
+54,14,COMPUTER SCIENCES,,all,,,,307,2
 54,15,COMPUTER SCIENCES,Select one of the following:,courses,1,3,4,307,2
 54,16,REQUIRED I SY E COURSES,,all,,,,307,2
 54,17,I SY E FOCUS AREA TECHNICAL ELECTIVES,Choose 1 of the following 6 focus areas.,,,,,307,2
@@ -1096,6 +1102,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 55,19,MATERIALS SCIENCE AND ENGINEERING EMPHASIS ELECTIVES,"Select 6 credits from: M S & E courses numbered 400 or above, B M E/PHM SCI 430, M E 417, M E 418, or M E 419",,,6,6,313,2
 55,20,MATERIALS SCIENCE AND ENGINEERING EMPHASIS ELECTIVES,"Select 6 credits of select engineering, science and math/ statistics coursework in consultation with an M S & E faculty advisor",,,6,6,313,2
 55,21,COMMUNICATION SKILLS,,all,,,,314,1
+55,22,FREE ELECTIVES,Select 4-5 elective credits. • The above subject requirements can be met with 123 credits of UW courses. Students must complete 128 credits of coursework to earn the B.S. in materials science and engineering. The 4-5 elective credits may be earned by choosing elective courses that carry more credits than the requirement’s minimum credit load or by taking any additional coursework of the student’s choice.,,,,,314,1
 56,1,SUMMARY OF REQUIREMENTS,Mathematics and Statistics,,,22,22,318,2
 56,2,SUMMARY OF REQUIREMENTS,Science,,,10,10,318,2
 56,3,SUMMARY OF REQUIREMENTS,Engineering Science,,,27,27,318,2
@@ -1106,12 +1113,12 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 56,8,SUMMARY OF REQUIREMENTS,Liberal Studies,,,16,16,318,2
 56,9,MATHEMATICS AND STATISTICS,,all,,,,318,2
 56,10,SCIENCE,Select one of the following:,courses,1,5,9,319,1
-56,11,SCIENCE,,,,,,319,1
-56,12,ENGINEERING SCIENCE,,,,,,319,1
+56,11,SCIENCE,,all,,,,319,1
+56,12,ENGINEERING SCIENCE,,all,,,,319,1
 56,13,ENGINEERING SCIENCE,Computing Elective (Select One),courses,1,3,3,319,1
-56,14,ENGINEERING MECHANICS CORE,,,,,,319,1
+56,14,ENGINEERING MECHANICS CORE,,all,,,,319,1
 56,15,ENGINEERING MECHANICS CORE,Experimental Mechanics Elective (Select One),courses,1,3,3,319,1
-56,16,ENGINEERING MECHANICS CORE,,,,,,319,1
+56,16,ENGINEERING MECHANICS CORE,,all,,,,319,1
 56,17,ENGINEERING MECHANICS AND AEROSPACE ENGINEERING ELECTIVES,Select 9 credits from any E M A course numbered 500 and above,,,9,9,319,2
 56,18,TECHNICAL ELECTIVES,Select 5 credits from:,,,5,5,319,2
 56,19,TECHNICAL ELECTIVES,Courses numbered 300+ in the College of Engineering except for E P D/INTEREGR,,,,,319,2
@@ -1130,12 +1137,12 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 57,7,SUMMARY OF REQUIREMENTS,Liberal Studies,,,16,16,322,2
 57,8,MATHEMATICS AND STATISTICS,,all,,,,322,2
 57,9,SCIENCE,Select one of the following:,courses,1,5,9,322,2
-57,10,SCIENCE,,,,,,322,2
-57,11,ENGINEERING SCIENCE,,,,,,322,2
+57,10,SCIENCE,,all,,,,322,2
+57,11,ENGINEERING SCIENCE,,all,,,,322,2
 57,12,ENGINEERING SCIENCE,Computing Elective (select one),courses,1,3,3,323,1
-57,13,ENGINEERING MECHANICS/AEROSPACE ENGINEERING CORE,,,,,,323,1
+57,13,ENGINEERING MECHANICS/AEROSPACE ENGINEERING CORE,,all,,,,323,1
 57,14,ENGINEERING MECHANICS/AEROSPACE ENGINEERING CORE,Experimental Mechanics Elective (select one),courses,1,3,3,323,1
-57,15,ENGINEERING MECHANICS/AEROSPACE ENGINEERING CORE,,,,,,323,1
+57,15,ENGINEERING MECHANICS/AEROSPACE ENGINEERING CORE,,all,,,,323,1
 57,16,ENGINEERING MECHANICS/AEROSPACE ENGINEERING CORE,Spacecraft & Structural Dynamics Elective (select one),courses,1,3,3,323,1
 57,17,ENGINEERING MECHANICS/AEROSPACE ENGINEERING CORE,Aerospace Fluid Mechanics Elective (select one),courses,1,3,3,323,1
 57,18,TECHNICAL ELECTIVES,Choose five credits from:,,,5,5,323,2
@@ -1155,12 +1162,12 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 58,7,SUMMARY OF REQUIREMENTS,Liberal Studies,,,16,16,325,1
 58,8,MATHEMATICS AND STATISTICS,,all,,,,325,1
 58,9,SCIENCE,Select one of the following:,courses,1,5,9,325,2
-58,10,SCIENCE,,,,,,325,2
-58,11,ENGINEERING SCIENCE,,,,,,325,2
+58,10,SCIENCE,,all,,,,325,2
+58,11,ENGINEERING SCIENCE,,all,,,,325,2
 58,12,ENGINEERING SCIENCE,Computing Elective (select one),courses,1,3,3,325,2
-58,13,ENGINEERING MECHANICS/ASTRONAUTICS CORE,,,,,,325,2
+58,13,ENGINEERING MECHANICS/ASTRONAUTICS CORE,,all,,,,325,2
 58,14,ENGINEERING MECHANICS/ASTRONAUTICS CORE,Experimental Mechanics Elective (select one),courses,1,3,3,325,2
-58,15,ENGINEERING MECHANICS/ASTRONAUTICS CORE,,,,,,326,1
+58,15,ENGINEERING MECHANICS/ASTRONAUTICS CORE,,all,,,,326,1
 58,16,ENGINEERING MECHANICS/ASTRONAUTICS CORE,Spacecraft & Structural Dynamics Elective (select one),courses,1,3,3,326,1
 58,17,ENGINEERING MECHANICS/ASTRONAUTICS CORE,Aerospace Fluid Mechanics Elective (select one),courses,1,3,3,326,1
 58,18,TECHNICAL ELECTIVES,Select five credits at an academic level that requires 2 semesters of calculus or 2 semesters of physics as a prerequisite. E M A 1 may also be used to satisfy this requirement.,,,5,5,326,1
@@ -1189,9 +1196,9 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 61,8,SUMMARY OF REQUIREMENTS,Liberal Studies,,,15,15,331,2
 61,9,MATHEMATICS/STATISTICS,,all,,,,331,2
 61,10,BASIC SCIENCE,Select one of the following:,courses,1,4,5,331,2
-61,11,BASIC SCIENCE,,,,,,331,2
+61,11,BASIC SCIENCE,,all,,,,331,2
 61,12,NON-MECHANICAL ENGINEERING,,all,,,,332,1
-61,13,MECHANICAL ENGINEERING CORE,,,,,,332,1
+61,13,MECHANICAL ENGINEERING CORE,,all,,,,332,1
 61,14,MECHANICAL ENGINEERING CORE,Choose one:,courses,1,3,4,332,1
 61,15,TECHNICAL ELECTIVES,"The mechanical engineering curriculum requires a total of 12 credits of technical electives. A minimum of 3 of those 12 credits must be from formal M E courses numbered 400 and higher. A formal course is defined as a class that meets regularly in a lecture format to study a selected topic. The educational mission is assisted with homework and exams. Formal courses include online courses but do not include seminar, survey, independent study, research, topics, or similar courses.",,,12,12,332,1
 61,16,TECHNICAL ELECTIVES,"Additional technical electives may include formal courses in engineering, mathematics, physics, chemistry, statistics, and computer science courses numbered 400 and higher. Course choices may impact the math/science auxiliary credit condition. INTEREGR and E P D courses are limited to those listed below. The following courses are also accepted as technical electives:",,,,,332,2
@@ -1209,6 +1216,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 62,6,Engineering (Minimum of 6 credits),Any Engineering Foundational course from above or,,,3,3,337,2
 62,7,Engineering (Minimum of 6 credits),Electives:,,,,,337,2
 62,8,Seminar (1 credit),,,,,,337,2
+62,9,TOTAL CREDITS REQUIRED FOR CERTIFICATE COMPLETION: MINIMUM OF 16: Capstone (optional 3 credits),"Students may request to count no more than 3 credits of applied coursework toward the 16-credit total through an optional Capstone course. This course must be approved by the certificate’s faculty chair in consultation with the certificate’s oversight committee. Students must submit a description of their course project, demonstrating application of at least one of the certificate’s learning outcomes. Details of the project will be verified with the course instructor. Courses that may qualify include: • Senior Design Project or Capstone • Independent Study • Honors Thesis To submit a Capstone course request, complete this online course substitution form. Course substitution requests may be submitted any time, but should be submitted as early as possible once there are sufficient details (such as a course syllabus or a project description) that demonstrate how the course or project aligns with the certificate's learning outcomes. •",,,,,337,2
 63,1,SUMMARY OF REQUIREMENTS,Mathematics and Statistics,,,25,25,339,2
 63,2,SUMMARY OF REQUIREMENTS,Science,,,28,28,339,2
 63,3,SUMMARY OF REQUIREMENTS,Engineering Science,,,25,25,339,2
@@ -1218,35 +1226,37 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 63,7,SUMMARY OF REQUIREMENTS,Liberal Studies,,,16,16,339,2
 63,8,MATHEMATICS AND STATISTICS,,all,,,,339,2
 63,9,SCIENCE,Select one of the following:,courses,1,5,10,339,2
-63,10,SCIENCE,,,,,,339,2
+63,10,SCIENCE,,all,,,,339,2
 63,11,SCIENCE,Computing Elective (select one),courses,1,3,3,340,1
 63,12,ENGINEERING SCIENCE,,all,,,,340,1
-63,13,Research and Development,Research and Development,,,8,8,340,2
-63,14,Focus Area Electives Nanoengineering,Focus Area Total Credits:,,,14,14,340,2
-63,15,Focus Area Electives Nanoengineering,Required:,,,,,340,2
-63,16,Focus Area Electives Nanoengineering,At Least One of:,,,,,340,2
-63,17,Focus Area Electives Nanoengineering,At Least One of:,,,,,340,2
+63,13,FOCUS AREA: Research and Development/Senior Thesis Expectations for Research Projects,"Completion of the engineering physics degree program requires satisfactory completion of the E P 468 Introduction to Engineering Research, E P 469 Research Proposal in Engineering Physics, E P 568 Research Practicum in Engineering Physics I, and E P 569 Research Practicum in Engineering Physics II coursework sequence, which culminates in a senior research thesis. The research topic chosen by the student and agreed upon by the advisor should be on a topic connected to the chosen Focus Area. The research conducted should be such that the student participates in the creation of new knowledge, experiences the excitement of the research process, and makes a contribution so that it would be appropriate to include the student's name on a scholarly publication if one results from the research.",,,,,340,1
+63,14,FOCUS AREA: Senior Thesis,"A senior thesis, completed during enrollment in E P 569 Research Practicum in Engineering Physics II is required. The senior thesis is a written document reporting on a substantial piece of work. It should be written in the style of a graduate thesis. The faculty advisor, in consultation with a research mentor, determines the grade which the student receives for the thesis. A bound copy of the thesis must be submitted to the engineering physics department office. On or before the Friday of finals week of the semester in which E P 569 Research Practicum in Engineering Physics II is taken, the senior thesis must be presented orally by the student to a committee of three professors in a publicly announced seminar. Interested faculty and students will be invited to attend.",,,,,340,2
+63,15,Research and Development,Research and Development,,,8,8,340,2
+63,16,Focus Area Electives Nanoengineering,Focus Area Total Credits:,,,14,14,340,2
+63,17,Focus Area Electives Nanoengineering,Required:,,,,,340,2
 63,18,Focus Area Electives Nanoengineering,At Least One of:,,,,,340,2
-63,19,Focus Area Electives Nanoengineering,Open Electives:,,,,,340,2
-63,20,Plasma Science and Engineering,Focus Area Total Credits:,,,14,14,341,1
-63,21,Plasma Science and Engineering,Required:,,,,,341,1
-63,22,Plasma Science and Engineering,At Least One of:,,,,,341,1
-63,23,Plasma Science and Engineering,At Least One of:,,,,,341,1
-63,24,Plasma Science and Engineering,Open Electives:,,,,,341,1
-63,25,Plasma Science and Engineering,Any plasma-related special topics course in NE,,,,,341,1
-63,26,Scientific Computing,Focus Area Total Credits:,,,14,14,341,1
-63,27,Scientific Computing,At Least One of:,,,,,341,1
-63,28,Scientific Computing,At Least One of:,,,,,341,1
-63,29,Scientific Computing,Students must take at least two credits of laboratory experience in the Physical or Biological Sciences beyond the required chemistry and mechanics of materials courses,,,,,341,2
-63,30,Scientific Computing,Open Electives:,,,,,341,2
-63,31,Scientific Computing,Any scientific-computing-related special topics course in NE,,,,,341,2
-63,32,TECHNICAL ELECTIVE,Select 6 credits from:,,,6,6,341,2
-63,33,TECHNICAL ELECTIVE,Co-op (no more than 3 credits),,,,,341,2
-63,34,TECHNICAL ELECTIVE,Courses numbered 300+ in the CoE except for E P D/ INTEREGR,,,,,341,2
-63,35,TECHNICAL ELECTIVE,"Courses numbered 300+ in MATH, PHYSICS, COMP SCI, STAT (except STAT 301), ASTRON, MED PHYS, and CHEM departments",,,,,341,2
-63,36,TECHNICAL ELECTIVE,"Students may also propose any class that they feel will benefit their education path with pre-requisite of two physics or calculus classes. For these courses the advisor will review the request and if approved, recommend a DARS substitution.",,,,,341,2
-63,37,COMMUNICATION SKILLS,,all,,,,341,2
-63,38,LIBERAL STUDIES,Complete Requirements (p. 237),,,,,342,1
+63,19,Focus Area Electives Nanoengineering,At Least One of:,,,,,340,2
+63,20,Focus Area Electives Nanoengineering,At Least One of:,,,,,340,2
+63,21,Focus Area Electives Nanoengineering,Open Electives:,,,,,340,2
+63,22,Plasma Science and Engineering,Focus Area Total Credits:,,,14,14,341,1
+63,23,Plasma Science and Engineering,Required:,,,,,341,1
+63,24,Plasma Science and Engineering,At Least One of:,,,,,341,1
+63,25,Plasma Science and Engineering,At Least One of:,,,,,341,1
+63,26,Plasma Science and Engineering,Open Electives:,,,,,341,1
+63,27,Plasma Science and Engineering,Any plasma-related special topics course in NE,,,,,341,1
+63,28,Scientific Computing,Focus Area Total Credits:,,,14,14,341,1
+63,29,Scientific Computing,At Least One of:,,,,,341,1
+63,30,Scientific Computing,At Least One of:,,,,,341,1
+63,31,Scientific Computing,Students must take at least two credits of laboratory experience in the Physical or Biological Sciences beyond the required chemistry and mechanics of materials courses,,,,,341,2
+63,32,Scientific Computing,Open Electives:,,,,,341,2
+63,33,Scientific Computing,Any scientific-computing-related special topics course in NE,,,,,341,2
+63,34,TECHNICAL ELECTIVE,Select 6 credits from:,,,6,6,341,2
+63,35,TECHNICAL ELECTIVE,Co-op (no more than 3 credits),,,,,341,2
+63,36,TECHNICAL ELECTIVE,Courses numbered 300+ in the CoE except for E P D/ INTEREGR,,,,,341,2
+63,37,TECHNICAL ELECTIVE,"Courses numbered 300+ in MATH, PHYSICS, COMP SCI, STAT (except STAT 301), ASTRON, MED PHYS, and CHEM departments",,,,,341,2
+63,38,TECHNICAL ELECTIVE,"Students may also propose any class that they feel will benefit their education path with pre-requisite of two physics or calculus classes. For these courses the advisor will review the request and if approved, recommend a DARS substitution.",,,,,341,2
+63,39,COMMUNICATION SKILLS,,all,,,,341,2
+63,40,LIBERAL STUDIES,Complete Requirements (p. 237),,,,,342,1
 64,1,REQUIREMENTS,Required courses (4 credits - must be taken for a letter grade),,,,,344,1
 64,2,REQUIREMENTS,Elective courses (minimum 12 credits - must be taken for a letter grade),,,,,344,1
 65,1,SUMMARY OF REQUIREMENTS,Mathematics and Statistics,,,22,22,346,1
@@ -1259,10 +1269,10 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 65,8,SUMMARY OF REQUIREMENTS,Liberal Studies,,,16,16,346,2
 65,9,MATHEMATICS AND STATISTICS,,all,,,,346,2
 65,10,SCIENCE,Select one of the following:,courses,1,5,9,346,2
-65,11,SCIENCE,,,,,,346,2
-65,12,ENGINEERING SCIENCE,,,,,,346,2
+65,11,SCIENCE,,all,,,,346,2
+65,12,ENGINEERING SCIENCE,,all,,,,346,2
 65,13,ENGINEERING SCIENCE,Select one of the following:,courses,1,4,6,346,2
-65,14,ENGINEERING SCIENCE,,,,,,347,1
+65,14,ENGINEERING SCIENCE,,all,,,,347,1
 65,15,ENGINEERING SCIENCE,Computing Elective (select one of the following):,courses,1,3,3,347,1
 65,16,NUCLEAR ENGINEERING CORE,,all,,,,347,1
 65,17,NUCLEAR ENGINEERING ELECTIVES,Nuclear Engineering Electives,,,6,6,347,1
@@ -1287,8 +1297,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 66,9,SUMMARY OF REQUIREMENTS,Free Elective,,,1,1,350,2
 66,10,MATHEMATICS AND STATISTICS,,all,,,,350,2
 66,11,SCIENCE,Select one of the following:,courses,1,5,10,350,2
-66,12,SCIENCE,,,,,,350,2
-66,13,ENGINEERING SCIENCE,,,,,,351,1
+66,12,SCIENCE,,all,,,,350,2
+66,13,ENGINEERING SCIENCE,,all,,,,351,1
 66,14,ENGINEERING SCIENCE,Computing Elective (select one of the following):,courses,1,3,3,351,1
 66,15,RADIATION SCIENCES CORE REQUIREMENT,,all,,,,351,1
 66,16,RADIATION SCIENCES ELECTIVES,Medical Physics Electives,,,9,9,351,1
@@ -1338,53 +1348,55 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 72,7,REQUIREMENTS FOR THE CERTIFICATE,Language,,,,,397,1
 72,8,REQUIREMENTS FOR THE CERTIFICATE,American Indian Social and Cultural Issues,,,,,397,2
 72,9,REQUIREMENTS FOR THE CERTIFICATE,Environment,,,,,397,2
-73,1,REQUIREMENTS FOR THE MAJOR,,,,,,401,1
+73,1,REQUIREMENTS FOR THE MAJOR,,all,,,,401,1
 73,2,REQUIREMENTS FOR THE MAJOR,Complete two:,courses,2,6,6,401,1
-73,3,REQUIREMENTS FOR THE MAJOR,,,,,,401,1
+73,3,REQUIREMENTS FOR THE MAJOR,,all,,,,401,1
 73,4,REQUIREMENTS FOR THE MAJOR,ANTHRO electives,,,15,15,401,1
-74,1,REQUIREMENTS FOR THE MAJOR,,,,,,406,1
+74,1,REQUIREMENTS FOR THE MAJOR,,all,,,,406,1
 74,2,REQUIREMENTS FOR THE MAJOR,Complete two:,courses,2,6,6,406,1
-74,3,REQUIREMENTS FOR THE MAJOR,,,,,,406,1
+74,3,REQUIREMENTS FOR THE MAJOR,,all,,,,406,1
 74,4,REQUIREMENTS FOR THE MAJOR,ANTHRO electives,,,15,15,406,1
 75,1,Introductory course,Complete one:,courses,1,3,3,410,1
 75,2,Area courses,Complete 6 credits from:,credits,6,6,6,410,1
 75,3,Methods,Complete 6 credits from:,credits,6,6,6,410,2
 75,4,Field course,,all,,,,411,1
 75,5,Capstone,Choose from:,,,3,4,411,1
-76,1,Intro-level ART HIST (two required),,courses,2,,,414,2
-76,2,300-level ART HIST (three required),,courses,3,,,414,2
-76,3,400-level ART HIST (two required),,courses,2,,,415,2
-76,4,500-level ART HIST (one required),,courses,1,,,415,2
-76,5,Electives to meet minimum nine courses required,ART HIST 100-699,,,,,416,1
-76,6,CHRONOLOGICAL DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from each area:",,,,,416,1
-76,7,Ancient to Medieval,,,,,,416,1
-76,8,Early Modern (Circa 1400–Circa 1800),,courses,1,,,416,2
-76,9,Modern (Circa 1800–Circa 1945),,courses,1,,,416,2
-76,10,Contemporary (Post 1945),,courses,1,,,417,1
-76,11,GEOGRAPHIC DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from three of these five areas:",,,,,417,1
-76,12,Cross-Cultural/Diaspora,,,,,,417,2
-76,13,Africa/Middle East,,,,,,417,2
-76,14,Asia,,,,,,417,2
-76,15,Europe,,,,,,418,1
-76,16,The Americas,,,,,,418,1
-76,17,THEORY AND METHOD DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from:",,,,,418,2
-77,1,Intro-level ART HIST (two required),,courses,2,,,422,2
-77,2,300-level ART HIST (three required),,courses,3,,,422,2
-77,3,400-level ART HIST (two required),,courses,2,,,423,1
-77,4,500-level ART HIST (one required),,courses,1,,,423,2
-77,5,Electives to meet minimum nine courses required,ART HIST 100-699,,,,,424,1
-77,6,CHRONOLOGICAL DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from each area:",,,,,424,1
-77,7,Ancient to Medieval,,,,,,424,1
-77,8,Early Modern (Circa 1400–Circa 1800),,courses,1,,,424,2
-77,9,Modern (Circa 1800–Circa 1945),,courses,1,,,424,2
-77,10,Contemporary (Post 1945),,courses,1,,,425,1
-77,11,GEOGRAPHIC DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from three of these five areas:",,,,,425,1
-77,12,Cross-Cultural/Diaspora,,,,,,425,2
-77,13,Africa/Middle East,,,,,,425,2
-77,14,Asia,,,,,,425,2
-77,15,Europe,,,,,,426,1
-77,16,The Americas,,,,,,426,1
-77,17,THEORY AND METHOD DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from:",,,,,426,2
+76,1,FOREIGN LANGUAGE,Note: A unit is one year of high school work or one semester/term of college work. • Complete the fourth unit of a foreign language; or • Complete the third unit of a foreign language and the second unit of an additional foreign language.,,,,,414,2
+76,2,Intro-level ART HIST (two required),,courses,2,,,414,2
+76,3,300-level ART HIST (three required),,courses,3,,,414,2
+76,4,400-level ART HIST (two required),,courses,2,,,415,2
+76,5,500-level ART HIST (one required),,courses,1,,,415,2
+76,6,Electives to meet minimum nine courses required,ART HIST 100-699,,,,,416,1
+76,7,CHRONOLOGICAL DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from each area:",,,,,416,1
+76,8,Ancient to Medieval,,,,,,416,1
+76,9,Early Modern (Circa 1400–Circa 1800),,courses,1,,,416,2
+76,10,Modern (Circa 1800–Circa 1945),,courses,1,,,416,2
+76,11,Contemporary (Post 1945),,courses,1,,,417,1
+76,12,GEOGRAPHIC DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from three of these five areas:",,,,,417,1
+76,13,Cross-Cultural/Diaspora,,,,,,417,2
+76,14,Africa/Middle East,,,,,,417,2
+76,15,Asia,,,,,,417,2
+76,16,Europe,,,,,,418,1
+76,17,The Americas,,,,,,418,1
+76,18,THEORY AND METHOD DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from:",,,,,418,2
+77,1,FOREIGN LANGUAGE,Note: A unit is one year of high school work or one semester/term of college work. • Complete the fourth unit of a foreign language; or • Complete the third unit of a foreign language and the second unit of an additional foreign language.,,,,,422,2
+77,2,Intro-level ART HIST (two required),,courses,2,,,422,2
+77,3,300-level ART HIST (three required),,courses,3,,,422,2
+77,4,400-level ART HIST (two required),,courses,2,,,423,1
+77,5,500-level ART HIST (one required),,courses,1,,,423,2
+77,6,Electives to meet minimum nine courses required,ART HIST 100-699,,,,,424,1
+77,7,CHRONOLOGICAL DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from each area:",,,,,424,1
+77,8,Ancient to Medieval,,,,,,424,1
+77,9,Early Modern (Circa 1400–Circa 1800),,courses,1,,,424,2
+77,10,Modern (Circa 1800–Circa 1945),,courses,1,,,424,2
+77,11,Contemporary (Post 1945),,courses,1,,,425,1
+77,12,GEOGRAPHIC DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from three of these five areas:",,,,,425,1
+77,13,Cross-Cultural/Diaspora,,,,,,425,2
+77,14,Africa/Middle East,,,,,,425,2
+77,15,Asia,,,,,,425,2
+77,16,Europe,,,,,,426,1
+77,17,The Americas,,,,,,426,1
+77,18,THEORY AND METHOD DISTRIBUTION,"Of the nine required ART HIST courses, at least one course from:",,,,,426,2
 78,1,REQUIREMENTS FOR THE CERTIFICATE,"Four courses and 12 credits are required, as follows:",,,,,429,2
 78,2,INTERMEDIATE SURVEY COURSE,Complete one:,courses,1,,,429,2
 78,3,AREA FOCUS,Complete one:,courses,1,,,430,1
@@ -1524,19 +1536,19 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 96,3,REQUIREMENTS FOR THE MAJOR,Computer Sciences (complete one):,courses,1,3,3,500,1
 96,4,REQUIREMENTS FOR THE MAJOR,Core Sequence (complete all):,all,,,,500,1
 96,5,REQUIREMENTS FOR THE MAJOR,Quantitative Analysis (complete one):,courses,1,3,3,500,1
-96,6,REQUIREMENTS FOR THE MAJOR,Capstone,,,,,501,2
+96,6,REQUIREMENTS FOR THE MAJOR,Capstone,all,,,,501,2
 96,7,REQUIREMENTS FOR THE MAJOR,Electives,,,11,11,501,2
 97,1,REQUIREMENTS FOR THE MAJOR,Calculus (complete all):,all,,,,505,1
 97,2,REQUIREMENTS FOR THE MAJOR,Physics (complete one course from each group):,,,,,505,1
 97,3,REQUIREMENTS FOR THE MAJOR,Computer Sciences (complete one):,courses,1,3,3,505,1
 97,4,REQUIREMENTS FOR THE MAJOR,Core Sequence (complete all):,all,,,,505,1
 97,5,REQUIREMENTS FOR THE MAJOR,Quantitative Analysis (complete one):,courses,1,3,3,505,1
-97,6,REQUIREMENTS FOR THE MAJOR,Capstone,,,,,506,2
+97,6,REQUIREMENTS FOR THE MAJOR,Capstone,all,,,,506,2
 97,7,REQUIREMENTS FOR THE MAJOR,Electives,,,11,11,506,2
 98,1,REQUIREMENTS FOR THE MAJOR,Students majoring in Environmental Sciences must complete a minimum of 59 credits (detailed below),,,,,510,1
 98,2,MATHEMATICS AND STATISTICS,Complete one of the following:,courses,1,5,10,510,1
 98,3,MATHEMATICS AND STATISTICS,Complete one of the following:,courses,1,3,4,510,1
-98,4,CHEMISTRY,,,,,,510,1
+98,4,CHEMISTRY,,all,,,,510,1
 98,5,CHEMISTRY,Complete one of the following:,courses,1,3,3,510,1
 98,6,BIOLOGY,Complete one of the following:,courses,1,10,10,510,1
 98,7,PHYSICS,Complete one of the following:,courses,1,4,5,510,2
@@ -1546,7 +1558,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 98,11,MAJOR CORE: Physical Environment,,,,,,511,1
 98,12,MAJOR CORE: Geospatial Sciences,,,,,,511,2
 98,13,MAJOR CORE: Environmental Policy & Social Perspectives,,,,,,512,1
-98,14,MAJOR ELECTIVES,"There are two ways to complete this requirement, either by distributing 12 credits across at least three categories, or by concentrating those credits",,,,,512,2
+98,14,MAJOR ELECTIVES,"There are two ways to complete this requirement, either by distributing 12 credits across at least three categories, or by concentrating those credits in a single category.",,,,,512,2
 98,15,MAJOR ELECTIVES: DISTRIBUTED Electives,"Students choosing the Distributed Electives path must complete a total of 12 credits of Environmental Sciences Electives from the categories below, including at least one course from each category.",,,,,512,2
 98,16,MAJOR ELECTIVES: Ecology,,,,,,512,2
 98,17,MAJOR ELECTIVES: Physical Environment,,,,,,513,1
@@ -1557,11 +1569,11 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 98,22,MAJOR ELECTIVES: Geospatial Sciences,,,,,,515,1
 98,23,MAJOR ELECTIVES: Environmental Policy & Social Perspectives,,,,,,515,1
 98,24,CAPSTONE,,,,,,515,2
-98,25,CAPSTONE,Students may speak with their environmental science advisor about,,,,,515,2
+98,25,CAPSTONE,"Students may speak with their environmental science advisor about alternatives (e.g., courses, directed study, senior thesis) to complete the capstone. To be approved, the alternative must be taken for a minimum of 3 credits, clearly focused on environmental science, and approved by the Environmental Sciences Administrative Committee. Students must consult with their environmental sciences advisor and fill out all necessary paperwork before registering.",,,,,515,2
 99,1,REQUIREMENTS FOR THE MAJOR,Students majoring in Environmental Sciences must complete a minimum of 59 credits (detailed below),,,,,518,2
 99,2,MATHEMATICS AND STATISTICS,Complete one of the following:,courses,1,5,10,518,2
 99,3,MATHEMATICS AND STATISTICS,Complete one of the following:,courses,1,3,4,518,2
-99,4,CHEMISTRY,,,,,,519,1
+99,4,CHEMISTRY,,all,,,,519,1
 99,5,CHEMISTRY,Complete one of the following:,courses,1,3,3,519,1
 99,6,BIOLOGY,Complete one of the following:,courses,1,10,10,519,1
 99,7,PHYSICS,Complete one of the following:,courses,1,4,5,519,1
@@ -1571,7 +1583,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 99,11,MAJOR CORE: Physical Environment,,,,,,520,1
 99,12,MAJOR CORE: Geospatial Sciences,,,,,,520,2
 99,13,MAJOR CORE: Environmental Policy & Social Perspectives,,,,,,520,2
-99,14,MAJOR ELECTIVES,"There are two ways to complete this requirement, either by distributing 12 credits across at least three categories, or by concentrating those credits",,,,,521,1
+99,14,MAJOR ELECTIVES,"There are two ways to complete this requirement, either by distributing 12 credits across at least three categories, or by concentrating those credits in a single category.",,,,,521,1
 99,15,MAJOR ELECTIVES: DISTRIBUTED Electives,"Students choosing the Distributed Electives path must complete a total of 12 credits of Environmental Sciences Electives from the categories below, including at least one course from each category.",,,,,521,1
 99,16,MAJOR ELECTIVES: Ecology,,,,,,521,1
 99,17,MAJOR ELECTIVES: Physical Environment,,,,,,521,2
@@ -1582,7 +1594,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 99,22,MAJOR ELECTIVES: Geospatial Sciences,,,,,,523,2
 99,23,MAJOR ELECTIVES: Environmental Policy & Social Perspectives,,,,,,524,1
 99,24,CAPSTONE,,,,,,524,1
-99,25,CAPSTONE,Students may speak with their environmental science advisor about,,,,,524,2
+99,25,CAPSTONE,"Students may speak with their environmental science advisor about alternatives (e.g., courses, directed study, senior thesis) to complete the capstone. To be approved, the alternative must be taken for a minimum of 3 credits, clearly focused on environmental science, and approved by the Environmental Sciences Administrative Committee. Students must consult with their environmental sciences advisor and fill out all necessary paperwork before registering.",,,,,524,2
 100,1,REQUIREMENTS FOR THE CERTIFICATE,Complete the following lecture courses (in sequence):,all,,,,527,1
 100,2,REQUIREMENTS FOR THE CERTIFICATE,Complete two of the following lab courses (in any order):,courses,2,4,4,527,1
 101,1,"MATH, CHEMISTRY, AND PHYSICS",Statistics/Mathematics (One course from the following):,courses,1,3,3,530,1
@@ -1740,18 +1752,18 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 109,13,ADVANCED CHEMISTRY AND LABORATORY,Advanced Non-laboratory Coursework,,,5,5,579,2
 109,14,ADVANCED CHEMISTRY AND LABORATORY,Additional Laboratory Work,,,3,3,579,2
 110,1,REQUIREMENTS FOR THE MAJOR,The major requires a minimum of 30 credits and the specific requirements include:,,,,,586,2
-110,2,REQUIREMENTS FOR THE MAJOR,Introductory Course,,,,,586,2
+110,2,REQUIREMENTS FOR THE MAJOR,Introductory Course,all,,,,586,2
 110,3,REQUIREMENTS FOR THE MAJOR,Introductory Elective,,,3,3,586,2
 110,4,REQUIREMENTS FOR THE MAJOR,Cultures and Histories,,,9,9,587,1
 110,5,REQUIREMENTS FOR THE MAJOR,"Individuals, Peoples, Societies",,,9,9,587,1
 110,6,REQUIREMENTS FOR THE MAJOR,Serving Chicanx and Latinx Communities,,,6,6,587,2
 111,1,REQUIREMENTS FOR THE MAJOR,The major requires a minimum of 30 credits and the specific requirements include:,,,,,591,1
-111,2,REQUIREMENTS FOR THE MAJOR,Introductory Course,,,,,591,1
+111,2,REQUIREMENTS FOR THE MAJOR,Introductory Course,all,,,,591,1
 111,3,REQUIREMENTS FOR THE MAJOR,Introductory Elective,,,3,3,591,1
 111,4,REQUIREMENTS FOR THE MAJOR,Cultures and Histories,,,9,9,591,1
 111,5,REQUIREMENTS FOR THE MAJOR,"Individuals, Peoples, Societies",,,9,9,591,2
 111,6,REQUIREMENTS FOR THE MAJOR,Serving Chicanx and Latinx Communities,,,6,6,591,2
-112,1,REQUIREMENTS FOR THE CERTIFICATE,Completion of the certificate requires a minimum of 15 credits in,,,,,594,1
+112,1,REQUIREMENTS FOR THE CERTIFICATE,Completion of the certificate requires a minimum of 15 credits in Chicana/o and Latina/o studies.,,,,,594,1
 112,2,REQUIREMENTS FOR THE CERTIFICATE,Complete one Introduction Course:,courses,1,,,594,1
 112,3,REQUIREMENTS FOR THE CERTIFICATE,Complete at least one additional 100- or 200-level course,courses,1,3,3,594,1
 112,4,REQUIREMENTS FOR THE CERTIFICATE,Complete at least 9 credits of advanced courses:,credits,9,9,9,594,2
@@ -1779,18 +1791,18 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 115,2,REQUIREMENTS FOR THE CERTIFICATE,Intermediate/Advanced Literature and Culture,,,9,9,608,2
 115,3,REQUIREMENTS FOR THE CERTIFICATE,Literature and Culture Electives,,,6,6,609,1
 116,1,REQUIREMENTS FOR THE MAJOR,"A major in Classics allows students to place primary emphasis on learning Greek or Latin, yet gain some language training in both. Whether the primary language of study is Greek or Latin, the major requires 23 credits and assumes students have taken the first two semesters of both languages prior to entering the major.",,,,,611,1
-116,2,CLASSICS–LATIN EMPHASIS,GREEK courses:,,,,,611,1
-116,3,CLASSICS–LATIN EMPHASIS,LATIN courses:,,,,,611,1
+116,2,CLASSICS–LATIN EMPHASIS,GREEK courses:,all,,,,611,1
+116,3,CLASSICS–LATIN EMPHASIS,LATIN courses:,all,,,,611,1
 116,4,CLASSICS–LATIN EMPHASIS,"Two LATIN courses at the 500 level, select from:",courses,2,6,6,611,1
-116,5,CLASSICS–GREEK EMPHASIS,LATIN courses:,,,,,611,2
-116,6,CLASSICS–GREEK EMPHASIS,GREEK courses:,,,,,611,2
+116,5,CLASSICS–GREEK EMPHASIS,LATIN courses:,all,,,,611,2
+116,6,CLASSICS–GREEK EMPHASIS,GREEK courses:,all,,,,611,2
 116,7,CLASSICS–GREEK EMPHASIS,"Two GREEK courses at the 500 level, select from:",courses,2,6,6,611,2
 117,1,REQUIREMENTS FOR THE MAJOR,"A major in Classics allows students to place primary emphasis on learning Greek or Latin, yet gain some language training in both. Whether the primary language of study is Greek or Latin, the major requires 23 credits and assumes students have taken the first two semesters of both languages prior to entering the major.",,,,,615,1
-117,2,CLASSICS–LATIN EMPHASIS,GREEK courses:,,,,,615,1
-117,3,CLASSICS–LATIN EMPHASIS,LATIN courses:,,,,,615,1
+117,2,CLASSICS–LATIN EMPHASIS,GREEK courses:,all,,,,615,1
+117,3,CLASSICS–LATIN EMPHASIS,LATIN courses:,all,,,,615,1
 117,4,CLASSICS–LATIN EMPHASIS,"Two LATIN courses at the 500 level, select from:",courses,2,6,6,615,1
-117,5,CLASSICS–GREEK EMPHASIS,LATIN courses:,,,,,615,1
-117,6,CLASSICS–GREEK EMPHASIS,GREEK courses:,,,,,615,1
+117,5,CLASSICS–GREEK EMPHASIS,LATIN courses:,all,,,,615,1
+117,6,CLASSICS–GREEK EMPHASIS,GREEK courses:,all,,,,615,1
 117,7,CLASSICS–GREEK EMPHASIS,"Two GREEK courses at the 500 level, select from:",courses,2,6,6,615,1
 118,1,REQUIREMENTS FOR THE MAJOR,The Latin major requires 26 total credits from below:,,,,,618,2
 118,2,REQUIREMENTS FOR THE MAJOR,Complete all of the following courses:,all,,,,618,2
@@ -1798,7 +1810,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 119,1,REQUIREMENTS FOR THE MAJOR,The Latin major requires 26 total credits from below:,,,,,622,1
 119,2,REQUIREMENTS FOR THE MAJOR,Complete all of the following courses:,all,,,,622,1
 119,3,REQUIREMENTS FOR THE MAJOR,Complete five courses from the following:,courses,5,15,15,622,1
-121,1,REQUIREMENTS FOR COMMUNICATION SCIENCE AND RHETORICAL STUDIES,A minimum of 10 courses and at least 30 credits are required for the,,,,,629,2
+121,1,REQUIREMENTS FOR COMMUNICATION SCIENCE AND RHETORICAL STUDIES,A minimum of 10 courses and at least 30 credits are required for the major.,,,,,629,2
 121,2,FUNDAMENTALS,,,,,,629,2
 121,3,CORE-PART ONE,Complete one:,courses,1,3,3,629,2
 121,4,CORE-PART TWO,Complete one:,courses,1,3,3,629,2
@@ -1813,7 +1825,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 122,5,THEORY-HISTORY-CRITICISM,Complete three:,courses,3,9,9,633,2
 122,6,COMMUNICATION SCIENCE AND RHETORICAL STUDIES,Complete one:,courses,1,3,3,634,1
 122,7,ELECTIVES,Complete two additional COM ARTS courses numbered 200-699:,courses,2,6,6,634,2
-124,1,REQUIREMENTS FOR COMMUNICATION SCIENCE AND RHETORICAL STUDIES,A minimum of 10 courses and at least 30 credits are required for the,,,,,640,2
+124,1,REQUIREMENTS FOR COMMUNICATION SCIENCE AND RHETORICAL STUDIES,A minimum of 10 courses and at least 30 credits are required for the major.,,,,,640,2
 124,2,FUNDAMENTALS,,,,,,640,2
 124,3,CORE-PART ONE,Complete one:,courses,1,3,3,640,2
 124,4,CORE-PART TWO,Complete one:,courses,1,3,3,640,2
@@ -1838,8 +1850,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 127,6,Digital Information (I) Courses,,courses,1,,,651,1
 127,7,Digital Forms (F) Courses,,courses,1,,,651,2
 127,8,CAPSTONE,,,,,,651,2
-127,9,CAPSTONE,The Capstone cannot be completed until students are in their senior year,,,,,651,2
-128,1,CS&D COURSES,10 courses and 30 credits from:,,,,,654,2
+127,9,CAPSTONE,The Capstone cannot be completed until students are in their senior year and have completed or are enrolled in their final course of the certificate.,,,,,651,2
+128,1,CS&D COURSES,10 courses and 30 credits from:,all,,,,654,2
 128,2,COURSES IN RELATED AREAS,18 credits and one course from each of the following areas:,,,,,654,2
 128,3,Psychology,,courses,1,,,654,2
 128,4,Statistics,,courses,1,,,655,1
@@ -1851,7 +1863,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 128,10,DISTINCTION IN THE MAJOR,"Students majoring in communication sciences and disorders who are not Honors candidates may earn Distinction in the Major, provided that they obtain consent of the department honors advisor, achieve a minimum GPA of 3.750 in CS&D and major courses, and satisfy these requirements:",,,,,656,1
 128,11,DISTINCTION IN THE MAJOR,"Two courses, taken for Honors",courses,2,,,656,1
 128,12,DISTINCTION IN THE MAJOR,Undergraduate Honors Seminar,,,,,656,1
-129,1,CS&D COURSES,10 courses and 30 credits from:,,,,,659,1
+129,1,CS&D COURSES,10 courses and 30 credits from:,all,,,,659,1
 129,2,COURSES IN RELATED AREAS,18 credits and one course from each of the following areas:,,,,,659,1
 129,3,Psychology,,courses,1,,,659,1
 129,4,Statistics,,courses,1,,,659,1
@@ -1924,7 +1936,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 137,9,ECONOMICS,Three Core ECON courses:,courses,3,6,12,694,1
 137,10,ECONOMICS,Electives,,,0,10,694,2
 137,11,ECONOMICS,Complete any core ECON course (above) or one of these courses:,,,,,694,2
-138,1,REQUIREMENTS FOR THE MAJOR,30 credits in intermediate- and advanced-level ENGL courses numbered,,,,,697,1
+138,1,REQUIREMENTS FOR THE MAJOR,30 credits in intermediate- and advanced-level ENGL courses numbered 204 and higher.,,,,,697,1
 138,2,ENGLISH (LITERATURE),Survey of Literature,,,,,697,1
 138,3,ENGLISH (LITERATURE),American Literature (1 course),courses,1,3,3,697,1
 138,4,ENGLISH (LITERATURE),Pre-1800 course (two course),,,6,6,697,2
@@ -1934,7 +1946,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 138,8,ENGLISH (LITERATURE),Language or Composition & Rhetoric (1 course),courses,1,3,3,698,1
 138,9,ENGLISH (LITERATURE),Electives,,,9,9,698,1
 138,10,ENGLISH (LITERATURE),any course from ENGL 204-699,,,,,698,1
-139,1,"ENGLISH, CREATIVE WRITING OPTION",Survey of Literature,,,,,701,1
+139,1,"ENGLISH, CREATIVE WRITING OPTION",Survey of Literature,all,,,,701,1
 139,2,"ENGLISH, CREATIVE WRITING OPTION",American Literature (1 course),courses,1,3,3,701,1
 139,3,"ENGLISH, CREATIVE WRITING OPTION",Seminar (1 course),courses,1,,,701,2
 139,4,"ENGLISH, CREATIVE WRITING OPTION",Language or Composition & Rhetoric (1 course),courses,1,3,3,701,2
@@ -1942,13 +1954,13 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 139,6,"ENGLISH, CREATIVE WRITING OPTION",Directed Creative Writing (1 course),courses,1,,,701,2
 139,7,"ENGLISH, CREATIVE WRITING OPTION",Electives,,,3,3,701,2
 139,8,"ENGLISH, CREATIVE WRITING OPTION",any course from ENGL 204–699,,,,,701,2
-140,1,"ENGLISH, ENGLISH LANGUAGE AND LINGUISTICS OPTION",Survey of Literature,,,,,702,1
+140,1,"ENGLISH, ENGLISH LANGUAGE AND LINGUISTICS OPTION",Survey of Literature,all,,,,702,1
 140,2,"ENGLISH, ENGLISH LANGUAGE AND LINGUISTICS OPTION",American Literature (1 course),courses,1,3,3,702,1
-140,3,"ENGLISH, ENGLISH LANGUAGE AND LINGUISTICS OPTION",English Seminar,,,,,702,2
-140,4,"ENGLISH, ENGLISH LANGUAGE AND LINGUISTICS OPTION",Language or Composition Rhetoric,,,,,702,2
-140,5,"ENGLISH, ENGLISH LANGUAGE AND LINGUISTICS OPTION",English Language and Linguistics Courses,,,,,702,2
+140,3,"ENGLISH, ENGLISH LANGUAGE AND LINGUISTICS OPTION",English Seminar,all,,,,702,2
+140,4,"ENGLISH, ENGLISH LANGUAGE AND LINGUISTICS OPTION",Language or Composition Rhetoric,all,,,,702,2
+140,5,"ENGLISH, ENGLISH LANGUAGE AND LINGUISTICS OPTION",English Language and Linguistics Courses,all,,,,702,2
 140,6,"ENGLISH, ENGLISH LANGUAGE AND LINGUISTICS OPTION",Electives,,,6,6,702,2
-141,1,REQUIREMENTS FOR THE MAJOR,30 credits in intermediate- and advanced-level ENGL courses numbered,,,,,705,1
+141,1,REQUIREMENTS FOR THE MAJOR,30 credits in intermediate- and advanced-level ENGL courses numbered 204 and higher.,,,,,705,1
 141,2,ENGLISH (LITERATURE),Survey of Literature,,,,,705,1
 141,3,ENGLISH (LITERATURE),American Literature (1 course),courses,1,3,3,705,1
 141,4,ENGLISH (LITERATURE),Pre-1800 course (two course),,,6,6,705,2
@@ -1958,7 +1970,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 141,8,ENGLISH (LITERATURE),Language or Composition & Rhetoric (1 course),courses,1,3,3,706,1
 141,9,ENGLISH (LITERATURE),Electives,,,9,9,706,1
 141,10,ENGLISH (LITERATURE),any course from ENGL 204-699,,,,,706,1
-142,1,"ENGLISH, CREATIVE WRITING OPTION",Survey of Literature,,,,,709,1
+142,1,"ENGLISH, CREATIVE WRITING OPTION",Survey of Literature,all,,,,709,1
 142,2,"ENGLISH, CREATIVE WRITING OPTION",American Literature (1 course),courses,1,3,3,709,1
 142,3,"ENGLISH, CREATIVE WRITING OPTION",Seminar (1 course),courses,1,,,709,2
 142,4,"ENGLISH, CREATIVE WRITING OPTION",Language or Composition & Rhetoric (1 course),courses,1,3,3,709,2
@@ -1966,11 +1978,11 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 142,6,"ENGLISH, CREATIVE WRITING OPTION",Directed Creative Writing (1 course),courses,1,,,709,2
 142,7,"ENGLISH, CREATIVE WRITING OPTION",Electives,,,3,3,710,1
 142,8,"ENGLISH, CREATIVE WRITING OPTION",any course from ENGL 204–699,,,,,710,1
-143,1,"ENGLISH, ENGLISH LANGUAGE AND LINGUISTICS OPTION",Survey of Literature,,,,,710,1
+143,1,"ENGLISH, ENGLISH LANGUAGE AND LINGUISTICS OPTION",Survey of Literature,all,,,,710,1
 143,2,"ENGLISH, ENGLISH LANGUAGE AND LINGUISTICS OPTION",American Literature (1 course),courses,1,3,3,710,1
-143,3,"ENGLISH, ENGLISH LANGUAGE AND LINGUISTICS OPTION",English Seminar,,,,,710,2
-143,4,"ENGLISH, ENGLISH LANGUAGE AND LINGUISTICS OPTION",Language or Composition Rhetoric,,,,,710,2
-143,5,"ENGLISH, ENGLISH LANGUAGE AND LINGUISTICS OPTION",English Language and Linguistics Courses,,,,,710,2
+143,3,"ENGLISH, ENGLISH LANGUAGE AND LINGUISTICS OPTION",English Seminar,all,,,,710,2
+143,4,"ENGLISH, ENGLISH LANGUAGE AND LINGUISTICS OPTION",Language or Composition Rhetoric,all,,,,710,2
+143,5,"ENGLISH, ENGLISH LANGUAGE AND LINGUISTICS OPTION",English Language and Linguistics Courses,all,,,,710,2
 143,6,"ENGLISH, ENGLISH LANGUAGE AND LINGUISTICS OPTION",Electives,,,6,6,710,2
 144,1,REQUIREMENTS FOR THE CERTIFICATE,Complete at least 15 credits from the areas prescribed below.,,,,,712,2
 144,2,CORE COURSE,Complete one of the following:,courses,1,,,712,2
@@ -1979,8 +1991,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 144,5,CAPSTONE,Complete one of the following health-focused service learning course:,courses,1,,,714,1
 144,6,ELECTIVE (IF NEEDED),Complete additional coursework to reach 15 credits from any of the courses listed above or ENGL/HIST SCI/MED HIST 599 Directed Study in Health and the Humanities,,,,,714,1
 145,1,REQUIREMENTS FOR THE CERTIFICATE,15 credits of course work include:,,,,,715,2
-145,2,REQUIREMENTS FOR THE CERTIFICATE,Foundation Courses,,,,,715,2
-145,3,REQUIREMENTS FOR THE CERTIFICATE,Second Language Acquisition and Teaching Courses,,,,,715,2
+145,2,REQUIREMENTS FOR THE CERTIFICATE,Foundation Courses,all,,,,715,2
+145,3,REQUIREMENTS FOR THE CERTIFICATE,Second Language Acquisition and Teaching Courses,all,,,,715,2
 145,4,REQUIREMENTS FOR THE CERTIFICATE,Students must take 3 credits of TESOL Workshops.,credits,3,3,3,715,2
 146,1,INTRODUCTORY (PREREQUISITE) COURSE,,,,,,726,2
 146,2,24 TOTAL CREDITS:,"To complete the French major, 24 credits are needed beyond the introductory (prerequisite) course. Please note that only one course taught in English may count towards the French Major.",,,,,726,2
@@ -2075,7 +2087,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 160,3,"SKILLS, TECHNIQUES & METHODOLOGY",Cartography/GIS (1 course),courses,1,3,4,781,1
 160,4,DEPTH,3 courses required,courses,3,9,12,781,1
 161,1,"SKILLS, TECHNIQUES & METHODOLOGY",Quantitative Methodology (1 course),courses,1,3,3,782,1
-161,2,"SKILLS, TECHNIQUES & METHODOLOGY",Core Cartography/GIS,,,,,782,1
+161,2,"SKILLS, TECHNIQUES & METHODOLOGY",Core Cartography/GIS,all,,,,782,1
 161,3,"SKILLS, TECHNIQUES & METHODOLOGY",Second Cart/GIS or Field Methods Course(1 course),courses,1,3,3,782,1
 161,4,DEPTH,3 courses required,courses,3,9,12,782,1
 162,1,REQUIREMENTS FOR THE MAJOR,"Students must declare one of the major options (p. 785) below, complete Core Requirements common to each option, and also the specific requirements for their declared option.",,,,,783,2
@@ -2094,7 +2106,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 164,3,"SKILLS, TECHNIQUES & METHODOLOGY",Cartography/GIS (1 course),courses,1,3,4,787,2
 164,4,DEPTH,3 courses required,courses,3,9,12,788,1
 165,1,"SKILLS, TECHNIQUES & METHODOLOGY",Quantitative Methodology (1 course),courses,1,3,3,788,2
-165,2,"SKILLS, TECHNIQUES & METHODOLOGY",Core Cartography/GIS,,,,,788,2
+165,2,"SKILLS, TECHNIQUES & METHODOLOGY",Core Cartography/GIS,all,,,,788,2
 165,3,"SKILLS, TECHNIQUES & METHODOLOGY",Second Cart/GIS or Field Methods Course(1 course),courses,1,3,3,788,2
 165,4,DEPTH,3 courses required,courses,3,9,12,789,1
 166,1,BACKGROUND REQUIREMENTS,Calculus (complete one sequence):,courses,1,9,14,791,2
@@ -2103,9 +2115,9 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 166,4,BACKGROUND REQUIREMENTS,Geophysics and Engineering Geology Track option (compete all):,,,,,791,2
 166,5,GEOLOGY & GEOPHYSICS CORE COURSE WORK,Complete all of the following:,all,,,,791,2
 166,6,GEOLOGY & GEOPHYSICS TRACKS,Complete one of the following:,,,,,791,2
-166,7,Geology Track,,,,,,792,1
+166,7,Geology Track,,all,,,,792,1
 166,8,Geology Track,4 credits of GEOSCI 300-699,,,4,4,792,1
-166,9,Geophysics and Engineering Geology Track,,,,,,792,1
+166,9,Geophysics and Engineering Geology Track,,all,,,,792,1
 166,10,Environmental Geoscience Track,,,,,,792,1
 166,11,Environmental Geoscience Track,Electives,,,3,5,792,2
 166,12,General Geology Track,Any GEOSCI 300-699,,,17,17,792,2
@@ -2115,9 +2127,9 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 167,4,BACKGROUND REQUIREMENTS,Geophysics and Engineering Geology Track option (compete all):,,,,,796,1
 167,5,GEOLOGY & GEOPHYSICS CORE COURSE WORK,Complete all of the following:,all,,,,796,1
 167,6,GEOLOGY & GEOPHYSICS TRACKS,Complete one of the following:,,,,,796,1
-167,7,Geology Track,,,,,,796,1
+167,7,Geology Track,,all,,,,796,1
 167,8,Geology Track,4 credits of GEOSCI 300-699,,,4,4,796,1
-167,9,Geophysics and Engineering Geology Track,,,,,,796,1
+167,9,Geophysics and Engineering Geology Track,,all,,,,796,1
 167,10,Environmental Geoscience Track,,,,,,796,2
 167,11,Environmental Geoscience Track,Electives,,,3,5,796,2
 167,12,General Geology Track,Any GEOSCI 300-699,,,17,17,796,2
@@ -2199,7 +2211,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 181,4,REQUIREMENTS,Survey Courses - complete one:,courses,1,4,4,845,2
 181,5,REQUIREMENTS,Comparative Studies Courses - complete one:,courses,1,3,3,845,2
 181,6,REQUIREMENTS,"Additional coursework from any Survey or Comparative Studies course listed above, or:",,,6,6,845,2
-182,1,REQUIREMENTS FOR THE MAJOR,"the requirements of the History major. A minimum of 30 credits in the major is required, including:",,,,,849,2
+182,1,REQUIREMENTS FOR THE MAJOR,"Students may use courses from History and History of Science to meet the requirements of the History major. A minimum of 30 credits in the major is required, including:",,,,,849,2
 182,2,CHRONOLOGICAL BREADTH:,History majors must complete at least one course that deals with the history of Europe and/or the Mediterranean before C.E. 1500 or with the history of Africa or Asia before these areas fell heavily under European influence.,,,,,849,2
 182,3,CHRONOLOGICAL BREADTH COURSES,,,,,,849,2
 182,4,GEOGRAPHIC BREADTH:,"At minimum, history majors must complete one course from four of the eight geographic breadth categories.",,,,,850,1
@@ -2211,7 +2223,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 182,10,GEOGRAPHIC BREADTH: MIDDLE EASTERN HISTORY COURSES,,,,,,852,2
 182,11,GEOGRAPHIC BREADTH: TRANSNATIONAL HISTORY COURSES,,,,,,852,2
 182,12,GEOGRAPHIC BREADTH: U.S. HISTORY COURSES,,,,,,853,2
-183,1,REQUIREMENTS FOR THE MAJOR,"the requirements of the History major. A minimum of 30 credits in the major is required, including:",,,,,862,1
+182,13,HISTORY WRITING AND RESEARCH SEQUENCE:,"History majors must complete both of the following: • Students are encouraged to complete one of HISTORY 201 The Historian's Craft or HIST SCI 211 The Historian's Craft: Science, Medicine, and Technology as early as possible. • HISTORY 600 Advanced Seminar in History or HIST SCI 555 Undergraduate Seminar in History of Science, to be taken after satisfactory completion of either HISTORY 201 or HIST SCI 211. Enrolling in a HISTORY 600 or HIST SCI 555 seminar requires instructor consent. Available seminars can be found on the history department website.",,,,,855,1
+183,1,REQUIREMENTS FOR THE MAJOR,"Students may use courses from History and History of Science to meet the requirements of the History major. A minimum of 30 credits in the major is required, including:",,,,,862,1
 183,2,CHRONOLOGICAL BREADTH:,History majors must complete at least one course that deals with the history of Europe and/or the Mediterranean before C.E. 1500 or with the history of Africa or Asia before these areas fell heavily under European influence.,,,,,862,1
 183,3,CHRONOLOGICAL BREADTH COURSES,,,,,,862,1
 183,4,GEOGRAPHIC BREADTH:,"At minimum, history majors must complete one course from four of the eight geographic breadth categories.",,,,,862,2
@@ -2223,6 +2236,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 183,10,GEOGRAPHIC BREADTH: MIDDLE EASTERN HISTORY COURSES,,,,,,865,1
 183,11,GEOGRAPHIC BREADTH: TRANSNATIONAL HISTORY COURSES,,,,,,865,1
 183,12,GEOGRAPHIC BREADTH: U.S. HISTORY COURSES,,,,,,866,1
+183,13,HISTORY WRITING AND RESEARCH SEQUENCE:,"History majors must complete both of the following: • Students are encouraged to complete one of HISTORY 201 The Historian's Craft or HIST SCI 211 The Historian's Craft: Science, Medicine, and Technology as early as possible. • HISTORY 600 Advanced Seminar in History or HIST SCI 555 Undergraduate Seminar in History of Science, to be taken after satisfactory completion of either HISTORY 201 or HIST SCI 211. Enrolling in a HISTORY 600 or HIST SCI 555 seminar requires instructor consent. Available seminars can be found on the history department website.",,,,,867,2
 184,1,CERTIFICATE REQUIREMENTS,"Students may use courses from HISTORY and HIST SCI to meet the requirements of the History certificate. The certificate requires 15 total credits/5 courses, including:",,,,,874,1
 184,2,CERTIFICATE REQUIREMENTS,History Research and Writing Course (complete one):,,,3,3,874,1
 184,3,CERTIFICATE REQUIREMENTS,(HISTORY 201 or HIST SCI 211 should be completed before the Capstone),,,,,874,1
@@ -2261,7 +2275,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 187,10,Communicating Digitally Courses,Some courses listed may have additional requisites:,,,,,886,2
 187,11,LIST C APPROVED ELECTIVES,"Complete additional credits from courses on List A (Core Information Science), the courses listed for Breadth Requirements, or from any of the following:",,,,,886,2
 188,1,15 CREDITS IN AFRICAN STUDIES APPROVED COURSES,,,,,,890,1
-188,2,15 CREDITS IN AFRICAN STUDIES APPROVED COURSES,No more than two courses from any one SUBJECT may count toward,,,,,892,1
+188,2,15 CREDITS IN AFRICAN STUDIES APPROVED COURSES,No more than two courses from any one SUBJECT may count toward the certificate. A cross-listed course may count in either—but not both— SUBJECTs in which it is cross-listed.,,,,,892,1
 189,1,REQUIREMENTS FOR THE CERTIFICATE,"Complete 21 credits representing at least three SUBJECTs, from:",,,,,893,2
 189,2,REQUIREMENTS FOR THE CERTIFICATE,Core Course,,,,,893,2
 189,3,REQUIREMENTS FOR THE CERTIFICATE,At least three courses numbered 300 or above:,,,9,9,893,2
@@ -2298,7 +2312,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 190,30,Switzerland,Switzerland,,,,,905,1
 190,31,Turkey,Turkey,,,,,905,1
 190,32,United Kingdom,United Kingdom,,,,,905,1
-191,1,INTRODUCTORY REQUIREMENTS,,,,,,908,1
+191,1,INTRODUCTORY REQUIREMENTS,,all,,,,908,1
 191,2,INTRODUCTORY REQUIREMENTS,Introductory Economics (complete one of the following):,courses,1,4,8,908,1
 191,3,INTRODUCTORY REQUIREMENTS,Foreign Language (Complete one):,courses,1,3,4,908,2
 191,4,AREA STUDIES,Complete one of:,courses,1,3,4,910,2
@@ -2313,7 +2327,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 194,2,POLITICS AND POLICY IN THE GLOBAL ECONOMY ISSUES,15 credits from:,credits,15,15,15,936,2
 194,3,ELECTIVES,"To complete the 35 credits required for the major, additional courses may be necessary. These courses can be additional Issues courses within the major option, or Issues courses from the other major options.",,,,,939,1
 194,4,ELECTIVES,Approved Elective courses:,,,,,939,1
-195,1,INTRODUCTORY REQUIREMENTS,,,,,,947,2
+195,1,INTRODUCTORY REQUIREMENTS,,all,,,,947,2
 195,2,INTRODUCTORY REQUIREMENTS,Introductory Economics (complete one of the following):,courses,1,4,8,947,2
 195,3,INTRODUCTORY REQUIREMENTS,Foreign Language (Complete one):,courses,1,3,4,947,2
 195,4,AREA STUDIES,Complete one of:,courses,1,3,4,950,1
@@ -2347,7 +2361,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 201,3,MIDDLE EASTERN LANGUAGE COURSE,One course required from:,courses,1,,,998,1
 201,4,HISTORY AND SOCIAL SCIENCE COURSES,One course required from:,courses,1,,,998,1
 201,5,RELIGION AND CULTURE COURSES,One course required from:,courses,1,,,998,2
-201,6,ELECTIVES,used to meet reach the minimum 18 credits required.,,,,,999,2
+201,6,ELECTIVES,"Additional course work from the categories above, or the following may be used to meet reach the minimum 18 credits required.",,,,,999,2
 202,1,REQUIREMENTS FOR THE CERTIFICATE,"Seven courses are required, at least one from each of the following three",,,,,1001,1
 202,2,INTERDISCIPLINARY COURSES (GROUP 1),Complete at least one course:,courses,1,,,1001,2
 202,3,HISTORY AND THE SOCIAL SCIENCES (GROUP 2):,Complete at least one course from any of these areas:,,,,,1001,2
@@ -2388,7 +2402,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 206,2,Mathematics and Statistics,Complete one of the following:,courses,1,5,10,1019,1
 206,3,Mathematics and Statistics,Complete one of the following:,courses,1,3,4,1019,1
 206,4,Chemistry,General Chemistry (Complete one of the following):,courses,1,5,10,1019,1
-206,5,Chemistry,Organic Chemistry,,,,,1019,1
+206,5,Chemistry,Organic Chemistry,all,,,,1019,1
 206,6,Physics,First Semester Physics (complete one of the following):,courses,1,4,5,1019,2
 206,7,Physics,Second Semester Physics (complete one of the following):,courses,1,4,5,1019,2
 206,8,Introductory Biology,Select one of the following options:,,,10,13,1019,2
@@ -2409,7 +2423,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 207,2,Mathematics and Statistics,Complete one of the following:,courses,1,5,10,1026,2
 207,3,Mathematics and Statistics,Complete one of the following:,courses,1,3,4,1026,2
 207,4,Chemistry,General Chemistry (Complete one of the following):,courses,1,5,10,1027,1
-207,5,Chemistry,Organic Chemistry,,,,,1027,1
+207,5,Chemistry,Organic Chemistry,all,,,,1027,1
 207,6,Physics,First Semester Physics (complete one of the following):,courses,1,4,5,1027,1
 207,7,Physics,Second Semester Physics (complete one of the following):,courses,1,4,5,1027,1
 207,8,Introductory Biology,Complete one sequence:,,,10,13,1027,1
@@ -2433,7 +2447,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 208,2,Mathematics and Statistics,Complete one of the following:,courses,1,5,10,1033,1
 208,3,Mathematics and Statistics,Complete one of the following:,courses,1,3,4,1033,1
 208,4,Chemistry,General Chemistry (Complete one of the following):,courses,1,5,10,1033,1
-208,5,Chemistry,Organic Chemistry,,,,,1033,1
+208,5,Chemistry,Organic Chemistry,all,,,,1033,1
 208,6,Physics,First Semester Physics (complete one of the following):,courses,1,4,5,1033,1
 208,7,Physics,Second Semester Physics (complete one of the following):,courses,1,4,5,1033,1
 208,8,Introductory Biology,Select one of the following options:,,,10,13,1033,2
@@ -2455,7 +2469,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 209,2,Mathematics and Statistics,Complete one of the following:,courses,1,5,10,1038,1
 209,3,Mathematics and Statistics,Complete one of the following:,courses,1,3,4,1038,1
 209,4,Chemistry,General Chemistry (Complete one of the following):,courses,1,5,10,1038,1
-209,5,Chemistry,Organic Chemistry,,,,,1038,1
+209,5,Chemistry,Organic Chemistry,all,,,,1038,1
 209,6,Physics,First Semester Physics (complete one of the following):,courses,1,4,5,1038,1
 209,7,Physics,Second Semester Physics (complete one of the following):,courses,1,4,5,1038,1
 209,8,Introductory Biology,Select one of the following options:,,,10,13,1038,2
@@ -2476,7 +2490,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 210,2,Mathematics and Statistics,Complete one of the following:,courses,1,5,10,1045,2
 210,3,Mathematics and Statistics,Complete one of the following:,courses,1,3,4,1045,2
 210,4,Chemistry,General Chemistry (Complete one of the following):,courses,1,5,10,1046,1
-210,5,Chemistry,Organic Chemistry,,,,,1046,1
+210,5,Chemistry,Organic Chemistry,all,,,,1046,1
 210,6,Physics,First Semester Physics (complete one of the following):,courses,1,4,5,1046,1
 210,7,Physics,Second Semester Physics (complete one of the following):,courses,1,4,5,1046,1
 210,8,Introductory Biology,Complete one sequence:,,,10,13,1046,1
@@ -2500,7 +2514,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 211,2,Mathematics and Statistics,Complete one of the following:,courses,1,5,10,1051,2
 211,3,Mathematics and Statistics,Complete one of the following:,courses,1,3,4,1051,2
 211,4,Chemistry,General Chemistry (Complete one of the following):,courses,1,5,10,1051,2
-211,5,Chemistry,Organic Chemistry,,,,,1051,2
+211,5,Chemistry,Organic Chemistry,all,,,,1051,2
 211,6,Physics,First Semester Physics (complete one of the following):,courses,1,4,5,1051,2
 211,7,Physics,Second Semester Physics (complete one of the following):,courses,1,4,5,1051,2
 211,8,Introductory Biology,Select one of the following options:,,,10,13,1051,2
@@ -2658,7 +2672,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 221,5,LINGUISTICS,Capstone course,,,3,3,1102,1
 221,6,LINGUISTICS,Electives (Complete 4 of the following:),,,12,12,1102,1
 221,7,LINGUISTICS,any LINGUIS course,,,,,1102,1
-222,1,BACHELOR OF LIBERAL STUDIES DEGREE REQUIREMENTS,"Breadth in the Complete: Degree • 9 credits of Humanities breadth; and • 9 credits of Social Science breadth; and • 9 credits of Biological, Physical or Natural Science breadth. BLS Broad Complete: Field • 6 credits of Beyond US: Global & Language Study; and Requirement • 3 credits of Data Science & Digital Communication; and • 3 credits of Race, Diversity, & Global Issues in Context. Integrating Complete at least 6 credits of Integrating College, Career, College, and Liberal Studies coursework. Career, and Liberal Studies Depth of Complete at least 30 credits at Intermediate or Advanced Intermediate/ level. Advanced Coursework Major Declare and complete at least one major within the BLS degree program. Elective Complete elective credits to reach 120 total credits for the degree. Total Credits Complete at least 120 credits. UW-Madison Complete both: Experience • 30 credits in residence, overall; and • 30 credits in residence after the 86th credit.",,,,,1106,1
+222,1,BACHELOR OF LIBERAL STUDIES DEGREE REQUIREMENTS,"Breadth in the Degree: Complete: • 9 credits of Humanities breadth; and • 9 credits of Social Science breadth; and • 9 credits of Biological, Physical or Natural Science breadth. BLS Broad Field Requirement: Complete: • 6 credits of Beyond US: Global & Language Study; and • 3 credits of Data Science & Digital Communication; and • 3 credits of Race, Diversity, & Global Issues in Context. Integrating College, Career, and Liberal Studies: Complete at least 6 credits of Integrating College, Career, and Liberal Studies coursework. Depth of Intermediate/ Advanced Coursework: Complete at least 30 credits at Intermediate or Advanced level. Major: Declare and complete at least one major within the BLS degree program. Elective: Complete elective credits to reach 120 total credits for the degree. Total Credits: Complete at least 120 credits. UW-Madison Experience: Complete both: • 30 credits in residence, overall; and • 30 credits in residence after the 86th credit.",,,,,1106,1
 222,2,BLS Broad Field Requirement,Beyond US: Global and Language Study (complete at least two):,,,6,6,1106,2
 222,3,BLS Broad Field Requirement,Data Science and Digital Communication (complete at least one):,courses,1,3,3,1106,2
 222,4,BLS Broad Field Requirement,"Race, Diversity, and Global Issues in Context (complete at least one):",courses,1,3,3,1106,2
@@ -2717,7 +2731,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 227,14,REQUIREMENTS FOR THE MAJOR,Complete one of the following:,courses,1,3,6,1135,2
 227,15,REQUIREMENTS FOR THE MAJOR,Microbiology Courses,,,,,1135,2
 227,16,REQUIREMENTS FOR THE MAJOR,Microbiology Core (all required):,,,,,1135,2
-227,17,REQUIREMENTS FOR THE MAJOR,"Except where noted, all Microbiology Core courses are offered every fall and spring semester.",,,,,1135,2
+227,17,REQUIREMENTS FOR THE MAJOR,"Except where noted, all Microbiology Core courses are offered every fall and spring semester.",all,,,,1135,2
 227,18,REQUIREMENTS FOR THE MAJOR,Microbiology Capstone (required):,all,,,,1135,2
 227,19,REQUIREMENTS FOR THE MAJOR,Microbiology Electives,,,,,1135,2
 227,20,REQUIREMENTS FOR THE MAJOR,Complete at least 6 credits; at least 3 credits must come from Set A. Not all elective courses are offered every semester.,,,,,1136,1
@@ -2739,7 +2753,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 228,14,REQUIREMENTS FOR THE MAJOR,Complete one of the following:,courses,1,3,6,1140,1
 228,15,REQUIREMENTS FOR THE MAJOR,Microbiology Courses,,,,,1140,1
 228,16,REQUIREMENTS FOR THE MAJOR,Microbiology Core (all required):,,,,,1140,1
-228,17,REQUIREMENTS FOR THE MAJOR,"Except where noted, all Microbiology Core courses are offered every fall and spring semester.",,,,,1140,1
+228,17,REQUIREMENTS FOR THE MAJOR,"Except where noted, all Microbiology Core courses are offered every fall and spring semester.",all,,,,1140,1
 228,18,REQUIREMENTS FOR THE MAJOR,Microbiology Capstone (required):,all,,,,1140,2
 228,19,REQUIREMENTS FOR THE MAJOR,Microbiology Electives,,,,,1140,2
 228,20,REQUIREMENTS FOR THE MAJOR,Complete at least 6 credits; at least 3 credits must come from Set A. Not all elective courses are offered every semester.,,,,,1140,2
@@ -2777,7 +2791,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 229,30,REQUIREMENTS FOR THE PROGRAM,Bachelor of Science General Education Requirements,,,20,20,1146,2
 229,31,REQUIREMENTS FOR THE PROGRAM,Electives to Reach 125 Credits,,,6,23,1146,2
 230,1,COLLEGE OF LETTERS & SCIENCE DEGREE REQUIREMENTS: BACHELOR OF ARTS (B.A.),Students pursuing a bachelor of arts degree in the College of Letters & Science must complete all of the requirements below. The College of Letters & Science allows this major to be paired with either a bachelor of arts or a bachelor of science curriculum.,,,,,1149,2
-230,2,MATHEMATICS MAJOR REQUIREMENTS,At least seven MATH courses for at least 21 credits are required for,,,,,1150,1
+230,2,MATHEMATICS MAJOR REQUIREMENTS,At least seven MATH courses for at least 21 credits are required for the major as follows :,,,,,1150,1
 230,3,MATHEMATICS MAJOR REQUIREMENTS,Linear Algebra (complete one),courses,1,3,5,1150,1
 230,4,MATHEMATICS MAJOR REQUIREMENTS,"Analysis, Topology, Algebra (complete two)",courses,2,6,6,1150,1
 230,5,Advanced MATH Elective (complete one),Complete at least one for three credits:,courses,1,3,3,1150,2
@@ -2854,7 +2868,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 236,9,REQUIREMENTS,Natural/Biological Sciences Requirement (Four courses distinct from the above for at least 12 credits),,,12,16,1168,2
 236,10,REQUIREMENTS,Two additional courses from the following:,,,,,1168,2
 237,1,COLLEGE OF LETTERS & SCIENCE DEGREE REQUIREMENTS: BACHELOR OF SCIENCE (B.S.),Students pursuing a Bachelor of Science degree in the College of Letters & Science must complete all of the requirements below. The College of Letters & Science allows this major to be paired with either the Bachelor of Arts or the Bachelor of Science degree requirements.,,,,,1172,1
-237,2,MATHEMATICS MAJOR REQUIREMENTS,At least seven MATH courses for at least 21 credits are required for,,,,,1172,2
+237,2,MATHEMATICS MAJOR REQUIREMENTS,At least seven MATH courses for at least 21 credits are required for the major as follows :,,,,,1172,2
 237,3,MATHEMATICS MAJOR REQUIREMENTS,Linear Algebra (complete one),courses,1,3,5,1172,2
 237,4,MATHEMATICS MAJOR REQUIREMENTS,"Analysis, Topology, Algebra (complete two)",courses,2,6,6,1172,2
 237,5,Advanced MATH Elective (complete one),Complete at least one for three credits:,courses,1,3,3,1172,2
@@ -2985,7 +2999,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 246,20,PERFORMANCE STUDY,Viola,,,,,1206,2
 246,21,PERFORMANCE STUDY,Violin,,,,,1206,2
 246,22,PERFORMANCE STUDY,Voice,,,,,1206,2
-246,23,"MUSIC THEORY, HISTORY, AND PIANO SKILLS",,,,,,1207,1
+246,23,"MUSIC THEORY, HISTORY, AND PIANO SKILLS",,all,,,,1207,1
 246,24,"MUSIC THEORY, HISTORY, AND PIANO SKILLS",Additional Music History. Complete one of the following:,courses,1,3,3,1207,1
 246,25,MUSICAL ORGANIZATIONS AND ACCOMPANYING,Complete at least 7 semesters in the following:,,,7,7,1207,1
 246,26,MAJOR,,,,,,1207,2
@@ -3040,30 +3054,31 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 248,20,PERFORMANCE STUDY,Viola,,,,,1219,2
 248,21,PERFORMANCE STUDY,Violin,,,,,1219,2
 248,22,PERFORMANCE STUDY,Voice,,,,,1219,2
-248,23,"MUSIC THEORY, HISTORY, AND PIANO SKILLS",,,,,,1219,2
+248,23,"MUSIC THEORY, HISTORY, AND PIANO SKILLS",,all,,,,1219,2
 248,24,"MUSIC THEORY, HISTORY, AND PIANO SKILLS",Additional Music History. Complete one of the following:,courses,1,3,3,1219,2
 248,25,MUSICAL ORGANIZATIONS AND ACCOMPANYING,Complete at least 7 semesters in the following:,,,7,7,1219,2
 248,26,MAJOR,,,,,,1220,1
-249,1,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,All students in the Bachelor of Music: Education program must complete the following requirements:,,,,,1224,2
-249,2,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Music,,,,,1224,2
-249,3,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Music Theory/Aural Skills (complete all):,all,,16,16,1224,2
-249,4,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Music History (complete both):,all,,6,6,1224,2
-249,5,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Non-Western Ensemble or Jazz Ensemble (complete 2 credits):,credits,2,2,2,1224,2
-249,6,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Keyboard Skills (complete 4 credits): All students must pass MUS PERF 104 keyboard proficiency. Extra credits earned in reaching proficiency will count as music electives.,credits,4,4,4,1224,2
-249,7,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Jazz (complete 2 credits):,credits,2,2,2,1224,2
-249,8,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Global Music Cultures (complete 3 credits):,credits,3,3,3,1224,2
-249,9,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Conducting (complete both):,all,,4,4,1225,1
-249,10,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Music Education,,,,,1225,1
-249,11,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,"Composition, Arrangement, & Orchestration for the Music Teacher",,,2,2,1225,1
-249,12,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Teaching Popular Music (complete both):,,,2,2,1225,1
-249,13,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Music Education Professional Sequence (complete all):,all,,8,8,1225,1
-249,14,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Education,,,,,1225,1
-249,15,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Human Development (complete one):,courses,1,3,3,1225,1
-249,16,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Learning,,,3,3,1225,1
-249,17,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Foundations of the Profession (complete one):,courses,1,3,3,1225,1
-249,18,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Special Education,,,3,3,1225,1
-249,19,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Literacy,,,3,3,1225,1
-249,20,ELECTIVES FOR THE DEGREE TO REACH 120 CREDITS,"In addition to the requirements for the program, students need to earn additional free elective credit to total 120 credits to graduate.",,,,,1225,1
+249,1,"(5) MUSIC EDUCATION TEACHER EDUCATION PROGRAM (METEP) APPLICATION, AUDITION, AND BACKGROUND CHECK","While enrolled in MUSIC/CURRIC 300, students declared in Music Education will be required to: • Complete the METEP application • Pass a music education audition • Pass a criminal background check • Students must meet all of these requirements before enrolling in field placement (MUSIC/CURRIC 337, MUSIC/CURRIC 409 and MUSIC/ CURRIC 410). Note: Students declared in the Bachelor of Music: Education are not eligible to declare Music: Performance, or the Music major.",,,,,1223,2
+249,2,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,All students in the Bachelor of Music: Education program must complete the following requirements:,,,,,1224,2
+249,3,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Music,,,,,1224,2
+249,4,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Music Theory/Aural Skills (complete all):,all,,16,16,1224,2
+249,5,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Music History (complete both):,all,,6,6,1224,2
+249,6,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Non-Western Ensemble or Jazz Ensemble (complete 2 credits):,credits,2,2,2,1224,2
+249,7,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Keyboard Skills (complete 4 credits): All students must pass MUS PERF 104 keyboard proficiency. Extra credits earned in reaching proficiency will count as music electives.,credits,4,4,4,1224,2
+249,8,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Jazz (complete 2 credits):,credits,2,2,2,1224,2
+249,9,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Global Music Cultures (complete 3 credits):,credits,3,3,3,1224,2
+249,10,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Conducting (complete both):,all,,4,4,1225,1
+249,11,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Music Education,,,,,1225,1
+249,12,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,"Composition, Arrangement, & Orchestration for the Music Teacher",,,2,2,1225,1
+249,13,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Teaching Popular Music (complete both):,,,2,2,1225,1
+249,14,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Music Education Professional Sequence (complete all):,all,,8,8,1225,1
+249,15,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Education,,,,,1225,1
+249,16,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Human Development (complete one):,courses,1,3,3,1225,1
+249,17,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Learning,,,3,3,1225,1
+249,18,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Foundations of the Profession (complete one):,courses,1,3,3,1225,1
+249,19,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Special Education,,,3,3,1225,1
+249,20,REQUIREMENTS FOR BOTH MUSIC EDUCATION PROGRAM OPTIONS,Literacy,,,3,3,1225,1
+249,21,ELECTIVES FOR THE DEGREE TO REACH 120 CREDITS,"In addition to the requirements for the program, students need to earn additional free elective credit to total 120 credits to graduate.",,,,,1225,1
 250,1,REQUIREMENTS FOR THE CHORAL/GENERAL OPTION,Students in the Choral/General option must complete the following:,,,,,1229,1
 250,2,REQUIREMENTS FOR THE CHORAL/GENERAL OPTION,Applied Study,,,,,1229,1
 250,3,REQUIREMENTS FOR THE CHORAL/GENERAL OPTION,Elementary/Intermediate (complete 8 credits):,credits,8,8,8,1229,1
@@ -3071,7 +3086,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 250,5,REQUIREMENTS FOR THE CHORAL/GENERAL OPTION,Large Choral Ensemble (complete 6 credits):,credits,6,6,6,1229,1
 250,6,REQUIREMENTS FOR THE CHORAL/GENERAL OPTION,Diction for Singers,,,2,2,1229,1
 250,7,REQUIREMENTS FOR THE CHORAL/GENERAL OPTION,Fundamentals (complete 3 credits):,credits,3,3,3,1229,1
-250,8,REQUIREMENTS FOR THE CHORAL/GENERAL OPTION,Student Teaching,,,,,1229,1
+250,8,REQUIREMENTS FOR THE CHORAL/GENERAL OPTION,Student Teaching,all,,,,1229,1
 251,1,REQUIREMENTS FOR THE INSTRUMENTAL/GENERAL OPTION,Students in the Instrumental/General option must complete the following:,,,,,1230,1
 251,2,REQUIREMENTS FOR THE INSTRUMENTAL/GENERAL OPTION,Applied Study,,,,,1230,1
 251,3,REQUIREMENTS FOR THE INSTRUMENTAL/GENERAL OPTION,Elementary/Intermediate (complete 8 credits in one of the following courses):,,,8,8,1230,1
@@ -3080,15 +3095,16 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 251,6,REQUIREMENTS FOR THE INSTRUMENTAL/GENERAL OPTION,Large Choral Ensemble (complete 2 credits):,credits,2,2,2,1230,2
 251,7,REQUIREMENTS FOR THE INSTRUMENTAL/GENERAL OPTION,Fundamentals (complete 4 credits):,credits,4,4,4,1230,2
 251,8,REQUIREMENTS FOR THE INSTRUMENTAL/GENERAL OPTION,Voice Fundamentals,,,1,1,1230,2
-251,9,REQUIREMENTS FOR THE INSTRUMENTAL/GENERAL OPTION,Student Teaching,,,,,1230,2
-252,1,REQUIREMENTS FOR ALL MUSIC PERFORMANCE PROGRAM OPTIONS,All students in the Bachelor of Music: Performance program must complete the following requirements:,,,,,1233,2
-252,2,REQUIREMENTS FOR ALL MUSIC PERFORMANCE PROGRAM OPTIONS,Music History,,,,,1233,2
-252,3,REQUIREMENTS FOR ALL MUSIC PERFORMANCE PROGRAM OPTIONS,Survey (complete both):,all,,6,6,1233,2
-252,4,REQUIREMENTS FOR ALL MUSIC PERFORMANCE PROGRAM OPTIONS,Music History Electives (complete 6 credits):,credits,6,6,6,1233,2
-252,5,REQUIREMENTS FOR ALL MUSIC PERFORMANCE PROGRAM OPTIONS,Core Music Theory (complete all):,all,,12,12,1233,2
-252,6,REQUIREMENTS FOR ALL MUSIC PERFORMANCE PROGRAM OPTIONS,Conducting/Pedagogy,,,,,1234,1
-252,7,REQUIREMENTS FOR ALL MUSIC PERFORMANCE PROGRAM OPTIONS,Global Music Cultures (complete 3 credits):,credits,3,3,3,1234,1
-252,8,ELECTIVES FOR ALL MUSIC PERFORMANCE PROGRAM OPTIONS,MUSIC and MUS PERF Electives,,,,,1234,1
+251,9,REQUIREMENTS FOR THE INSTRUMENTAL/GENERAL OPTION,Student Teaching,all,,,,1230,2
+252,1,(3) PROGRESSION TO FOUR CREDIT PERFORMANCE STUDY,"At the end of the second semester of enrollment in Performance Study, students will be evaluated for permission to advance to four credit performance study. Students who do not meet progression requirements to advance to four credit performance study may be given an additional semester to meet those requirements.",,,,,1232,2
+252,2,REQUIREMENTS FOR ALL MUSIC PERFORMANCE PROGRAM OPTIONS,All students in the Bachelor of Music: Performance program must complete the following requirements:,,,,,1233,2
+252,3,REQUIREMENTS FOR ALL MUSIC PERFORMANCE PROGRAM OPTIONS,Music History,,,,,1233,2
+252,4,REQUIREMENTS FOR ALL MUSIC PERFORMANCE PROGRAM OPTIONS,Survey (complete both):,all,,6,6,1233,2
+252,5,REQUIREMENTS FOR ALL MUSIC PERFORMANCE PROGRAM OPTIONS,Music History Electives (complete 6 credits):,credits,6,6,6,1233,2
+252,6,REQUIREMENTS FOR ALL MUSIC PERFORMANCE PROGRAM OPTIONS,Core Music Theory (complete all):,all,,12,12,1233,2
+252,7,REQUIREMENTS FOR ALL MUSIC PERFORMANCE PROGRAM OPTIONS,Conducting/Pedagogy,all,,,,1234,1
+252,8,REQUIREMENTS FOR ALL MUSIC PERFORMANCE PROGRAM OPTIONS,Global Music Cultures (complete 3 credits):,credits,3,3,3,1234,1
+252,9,ELECTIVES FOR ALL MUSIC PERFORMANCE PROGRAM OPTIONS,MUSIC and MUS PERF Electives,,,,,1234,1
 253,1,"REQUIREMENTS FOR THE BRASS, PERCUSSION, & WOODWINDS OPTION","Students in the Brass, Percussion, & Woodwinds option must complete the following:",,,,,1239,2
 253,2,"REQUIREMENTS FOR THE BRASS, PERCUSSION, & WOODWINDS OPTION",Applied Study,,,,,1239,2
 253,3,"REQUIREMENTS FOR THE BRASS, PERCUSSION, & WOODWINDS OPTION",Elementary/Intermediate (complete 12 credits in one of the following courses):,,,12,12,1239,2
@@ -3356,16 +3372,16 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 279,1,REQUIREMENTS FOR THE MAJOR,"Students must complete 30 credits in Religious Studies course work, to include:",,,,,1335,2
 279,2,REQUIREMENTS FOR THE MAJOR,Gateway (Complete one course:),courses,1,3,3,1335,2
 279,3,REQUIREMENTS FOR THE MAJOR,Middle Sequence,,,15,15,1335,2
-279,4,REQUIREMENTS FOR THE MAJOR,Capstone,,,,,1336,2
+279,4,REQUIREMENTS FOR THE MAJOR,Capstone,all,,,,1336,2
 279,5,REQUIREMENTS FOR THE MAJOR,Electives: Any course from RELIG ST 100 through 699,,,9,9,1336,2
 280,1,REQUIREMENTS FOR THE MAJOR,"Students must complete 30 credits in Religious Studies course work, to include:",,,,,1339,2
 280,2,REQUIREMENTS FOR THE MAJOR,Gateway (Complete one course:),courses,1,3,3,1339,2
 280,3,REQUIREMENTS FOR THE MAJOR,Middle Sequence,,,15,15,1339,2
-280,4,REQUIREMENTS FOR THE MAJOR,Capstone,,,,,1340,2
+280,4,REQUIREMENTS FOR THE MAJOR,Capstone,all,,,,1340,2
 280,5,REQUIREMENTS FOR THE MAJOR,Electives: Any course from RELIG ST 100 through 699,,,9,9,1341,1
 281,1,REQUIREMENTS FOR THE CERTIFICATE IN RELIGIOUS STUDIES,"A certificate in religious studies is available to all undergraduates and special students studying at UW–Madison. To earn the certificate, students must complete 15 credits from:",,,,,1343,2
 281,2,REQUIREMENTS FOR THE CERTIFICATE IN RELIGIOUS STUDIES,"Gateway Courses, Select one of the following:",courses,1,3,3,1343,2
-281,3,REQUIREMENTS FOR THE CERTIFICATE IN RELIGIOUS STUDIES,Capstone Course:,,,,,1343,2
+281,3,REQUIREMENTS FOR THE CERTIFICATE IN RELIGIOUS STUDIES,Capstone Course:,all,,,,1343,2
 281,4,REQUIREMENTS FOR THE CERTIFICATE IN RELIGIOUS STUDIES,Additional Courses:,,,9,9,1343,2
 281,5,REQUIREMENTS FOR THE CERTIFICATE IN RELIGIOUS STUDIES,"Select an additional 9 credits in RELIG ST courses to bring total credits to at least 15 credits. To view additional courses, follow the link below to the Religious Studies course list page in the Guide.",,,,,1343,2
 281,6,REQUIREMENTS FOR THE CERTIFICATE IN RELIGIOUS STUDIES,Religious Studies course offerings,,,,,1343,2
@@ -3436,25 +3452,25 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 285,4,REQUIREMENTS FOR THE CERTIFICATE,Social Impacts Courses (complete at least one),courses,1,3,4,1371,2
 285,5,REQUIREMENTS FOR THE CERTIFICATE,Capstone Course,,,,,1372,1
 286,1,REQUIREMENTS FOR THE MAJOR,"Students must complete 32 credits in major course work, to include:",,,,,1374,1
-286,2,INTRODUCTORY REQUIREMENTS,Introduction to Journalism,,,,,1374,1
+286,2,INTRODUCTORY REQUIREMENTS,Introduction to Journalism,all,,,,1374,1
 286,3,INTRODUCTORY REQUIREMENTS,Social Science and Humanities,,,12,12,1374,1
 286,4,INTRODUCTORY REQUIREMENTS,Intermediate/Advanced courses from at least three distinct Subjects,,,,,1374,1
-286,5,TRACKS,"Students must complete one of two tracks: Journalism, which focuses on reporting, or Strategic Communication, which focuses on forms of",,,,,1374,1
-286,6,Journalism,,,,,,1374,1
+286,5,TRACKS,"Students must complete one of two tracks: Journalism, which focuses on reporting, or Strategic Communication, which focuses on forms of persuasive communication that includes advertising and public relations).",,,,,1374,1
+286,6,Journalism,,all,,,,1374,1
 286,7,Journalism,Advanced Reporting - one course:,courses,1,4,4,1374,1
-286,8,Strategic Communication,,,,,,1374,2
+286,8,Strategic Communication,,all,,,,1374,2
 286,9,Strategic Communication,Advanced Strategic Communication—one course:,courses,1,4,4,1374,2
 286,10,"PERSPECTIVES, TOPICS AND ADVANCES",Perspectives (Two courses):,courses,2,8,8,1374,2
 286,11,"PERSPECTIVES, TOPICS AND ADVANCES",Topics or Advances (1 course):,courses,1,3,4,1374,2
 286,12,"PERSPECTIVES, TOPICS AND ADVANCES",Advances:,,,,,1374,2
 287,1,REQUIREMENTS FOR THE MAJOR,"Students must complete 32 credits in major course work, to include:",,,,,1378,1
-287,2,INTRODUCTORY REQUIREMENTS,Introduction to Journalism,,,,,1378,1
+287,2,INTRODUCTORY REQUIREMENTS,Introduction to Journalism,all,,,,1378,1
 287,3,INTRODUCTORY REQUIREMENTS,Social Science and Humanities,,,12,12,1378,1
 287,4,INTRODUCTORY REQUIREMENTS,Intermediate/Advanced courses from at least three distinct Subjects,,,,,1378,1
-287,5,TRACKS,"Students must complete one of two tracks: Journalism, which focuses on reporting, or Strategic Communication, which focuses on forms of",,,,,1378,1
-287,6,Journalism,,,,,,1378,1
+287,5,TRACKS,"Students must complete one of two tracks: Journalism, which focuses on reporting, or Strategic Communication, which focuses on forms of persuasive communication that includes advertising and public relations).",,,,,1378,1
+287,6,Journalism,,all,,,,1378,1
 287,7,Journalism,Advanced Reporting - one course:,courses,1,4,4,1378,1
-287,8,Strategic Communication,,,,,,1378,2
+287,8,Strategic Communication,,all,,,,1378,2
 287,9,Strategic Communication,Advanced Strategic Communication—one course:,courses,1,4,4,1378,2
 287,10,"PERSPECTIVES, TOPICS AND ADVANCES",Perspectives (Two courses):,courses,2,8,8,1378,2
 287,11,"PERSPECTIVES, TOPICS AND ADVANCES",Topics or Advances (1 course):,courses,1,3,4,1378,2
@@ -3474,9 +3490,9 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 289,7,"15 CREDITS, TO INCLUDE:",Capstone—one from:,,,3,3,1384,1
 290,1,REQUIREMENTS FOR THE MAJOR,A minimum of 30 credits in SOC courses is required for the basic major. Students are strongly encouraged to complete the Foundation courses as early as possible; these courses are prerequisites for most upper-level SOC courses.,,,,,1386,2
 290,2,FOUNDATION (CORE),Introduction to SOC (1 course),courses,1,3,4,1386,2
-290,3,FOUNDATION (CORE),Research Methods,,,,,1386,2
-290,4,FOUNDATION (CORE),Statistics,,,,,1386,2
-290,5,FOUNDATION (CORE),Classical Theory,,,,,1386,2
+290,3,FOUNDATION (CORE),Research Methods,all,,,,1386,2
+290,4,FOUNDATION (CORE),Statistics,all,,,,1386,2
+290,5,FOUNDATION (CORE),Classical Theory,all,,,,1386,2
 290,6,DISTRIBUTION,4 courses from at least 2 of these areas:,,,,,1387,1
 290,7,Methods/Statistics,,,,,,1387,1
 290,8,Theory,,,,,,1387,1
@@ -3487,16 +3503,17 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 290,13,Community and Environmental Sociology,,,,,,1387,2
 290,14,ELECTIVES,"Additional SOC courses to achieve the required 30 credits for the major. A maximum one introductory course (SOC 181, SOC/C&E SOC 210, SOC/C&E SOC 211) may count toward the 30 required for the major.",,,,,1388,1
 290,15,"PREREQUISITES, L&S BREADTH, AND COURSE LEVELS",,,,,,1390,1
-291,1,REQUIREMENTS,"36 credits in SOC courses to include Foundation (Core) requirements for the general Sociology major (above), plus these CAR-specific",,,,,1391,1
-291,2,CAR REQUIREMENTS,Two Additional Statistics courses are required,courses,2,,,1391,1
-291,3,CAR REQUIREMENTS,Data Management,,,,,1391,1
-291,4,CAR REQUIREMENTS,Distribution - Two Research Electives from:,,,6,6,1391,2
-291,5,CAR REQUIREMENTS,Research Practicum,,,,,1391,2
+291,1,"36 CREDITS OF SOC, TO INCLUDE:","All requirements for the general Sociology major All students are required to take four foundation core courses (Introduction, Research, Statistics, and Theory) and additional CAR Distribution courses in Statistics, Research, Computing, and Practicum that build on prior sociological and social scientific knowledge from the foundation core courses. Students are strongly encouraged to complete the four required foundation core courses as early as possible. These foundation courses are prerequisites for most upper-level courses and the option has several sequenced courses, some of which are taught only once a year.",,,,,1391,1
+291,2,REQUIREMENTS,"36 credits in SOC courses to include Foundation (Core) requirements for the general Sociology major (above), plus these CAR-specific requirements:",,,,,1391,1
+291,3,CAR REQUIREMENTS,Two Additional Statistics courses are required,courses,2,,,1391,1
+291,4,CAR REQUIREMENTS,Data Management,all,,,,1391,1
+291,5,CAR REQUIREMENTS,Distribution - Two Research Electives from:,,,6,6,1391,2
+291,6,CAR REQUIREMENTS,Research Practicum,all,,,,1391,2
 292,1,REQUIREMENTS FOR THE MAJOR,A minimum of 30 credits in SOC courses is required for the basic major. Students are strongly encouraged to complete the Foundation courses as early as possible; these courses are prerequisites for most upper-level SOC courses.,,,,,1393,2
 292,2,FOUNDATION (CORE),Introduction to SOC (1 course),courses,1,3,4,1393,2
-292,3,FOUNDATION (CORE),Research Methods,,,,,1393,2
-292,4,FOUNDATION (CORE),Statistics,,,,,1393,2
-292,5,FOUNDATION (CORE),Classical Theory,,,,,1393,2
+292,3,FOUNDATION (CORE),Research Methods,all,,,,1393,2
+292,4,FOUNDATION (CORE),Statistics,all,,,,1393,2
+292,5,FOUNDATION (CORE),Classical Theory,all,,,,1393,2
 292,6,DISTRIBUTION,4 courses from at least 2 of these areas:,,,,,1394,1
 292,7,Methods/Statistics,,,,,,1394,1
 292,8,Theory,,,,,,1394,1
@@ -3507,22 +3524,23 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 292,13,Community and Environmental Sociology,,,,,,1394,2
 292,14,ELECTIVES,"Additional SOC courses to achieve the required 30 credits for the major. A maximum one introductory course (SOC 181, SOC/C&E SOC 210, SOC/C&E SOC 211) may count toward the 30 required for the major.",,,,,1395,1
 292,15,"PREREQUISITES, L&S BREADTH, AND COURSE LEVELS",,,,,,1397,1
-293,1,REQUIREMENTS,"36 credits in SOC courses to include Foundation (Core) requirements for the general Sociology major (above), plus these CAR-specific",,,,,1398,1
-293,2,CAR REQUIREMENTS,Two Additional Statistics courses are required,courses,2,,,1398,1
-293,3,CAR REQUIREMENTS,Data Management,,,,,1398,1
-293,4,CAR REQUIREMENTS,Distribution - Two Research Electives from:,,,6,6,1398,1
-293,5,CAR REQUIREMENTS,Research Practicum,,,,,1398,2
-294,1,"25 CREDITS FROM PORTUG 202-699, TO INCLUDE:",Portuguese Literature,,,,,1400,2
+293,1,"36 CREDITS OF SOC, TO INCLUDE:","All requirements for the general Sociology major All students are required to take four foundation core courses (Introduction, Research, Statistics, and Theory) and additional CAR Distribution courses in Statistics, Research, Computing, and Practicum that build on prior sociological and social scientific knowledge from the foundation core courses. Students are strongly encouraged to complete the four required foundation core courses as early as possible. These foundation courses are prerequisites for most upper-level courses and the option has several sequenced courses, some of which are taught only once a year.",,,,,1398,1
+293,2,REQUIREMENTS,"36 credits in SOC courses to include Foundation (Core) requirements for the general Sociology major (above), plus these CAR-specific requirements:",,,,,1398,1
+293,3,CAR REQUIREMENTS,Two Additional Statistics courses are required,courses,2,,,1398,1
+293,4,CAR REQUIREMENTS,Data Management,all,,,,1398,1
+293,5,CAR REQUIREMENTS,Distribution - Two Research Electives from:,,,6,6,1398,1
+293,6,CAR REQUIREMENTS,Research Practicum,all,,,,1398,2
+294,1,"25 CREDITS FROM PORTUG 202-699, TO INCLUDE:",Portuguese Literature,all,,,,1400,2
 294,2,"25 CREDITS FROM PORTUG 202-699, TO INCLUDE:",And complete one of the following:,courses,1,3,3,1400,2
 294,3,"25 CREDITS FROM PORTUG 202-699, TO INCLUDE:",Portuguese Culture/Civilization (complete one):,courses,1,3,3,1401,1
 294,4,"25 CREDITS FROM PORTUG 202-699, TO INCLUDE:",Composition and Conversation (complete two):,courses,2,6,6,1401,1
 294,5,"25 CREDITS FROM PORTUG 202-699, TO INCLUDE:",Elective Courses from PORTUG 202-699,,,9,9,1401,1
-295,1,"25 CREDITS FROM PORTUG 202-699, TO INCLUDE:",Portuguese Literature,,,,,1404,1
+295,1,"25 CREDITS FROM PORTUG 202-699, TO INCLUDE:",Portuguese Literature,all,,,,1404,1
 295,2,"25 CREDITS FROM PORTUG 202-699, TO INCLUDE:",And complete one of the following:,courses,1,3,3,1404,1
 295,3,"25 CREDITS FROM PORTUG 202-699, TO INCLUDE:",Portuguese Culture/Civilization (complete one):,courses,1,3,3,1404,1
 295,4,"25 CREDITS FROM PORTUG 202-699, TO INCLUDE:",Composition and Conversation (complete two):,courses,2,6,6,1404,1
 295,5,"25 CREDITS FROM PORTUG 202-699, TO INCLUDE:",Elective Courses from PORTUG 202-699,,,9,9,1404,1
-296,1,CERTIFICATE REQUIREMENTS,,,,,,1406,2
+296,1,CERTIFICATE REQUIREMENTS,,all,,,,1406,2
 296,2,CERTIFICATE REQUIREMENTS,Select one course from the following:,courses,1,3,3,1406,2
 296,3,CERTIFICATE REQUIREMENTS,Select additional credits from SPANISH 300-499,,,6,6,1406,2
 296,4,SPANISH COURSES 300–499,,,,,,1406,2
@@ -3614,24 +3632,25 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 305,1,REQUIREMENTS FOR THE CERTIFICATE,Students are required to take five courses/15 credits to include two courses in the Foundation section and three courses in the thematic areas. A minimum of 6 credits overall must be at the intermediate or advanced level (I/A/D). A minimum of 8 credits must be taken in residence. A minimum GPA of 2.0 is required in certificate courses.,,,,,1440,1
 305,2,ENVIRONMENTAL HUMANITIES/SOCIAL SCIENCE (TAKE ONE COURSE),,courses,1,,,1440,1
 305,3,ENVIRONMENTAL PHYSICAL SCIENCE/ ECOLOGY (TAKE ONE COURSE),,courses,1,,,1440,2
-305,4,BIODIVERSITY,,,,,,1441,1
-305,5,CLIMATE,,,,,,1441,2
-305,6,ENERGY,,,,,,1442,1
-305,7,FOOD AND AGRICULTURE,,,,,,1442,1
-305,8,HEALTH,,,,,,1442,2
-305,9,"HISTORY, CULTURE, SOCIETY",,,,,,1442,2
-305,10,LAND USE,,,,,,1443,2
-305,11,POLICY,,,,,,1444,2
-305,12,GEOSPATIAL ANALYSIS,,,,,,1445,1
-305,13,WATER,,,,,,1445,1
-305,14,MULTI-THEMATIC,,,,,,1445,2
+305,4,THEME,• Students are required to take three courses (min 9 cr.) from the thematic areas listed below. • Courses may be concentrated in one area or taken in multiple areas. • Courses taken in the thematic areas cannot also be used in foundation.,,,,,1441,1
+305,5,BIODIVERSITY,,,,,,1441,1
+305,6,CLIMATE,,,,,,1441,2
+305,7,ENERGY,,,,,,1442,1
+305,8,FOOD AND AGRICULTURE,,,,,,1442,1
+305,9,HEALTH,,,,,,1442,2
+305,10,"HISTORY, CULTURE, SOCIETY",,,,,,1442,2
+305,11,LAND USE,,,,,,1443,2
+305,12,POLICY,,,,,,1444,2
+305,13,GEOSPATIAL ANALYSIS,,,,,,1445,1
+305,14,WATER,,,,,,1445,1
+305,15,MULTI-THEMATIC,,,,,,1445,2
 306,1,REQUIREMENTS FOR THE CERTIFICATE,"• 12 credits of coursework, 3 credits from each of the four main categories below • 1 credit in ENVIR ST 398 Independent Study: Sustainability Community Engagement for a sustainability-related community service project or 2 credits in ENVIR ST 317 Community Environmental Scholars Program Seminar",,,,,1446,2
 306,2,ENVIRONMENTAL DIMENSION,Select minimum of 3 credits,credits,3,3,3,1446,2
 306,3,SOCIAL DIMENSION,Select minimum of 3 credits,credits,3,3,3,1447,1
 306,4,ECONOMIC DIMENSION,Select minimum of 3 credits,credits,3,3,3,1447,1
 306,5,SYSTEMS DIMENSION,Select minimum of 3 credits,credits,3,3,3,1447,2
 306,6,MULTIDIMENSIONAL AND CROSS-TOPICS COURSES,May use maximum of 3 credits to substitute for 3 credits from one of the four categories above; requires special permission,,,,,1447,2
-307,1,REQUIREMENTS,,,,,,1464,1
+307,1,REQUIREMENTS,,all,,,,1464,1
 307,2,REQUIREMENTS,ACCT I S Electives,,,9,9,1464,1
 307,3,REQUIREMENTS,These electives can include any courses numbered ACCT I S 302 through ACCT I S 699,,,,,1464,1
 308,1,SCHOOL OF BUSINESS REQUIREMENTS,School of Business BBA Requirements,,,,,1465,2
@@ -3649,7 +3668,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 310,2,REQUIRED COURSES,Breadth Course,,,3,3,1471,2
 310,3,REQUIRED COURSES,Breadth Course,,,3,3,1471,2
 311,1,REQUIRED COURSES,,all,,,,1472,2
-311,2,REQUIRED COURSES,Case Analysis Course,,,,,1472,2
+311,2,REQUIRED COURSES,Case Analysis Course,all,,,,1472,2
 311,3,REQUIRED COURSES,Analytical Thinking Course,,,3,3,1472,2
 311,4,REQUIRED COURSES,"Another Case Analysis, Analytical Thinking or Elective Course",,,3,3,1472,2
 311,5,Analytical Thinking Course Options,,,,,,1472,2
@@ -3665,7 +3684,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 313,5,SCHOOL OF BUSINESS REQUIREMENTS,Business Prep,,,,,1475,1
 313,6,SCHOOL OF BUSINESS REQUIREMENTS,Business Core,,,,,1475,1
 313,7,SCHOOL OF BUSINESS REQUIREMENTS,Business Breadth,,,,,1475,1
-313,8,FINANCE MAJOR REQUIREMENTS,,,,,,1475,1
+313,8,FINANCE MAJOR REQUIREMENTS,,all,,,,1475,1
 313,9,FINANCE MAJOR REQUIREMENTS,Complete two 3-credit Finance courses numbered above 330,,,6,6,1475,2
 313,10,PLANNING FOR THE FINANCE MAJOR,"Prior to enrolling in FINANCE/ECON 320, FINANCE 325, or FINANCE 330, plan to take:",,,,,1477,1
 313,11,PLANNING FOR THE FINANCE MAJOR,Prior to enrolling in FINANCE 325 take:,,,,,1477,1
@@ -3745,8 +3764,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 315,1,PRE-BUSINESS REQUIREMENTS,Communication Part A,,,,,1494,2
 315,2,PRE-BUSINESS REQUIREMENTS,"Complete one course designated Communication Part A, preferably:",,,0,3,1494,2
 315,3,PRE-BUSINESS REQUIREMENTS,Completion of Communication Part A based on UW Placement Test,,,,,1494,2
-315,4,PRE-BUSINESS REQUIREMENTS,Economics,,,,,1494,2
-315,5,PRE-BUSINESS REQUIREMENTS,Psychology,,,,,1494,2
+315,4,PRE-BUSINESS REQUIREMENTS,Economics,all,,,,1494,2
+315,5,PRE-BUSINESS REQUIREMENTS,Psychology,all,,,,1494,2
 315,6,PRE-BUSINESS REQUIREMENTS,Math,,,,,1495,1
 315,7,PRE-BUSINESS REQUIREMENTS,Three credits satisfied by placement exam or one of the following courses:,,,3,3,1495,1
 315,8,PRE-BUSINESS REQUIREMENTS,"MATH 112, 113, 114, 171, 211, 213, 217, 221, or 222",,,,,1495,1
@@ -3767,12 +3786,13 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 315,23,BUSINESS CORE REQUIREMENT,Business Breadth Requirement,,,,,1495,2
 315,24,BUSINESS CORE REQUIREMENT,Business Breadth Course,,,3,3,1495,2
 315,25,BUSINESS CORE REQUIREMENT,Business Breadth Course,,,3,3,1495,2
-315,26,BBA IN BUSINESS ADMINISTRATION - HUMAN RESOURCES MAJOR REQUIREMENTS,The BBA in Business Administration - Human Resources major is a total of 12 credits consisting of the following 4 required courses.,,,,,1496,1
+315,26,120 Degree Credits,All students who plan to graduate from the University of Wisconsin- Madison with a bachelor's degree must complete a minimum of 120 degree credits.,,,,,1496,1
+315,27,BBA IN BUSINESS ADMINISTRATION - HUMAN RESOURCES MAJOR REQUIREMENTS,The BBA in Business Administration - Human Resources major is a total of 12 credits consisting of the following 4 required courses.,all,,,,1496,1
 316,1,PRE-BUSINESS REQUIREMENTS,Communication Part A,,,,,1497,2
 316,2,PRE-BUSINESS REQUIREMENTS,"Complete one course designated Communication Part A, preferably:",,,0,3,1497,2
 316,3,PRE-BUSINESS REQUIREMENTS,Completion of Communication Part A based on UW Placement Test,,,,,1497,2
-316,4,PRE-BUSINESS REQUIREMENTS,Economics,,,,,1497,2
-316,5,PRE-BUSINESS REQUIREMENTS,Psychology,,,,,1497,2
+316,4,PRE-BUSINESS REQUIREMENTS,Economics,all,,,,1497,2
+316,5,PRE-BUSINESS REQUIREMENTS,Psychology,all,,,,1497,2
 316,6,PRE-BUSINESS REQUIREMENTS,Math,,,,,1497,2
 316,7,PRE-BUSINESS REQUIREMENTS,Three credits satisfied by placement exam or one of the following courses:,,,3,3,1497,2
 316,8,PRE-BUSINESS REQUIREMENTS,"MATH 112, 113, 114, 171, 211, 213, 217, 221, or 222",,,,,1497,2
@@ -3793,7 +3813,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 316,23,BUSINESS CORE REQUIREMENT,Business Breadth Requirement,,,,,1498,2
 316,24,BUSINESS CORE REQUIREMENT,Business Breadth Course,,,3,3,1498,2
 316,25,BUSINESS CORE REQUIREMENT,Business Breadth Course,,,3,3,1498,2
-316,26,BBA IN BUSINESS ADMINISTRATION - MANAGEMENT MAJOR REQUIREMENTS,The BBA in Business Administration - Management major is a total of 12 credits consisting of the following 4 required courses.,,,,,1499,1
+316,26,120 Degree Credits,All students who plan to graduate from the University of Wisconsin- Madison with a bachelor's degree must complete a minimum of 120 degree credits.,,,,,1498,2
+316,27,BBA IN BUSINESS ADMINISTRATION - MANAGEMENT MAJOR REQUIREMENTS,The BBA in Business Administration - Management major is a total of 12 credits consisting of the following 4 required courses.,all,,,,1499,1
 317,1,SCHOOL OF BUSINESS REQUIREMENTS,School of Business BBA Requirements,,,,,1500,1
 317,2,SCHOOL OF BUSINESS REQUIREMENTS,Complete requirements: (p. 1460),,,,,1500,1
 317,3,SCHOOL OF BUSINESS REQUIREMENTS,Pre-Business,,,,,1500,1
@@ -3839,8 +3860,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 325,1,PRE-BUSINESS REQUIREMENTS,Communication Part A,,,,,1513,2
 325,2,PRE-BUSINESS REQUIREMENTS,"Complete one course designated Communication Part A, preferably:",,,0,3,1513,2
 325,3,PRE-BUSINESS REQUIREMENTS,Completion of Communication Part A based on UW Placement Test,,,,,1513,2
-325,4,PRE-BUSINESS REQUIREMENTS,Economics,,,,,1513,2
-325,5,PRE-BUSINESS REQUIREMENTS,Psychology,,,,,1513,2
+325,4,PRE-BUSINESS REQUIREMENTS,Economics,all,,,,1513,2
+325,5,PRE-BUSINESS REQUIREMENTS,Psychology,all,,,,1513,2
 325,6,PRE-BUSINESS REQUIREMENTS,Math,,,,,1513,2
 325,7,PRE-BUSINESS REQUIREMENTS,Three credits satisfied by placement exam or one of the following courses:,,,3,3,1513,2
 325,8,PRE-BUSINESS REQUIREMENTS,"MATH 112, 113, 114, 171, 211, 213, 217, 221, or 222",,,,,1513,2
@@ -3861,7 +3882,8 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 325,23,BUSINESS CORE REQUIREMENT,Business Breadth Requirement,,,,,1514,2
 325,24,BUSINESS CORE REQUIREMENT,Business Breadth Course,,,3,3,1514,2
 325,25,BUSINESS CORE REQUIREMENT,Business Breadth Course,,,3,3,1514,2
-325,26,BBA IN BUSINESS ADMINISTRATION - MARKETING MAJOR REQUIREMENTS,The BBA in Business Administration - Marketing major is a total of 18 credits consisting of the following 6 required courses.,,,,,1515,1
+325,26,120 Degree Credits,All students who plan to graduate from the University of Wisconsin- Madison with a bachelor's degree must complete a minimum of 120 degree credits.,,,,,1514,2
+325,27,BBA IN BUSINESS ADMINISTRATION - MARKETING MAJOR REQUIREMENTS,The BBA in Business Administration - Marketing major is a total of 18 credits consisting of the following 6 required courses.,all,,,,1515,1
 326,1,SCHOOL OF BUSINESS REQUIREMENTS,School of Business BBA Requirements,,,,,1516,2
 326,2,SCHOOL OF BUSINESS REQUIREMENTS,Complete requirements: (p. 1460),,,,,1516,2
 326,3,SCHOOL OF BUSINESS REQUIREMENTS,Pre-Business,,,,,1516,2
@@ -3869,7 +3891,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 326,5,SCHOOL OF BUSINESS REQUIREMENTS,Business Prep,,,,,1516,2
 326,6,SCHOOL OF BUSINESS REQUIREMENTS,Business Core,,,,,1516,2
 326,7,SCHOOL OF BUSINESS REQUIREMENTS,Business Breadth,,,,,1516,2
-326,8,MARKETING MAJOR REQUIREMENTS,,,,,,1516,2
+326,8,MARKETING MAJOR REQUIREMENTS,,all,,,,1516,2
 326,9,MARKETING MAJOR REQUIREMENTS,Elective Coursework,,,,,1516,2
 326,10,MARKETING MAJOR REQUIREMENTS,Select a minimum of 9 additional MARKETNG credits.,,,9,9,1516,2
 327,1,SCHOOL OF BUSINESS REQUIREMENTS,School of Business BBA Requirements,,,,,1519,1
@@ -3879,7 +3901,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 327,5,SCHOOL OF BUSINESS REQUIREMENTS,Business Prep,,,,,1519,1
 327,6,SCHOOL OF BUSINESS REQUIREMENTS,Business Core,,,,,1519,1
 327,7,SCHOOL OF BUSINESS REQUIREMENTS,Business Breadth,,,,,1519,1
-327,8,INFORMATION SYSTEMS MAJOR REQUIREMENTS,"The information systems major is a total of 16 credits, distributed as follows:",,,,,1519,2
+327,8,INFORMATION SYSTEMS MAJOR REQUIREMENTS,"The information systems major is a total of 16 credits, distributed as follows:",all,,,,1519,2
 327,9,SUGGESTED ELECTIVES RELATED TO INFORMATION SYSTEMS,,,,,,1519,2
 328,1,SCHOOL OF BUSINESS REQUIREMENTS,School of Business BBA Requirements,,,,,1521,2
 328,2,SCHOOL OF BUSINESS REQUIREMENTS,Complete requirements: (p. 1460),,,,,1521,2
@@ -3888,7 +3910,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 328,5,SCHOOL OF BUSINESS REQUIREMENTS,Business Prep,,,,,1521,2
 328,6,SCHOOL OF BUSINESS REQUIREMENTS,Business Core,,,,,1521,2
 328,7,SCHOOL OF BUSINESS REQUIREMENTS,Business Breadth,,,,,1521,2
-328,8,OPERATIONS AND TECHNOLOGY MANAGEMENT (OTM) MAJOR REQUIREMENTS,,,,,,1522,1
+328,8,OPERATIONS AND TECHNOLOGY MANAGEMENT (OTM) MAJOR REQUIREMENTS,,all,,,,1522,1
 328,9,OPERATIONS AND TECHNOLOGY MANAGEMENT (OTM) MAJOR REQUIREMENTS,Complete two elective courses from the suggested tracks (found below),,,6,6,1522,1
 328,10,SUPPLY CHAIN MANAGEMENT,,,,,,1522,1
 328,11,BUSINESS ANALYTICS,,,,,,1522,1
@@ -3900,7 +3922,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 329,5,SCHOOL OF BUSINESS REQUIREMENTS,Business Prep,,,,,1525,1
 329,6,SCHOOL OF BUSINESS REQUIREMENTS,Business Core,,,,,1525,1
 329,7,SCHOOL OF BUSINESS REQUIREMENTS,Business Breadth,,,,,1525,1
-329,8,SUPPLY CHAIN MANAGEMENT (SCM) MAJOR REQUIREMENTS,,,,,,1525,2
+329,8,SUPPLY CHAIN MANAGEMENT (SCM) MAJOR REQUIREMENTS,,all,,,,1525,2
 329,9,SUPPLY CHAIN MANAGEMENT (SCM) MAJOR REQUIREMENTS,Select ONE of the following four courses:,courses,1,3,3,1525,2
 330,1,SCHOOL OF BUSINESS REQUIREMENTS,School of Business BBA Requirements,,,,,1528,1
 330,2,SCHOOL OF BUSINESS REQUIREMENTS,Complete requirements: (p. 1460),,,,,1528,1
@@ -3912,7 +3934,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 330,8,REAL ESTATE MAJOR REQUIREMENTS,,all,,,,1528,1
 330,9,ADDITIONAL COURSES,Undergraduate students are encouraged to take additional electives from among the following real estate courses. Electives are typically not offered every semester.,,,,,1528,2
 330,10,REAL ESTATE ELECTIVES,,,,,,1528,2
-330,11,REAL ESTATE ELECTIVES,The real estate department regularly offers innovative and cutting-edge,,,,,1528,2
+330,11,REAL ESTATE ELECTIVES,The real estate department regularly offers innovative and cutting-edge electives under REAL EST 365 Contemporary Topics. Students should check the Course Guide every semester.,,,,,1528,2
 331,1,SCHOOL OF BUSINESS REQUIREMENTS,School of Business BBA Requirements,,,,,1531,2
 331,2,SCHOOL OF BUSINESS REQUIREMENTS,Complete requirements: (p. 1460),,,,,1531,2
 331,3,SCHOOL OF BUSINESS REQUIREMENTS,Pre-Business,,,,,1531,2
@@ -3960,7 +3982,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 334,17,Photography Requirements,Complete the following:,all,,,,1579,1
 335,1,AESTHETICS REQUIREMENTS,,,,,,1582,1
 335,2,AESTHETICS REQUIREMENTS,Select two additional courses from the following:,,,8,8,1582,1
-335,3,AESTHETICS REQUIREMENTS,"If taken prior to summer, 2018, ART 438 may count toward either the",,,,,1582,1
+335,3,AESTHETICS REQUIREMENTS,"If taken prior to summer, 2018, ART 438 may count toward either the aesthetics or studio requirements, but not both. Effective summer, 2018, it may only count toward the aesthetics requirement. This course is designed for students pursuing graphic design.",,,,,1582,1
 335,4,MAJOR REQUIREMENTS,"Complete a minimum of 45 studio credits, including the specific coursework below. No more than 58 studio credits will be counted toward the minimum 120 credits required for the B.S. degree. Thus, if a student wishes to graduate with the minimum of 120 credits, 62 of these credits must be ""non-studio"" coursework. Major residency requirement: Students completing the B.S. degree must complete at least 24 credits of major studio coursework in residence on the UW–Madison campus. Art and BFA degree students have priority access to studio courses. Note: Some courses are offered for 3 or 4 credits; it is preferred that the course be taken for 4 credits.",,,,,1582,2
 335,5,REQUIRED STUDIO FOUNDATIONS COURSES,Complete the following:,all,,,,1582,2
 335,6,REQUIRED STUDIO BREADTH COURSES,"Select one course in each of the 2D, 3D, 4D, and Graphics areas. Students will also take ART 508 at least once and complete a 500-level or 600- level art studio course in at least one discipline.",,,,,1582,2
@@ -3992,7 +4014,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 337,7,AESTHETICS REQUIREMENTS,"The BFA programs require a total of 18 aesthetics credits, including four required courses. The remaining credits will be met by selecting from a list of aesthetics electives. Liberal studies coursework in fine arts and literature can also can count as aesthetics electives. Additional courses may be approved by the art department advisor.",,,,,1592,1
 337,8,REQUIRED AESTHETICS COURSES,,all,,,,1592,1
 337,9,REQUIRED AESTHETICS COURSES,Select two additional courses from the following:,,,8,8,1592,1
-337,10,REQUIRED AESTHETICS COURSES,"If taken prior to summer, 2018, ART 438 may count toward either the",,,,,1592,1
+337,10,REQUIRED AESTHETICS COURSES,"If taken prior to summer, 2018, ART 438 may count toward either the aesthetics or studio requirements, but not both. Effective summer, 2018, it may only count toward the aesthetics requirement. This course is designed for students pursuing graphic design.",,,,,1592,1
 337,11,AESTHETICS ELECTIVES,Select from the following to complete the required 18 credits. Liberal studies coursework in fine arts and literature can also double count as aesthetics electives.,,,,,1592,1
 337,12,Elective Courses,,,,,,1592,2
 337,13,Elective Courses,All Art History courses,,,,,1593,1
@@ -4005,7 +4027,9 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 337,20,Graphics,Select one of the following:,courses,1,,,1595,2
 337,21,Art Colloquium,Complete the following:,all,,,,1596,1
 337,22,REQUIRED STUDIO BREADTH COURSES: Advanced Studio Requirement,"Complete a 500-level or 600-level Art studio course in two disciplines. ART 508, ART 608, and ART 699 will not fulfill this requirement.",,,,,1596,1
-337,23,ELECTIVE STUDIO COURSES,Select elective studio courses to reach the minimum of 72 credits.,,,,,1596,1
+337,23,REQUIRED STUDIO BREADTH COURSES: Exhibit Participation,"BFA students must participate at least once in the department-sponsored exhibit, held in the spring semester. Requires concurrent enrollment in the professional practices/capstone course.",,,,,1596,1
+337,24,REQUIRED STUDIO BREADTH COURSES: Professional Practices/Capstone Course,"BFA students must enroll in this course during the required semester of participation in the department-sponsored exhibit. Currently, offered as ART 448 section 10; a unique course number will be forthcoming.",,,,,1596,1
+337,25,ELECTIVE STUDIO COURSES,Select elective studio courses to reach the minimum of 72 credits.,,,,,1596,1
 338,1,AESTHETICS REQUIREMENTS - GRAPHIC DESIGN OPTION,"The BFA Graphic Design option program requires a total of 18 aesthetics credits, including four required courses. The remaining credits will be met by selecting from a list of aesthetics electives. Additional aesthetics courses may be approved by the art department advisor.",,,,,1599,2
 338,2,REQUIRED AESTHETICS COURSES,,all,,,,1599,2
 338,3,REQUIRED AESTHETICS COURSES,Select one additional courses from the following:,courses,1,4,4,1599,2
@@ -4070,7 +4094,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 343,14,EDUCATION COURSEWORK,"Literacy, including Reading",,,,,1614,1
 343,15,EDUCATION COURSEWORK,Additional Education Coursework,,,3,3,1614,2
 343,16,EDUCATION COURSEWORK,Select 3 credits in School of Education electives. Required School of Education courses may not be applied toward this requirement.,,,,,1614,2
-344,1,REQUIREMENTS,Complete the following course work in addition to the degree requirements of Elementary Education. Certification in Early Childhood requires the completion of the Elementary Education degree program. The three requirements listed here will also fulfill the 6 credits of electives required for Elementary Education.,,,,,1617,1
+344,1,REQUIREMENTS,Complete the following course work in addition to the degree requirements of Elementary Education. Certification in Early Childhood requires the completion of the Elementary Education degree program. The three requirements listed here will also fulfill the 6 credits of electives required for Elementary Education.,all,,,,1617,1
 344,2,REQUIREMENTS,"Complete 3 credits of Elementary Education K-9 program electives, excluding these two required courses",,,3,3,1617,1
 346,1,REQUIREMENTS,"The Economics minor requires a minimum of 24 credits. A minimum cumulative grade point average of 2.75 is required, based on all Economics minor coursework taken on the UW–Madison campus. Students completing the Economics minor must complete at least one semester of calculus. Mathematics coursework may be applied toward the liberal studies requirement.",,,,,1618,1
 346,2,REQUIREMENTS,Introduction to Microeconomics and Macroeconomics,,,,,1618,1
@@ -4115,7 +4139,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 351,7,Education Coursework,Foundations of the Profession,,,6,6,1634,2
 351,8,Education Coursework,Select 6 credits of coursework numbered below 600 from the Educational Policy Studies department.,,,,,1634,2
 351,9,Education Coursework,Recommended courses include:,,,,,1634,2
-351,10,Education Coursework,"With permission, PSYCH 460 Child Development (formerly 560) may",,,,,1635,1
+351,10,Education Coursework,"With permission, PSYCH 460 Child Development (formerly 560) may be substituted for ED PSYCH 320 Human Development in Infancy and Childhood. Students are strongly encouraged to complete this requirement before program admission.",,,,,1635,1
 351,11,Minor Requirement: Elementary Education,"Elementary Education majors choosing the Content Focus option are required to complete a minor area of study that will lead to Wisconsin licensing in English Language Arts, Mathematics, Science or Social Studies. Students can select from the minors listed below or complete the equivalent Letters & Science major in the subject area. For more details about the requirements of each minor, choose from the links below.",,,,,1635,1
 351,12,• Biology (p. 1608) • Chemistry (p. 1610) • Earth Science (p. 1617) • Economics (p. 1617) • English (p. 1642) • English Language Arts (p. 1640) • Geography (p. 1644) • History (p. 1646) • Mathematics (p. 1654) • Mathematics and Science Dual (p. 1651) • Mathematics Specialized (p. 1653) • Physics (p. 1654) • Political Science (p. 1655) • Psychology (p. 1659) • Science Specialized (p. 1660) • Social Studies (p. 1660) • Sociology (p. 1670) Professional Sequence,"Admitted students complete a four-semester sequence of professional courses. Effective fall, 2018, admitted students will begin the four- semester professional sequence in the fall after admission instead of the spring semester. Professional sequence coursework listed here may be reordered slightly as part of this transition. Each semester of the sequence must be followed sequentially and taken in consecutive semesters.",,,,,1635,1
 351,13,• Biology (p. 1608) • Chemistry (p. 1610) • Earth Science (p. 1617) • Economics (p. 1617) • English (p. 1642) • English Language Arts (p. 1640) • Geography (p. 1644) • History (p. 1646) • Mathematics (p. 1654) • Mathematics and Science Dual (p. 1651) • Mathematics Specialized (p. 1653) • Physics (p. 1654) • Political Science (p. 1655) • Psychology (p. 1659) • Science Specialized (p. 1660) • Social Studies (p. 1660) • Sociology (p. 1670) Professional Sequence,Semester 1,,,,,1635,1
@@ -4127,10 +4151,11 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 352,3,Mathematics for Elementary Teachers,,,,,,1636,2
 352,4,Educational Arts or Educational Technology,Select one of the following. Additional courses can be considered; consult with an advisor in Education Academic Services.,,,,,1637,1
 352,5,Educational Arts or Educational Technology courses,,,,,,1637,1
-352,6,Professional Sequence,Semester 1,,,,,1637,1
-352,7,Professional Sequence,Semester 2,,,,,1637,1
-352,8,Professional Sequence,Semester 3,,,,,1637,2
-352,9,Professional Sequence,Semester 4,,,,,1637,2
+352,6,MC-EA Minor Requirement,Students will complete a minor in English as a Second Language through their professional sequence coursework.,,,,,1637,1
+352,7,Professional Sequence,Semester 1,,,,,1637,1
+352,8,Professional Sequence,Semester 2,,,,,1637,1
+352,9,Professional Sequence,Semester 3,,,,,1637,2
+352,10,Professional Sequence,Semester 4,,,,,1637,2
 353,1,RP & SE 300 Individuals with Disabilities—Admission Prerequisite,,,,,,1638,1
 353,2,Environmental Education Requirement,"Select one Environmental Studies course or from the following list. If appropriate, this course may also be applied toward the liberal studies requirements.",,,,,1638,1
 353,3,Environmental Education courses,,,,,,1638,1
@@ -4140,13 +4165,13 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 353,7,Education Coursework,Learning,,,,,1639,1
 353,8,Education Coursework,Foundations of the Profession,,,3,3,1639,1
 353,9,Education Coursework,Select one:,courses,1,,,1639,1
-353,10,Education Coursework,"With permission, PSYCH 460 Child Development (formerly 560) may",,,,,1639,1
+353,10,Education Coursework,"With permission, PSYCH 460 Child Development (formerly 560) may be substituted for ED PSYCH 320 Human Development in Infancy and Childhood. Students are strongly encouraged to complete this requirement before program admission.",,,,,1639,1
 353,11,Professional Sequence,Admitted students complete a four-semester sequence of professional courses beginning in the fall semester after program admission. Each semester of the sequence must be followed sequentially and taken in consecutive semesters.,,,,,1639,1
 353,12,Professional Sequence,Semester 1,,,,,1639,1
 353,13,Professional Sequence,Semester 2,,,,,1639,1
 353,14,Professional Sequence,Semester 3,,,,,1639,1
 353,15,Professional Sequence,Semester 4,,,,,1639,1
-354,1,REQUIREMENTS,"Complete the following course work in addition to the degree requirements of Elementary Education. Certification in English as a Second Language, Kindergarten through Grade 12 requires the completion of the Elementary Education degree program. The four requirements listed here will also fulfill the 6 credits of electives required for Elementary Education.",,,,,1640,1
+354,1,REQUIREMENTS,"Complete the following course work in addition to the degree requirements of Elementary Education. Certification in English as a Second Language, Kindergarten through Grade 12 requires the completion of the Elementary Education degree program. The four requirements listed here will also fulfill the 6 credits of electives required for Elementary Education.",all,,,,1640,1
 354,2,REQUIREMENTS,"Complete 3 credits of Elementary Education K-9 program electives, excluding these three required courses.",,,3,3,1640,1
 355,1,REQUIREMENTS,"The English Language Arts minor requires the completion of 24 credits to include the requirements of each group of courses. A minimum cumulative grade point average of 2.75 is required, based on all UW–Madison coursework included in the minor.",,,,,1640,2
 355,2,INTRODUCTORY LITERATURE,"Complete two introductory literature courses. Courses with a Literature breadth designation from many departments—e.g., Comparative Literature, Classics, African Languages and Literature, English, or Theatre —may be selected to meet this requirement.",,,,,1640,2
@@ -4379,6 +4404,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 372,10,CRITICAL AND CREATIVE INVESTIGATIONS,,,,,,1683,1
 372,11,CRITICAL AND CREATIVE INVESTIGATIONS,Dance Repertory Theater - Complete 6 credits from the following:,credits,6,6,6,1683,2
 372,12,CRITICAL AND CREATIVE INVESTIGATIONS,,,,,,1683,2
+372,13,PUBLIC PRESENTATIONS,BFA students must create one solo and one group piece (trio or larger) after the completion of DANCE 255 Movement Composition for the Performing and Visual Arts. These works must be submitted for faculty approval and publicly presented in concert. Senior projects must be presented in an approved public forum.,,,,,1683,2
 373,1,COURSE REQUIREMENTS,The Dance Certificate requires the following course distribution for a minimum of 19 credits.,,,,,1686,2
 373,2,CONTEMPORARY DANCE TECHNIQUE AND THEORY,Select 6 credits from the following:,credits,6,,,1686,2
 373,3,BALLET TECHNIQUE,Select 2 credits from the following:,credits,2,,,1686,2
@@ -4419,9 +4445,9 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 383,1,REQUIREMENTS,Requirements of this minimum 14-credit certificate program include both required and elective coursework. All coursework must be taken for a letter grade. Certificate students must earn a minimum grade point average of 2.5 on required certificate coursework. At least 8 credits must be earned in residence at UW–Madison.,,,,,1716,1
 383,2,CORE COURSES,Complete all of the following:,all,,,,1716,1
 383,3,BREADTH ELECTIVE COURSES,Complete a minimum of 5 credits from the following:,credits,5,,,1716,1
-384,1,CORE REQUIREMENTS (23–24 CREDITS),,,,,,1717,1
+384,1,CORE REQUIREMENTS (23–24 CREDITS),,all,,,,1717,1
 384,2,CORE REQUIREMENTS (23–24 CREDITS),Take one of the following:,courses,1,3,4,1717,1
-384,3,CORE REQUIREMENTS (23–24 CREDITS),,,,,,1717,1
+384,3,CORE REQUIREMENTS (23–24 CREDITS),,all,,,,1717,1
 385,1,MAJOR REQUIREMENTS,Complete a minimum of 40 credits with a 2.5 gpa across all major course work. At least 15 credits of upper-level major course work (courses numbered 300 and above) must be taken in residence with a minimum 2.5 grade point average.,,,,,1719,2
 385,2,"REQUIRED HEALTH PROMOTION CORE, 31 CREDITS",,,,,,1719,2
 385,3,"MAJOR ELECTIVES, 9 CREDITS","Select courses from one of the following areas of emphasis, or select courses across these areas.",,,,,1720,1
@@ -4466,13 +4492,15 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 390,3,REQUIREMENTS,"Specialization courses, 6 credits",,,,,1741,2
 391,1,PROGRAM STRUCTURE,"• Core Requirements offer an in-depth study of Elementary Education and Special Education, including a four-semester professional sequence of teaching methods coursework and field experience in schools. This sequence is designed so that students can complete the program in four years. • Elective coursework is taken to reach the required minimum of 120 credits. The Elementary Education and Special Education major requires 70 credits of professional coursework in addition to other degree requirements. RP & SE 300 Individuals with Disabilities must also be completed prior to beginning the professional sequence.",,,,,1745,1
 391,2,INDIVIDUALS WITH DISABILITIES - PREREQUISITE FOR PROGRAM ADMISSION,,,,,,1745,2
-391,3,PROFESSIONAL SEQUENCE,Semester 1 (Fall),,,,,1745,2
-391,4,PROFESSIONAL SEQUENCE,Semester 2 (Spring),,,,,1745,2
-391,5,PROFESSIONAL SEQUENCE,Semester 3 (Fall),,,,,1745,2
-391,6,PROFESSIONAL SEQUENCE,Semester 4 (Spring),,,,,1745,2
-392,1,DIDACTIC CORE,Complete the following 21 credits:,all,,,,1752,2
-392,2,SUPERVISED FIELD EXPERIENCE,Complete 6 credits of RP & SE 630 Internship in Rehabilitation or Special Education; once in conjunction with RP & SE 501 Rehabilitation- Counseling Psychology: Applications. The remaining 3 credits may be completed in another semester or during the summer.,,,,,1752,2
-392,3,REHABILITATION PSYCHOLOGY AND SPECIAL EDUCATION ELECTIVES,Complete 12 credits from the following:,credits,12,,,1752,2
+391,3,PROFESSIONAL SEQUENCE,Semester 1 (Fall),all,,,,1745,2
+391,4,PROFESSIONAL SEQUENCE,Semester 2 (Spring),all,,,,1745,2
+391,5,PROFESSIONAL SEQUENCE,Semester 3 (Fall),all,,,,1745,2
+391,6,PROFESSIONAL SEQUENCE,Semester 4 (Spring),all,,,,1745,2
+392,1,PSYCHOLOGY/EDUCATIONAL PSYCHOLOGY,Complete 12 credits selected from Educational Psychology and/or Psychology to include PSYCH 405 Abnormal Psychology.,,,,,1752,1
+392,2,SOCIOLOGY/SOCIAL WORK/GENDER AND WOMEN'S STUDIES,"Complete 6 credits selected from Sociology, Social Work, and/or Gender and Women's Studies. Recommended areas include social disorganization, deviant behavior, alcohol and other drug abuse, community development, and issues in social welfare.",,,,,1752,2
+392,3,DIDACTIC CORE,Complete the following 21 credits:,all,,,,1752,2
+392,4,SUPERVISED FIELD EXPERIENCE,Complete 6 credits of RP & SE 630 Internship in Rehabilitation or Special Education; once in conjunction with RP & SE 501 Rehabilitation- Counseling Psychology: Applications. The remaining 3 credits may be completed in another semester or during the summer.,,,,,1752,2
+392,5,REHABILITATION PSYCHOLOGY AND SPECIAL EDUCATION ELECTIVES,Complete 12 credits from the following:,credits,12,,,1752,2
 394,1,PREREQUISITE FOR PROGRAM ADMISSION,,,,,,1763,1
 394,2,EARLY CHILDHOOD SPECIAL EDUCATION PROFESSIONAL SEQUENCE,"Students complete a four-semester sequence of professional courses after admission to the program. Although some requirements may be completed prior to program admission, the remaining professional methods courses and clinical (field) experiences must be followed sequentially and taken in consecutive semesters unless a modification is approved. Class schedules for the professional sequence courses are determined in advance.",,,,,1763,2
 394,3,EARLY CHILDHOOD SPECIAL EDUCATION PROFESSIONAL SEQUENCE,Semester 1,,,,,1763,2
@@ -4502,7 +4530,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 397,7,Education Coursework,Learning,,,,,1768,2
 397,8,Education Coursework,Foundations of the Profession,,,3,3,1768,2
 397,9,Education Coursework,Select one:,courses,1,,,1768,2
-397,10,Education Coursework,"With permission, PSYCH 460 Child Development (formerly 560) may",,,,,1768,2
+397,10,Education Coursework,"With permission, PSYCH 460 Child Development (formerly 560) may be substituted for ED PSYCH 320 Human Development in Infancy and Childhood. Students are strongly encouraged to complete this requirement before program admission.",,,,,1768,2
 397,11,Professional Sequence,Admitted students complete a four-semester sequence of professional courses beginning in the fall semester after program admission. Each semester of the sequence must be followed sequentially and taken in consecutive semesters.,,,,,1768,2
 397,12,Professional Sequence,Semester 1,,,,,1768,2
 397,13,Professional Sequence,Semester 2,,,,,1768,2
@@ -4539,7 +4567,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 401,3,REQUIREMENTS,Choose one Intermediate course:,courses,1,3,3,1778,2
 401,4,REQUIREMENTS,Choose two Focus-Specific courses:,courses,2,6,6,1779,1
 401,5,REQUIREMENTS,Choose one Hands-On/Practicum course:,,,1,3,1779,1
-401,6,REQUIREMENTS,Students may request to take similar courses in other departments to,,,,,1779,2
+401,6,REQUIREMENTS,Students may request to take similar courses in other departments to fulfill this requirement.,,,,,1779,2
 402,1,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Statistics,,,3,4,1787,1
 402,2,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Select one of the following:,courses,1,,,1787,1
 402,3,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Arts and Humanities,,,,,1787,1
@@ -4549,11 +4577,11 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 402,7,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,"Physical, Biological and Natural Science",,,9,9,1787,1
 402,8,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Human Ecology Breadth,,,6,6,1787,1
 402,9,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,"Select six credits of Human Ecology courses from CNSR SCI, DS, HDFS, or INTER-HE.",,,,,1787,2
-402,10,COMMUNITY AND NONPROFIT LEADERSHIP REQUIREMENTS,Community and Nonprofit Leadership Core Courses,,,,,1787,2
+402,10,COMMUNITY AND NONPROFIT LEADERSHIP REQUIREMENTS,Community and Nonprofit Leadership Core Courses,all,,,,1787,2
 402,11,COMMUNITY AND NONPROFIT LEADERSHIP REQUIREMENTS,Community and Nonprofit Leadership Depth Courses,,,,,1787,2
 402,12,COMMUNITY AND NONPROFIT LEADERSHIP REQUIREMENTS,Complete 9 credits from any other Civil Society & Community Studies courses,,,9,9,1787,2
 402,13,COMMUNITY AND NONPROFIT LEADERSHIP REQUIREMENTS,CSCS courses,,,,,1787,2
-402,14,COMMUNITY AND NONPROFIT LEADERSHIP REQUIREMENTS,Professional Development,,,,,1787,2
+402,14,COMMUNITY AND NONPROFIT LEADERSHIP REQUIREMENTS,Professional Development,all,,,,1787,2
 402,15,COMMUNITY AND NONPROFIT LEADERSHIP REQUIREMENTS,Electives,,,,,1787,2
 402,16,COMMUNITY AND NONPROFIT LEADERSHIP REQUIREMENTS,Select electives to fulfill degree requirement of 120 credits,,,,,1787,2
 403,1,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Math,,,,,1791,1
@@ -4587,38 +4615,38 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 404,4,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Arts and Humanities,,,,,1794,2
 404,5,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Literature,,,3,3,1794,2
 404,6,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Humanities,,,6,6,1794,2
-404,7,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Social Science,,,,,1794,2
+404,7,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Social Science,all,,,,1794,2
 404,8,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Choose any designated Social Science breadth course to bring total credits to 9,,,3,3,1795,1
 404,9,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,"Physical, Biological, or Natural Science",,,9,9,1795,1
 404,10,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Human Ecology Breadth,,,3,3,1795,1
 404,11,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,"Select one Human Ecology course from CSCS, DS, HDFS, or INTER-HE.",,,,,1795,1
 404,12,BACHELOR OF SCIENCE IN CONSUMER FINANCE AND FINANCIAL PLANNING REQUIREMENTS,Excel Proficiency,,,,,1795,1
 404,13,BACHELOR OF SCIENCE IN CONSUMER FINANCE AND FINANCIAL PLANNING REQUIREMENTS,Select one course from the following:,courses,1,1,2,1795,1
-404,14,BACHELOR OF SCIENCE IN CONSUMER FINANCE AND FINANCIAL PLANNING REQUIREMENTS,Personal Finance Core,,,,,1795,1
-404,15,BACHELOR OF SCIENCE IN CONSUMER FINANCE AND FINANCIAL PLANNING REQUIREMENTS,Financial Planning Courses,,,,,1795,1
-404,16,BACHELOR OF SCIENCE IN CONSUMER FINANCE AND FINANCIAL PLANNING REQUIREMENTS,Professional Development,,,,,1795,1
+404,14,BACHELOR OF SCIENCE IN CONSUMER FINANCE AND FINANCIAL PLANNING REQUIREMENTS,Personal Finance Core,all,,,,1795,1
+404,15,BACHELOR OF SCIENCE IN CONSUMER FINANCE AND FINANCIAL PLANNING REQUIREMENTS,Financial Planning Courses,all,,,,1795,1
+404,16,BACHELOR OF SCIENCE IN CONSUMER FINANCE AND FINANCIAL PLANNING REQUIREMENTS,Professional Development,all,,,,1795,1
 404,17,BACHELOR OF SCIENCE IN CONSUMER FINANCE AND FINANCIAL PLANNING REQUIREMENTS,Electives,,,,,1795,1
 404,18,BACHELOR OF SCIENCE IN CONSUMER FINANCE AND FINANCIAL PLANNING REQUIREMENTS,Select electives to bring degree credit total to 120,,,,,1795,1
 405,1,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Math,,,,,1797,1
 405,2,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Or higher (not MATH 130 or 141) unless exempt through placement exam,,,,,1797,1
-405,3,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Statistics,,,,,1797,1
+405,3,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Statistics,all,,,,1797,1
 405,4,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Arts and Humanities,,,,,1797,1
 405,5,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Literature,,,3,3,1797,1
 405,6,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Humanities,,,6,6,1797,1
-405,7,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Social Science,,,,,1797,1
+405,7,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Social Science,all,,,,1797,1
 405,8,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Choose any 6 credits designated Social Science breadth.,,,6,6,1797,1
 405,9,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,"Physical, Biological, and Natural Science",,,9,9,1797,1
 405,10,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Human Ecology Breadth,,,3,3,1797,1
 405,11,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,"Select one Human Ecology course from CSCS, DS, HDFS, or INTER-HE.",,,,,1797,1
-405,12,BACHELOR OF SCIENCE IN CONSUMER MARKETPLACE STUDIES REQUIREMENTS,Core Consumer Behavior and Marketplace Studies Courses,,,,,1797,2
-405,13,BACHELOR OF SCIENCE IN CONSUMER MARKETPLACE STUDIES REQUIREMENTS,Accounting Courses,,,,,1797,2
+405,12,BACHELOR OF SCIENCE IN CONSUMER MARKETPLACE STUDIES REQUIREMENTS,Core Consumer Behavior and Marketplace Studies Courses,all,,,,1797,2
+405,13,BACHELOR OF SCIENCE IN CONSUMER MARKETPLACE STUDIES REQUIREMENTS,Accounting Courses,all,,,,1797,2
 405,14,BACHELOR OF SCIENCE IN CONSUMER MARKETPLACE STUDIES REQUIREMENTS,Excel Proficiency,,,,,1797,2
 405,15,BACHELOR OF SCIENCE IN CONSUMER MARKETPLACE STUDIES REQUIREMENTS,Select one course from the following:,courses,1,1,2,1797,2
 405,16,BACHELOR OF SCIENCE IN CONSUMER MARKETPLACE STUDIES REQUIREMENTS,Consumer Behavior and Marketplace Studies Elective,,,,,1797,2
 405,17,BACHELOR OF SCIENCE IN CONSUMER MARKETPLACE STUDIES REQUIREMENTS,Select one of the following:,courses,1,3,3,1797,2
 405,18,BACHELOR OF SCIENCE IN CONSUMER MARKETPLACE STUDIES REQUIREMENTS,Consumer Science Electives,,,,,1797,2
 405,19,BACHELOR OF SCIENCE IN CONSUMER MARKETPLACE STUDIES REQUIREMENTS,Select 6 credits from the following:,credits,6,6,6,1797,2
-405,20,BACHELOR OF SCIENCE IN CONSUMER MARKETPLACE STUDIES REQUIREMENTS,Professional Development,,,,,1797,2
+405,20,BACHELOR OF SCIENCE IN CONSUMER MARKETPLACE STUDIES REQUIREMENTS,Professional Development,all,,,,1797,2
 405,21,BACHELOR OF SCIENCE IN CONSUMER MARKETPLACE STUDIES REQUIREMENTS,Electives,,,,,1797,2
 405,22,BACHELOR OF SCIENCE IN CONSUMER MARKETPLACE STUDIES REQUIREMENTS,Select electives to bring degree credit total to 120,,,,,1797,2
 406,1,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Math,,,,,1799,2
@@ -4627,7 +4655,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 406,4,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Arts and Humanities,,,,,1799,2
 406,5,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Literature,,,3,3,1799,2
 406,6,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Humanities,,,6,6,1799,2
-406,7,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Social Science,,,,,1799,2
+406,7,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Social Science,all,,,,1799,2
 406,8,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Choose any designated Social Science breadth courses to bring total credits to 9,,,3,3,1799,2
 406,9,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,"Physical, Biological or Natural Science",,,9,9,1799,2
 406,10,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Human Ecology Breadth,,,3,3,1799,2
@@ -4642,11 +4670,11 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 406,19,PERSONAL FINANCE REQUIREMENTS,Professional Development,,,,,1800,1
 406,20,PERSONAL FINANCE REQUIREMENTS,Electives,,,,,1800,1
 406,21,PERSONAL FINANCE REQUIREMENTS,Select electives to bring degree credit total to 120,,,,,1800,1
-407,1,PERSONAL FINANCE: FINANCIAL PLANNING,Excel Proficiency,,,,,1802,2
-407,2,PERSONAL FINANCE: FINANCIAL PLANNING,Personal Finance Core,,,,,1802,2
-407,3,PERSONAL FINANCE: FINANCIAL PLANNING,Financial Planning Courses,,,,,1803,1
+407,1,PERSONAL FINANCE: FINANCIAL PLANNING,Excel Proficiency,all,,,,1802,2
+407,2,PERSONAL FINANCE: FINANCIAL PLANNING,Personal Finance Core,all,,,,1802,2
+407,3,PERSONAL FINANCE: FINANCIAL PLANNING,Financial Planning Courses,all,,,,1803,1
 407,4,PERSONAL FINANCE: FINANCIAL PLANNING,Select CNSR SCI 665 or R M I 300 & R M I 620 sequence (3 or 6 credits):,,,3,6,1803,1
-407,5,PERSONAL FINANCE: FINANCIAL PLANNING,Professional Development,,,,,1803,1
+407,5,PERSONAL FINANCE: FINANCIAL PLANNING,Professional Development,all,,,,1803,1
 407,6,PERSONAL FINANCE: FINANCIAL PLANNING,Electives,,,,,1803,1
 407,7,PERSONAL FINANCE: FINANCIAL PLANNING,Select electives to bring degree credit total to 120,,,,,1803,1
 408,1,REQUIREMENTS,Foundational Course,,,3,3,1804,2
@@ -4722,7 +4750,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 414,1,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Arts and Humanities,,,,,1821,2
 414,2,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Literature,,,3,3,1821,2
 414,3,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Humanities,,,6,6,1821,2
-414,4,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Social Science,,,,,1821,2
+414,4,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Social Science,all,,,,1821,2
 414,5,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Select 6 credits designated Social Science breadth,,,6,6,1821,2
 414,6,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,"Physical, Biological and Natural Science",,,9,9,1821,2
 414,7,SCHOOL OF HUMAN ECOLOGY REQUIREMENTS,Human Ecology Breadth,,,3,3,1821,2
@@ -4730,7 +4758,7 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 414,9,HUMAN DEVELOPMENT AND FAMILY STUDIES REQUIREMENTS,Learning Outcome 1: Lifespan Human Development,,,,,1822,1
 414,10,HUMAN DEVELOPMENT AND FAMILY STUDIES REQUIREMENTS,Earlier Lifespan,,,,,1822,1
 414,11,HUMAN DEVELOPMENT AND FAMILY STUDIES REQUIREMENTS,Select one of the following:,courses,1,3,3,1822,1
-414,12,HUMAN DEVELOPMENT AND FAMILY STUDIES REQUIREMENTS,Later Lifespan,,,,,1822,1
+414,12,HUMAN DEVELOPMENT AND FAMILY STUDIES REQUIREMENTS,Later Lifespan,all,,,,1822,1
 414,13,HUMAN DEVELOPMENT AND FAMILY STUDIES REQUIREMENTS,Learning Outcome 2: Family and Community Diversity,,,,,1822,1
 414,14,HUMAN DEVELOPMENT AND FAMILY STUDIES REQUIREMENTS,Select one of the following:,courses,1,3,3,1822,1
 414,15,HUMAN DEVELOPMENT AND FAMILY STUDIES REQUIREMENTS,Learning Outcome 3: Internal Family Processes,,,,,1822,1
@@ -4755,10 +4783,10 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 416,5,SCIENCE,Microbiology,,,,,1837,1
 416,6,SCIENCE,Select one of the following:,,,3,3,1837,1
 416,7,SCIENCE,Equivalent,,,,,1837,1
-416,8,SCIENCE,Human Anatomy,,,,,1837,1
-416,9,SCIENCE,Physiology,,,,,1837,1
+416,8,SCIENCE,Human Anatomy,all,,,,1837,1
+416,9,SCIENCE,Physiology,all,,,,1837,1
 416,10,HUMANITIES AND SOCIAL SCIENCE,Humanities and Social Science,,,,,1837,1
-416,11,HUMANITIES AND SOCIAL SCIENCE,Psychology,,,,,1837,1
+416,11,HUMANITIES AND SOCIAL SCIENCE,Psychology,all,,,,1837,1
 416,12,HUMANITIES AND SOCIAL SCIENCE,Sociology,,,,,1837,1
 416,13,HUMANITIES AND SOCIAL SCIENCE,Select any introductory Sociology course,,,3,3,1837,1
 416,14,HUMANITIES AND SOCIAL SCIENCE,Human Growth and Development,,,,,1837,1
@@ -4786,10 +4814,10 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 418,10,SCIENCE,Select one of the following:,courses,1,4,5,1846,2
 418,11,SCIENCE,Microbiology,,,,,1846,2
 418,12,SCIENCE,Select one of the following:,courses,1,3,3,1846,2
-418,13,SCIENCE,Anatomy & Physiology,,,,,1846,2
+418,13,SCIENCE,Anatomy & Physiology,all,,,,1846,2
 418,14,HUMANITIES AND SOCIAL SCIENCE,All requirements may be transferred from a two-year or four-year institution (22 credits).,,,,,1846,2
 418,15,HUMANITIES AND SOCIAL SCIENCE,Humanities and Social Science,,,,,1846,2
-418,16,HUMANITIES AND SOCIAL SCIENCE,Psychology,,,,,1846,2
+418,16,HUMANITIES AND SOCIAL SCIENCE,Psychology,all,,,,1846,2
 418,17,HUMANITIES AND SOCIAL SCIENCE,Sociology,,,,,1846,2
 418,18,HUMANITIES AND SOCIAL SCIENCE,Select any introductory Sociology course,,,3,3,1846,2
 418,19,HUMANITIES AND SOCIAL SCIENCE,Human Growth and Development,,,,,1846,2
@@ -4811,27 +4839,28 @@ program,group,section,label,rule,rule_count,credits_min,credits_max,page,column
 420,7,GENERAL AND ORGANIC CHEMISTRY,Select one of the following general chemistry options:,courses,1,,,1854,1
 420,8,GENERAL AND ORGANIC CHEMISTRY,Select ALL of the following organic chemistry courses:,all,,,,1854,1
 420,9,INTRODUCTORY BIOLOGY,Select one of the following options:,courses,1,,,1854,1
-420,10,PHYSICS I AND II,Select one of the following options (consult with advisor on recommended sequences):,courses,1,,,1855,1
-420,11,STATISTICS,Select one of the following:,courses,1,,,1855,1
-420,12,BIOCHEMISTRY,,,,,,1855,1
-420,13,PHYSIOLOGY,Select one of the following:,courses,1,,,1855,1
-420,14,GENETICS,Select one of the following:,courses,1,,,1855,1
-420,15,PATHOLOGY,,,,,,1855,2
-420,16,PHARMACUETICAL SCIENCES,All of the following are required:,all,,,,1855,2
-420,17,Pharmaceutical Sciences/Pharmacy,,,,,,1855,2
-420,18,Anatomy & Physiology,,,,,,1855,2
-420,19,Animal Sciences,,,,,,1856,1
-420,20,Biochemistry,,,,,,1856,1
-420,21,Biology Core Curriculum (BIOCORE),,,,,,1856,1
-420,22,Chemistry,,,,,,1856,1
-420,23,Environmental Studies,,,,,,1856,1
-420,24,Food Science,,,,,,1856,1
-420,25,Genetics,,,,,,1856,1
-420,26,Math,,,,,,1856,1
-420,27,Medical Microbiology & Immunology,,,,,,1856,1
-420,28,Medical Physics,,,,,,1856,2
-420,29,Microbiology,,,,,,1856,2
-420,30,Oncology,,,,,,1856,2
-420,31,Psychology,,,,,,1856,2
-420,32,Toxicology (Molecular & Environmental Toxicology),,,,,,1856,2
-420,33,Zoology,,,,,,1856,2
+420,10,"DIRECTED/INDEPENDENT STUDY (699), 2 CREDITS","Must be completed after matriculation into the major (i.e. the first fall semester officially declared in the major or any semester thereafter) and have prior approval to meet PharmTox major requirements. Students should not wait until the final semester to try to fulfill this requirement, as it can be difficult to find a research opportunity close to graduation. The research-based directed/independent study (typically a course numbered 699) must be in a biological, chemical, or biomedical sciences department, and can include laboratory-based research, library or literature-based research, or clinical research. Experiences such as peer mentoring or teaching assistance, even if a 699 course is used for credit, cannot fulfill this requirement.",,,,,1854,2
+420,11,PHYSICS I AND II,Select one of the following options (consult with advisor on recommended sequences):,courses,1,,,1855,1
+420,12,STATISTICS,Select one of the following:,courses,1,,,1855,1
+420,13,BIOCHEMISTRY,,,,,,1855,1
+420,14,PHYSIOLOGY,Select one of the following:,courses,1,,,1855,1
+420,15,GENETICS,Select one of the following:,courses,1,,,1855,1
+420,16,PATHOLOGY,,,,,,1855,2
+420,17,PHARMACUETICAL SCIENCES,All of the following are required:,all,,,,1855,2
+420,18,Pharmaceutical Sciences/Pharmacy,,,,,,1855,2
+420,19,Anatomy & Physiology,,,,,,1855,2
+420,20,Animal Sciences,,,,,,1856,1
+420,21,Biochemistry,,,,,,1856,1
+420,22,Biology Core Curriculum (BIOCORE),,,,,,1856,1
+420,23,Chemistry,,,,,,1856,1
+420,24,Environmental Studies,,,,,,1856,1
+420,25,Food Science,,,,,,1856,1
+420,26,Genetics,,,,,,1856,1
+420,27,Math,,,,,,1856,1
+420,28,Medical Microbiology & Immunology,,,,,,1856,1
+420,29,Medical Physics,,,,,,1856,2
+420,30,Microbiology,,,,,,1856,2
+420,31,Oncology,,,,,,1856,2
+420,32,Psychology,,,,,,1856,2
+420,33,Toxicology (Molecular & Environmental Toxicology),,,,,,1856,2
+420,34,Zoology,,,,,,1856,2
